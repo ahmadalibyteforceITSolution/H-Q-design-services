@@ -98,7 +98,7 @@
 
         <!-- 5. WhatsApp Click to Chat -->
         <a 
-          href="https://api.whatsapp.com/send/?phone=923134487315&amp;text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&amp;type=phone_number&amp;app_absent=0" 
+          href="https://api.whatsapp.com/send/?phone=923416887454&amp;text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&amp;type=phone_number&amp;app_absent=0" 
           target="_blank" 
           rel="noopener noreferrer"
           aria-label="Chat directly on WhatsApp"
@@ -107,7 +107,7 @@
           <i class="fa-brands fa-whatsapp group-hover:scale-110 transition-transform"></i>
           <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15 flex items-center gap-1.5">
             <i class="fa-brands fa-whatsapp text-emerald-400"></i>
-            <span>WhatsApp 0313-4487315</span>
+            <span>WhatsApp 0341-6887454</span>
           </div>
         </a>
 
@@ -149,7 +149,7 @@
     >
       <!-- Call -->
       <a 
-        href="tel:03134487315" 
+        href="tel:03416887454" 
         class="flex flex-col items-center gap-1 text-[10px] font-bold text-slate-300 hover:text-white"
         aria-label="Call H&Q Studio"
       >
@@ -161,7 +161,7 @@
 
       <!-- WhatsApp -->
       <a 
-        href="https://api.whatsapp.com/send/?phone=923134487315&amp;text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&amp;type=phone_number&amp;app_absent=0" 
+        href="https://api.whatsapp.com/send/?phone=923416887454&amp;text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&amp;type=phone_number&amp;app_absent=0" 
         target="_blank" 
         rel="noopener noreferrer"
         class="flex flex-col items-center gap-1 text-[10px] font-bold text-emerald-400 hover:text-emerald-300"

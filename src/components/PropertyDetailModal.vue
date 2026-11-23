@@ -232,15 +232,15 @@
 
           <div class="flex items-center gap-3 w-full sm:w-auto">
             <a 
-              :href="'tel:' + (property.agent?.phone || '03134487315')"
+              :href="'tel:' + (property.agent?.phone || '03416887454')"
               class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-slate-200 dark:bg-white/10 hover:bg-slate-300 dark:hover:bg-white/15 text-slate-900 dark:text-white text-xs font-black uppercase tracking-wider transition-colors flex items-center justify-center gap-2 border border-slate-300 dark:border-white/10"
             >
               <i class="fa-solid fa-phone text-[#C5A880]"></i>
-              <span>Call: 0313-4487315</span>
+              <span>Call: 0341-6887454</span>
             </a>
             <button 
               type="button"
-              @click="openWhatsApp(property.agent?.whatsapp || '923134487315', 'Assalam-o-Alaikum, I am interested in: ' + property.title + ' (ID: ' + property.id + ', Price: ' + property.priceFormatted + ') on H&Q Design Services.')"
+              @click="openWhatsApp(property.agent?.whatsapp || '923416887454', 'Assalam-o-Alaikum, I am interested in: ' + property.title + ' (ID: ' + property.id + ', Price: ' + property.priceFormatted + ') on H&Q Design Services.')"
               class="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black uppercase tracking-wider transition-transform hover:scale-105 shadow-lg shadow-emerald-600/30 flex items-center justify-center gap-2 cursor-pointer border-0"
             >
               <i class="fa-brands fa-whatsapp text-sm"></i>

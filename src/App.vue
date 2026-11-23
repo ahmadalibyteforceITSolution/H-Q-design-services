@@ -53,7 +53,7 @@
       class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#0B0E14]/95 backdrop-blur-xl border-t border-[#C5A880]/30 px-3 py-2 flex items-center justify-between gap-2 shadow-2xl"
     >
       <a 
-        href="tel:03134487315"
+        href="tel:03416887454"
         class="flex-1 py-2.5 px-2 rounded-xl bg-slate-900 border border-white/10 text-white text-[11px] font-black flex items-center justify-center gap-1.5 shadow active:scale-95 transition-all text-center"
       >
         <i class="fa-solid fa-phone text-[#C5A880] text-xs"></i>
@@ -61,7 +61,7 @@
       </a>
 
       <a 
-        href="https://api.whatsapp.com/send/?phone=923134487315&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0"
+        href="https://api.whatsapp.com/send/?phone=923416887454&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0"
         target="_blank"
         rel="noopener noreferrer"
         class="flex-1 py-2.5 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-black flex items-center justify-center gap-1.5 shadow-lg active:scale-95 transition-all text-center border border-emerald-400/40"
@@ -83,7 +83,7 @@
     <!-- Floating Direct WhatsApp Button (Desktop) -->
     <a 
       v-if="!route.meta?.hideHeaderFooter"
-      href="https://api.whatsapp.com/send/?phone=923134487315&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0" 
+      href="https://api.whatsapp.com/send/?phone=923416887454&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0" 
       target="_blank" 
       rel="noopener noreferrer"
       aria-label="Direct WhatsApp Chat with Chief Architect"
@@ -91,7 +91,7 @@
     >
       <i class="fa-brands fa-whatsapp text-2xl group-hover:rotate-12 transition-transform"></i>
       <span class="absolute left-full ml-3 px-3 py-1.5 rounded-xl bg-[#121620] text-slate-200 text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl pointer-events-none border border-white/10">
-        WhatsApp: 0313-4487315
+        WhatsApp: 0341-6887454
       </span>
     </a>
   </div>

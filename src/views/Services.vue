@@ -214,7 +214,7 @@ onMounted(() => {
     "provider": {
       "@type": "ArchitecturalService",
       "name": "H&Q Design Services",
-      "telephone": "+923134487315",
+      "telephone": "+923416887454",
       "url": "https://www.hqdesignservices.com/"
     },
     "hasOfferCatalog": {

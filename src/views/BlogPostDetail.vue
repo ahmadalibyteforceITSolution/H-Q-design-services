@@ -194,7 +194,7 @@
           </p>
           <div class="space-y-2.5">
             <a 
-              href="https://wa.me/923134487315?text=Assalam-o-Alaikum%20H%26Q%20Design%20Services,%20I%20would%20like%20to%20consult%20with%20an%20architect." 
+              href="https://wa.me/923416887454?text=Assalam-o-Alaikum%20H%26Q%20Design%20Services,%20I%20would%20like%20to%20consult%20with%20an%20architect." 
               target="_blank" 
               rel="noopener noreferrer"
               class="w-full py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg hover:scale-[1.02] active:scale-98 transition-all"
@@ -203,11 +203,11 @@
               <span>Direct WhatsApp Desk</span>
             </a>
             <a 
-              href="tel:03134487315" 
+              href="tel:03416887454" 
               class="w-full py-3 px-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all"
             >
               <i class="fa-solid fa-phone text-xs text-[#C5A880]"></i>
-              <span>Call: 0313-4487315</span>
+              <span>Call: 0341-6887454</span>
             </a>
           </div>
         </div>

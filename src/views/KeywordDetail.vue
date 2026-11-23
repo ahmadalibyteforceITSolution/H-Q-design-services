@@ -59,18 +59,18 @@
           <div class="flex flex-wrap items-center gap-3 pt-2">
             <button 
               type="button"
-              @click="openWhatsApp('923134487315', 'Inquiry for ' + activeKeyword)" 
+              @click="openWhatsApp('923416887454', 'Inquiry for ' + activeKeyword)" 
               class="px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black uppercase tracking-wider transition-all hover:scale-105 shadow-xl flex items-center gap-2 cursor-pointer border-0"
             >
               <i class="fa-brands fa-whatsapp text-sm"></i>
               <span>WhatsApp Blueprint Quote</span>
             </button>
             <a 
-              href="tel:03134487315" 
+              href="tel:03416887454" 
               class="px-6 py-3 rounded-full tecture-btn-gold text-xs font-black uppercase tracking-wider transition-all hover:scale-105 shadow-xl flex items-center gap-2"
             >
               <i class="fa-solid fa-phone text-xs"></i>
-              <span>Call: 0313-4487315</span>
+              <span>Call: 0341-6887454</span>
             </a>
             <router-link 
               to="/tools" 
@@ -316,11 +316,11 @@
               </a>
 
               <a 
-                href="tel:03134487315" 
+                href="tel:03416887454" 
                 class="w-full py-3 px-4 rounded-full tecture-btn-gold text-xs font-black uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-md cursor-pointer"
               >
                 <i class="fa-solid fa-phone text-xs"></i>
-                <span>Call: 0313-4487315</span>
+                <span>Call: 0341-6887454</span>
               </a>
             </div>
 
@@ -603,7 +603,7 @@ watchEffect(() => {
     "provider": {
       "@type": "ArchitecturalService",
       "name": "H&Q Design Services",
-      "telephone": "+923134487315",
+      "telephone": "+923416887454",
       "url": "https://www.hqdesignservices.com/"
     }
   }

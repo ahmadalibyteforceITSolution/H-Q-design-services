@@ -22,7 +22,7 @@
           <div class="flex items-center gap-1.5 shrink-0">
             <!-- Mobile Call Button -->
             <a 
-              href="tel:03134487315" 
+              href="tel:03416887454" 
               class="bg-white/5 hover:bg-[#C5A880]/20 text-white w-8 h-8 rounded-lg text-xs border border-white/10 flex items-center justify-center cursor-pointer transition-colors"
               title="Call Studio Lahore"
             >
@@ -32,9 +32,9 @@
             <!-- Mobile WhatsApp Button -->
             <button 
               type="button" 
-              @click="openWhatsApp('923134487315')" 
+              @click="openWhatsApp('923416887454')" 
               class="bg-emerald-600/30 hover:bg-emerald-600/50 text-white w-8 h-8 rounded-lg text-xs border border-emerald-500/30 flex items-center justify-center cursor-pointer transition-colors"
-              title="WhatsApp 0313-4487315"
+              title="WhatsApp 0341-6887454"
             >
               <i class="fa-brands fa-whatsapp text-sm text-emerald-400"></i>
             </button>
@@ -63,9 +63,9 @@
             <span>Lahore Studio · DHA &amp; Park View City</span>
           </span>
           <span class="text-white/20">|</span>
-          <a href="tel:03134487315" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5 text-slate-300 font-bold" title="Call Studio Lahore">
+          <a href="tel:03416887454" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5 text-slate-300 font-bold" title="Call Studio Lahore">
             <i class="fa-solid fa-phone text-[#C5A880] text-xs"></i>
-            <span>0313-4487315</span>
+            <span>0341-6887454</span>
           </a>
         </div>
 
@@ -73,11 +73,11 @@
         <div class="hidden lg:flex items-center gap-4 shrink-0 font-bold text-[11px]">
           <button 
             type="button" 
-            @click="openWhatsApp('923134487315')" 
+            @click="openWhatsApp('923416887454')" 
             class="hover:text-emerald-400 transition-colors flex items-center gap-1.5 text-emerald-400 font-bold cursor-pointer bg-transparent border-0 p-0 text-[11px]"
           >
             <i class="fa-brands fa-whatsapp text-emerald-400 text-xs"></i>
-            <span>Direct WhatsApp Desk: 0313-4487315</span>
+            <span>Direct WhatsApp Desk: 0341-6887454</span>
           </button>
 
           <span class="text-white/20">|</span>

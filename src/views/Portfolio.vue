@@ -114,7 +114,7 @@
           </button>
           <button 
             type="button"
-            @click="openWhatsApp('923134487315')" 
+            @click="openWhatsApp('923416887454')" 
             class="w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white transition-all text-sm cursor-pointer flex items-center justify-center shadow-lg shrink-0 border-0"
             title="Chat on WhatsApp"
           >
@@ -212,7 +212,7 @@
           <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-slate-200 dark:border-white/10">
             <div class="text-xs text-slate-600 dark:text-slate-400 font-bold">
               <span>Direct Architect Desk: </span>
-              <strong class="text-[#8C6A38] dark:text-[#DFC8A5] font-mono">0313-4487315</strong>
+              <strong class="text-[#8C6A38] dark:text-[#DFC8A5] font-mono">0341-6887454</strong>
             </div>
             <button 
               @click="requestThisProject"

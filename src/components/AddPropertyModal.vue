@@ -140,7 +140,7 @@
                 v-model="form.phone" 
                 type="tel" 
                 required 
-                placeholder="0313-4487315" 
+                placeholder="0341-6887454" 
                 class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#C5A880] focus:ring-2 focus:ring-[#C5A880]/20 font-medium"
               />
             </div>

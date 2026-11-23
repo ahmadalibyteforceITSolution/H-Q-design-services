@@ -28,7 +28,7 @@
           <p class="text-xs text-slate-600 dark:text-slate-400">Direct phone line for quick plot inquiries &amp; 3D render consultations.</p>
         </div>
         <div class="pt-2">
-          <a href="tel:03134487315" class="text-sm font-black text-[#8C6A38] dark:text-[#DFC8A5] hover:underline block font-mono">0313-4487315</a>
+          <a href="tel:03416887454" class="text-sm font-black text-[#8C6A38] dark:text-[#DFC8A5] hover:underline block font-mono">0341-6887454</a>
         </div>
       </div>
 
@@ -44,7 +44,7 @@
         <div class="pt-2">
           <button 
             type="button"
-            @click="openWhatsApp('923134487315')" 
+            @click="openWhatsApp('923416887454')" 
             class="px-4 py-2.5 rounded-full bg-emerald-600 text-white text-xs font-bold inline-flex items-center gap-2 shadow hover:bg-emerald-500 transition-colors w-full justify-center cursor-pointer border-0"
           >
             <i class="fa-brands fa-whatsapp text-sm"></i>
@@ -64,7 +64,7 @@
         </div>
         <div class="pt-2">
           <a 
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=asadali28997@gmail.com" 
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=hqdesignservice@gmail.com" 
             target="_blank" 
             rel="noopener noreferrer"
             class="px-4 py-2.5 rounded-full tecture-btn-outline text-xs inline-flex items-center gap-2 w-full justify-center text-center"
@@ -107,7 +107,7 @@
         <div class="space-y-1">
           <span class="tecture-tag text-[#C5A880]">PROJECT INQUIRY</span>
           <h3 class="text-2xl font-black text-slate-900 dark:text-white">Send Us Your Plot Details</h3>
-          <p class="text-xs text-slate-600 dark:text-slate-400">Submitting will send all project inquiry details directly to our WhatsApp (0313-4487315).</p>
+          <p class="text-xs text-slate-600 dark:text-slate-400">Submitting will send all project inquiry details directly to our WhatsApp (0341-6887454).</p>
         </div>
 
         <form @submit.prevent="submitForm" class="space-y-4 text-xs">
@@ -129,7 +129,7 @@
                 v-model="form.phone"
                 type="tel" 
                 required
-                placeholder="0313-4487315" 
+                placeholder="0341-6887454" 
                 class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#C5A880] transition-colors"
               />
             </div>
@@ -178,11 +178,11 @@
             class="w-full py-4 rounded-full tecture-btn-gold text-xs shadow-xl cursor-pointer flex items-center justify-center gap-2"
           >
             <i class="fa-brands fa-whatsapp text-base"></i>
-            <span>Send Details to WhatsApp (0313-4487315)</span>
+            <span>Send Details to WhatsApp (0341-6887454)</span>
           </button>
           
           <p v-if="submitted" class="text-xs text-center text-[#8C6A38] dark:text-[#DFC8A5] font-bold flex items-center justify-center gap-1">
-            <i class="fa-solid fa-circle-check text-emerald-500"></i> Redirecting to WhatsApp (0313-4487315)...
+            <i class="fa-solid fa-circle-check text-emerald-500"></i> Redirecting to WhatsApp (0341-6887454)...
           </p>
         </form>
       </div>
@@ -235,7 +235,7 @@ const submitForm = () => {
     `📝 *Details & Vision:* ${form.value.message || 'Floor plan & 3D render consultation requested.'}`
 
   setTimeout(() => {
-    openWhatsApp('923134487315', waText)
+    openWhatsApp('923416887454', waText)
     submitted.value = false
   }, 400)
 }

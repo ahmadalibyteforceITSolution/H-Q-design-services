@@ -23,7 +23,7 @@
         <div class="flex flex-wrap items-center gap-4 shrink-0">
           <button 
             type="button"
-            @click="openWhatsApp('923134487315')" 
+            @click="openWhatsApp('923416887454')" 
             class="px-6 py-3.5 rounded-full tecture-btn-gold text-xs shadow-xl cursor-pointer flex items-center gap-2"
           >
             <i class="fa-brands fa-whatsapp text-sm"></i>
@@ -80,7 +80,7 @@
             </p>
             <p class="flex items-center gap-2">
               <i class="fa-solid fa-phone text-[#C5A880] text-xs"></i>
-              <span>0313-4487315</span>
+              <span>0341-6887454</span>
             </p>
           </div>
         </div>
@@ -150,7 +150,7 @@
                 v-model="email" 
                 type="email" 
                 required
-                placeholder="asadali28997@gmail.com" 
+                placeholder="hqdesignservice@gmail.com" 
                 class="w-full px-3.5 py-2.5 rounded-full bg-white/5 border border-white/10 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#C5A880] transition-colors"
               />
               <button 
@@ -169,11 +169,11 @@
           <div class="pt-2 space-y-2">
             <button 
               type="button"
-              @click="openWhatsApp('923134487315')" 
+              @click="openWhatsApp('923416887454')" 
               class="w-full py-2.5 px-3 rounded-full bg-emerald-600/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-600/30 transition-all text-xs font-bold flex items-center justify-center gap-2 cursor-pointer"
             >
               <i class="fa-brands fa-whatsapp text-sm"></i>
-              <span>WhatsApp 0313-4487315</span>
+              <span>WhatsApp 0341-6887454</span>
             </button>
             <router-link 
               to="/contact" 
@@ -298,7 +298,7 @@
           <a href="https://www.tiktok.com/@hqdesignservices?lang=en" target="_blank" rel="noopener" class="hover:text-[#DFC8A5] transition-colors text-base" title="TikTok">
             <i class="fa-brands fa-tiktok"></i>
           </a>
-          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=asadali28997@gmail.com" target="_blank" rel="noopener" class="hover:text-[#DFC8A5] transition-colors text-base" title="Email via Gmail">
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hqdesignservice@gmail.com" target="_blank" rel="noopener" class="hover:text-[#DFC8A5] transition-colors text-base" title="Email via Gmail">
             <i class="fa-solid fa-envelope"></i>
           </a>
         </div>

@@ -196,7 +196,7 @@
 
               <button 
                 type="button"
-                @click="openWhatsApp('923134487315', 'Hello H&Q Architects, I read your case study on ' + cs.title + ' and want a similar consultation for my plot in Lahore.')"
+                @click="openWhatsApp('923416887454', 'Hello H&Q Architects, I read your case study on ' + cs.title + ' and want a similar consultation for my plot in Lahore.')"
                 class="px-5 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-all shadow-md flex items-center gap-2 cursor-pointer border-0"
               >
                 <i class="fa-brands fa-whatsapp text-sm"></i>
@@ -294,7 +294,7 @@
 
           <button 
             type="button"
-            @click="openWhatsApp('923134487315', 'Hello H&Q Architects, I would like to schedule an in-person design consultation at your Lahore studio.')" 
+            @click="openWhatsApp('923416887454', 'Hello H&Q Architects, I would like to schedule an in-person design consultation at your Lahore studio.')" 
             class="px-8 py-4 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold tracking-wider uppercase transition-all shadow-xl flex items-center gap-2 cursor-pointer border-0"
           >
             <i class="fa-brands fa-whatsapp text-sm"></i>
@@ -336,7 +336,7 @@
           </div>
           <button 
             type="button"
-            @click="openWhatsApp('923134487315', 'Assalam-o-Alaikum, I am inquiring about architectural blueprints and 3D design like ' + activeModalItem?.title)"
+            @click="openWhatsApp('923416887454', 'Assalam-o-Alaikum, I am inquiring about architectural blueprints and 3D design like ' + activeModalItem?.title)"
             class="px-5 py-2.5 rounded-full tecture-btn-gold text-xs shadow flex items-center gap-2 cursor-pointer"
           >
             <i class="fa-brands fa-whatsapp text-sm"></i>

@@ -60,9 +60,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: '20% Down Payment, 36 Months Easy Installment Plan Available'
@@ -120,9 +120,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Full Cash or Bank Islamic Home Finance'
@@ -178,9 +178,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Flexible 12-Month Structural Payment Milestone Schedule'
@@ -233,9 +233,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Direct Cash Transfer at DHA Lahore Sub-Office'
@@ -288,9 +288,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Bank Home Financing with Meezan Bank & HBL'
@@ -342,9 +342,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: '30% Down Payment, 12 Months Flexible Balance'
@@ -395,9 +395,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Immediate Sale Deed Registration'
@@ -450,9 +450,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: '2 Months Security Deposit + 1 Month Advance Rent'
@@ -503,9 +503,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: '25% Down Payment, Remaining in 6 Bi-Monthly Installments'
@@ -556,9 +556,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Direct Registry Transfer'
@@ -609,9 +609,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: '20% Advance, 24 Monthly Installments'
@@ -662,9 +662,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Standard Rental Contract (2 Months Security)'
@@ -714,9 +714,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Full Cash Direct Registry Transfer'
@@ -769,9 +769,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Bespoke Payment Schedule via Bank Escrow'
@@ -827,9 +827,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Islamic Home Financing Option Available'
@@ -880,9 +880,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Cash or Bank Installments'
@@ -932,9 +932,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Transfer on Clearing Surcharge or Balance Installments'
@@ -983,9 +983,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Direct Cash Transfer at IBECHS Sub-Registrar'
@@ -1034,9 +1034,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Direct Cash Transfer at Zedem International Office'
@@ -1087,9 +1087,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Bank Financing Eligible'
@@ -1144,9 +1144,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Standard Financing or Cash'
@@ -1196,9 +1196,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Bank Islamic Financing Available'
@@ -1248,9 +1248,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Direct Cash Transfer'
@@ -1299,9 +1299,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Cash Registry Transfer'
@@ -1350,9 +1350,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Immediate Deed Registration'
@@ -1406,9 +1406,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Bank Financing or Cash'
@@ -1458,9 +1458,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Cash or Easy Settlement'
@@ -1510,9 +1510,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Direct Cash Transfer at DHA Karachi Head Office'
@@ -1562,9 +1562,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: '40% Down Payment, 12 Months Balance'
@@ -1613,9 +1613,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Immediate Sale Deed Registration'
@@ -1665,9 +1665,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: true,
     installmentDetail: 'Custom Escrow Agreement'
@@ -1716,9 +1716,9 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0313-4487315',
-      whatsapp: '923134487315',
-      email: 'asadali28997@gmail.com'
+      phone: '0341-6887454',
+      whatsapp: '923416887454',
+      email: 'hqdesignservice@gmail.com'
     },
     installmentAvailable: false,
     installmentDetail: 'Direct DHA Lahore Transfer'

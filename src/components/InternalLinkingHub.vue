@@ -288,18 +288,18 @@
         <div class="flex items-center gap-3">
           <button 
             type="button"
-            @click="openWhatsApp('923134487315', 'Assalam-o-Alaikum H&Q Design Services, I would like to consult with an architect.')" 
+            @click="openWhatsApp('923416887454', 'Assalam-o-Alaikum H&Q Design Services, I would like to consult with an architect.')" 
             class="px-4 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold flex items-center gap-1.5 cursor-pointer shadow-md transition-all border-0 text-xs"
           >
             <i class="fa-brands fa-whatsapp text-sm"></i>
             <span>WhatsApp Consultation</span>
           </button>
           <a 
-            href="tel:03134487315" 
+            href="tel:03416887454" 
             class="px-4 py-2.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:border-[#C5A880] transition-all font-bold flex items-center gap-1.5 text-xs"
           >
             <i class="fa-solid fa-phone text-xs text-[#C5A880]"></i>
-            <span>0313-4487315</span>
+            <span>0341-6887454</span>
           </a>
         </div>
       </div>

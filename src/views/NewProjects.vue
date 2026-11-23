@@ -138,7 +138,7 @@
             <div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
               <button 
                 type="button"
-                @click="openWhatsApp('923134487315', 'Assalam-o-Alaikum, I want brochure and booking details for ' + project.title)"
+                @click="openWhatsApp('923416887454', 'Assalam-o-Alaikum, I want brochure and booking details for ' + project.title)"
                 class="w-full sm:w-auto px-6 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs uppercase tracking-wider transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer border-0"
               >
                 <i class="fa-brands fa-whatsapp text-sm"></i>
@@ -146,7 +146,7 @@
               </button>
 
               <a 
-                href="tel:03134487315"
+                href="tel:03416887454"
                 class="w-full sm:w-auto px-5 py-3 rounded-full tecture-btn-outline text-slate-900 dark:text-white font-bold text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-2 cursor-pointer"
               >
                 <i class="fa-solid fa-phone text-[#C5A880]"></i>

@@ -89,7 +89,7 @@
 
           <button 
             type="button"
-            @click="openWhatsApp('923134487315')" 
+            @click="openWhatsApp('923416887454')" 
             class="px-5 py-3.5 sm:py-4 rounded-full bg-emerald-600/30 hover:bg-emerald-600/50 text-emerald-300 border border-emerald-500/40 text-xs font-bold tracking-wider uppercase transition-all flex items-center gap-2 cursor-pointer backdrop-blur-md"
           >
             <i class="fa-brands fa-whatsapp text-sm text-emerald-400"></i>
@@ -244,7 +244,7 @@
           <span class="flex items-center gap-2"><i class="fa-solid fa-couch text-[#C5A880]"></i> Luxury Interior Architecture</span>
           <span class="flex items-center gap-2"><i class="fa-solid fa-cube text-[#C5A880]"></i> 4K 3D Photorealistic Lumion Renders</span>
           <span class="flex items-center gap-2"><i class="fa-solid fa-hammer text-[#C5A880]"></i> Turnkey Construction Engineering</span>
-          <span class="flex items-center gap-2"><i class="fa-solid fa-phone text-[#C5A880]"></i> Direct Studio Desk: 0313-4487315</span>
+          <span class="flex items-center gap-2"><i class="fa-solid fa-phone text-[#C5A880]"></i> Direct Studio Desk: 0341-6887454</span>
         </div>
         <div class="flex items-center gap-12 text-xs font-extrabold tracking-wider shrink-0 pr-12 uppercase">
           <span class="flex items-center gap-2"><i class="fa-solid fa-award text-[#C5A880]"></i> Licensed PCATP &amp; PEC Architects</span>
@@ -253,7 +253,7 @@
           <span class="flex items-center gap-2"><i class="fa-solid fa-couch text-[#C5A880]"></i> Luxury Interior Architecture</span>
           <span class="flex items-center gap-2"><i class="fa-solid fa-cube text-[#C5A880]"></i> 4K 3D Photorealistic Lumion Renders</span>
           <span class="flex items-center gap-2"><i class="fa-solid fa-hammer text-[#C5A880]"></i> Turnkey Construction Engineering</span>
-          <span class="flex items-center gap-2"><i class="fa-solid fa-phone text-[#C5A880]"></i> Direct Studio Desk: 0313-4487315</span>
+          <span class="flex items-center gap-2"><i class="fa-solid fa-phone text-[#C5A880]"></i> Direct Studio Desk: 0341-6887454</span>
         </div>
       </div>
     </section>
@@ -889,7 +889,7 @@
 
           <button 
             type="button"
-            @click="openWhatsApp('923134487315')" 
+            @click="openWhatsApp('923416887454')" 
             class="px-8 py-4 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold tracking-wider uppercase transition-all shadow-xl flex items-center gap-2 cursor-pointer border-0"
           >
             <i class="fa-brands fa-whatsapp text-sm"></i>
@@ -1049,7 +1049,7 @@ const submitQuickInquiry = () => {
     `📐 *Plot Scale:* ${quickPlotSize.value}\n` +
     `📍 *Location:* ${quickLocation.value}\n\n` +
     `Please share your portfolio, packages, and consultation availability.`
-  openWhatsApp('923134487315', msg)
+  openWhatsApp('923416887454', msg)
 }
 
 // 3. Estimator Widget State
@@ -1083,7 +1083,7 @@ Plot Dimension: ${estimatorPlot.value}
 Covered Area: ~${computedCoveredArea.value} sq. ft.
 Package: ${estimatorType.value} Structure
 Estimated Budget: ${computedEstimate.value}`
-  openWhatsApp('923134487315', msg)
+  openWhatsApp('923416887454', msg)
 }
 
 onMounted(() => {

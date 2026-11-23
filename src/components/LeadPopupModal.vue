@@ -53,7 +53,7 @@
                 </div>
                 <h4 class="text-2xl font-black text-slate-900 dark:text-white">Inquiry Submitted Successfully!</h4>
                 <p class="text-slate-600 dark:text-slate-300 text-sm max-w-sm mx-auto leading-relaxed">
-                  Your project query has been sent to our team at <strong class="text-slate-900 dark:text-white">asadali28997@gmail.com</strong> and redirected to our WhatsApp desk (<strong class="text-[#8C6A38] dark:text-[#DFC8A5]">0313-4487315</strong>).
+                  Your project query has been sent to our team at <strong class="text-slate-900 dark:text-white">hqdesignservice@gmail.com</strong> and redirected to our WhatsApp desk (<strong class="text-[#8C6A38] dark:text-[#DFC8A5]">0341-6887454</strong>).
                 </p>
 
                 <!-- WhatsApp Redirect Button Fallback -->
@@ -65,7 +65,7 @@
                     class="w-full py-3.5 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/25 transition-all"
                   >
                     <i class="fa-brands fa-whatsapp text-lg"></i>
-                    <span>Chat on WhatsApp (0313-4487315)</span>
+                    <span>Chat on WhatsApp (0341-6887454)</span>
                   </a>
                   <button 
                     @click="handleClose"
@@ -98,7 +98,7 @@
                       v-model="form.phone"
                       type="tel"
                       required
-                      placeholder="e.g. 0313-4487315 (or Overseas with Country Code)"
+                      placeholder="e.g. 0341-6887454 (or Overseas with Country Code)"
                       class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#C5A880] focus:ring-2 focus:ring-[#C5A880]/20 text-xs sm:text-sm transition-all font-semibold shadow-sm"
                     />
                   </div>
@@ -216,11 +216,11 @@
 
             <!-- Footer Strip -->
             <div class="px-6 py-3 bg-slate-100 dark:bg-[#0B0E14] border-t border-slate-200 dark:border-white/10 flex items-center justify-between text-xs text-slate-700 dark:text-slate-300 font-bold">
-              <a href="tel:03134487315" class="flex items-center gap-1.5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-colors">
-                <i class="fa-solid fa-phone text-[#C5A880]"></i> 0313-4487315
+              <a href="tel:03416887454" class="flex items-center gap-1.5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-colors">
+                <i class="fa-solid fa-phone text-[#C5A880]"></i> 0341-6887454
               </a>
-              <a href="mailto:asadali28997@gmail.com" class="flex items-center gap-1.5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-colors">
-                <i class="fa-solid fa-envelope text-[#C5A880]"></i> asadali28997@gmail.com
+              <a href="mailto:hqdesignservice@gmail.com" class="flex items-center gap-1.5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-colors">
+                <i class="fa-solid fa-envelope text-[#C5A880]"></i> hqdesignservice@gmail.com
               </a>
             </div>
           </div>
@@ -337,7 +337,7 @@ const submitQuery = async () => {
 
   loading.value = true
 
-  const studioNumber = '923134487315'
+  const studioNumber = '923416887454'
   const currentUrl = typeof window !== 'undefined' ? window.location.href : 'H&Q Website'
   const pageTitle = typeof document !== 'undefined' ? document.title : 'Architectural Design Consultation'
 
@@ -373,9 +373,9 @@ const submitQuery = async () => {
     console.warn('API error:', err)
   }
 
-  // 3. Submit directly to respective email: asadali28997@gmail.com
+  // 3. Submit directly to respective email: hqdesignservice@gmail.com
   try {
-    fetch('https://formsubmit.co/ajax/asadali28997@gmail.com', {
+    fetch('https://formsubmit.co/ajax/hqdesignservice@gmail.com', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -390,14 +390,14 @@ const submitQuery = async () => {
         email: form.email || 'Not provided',
         notes: form.message || 'No additional notes',
         source_page: currentUrl,
-        sent_to: 'asadali28997@gmail.com & WhatsApp (0313-4487315)'
+        sent_to: 'hqdesignservice@gmail.com & WhatsApp (0341-6887454)'
       })
     }).catch(err => console.warn('Email dispatch warning:', err))
   } catch (err) {
     console.warn('Email error:', err)
   }
 
-  // 4. Trigger WhatsApp redirection to 0313-4487315
+  // 4. Trigger WhatsApp redirection to 0341-6887454
   setTimeout(() => {
     loading.value = false
     submitted.value = true
