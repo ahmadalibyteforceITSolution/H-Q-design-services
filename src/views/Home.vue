@@ -4,7 +4,7 @@
     <!-- 1. TECTURE FULLSCREEN ARCHITECTURAL SERVICES HERO SLIDER WITH GSAP ANIMATIONS -->
     <section 
       ref="heroSectionRef"
-      class="w-full relative min-h-[520px] sm:min-h-[600px] lg:min-h-[660px] flex flex-col justify-between border-b border-white/10 group select-none overflow-hidden"
+      class="w-full relative min-h-[560px] sm:min-h-[620px] lg:min-h-[700px] flex flex-col justify-between border-b border-white/10 group overflow-hidden"
       @mouseenter="pauseAutoplay"
       @mouseleave="startAutoplay"
     >
@@ -57,46 +57,243 @@
         </div>
       </div>
 
-      <!-- Slide Main Content (Animated with GSAP) -->
-      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 py-6 sm:py-10 space-y-4 sm:space-y-6">
-        <div class="max-w-4xl space-y-3 sm:space-y-4">
-          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.1] drop-shadow-2xl">
-            <span class="gsap-hero-title1 block">{{ heroSlides[currentSlide].titlePart1 }}</span>
-            <span class="gsap-hero-title2 block text-gradient-gold">{{ heroSlides[currentSlide].titlePart2 }}</span>
-          </h1>
-          <p class="gsap-hero-desc text-slate-300 text-sm sm:text-base lg:text-lg font-medium leading-relaxed max-w-3xl drop-shadow-md">
-            {{ heroSlides[currentSlide].description }}
-          </p>
+      <!-- Slide Main Content with Right-Side Query Form (Real Estate / Architectural Lead Generation) -->
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 py-6 sm:py-8 my-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 xl:gap-12 items-center">
+          
+          <!-- Left Column: Hero Headline, Value Proposition & Direct Action CTAs -->
+          <div class="lg:col-span-7 xl:col-span-7 space-y-4 sm:space-y-5">
+            <div class="space-y-3 sm:space-y-4">
+              <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-black tracking-tight text-white leading-[1.1] drop-shadow-2xl">
+                <span class="gsap-hero-title1 block">{{ heroSlides[currentSlide].titlePart1 }}</span>
+                <span class="gsap-hero-title2 block text-gradient-gold">{{ heroSlides[currentSlide].titlePart2 }}</span>
+              </h1>
+              <p class="gsap-hero-desc text-slate-300 text-sm sm:text-base lg:text-lg font-medium leading-relaxed max-w-2xl drop-shadow-md">
+                {{ heroSlides[currentSlide].description }}
+              </p>
+            </div>
+
+            <!-- Service Consultation Action CTAs with GSAP Fade -->
+            <div class="gsap-hero-ctas flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
+              <button 
+                @click="$emit('open-start-project')"
+                class="px-5 sm:px-7 py-3.5 sm:py-4 rounded-full tecture-btn-gold text-xs shadow-2xl flex items-center gap-2.5 cursor-pointer font-bold tracking-wider uppercase"
+              >
+                <i class="fa-solid fa-calendar-check text-xs"></i>
+                <span>Book Free Consultation</span>
+              </button>
+
+              <router-link 
+                to="/services" 
+                class="px-5 sm:px-7 py-3.5 sm:py-4 rounded-full tecture-btn-outline text-xs flex items-center gap-2.5 cursor-pointer backdrop-blur-md bg-black/30 font-bold tracking-wider uppercase"
+              >
+                <i class="fa-solid fa-compass-drafting text-[#C5A880]"></i>
+                <span>Explore All Services</span>
+              </router-link>
+
+              <button 
+                type="button"
+                @click="openWhatsApp('923416887454')" 
+                class="px-5 py-3.5 sm:py-4 rounded-full bg-emerald-600/30 hover:bg-emerald-600/50 text-emerald-300 border border-emerald-500/40 text-xs font-bold tracking-wider uppercase transition-all flex items-center gap-2 cursor-pointer backdrop-blur-md"
+              >
+                <i class="fa-brands fa-whatsapp text-sm text-emerald-400"></i>
+                <span>WhatsApp Architect Desk</span>
+              </button>
+            </div>
+
+            <!-- Verified Real Estate & Architect Badges -->
+            <div class="pt-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-300 font-medium">
+              <div class="flex items-center gap-1.5">
+                <i class="fa-solid fa-certificate text-[#C5A880]"></i>
+                <span>PCATP &amp; PEC Registered</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <i class="fa-solid fa-star text-amber-400"></i>
+                <span>5.0 Rated (500+ Luxury Projects)</span>
+              </div>
+              <div class="flex items-center gap-1.5 text-emerald-400">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>DHA, Bahria &amp; Park View Approved</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Instant Query & Lead Generation Form -->
+          <div class="lg:col-span-5 xl:col-span-5 w-full select-text">
+            <div class="relative bg-[#0E131F]/90 sm:bg-[#111726]/95 backdrop-blur-2xl border-2 border-[#C5A880]/40 rounded-3xl p-5 sm:p-6 shadow-2xl overflow-hidden ring-1 ring-white/10">
+              
+              <!-- Ambient Gold Accent Glow -->
+              <div class="absolute -top-12 -right-12 w-40 h-40 bg-[#C5A880]/20 rounded-full blur-3xl pointer-events-none"></div>
+              <div class="absolute -bottom-10 -left-10 w-36 h-36 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+              <!-- Header of Query Card -->
+              <div class="relative z-10 mb-4 pb-3 border-b border-white/10 flex items-start justify-between gap-3">
+                <div>
+                  <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-[#C5A880]/20 text-[#DFC8A5] border border-[#C5A880]/40 mb-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                    <span>Direct Architect Desk</span>
+                  </div>
+                  <h3 class="text-lg sm:text-xl font-black text-white tracking-tight">
+                    Get Free Design Quote &amp; Plan
+                  </h3>
+                  <p class="text-xs text-slate-300 mt-0.5">
+                    Talk directly with our Principal Architect. Fast reply within 15 mins.
+                  </p>
+                </div>
+                <div class="hidden sm:flex flex-col items-center justify-center p-2 rounded-2xl bg-white/5 border border-white/10 shrink-0">
+                  <i class="fa-brands fa-whatsapp text-emerald-400 text-2xl"></i>
+                  <span class="text-[9px] font-bold text-slate-300 mt-0.5">Live Desk</span>
+                </div>
+              </div>
+
+              <!-- Submitted Success State -->
+              <div v-if="heroQuerySubmitted" class="relative z-10 py-6 text-center space-y-3">
+                <div class="w-14 h-14 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto text-2xl ring-4 ring-emerald-500/20 animate-bounce">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+                <h4 class="text-lg font-bold text-white">Inquiry Received!</h4>
+                <p class="text-xs text-slate-300 max-w-xs mx-auto leading-relaxed">
+                  Thank you, <strong class="text-white">{{ heroQueryForm.name }}</strong>! We have forwarded your project details to our chief architect on WhatsApp (<strong class="text-[#DFC8A5]">0341-6887454</strong>).
+                </p>
+                <div class="pt-2 flex flex-col gap-2">
+                  <button 
+                    type="button"
+                    @click="openWhatsApp('923416887454', `Hi H&Q Architects, I just submitted an inquiry for ${heroQueryForm.service} (${heroQueryForm.scale}). Please connect with me.`)"
+                    class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all cursor-pointer"
+                  >
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Open WhatsApp Now</span>
+                  </button>
+                  <button 
+                    type="button" 
+                    @click="resetHeroQuery" 
+                    class="text-xs text-slate-400 hover:text-white underline cursor-pointer"
+                  >
+                    Submit another query
+                  </button>
+                </div>
+              </div>
+
+              <!-- Query Form -->
+              <form v-else @submit.prevent="handleHeroQuerySubmit" class="relative z-10 space-y-3">
+                <!-- Name & Phone -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                      Your Name <span class="text-rose-400">*</span>
+                    </label>
+                    <div class="relative">
+                      <i class="fa-solid fa-user absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                      <input 
+                        v-model="heroQueryForm.name"
+                        type="text" 
+                        required 
+                        placeholder="Your Full Name"
+                        class="w-full pl-8 pr-3 py-2 text-xs rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] transition-all"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                      Phone / WhatsApp <span class="text-rose-400">*</span>
+                    </label>
+                    <div class="relative">
+                      <i class="fa-solid fa-phone absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                      <input 
+                        v-model="heroQueryForm.phone"
+                        type="tel" 
+                        required 
+                        placeholder="0341-6887454"
+                        class="w-full pl-8 pr-3 py-2 text-xs rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] transition-all"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Service & Plot Size / Society -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                      Required Service
+                    </label>
+                    <div class="relative">
+                      <select 
+                        v-model="heroQueryForm.service"
+                        class="w-full px-3 py-2 text-xs rounded-xl bg-[#141A29] border border-white/15 text-slate-200 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] cursor-pointer"
+                      >
+                        <option value="Architecture &amp; House Planning">Architecture &amp; House Planning</option>
+                        <option value="Luxury Interior Architecture">Luxury Interior Architecture</option>
+                        <option value="3D Elevation &amp; Walkthrough">3D Elevation &amp; Walkthrough</option>
+                        <option value="Turnkey Construction &amp; Finishing">Turnkey Construction &amp; Finishing</option>
+                        <option value="Commercial Plaza &amp; Office Design">Commercial Plaza &amp; Office</option>
+                        <option value="Renovation &amp; Remodeling">Renovation &amp; Remodeling</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                      Plot Scale / Location
+                    </label>
+                    <div class="relative">
+                      <select 
+                        v-model="heroQueryForm.scale"
+                        class="w-full px-3 py-2 text-xs rounded-xl bg-[#141A29] border border-white/15 text-slate-200 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] cursor-pointer"
+                      >
+                        <option value="1 Kanal Villa (DHA / Bahria)">1 Kanal Villa</option>
+                        <option value="10 Marla Luxury Residence">10 Marla Residence</option>
+                        <option value="5 Marla Modern House">5 Marla Modern House</option>
+                        <option value="2 Kanal / Farmhouse Estate">2 Kanal / Farmhouse Estate</option>
+                        <option value="Commercial Plot / Plaza">Commercial Plot / Plaza</option>
+                        <option value="Overseas Client (Online Design)">Overseas Client (Online Design)</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Message / Specific Requirement -->
+                <div>
+                  <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                    Your Requirements / Society (e.g. DHA, Bahria)
+                  </label>
+                  <textarea 
+                    v-model="heroQueryForm.message"
+                    rows="2"
+                    placeholder="e.g. DHA Phase 6 plot, looking for Modern Spanish interior & floor plan..."
+                    class="w-full px-3 py-2 text-xs rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] transition-all resize-none"
+                  ></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <button 
+                  type="submit" 
+                  :disabled="heroQueryLoading"
+                  class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#C5A880] via-[#DFC8A5] to-[#A58455] hover:from-[#DFC8A5] hover:to-[#C5A880] text-[#0B0E14] font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-xl hover:shadow-[#C5A880]/30 transition-all cursor-pointer transform hover:-translate-y-0.5 disabled:opacity-50"
+                >
+                  <span v-if="heroQueryLoading" class="animate-spin mr-1">⌛</span>
+                  <i v-else class="fa-brands fa-whatsapp text-base"></i>
+                  <span>Send Instant Query &amp; Get Free Quote</span>
+                </button>
+
+                <!-- Micro Trust Bar -->
+                <div class="flex items-center justify-between text-[10px] text-slate-400 pt-1 border-t border-white/10">
+                  <span class="flex items-center gap-1">
+                    <i class="fa-solid fa-bolt text-[#C5A880]"></i> 15-Min Response
+                  </span>
+                  <span class="flex items-center gap-1">
+                    <i class="fa-solid fa-lock text-emerald-400"></i> 100% Privacy
+                  </span>
+                  <span class="flex items-center gap-1">
+                    <i class="fa-solid fa-headset text-[#DFC8A5]"></i> Free Consultation
+                  </span>
+                </div>
+              </form>
+
+            </div>
+          </div>
+
         </div>
-
-        <!-- Service Consultation Action CTAs with GSAP Fade -->
-        <div class="gsap-hero-ctas flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
-          <button 
-            @click="$emit('open-start-project')"
-            class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full tecture-btn-gold text-xs shadow-2xl flex items-center gap-2.5 cursor-pointer"
-          >
-            <i class="fa-solid fa-calendar-check text-xs"></i>
-            <span>Book Design Consultation</span>
-          </button>
-
-          <router-link 
-            to="/services" 
-            class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full tecture-btn-outline text-xs flex items-center gap-2.5 cursor-pointer backdrop-blur-md bg-black/30"
-          >
-            <i class="fa-solid fa-compass-drafting text-[#C5A880]"></i>
-            <span>Explore All Services</span>
-          </router-link>
-
-          <button 
-            type="button"
-            @click="openWhatsApp('923416887454')" 
-            class="px-5 py-3.5 sm:py-4 rounded-full bg-emerald-600/30 hover:bg-emerald-600/50 text-emerald-300 border border-emerald-500/40 text-xs font-bold tracking-wider uppercase transition-all flex items-center gap-2 cursor-pointer backdrop-blur-md"
-          >
-            <i class="fa-brands fa-whatsapp text-sm text-emerald-400"></i>
-            <span>WhatsApp Architect Desk</span>
-          </button>
-        </div>
-
       </div>
 
       <!-- Hero Bottom Controls & Project Stats Footbar -->
@@ -805,31 +1002,7 @@
 
     </section>
 
-    <!-- 9. TECTURE 4K CINEMATIC BRAND SHOWREEL -->
-    <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-      <div class="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 border-b border-slate-200 dark:border-white/10 pb-6">
-        <div class="space-y-1.5">
-          <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
-            <span class="w-6 h-px bg-[#C5A880]"></span>
-            <span>CINEMATIC SHOWCASE</span>
-          </span>
-          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
-            Experience <span class="text-gradient-gold">H&amp;Q Luxury Architecture</span> in Motion
-          </h2>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 max-w-2xl">
-            Watch our complete 60-second architectural showcase featuring <router-link to="/case-studies" class="underline hover:text-[#C5A880]">luxury villas</router-link>, master bedroom suites, open-concept living, and complete space transformations in our <router-link to="/portfolio" class="underline hover:text-[#C5A880]">portfolio</router-link>.
-          </p>
-        </div>
-        <router-link to="/portfolio" class="px-5 py-2.5 rounded-full tecture-btn-outline text-xs flex items-center gap-2 shrink-0">
-          <i class="fa-solid fa-images text-[#C5A880]"></i>
-          <span>View Full Gallery</span>
-        </router-link>
-      </div>
-
-      <CinematicShowreel />
-    </section>
-
-    <!-- 10. CLIENT PROOF STATS COUNTER (Animated with GSAP Numbers Interpolation) -->
+    <!-- 9. CLIENT PROOF STATS COUNTER (Animated with GSAP Numbers Interpolation) -->
     <section id="stats-section" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 p-10 rounded-3xl tecture-card text-center">
         <div class="space-y-1">
@@ -906,10 +1079,9 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted, onUnmounted, nextTick } from 'vue'
+import { ref, reactive, computed, onMounted, onUnmounted, nextTick } from 'vue'
 import { useRouter } from 'vue-router'
 import { openWhatsApp } from '../utils/whatsapp.js'
-import CinematicShowreel from '../components/CinematicShowreel.vue'
 import GoogleReviews from '../components/GoogleReviews.vue'
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import AdSenseUnit from '../components/AdSenseUnit.vue'
@@ -919,6 +1091,46 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 defineEmits(['open-start-project'])
 
 const router = useRouter()
+
+// Hero Right-Side Instant Lead / Query Form State
+const heroQueryForm = reactive({
+  name: '',
+  phone: '',
+  service: 'Architecture & House Planning',
+  scale: '1 Kanal Villa (DHA / Bahria)',
+  message: ''
+})
+const heroQuerySubmitted = ref(false)
+const heroQueryLoading = ref(false)
+
+const handleHeroQuerySubmit = () => {
+  if (!heroQueryForm.name || !heroQueryForm.phone) return
+  heroQueryLoading.value = true
+
+  const waText = 
+    `🌟 *NEW ARCHITECTURAL / REAL ESTATE QUERY*\n` +
+    `━━━━━━━━━━━━━━━━━━━━\n` +
+    `👤 *Client Name:* ${heroQueryForm.name}\n` +
+    `📞 *Phone / WhatsApp:* ${heroQueryForm.phone}\n` +
+    `🏗️ *Service Required:* ${heroQueryForm.service}\n` +
+    `📐 *Plot Scale / Location:* ${heroQueryForm.scale}\n` +
+    `📝 *Query / Details:* ${heroQueryForm.message || 'Consultation request from website hero'}\n` +
+    `━━━━━━━━━━━━━━━━━━━━\n` +
+    `Sent from H&Q Design Services Portal`
+
+  setTimeout(() => {
+    heroQueryLoading.value = false
+    heroQuerySubmitted.value = true
+    openWhatsApp('923416887454', waText)
+  }, 350)
+}
+
+const resetHeroQuery = () => {
+  heroQueryForm.name = ''
+  heroQueryForm.phone = ''
+  heroQueryForm.message = ''
+  heroQuerySubmitted.value = false
+}
 
 // Register ScrollTrigger if in browser
 if (typeof window !== 'undefined') {
