@@ -178,25 +178,17 @@
       <div class="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-6 xl:px-8">
         <div class="flex items-center justify-between h-20 gap-3 xl:gap-6 flex-nowrap">
           
-          <!-- Brand Logo with Updated 3D Gold Logo & Luxury Service Typography -->
-          <router-link to="/" class="h-full flex items-center gap-2.5 xl:gap-3.5 group focus:outline-none shrink-0 py-2">
+          <!-- Brand Logo (Only Logo Emblem) -->
+          <router-link to="/" class="h-full flex items-center group focus:outline-none shrink-0 py-2" title="H&Q Design Services Home">
             <img 
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
               class="h-12 xl:h-14 w-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-300"
             />
-            <div class="flex flex-col">
-              <span class="text-base xl:text-lg 2xl:text-xl font-black tracking-[0.14em] xl:tracking-[0.16em] text-slate-900 dark:text-white leading-tight group-hover:text-[#946E3A] dark:group-hover:text-[#DFC8A5] transition-colors whitespace-nowrap">
-                H&amp;Q DESIGN SERVICES
-              </span>
-              <span class="text-[9.5px] xl:text-[11px] font-bold tracking-[0.2em] xl:tracking-[0.24em] text-[#C5A880] uppercase whitespace-nowrap">
-                ARCHITECTURE &amp; INTERIOR STUDIO
-              </span>
-            </div>
           </router-link>
 
           <!-- Core Service Business Navigation Links -->
-          <nav class="hidden lg:flex items-center gap-2.5 xl:gap-5 2xl:gap-7 text-xs xl:text-[13.5px] 2xl:text-sm font-extrabold text-slate-800 dark:text-slate-200 uppercase tracking-wide xl:tracking-wider shrink-0 whitespace-nowrap">
+          <nav class="hidden lg:flex items-center gap-4 xl:gap-7 2xl:gap-9 text-xs xl:text-sm font-extrabold text-slate-800 dark:text-slate-200 uppercase tracking-wider shrink-0 whitespace-nowrap">
             
             <router-link 
               to="/" 
