@@ -141,9 +141,28 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, nextTick, watch } from 'vue'
+import { useRoute } from 'vue-router'
 import ProjectEstimator from '../components/ProjectEstimator.vue'
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
+
+const route = useRoute()
+
+const scrollToHash = (hash) => {
+  if (!hash) return
+  nextTick(() => {
+    setTimeout(() => {
+      const target = document.querySelector(hash)
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      }
+    }, 150)
+  })
+}
+
+watch(() => route.hash, (newHash) => {
+  if (newHash) scrollToHash(newHash)
+})
 
 defineEmits(['open-start-project'])
 
@@ -230,5 +249,9 @@ onMounted(() => {
   }
 
   script.textContent = JSON.stringify(servicesSchema, null, 2)
+
+  if (route.hash) {
+    scrollToHash(route.hash)
+  }
 })
 </script>

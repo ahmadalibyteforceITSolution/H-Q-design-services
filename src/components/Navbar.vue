@@ -134,32 +134,32 @@
 
     <!-- MAIN ARCHITECTURAL SERVICES NAVIGATION BAR -->
     <div class="hidden lg:block bg-white/95 dark:bg-[#0B0E14]/95 backdrop-blur-xl text-slate-800 dark:text-white border-b border-slate-200 dark:border-white/10 transition-colors duration-300">
-      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center justify-between h-22 gap-6">
+      <div class="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-6 xl:px-8">
+        <div class="flex items-center justify-between h-20 gap-3 xl:gap-6 flex-nowrap">
           
           <!-- Brand Logo with Updated 3D Gold Logo & Luxury Service Typography -->
-          <router-link to="/" class="h-full flex items-center gap-3.5 group focus:outline-none shrink-0 py-2">
+          <router-link to="/" class="h-full flex items-center gap-2.5 xl:gap-3.5 group focus:outline-none shrink-0 py-2">
             <img 
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
-              class="h-14 w-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-300"
+              class="h-12 xl:h-14 w-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-300"
             />
             <div class="flex flex-col">
-              <span class="text-xl font-black tracking-[0.16em] text-slate-900 dark:text-white leading-tight group-hover:text-[#946E3A] dark:group-hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors">
+              <span class="text-base xl:text-lg 2xl:text-xl font-black tracking-[0.14em] xl:tracking-[0.16em] text-slate-900 dark:text-white leading-tight group-hover:text-[#946E3A] dark:group-hover:text-[#DFC8A5] transition-colors whitespace-nowrap">
                 H&amp;Q DESIGN SERVICES
               </span>
-              <span class="text-[11px] font-bold tracking-[0.24em] text-[#C5A880] uppercase">
+              <span class="text-[9.5px] xl:text-[11px] font-bold tracking-[0.2em] xl:tracking-[0.24em] text-[#C5A880] uppercase whitespace-nowrap">
                 ARCHITECTURE &amp; INTERIOR STUDIO
               </span>
             </div>
           </router-link>
 
           <!-- Core Service Business Navigation Links -->
-          <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm xl:text-[15px] font-extrabold text-slate-800 dark:text-slate-200 uppercase tracking-wider">
+          <nav class="hidden lg:flex items-center gap-2.5 xl:gap-5 2xl:gap-7 text-xs xl:text-[13.5px] 2xl:text-sm font-extrabold text-slate-800 dark:text-slate-200 uppercase tracking-wide xl:tracking-wider shrink-0 whitespace-nowrap">
             
             <router-link 
               to="/" 
-              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
+              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#C5A880] font-black"
             >
               <span>HOME</span>
@@ -169,7 +169,7 @@
             <!-- 1. ARCHITECTURE DESIGN -->
             <router-link 
               to="/services#arch" 
-              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
+              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#C5A880] font-black"
             >
               <span>ARCHITECTURE DESIGN</span>
@@ -179,7 +179,7 @@
             <!-- 2. INTERIOR DESIGN -->
             <router-link 
               to="/services#interior" 
-              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
+              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#C5A880] font-black"
             >
               <span>INTERIOR DESIGN</span>
@@ -189,7 +189,7 @@
             <!-- 3. COMMERCIAL -->
             <router-link 
               to="/services#commercial" 
-              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
+              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#C5A880] font-black"
             >
               <span>COMMERCIAL</span>
@@ -197,10 +197,10 @@
             </router-link>
 
             <!-- 4. SERVICES -->
-            <div class="relative group py-2">
+            <div class="relative group py-2 whitespace-nowrap">
               <router-link 
                 to="/services" 
-                class="flex items-center gap-1.5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors font-extrabold uppercase cursor-pointer"
+                class="flex items-center gap-1.5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors font-extrabold uppercase cursor-pointer whitespace-nowrap"
                 active-class="text-[#C5A880] font-black"
               >
                 <span>SERVICES</span>
@@ -249,7 +249,7 @@
             <!-- 5. CONTACT US -->
             <router-link 
               to="/contact" 
-              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
+              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#C5A880] font-black"
             >
               <span>CONTACT</span>
@@ -263,7 +263,7 @@
             <!-- Book Studio Consultation CTA Button -->
             <button 
               @click="$emit('open-start-project')"
-              class="px-6 py-3 rounded-full tecture-btn-gold text-xs shadow-xl cursor-pointer flex items-center gap-2 whitespace-nowrap"
+              class="px-4 xl:px-6 py-2.5 xl:py-3 rounded-full tecture-btn-gold text-xs xl:text-xs shadow-xl cursor-pointer flex items-center gap-2 whitespace-nowrap"
             >
               <i class="fa-solid fa-calendar-check text-xs"></i>
               <span>Book Consultation</span>
