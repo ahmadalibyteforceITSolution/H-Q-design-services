@@ -273,3 +273,24 @@ body {
   background-color: transparent !important;
   box-shadow: none !important;
 }
+
+/* Continuous Marquee Ticker for Top Announcement Bar */
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-announcement-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 32s linear infinite;
+}
+
+.animate-announcement-ticker:hover {
+  animation-play-state: paused;
+}
+

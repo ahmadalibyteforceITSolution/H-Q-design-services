@@ -51,22 +51,63 @@
           </div>
         </div>
 
-        <!-- Left Side (Desktop): Architectural Studio Credentials -->
-        <div class="hidden lg:flex items-center gap-5 font-semibold text-xs lg:text-[12.5px] text-slate-400">
-          <span class="flex items-center gap-1.5 text-slate-300">
-            <i class="fa-solid fa-award text-[#C5A880] text-xs"></i>
-            <span>Licensed PCATP &amp; PEC Architects · 15+ Years Experience</span>
-          </span>
-          <span class="text-white/20">|</span>
-          <span class="flex items-center gap-1.5 text-slate-300">
-            <i class="fa-solid fa-location-dot text-[#C5A880] text-xs"></i>
-            <span>Lahore Studio · DHA &amp; Park View City</span>
-          </span>
-          <span class="text-white/20">|</span>
-          <a href="tel:03416887454" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5 text-slate-300 font-bold" title="Call Studio Lahore">
-            <i class="fa-solid fa-phone text-[#C5A880] text-xs"></i>
-            <span>0341-6887454</span>
-          </a>
+        <!-- Left Side / Marquee Announcement Ticker (Smooth Continuous Moving Left Ticker) -->
+        <div class="hidden lg:flex items-center overflow-hidden flex-1 mr-4 relative mask-gradient">
+          <div class="animate-announcement-ticker text-xs text-slate-300 font-semibold flex items-center gap-10 whitespace-nowrap">
+            <div class="flex items-center gap-8 shrink-0">
+              <span class="flex items-center gap-1.5 text-slate-200">
+                <i class="fa-solid fa-award text-[#C5A880] text-xs"></i>
+                <span>Licensed PCATP &amp; PEC Architects · 15+ Years Experience</span>
+              </span>
+              <span class="text-white/20">|</span>
+              <span class="flex items-center gap-1.5 text-slate-200">
+                <i class="fa-solid fa-location-dot text-[#C5A880] text-xs"></i>
+                <span>Lahore Studio · DHA &amp; Park View City</span>
+              </span>
+              <span class="text-white/20">|</span>
+              <a href="tel:03416887454" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5 text-[#DFC8A5] font-bold" title="Call Studio Lahore">
+                <i class="fa-solid fa-phone text-[#C5A880] text-xs"></i>
+                <span>0341-6887454</span>
+              </a>
+              <span class="text-white/20">|</span>
+              <span class="flex items-center gap-1.5 text-emerald-400 font-bold">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Direct WhatsApp Desk: 0341-6887454</span>
+              </span>
+              <span class="text-white/20">|</span>
+              <span class="flex items-center gap-1.5 text-amber-300">
+                <i class="fa-solid fa-star text-xs"></i>
+                <span>5.0 Google Rating · 500+ Luxury Residences</span>
+              </span>
+            </div>
+            <!-- Duplicate for Seamless Infinite Loop -->
+            <div class="flex items-center gap-8 shrink-0">
+              <span class="flex items-center gap-1.5 text-slate-200">
+                <i class="fa-solid fa-award text-[#C5A880] text-xs"></i>
+                <span>Licensed PCATP &amp; PEC Architects · 15+ Years Experience</span>
+              </span>
+              <span class="text-white/20">|</span>
+              <span class="flex items-center gap-1.5 text-slate-200">
+                <i class="fa-solid fa-location-dot text-[#C5A880] text-xs"></i>
+                <span>Lahore Studio · DHA &amp; Park View City</span>
+              </span>
+              <span class="text-white/20">|</span>
+              <a href="tel:03416887454" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5 text-[#DFC8A5] font-bold" title="Call Studio Lahore">
+                <i class="fa-solid fa-phone text-[#C5A880] text-xs"></i>
+                <span>0341-6887454</span>
+              </a>
+              <span class="text-white/20">|</span>
+              <span class="flex items-center gap-1.5 text-emerald-400 font-bold">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Direct WhatsApp Desk: 0341-6887454</span>
+              </span>
+              <span class="text-white/20">|</span>
+              <span class="flex items-center gap-1.5 text-amber-300">
+                <i class="fa-solid fa-star text-xs"></i>
+                <span>5.0 Google Rating · 500+ Luxury Residences</span>
+              </span>
+            </div>
+          </div>
         </div>
 
         <!-- Right Side (Desktop): WhatsApp Desk, Blog, Keywords, Lang, Theme -->
@@ -74,15 +115,15 @@
           <button 
             type="button" 
             @click="openWhatsApp('923416887454')" 
-            class="hover:text-emerald-400 transition-colors flex items-center gap-1.5 text-emerald-400 font-bold cursor-pointer bg-transparent border-0 p-0 text-xs lg:text-[12.5px]"
+            class="hover:text-emerald-300 transition-colors flex items-center gap-1.5 text-emerald-400 font-bold cursor-pointer bg-transparent border-0 p-0 text-xs lg:text-[12.5px] whitespace-nowrap"
           >
             <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i>
-            <span>Direct WhatsApp Desk: 0341-6887454</span>
+            <span>WhatsApp Desk</span>
           </button>
 
           <span class="text-white/20">|</span>
 
-          <div class="flex items-center gap-4 uppercase tracking-[0.14em] text-slate-400 text-[11.5px]">
+          <div class="flex items-center gap-3.5 uppercase tracking-[0.14em] text-slate-400 text-[11.5px] whitespace-nowrap">
             <router-link to="/blog" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">BLOG</router-link>
             <router-link to="/forum" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">FORUM</router-link>
             <router-link to="/keywords-directory" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">KEYWORDS</router-link>
@@ -94,7 +135,7 @@
           <div ref="langDropdownRef" class="relative cursor-pointer">
             <button 
               @click="toggleLangDropdown" 
-              class="flex items-center gap-1.5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] bg-white/5 hover:bg-white/10 px-2.5 py-1 rounded border border-white/10 text-xs text-slate-300"
+              class="flex items-center gap-1.5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] bg-white/5 hover:bg-white/10 px-2 py-1 rounded border border-white/10 text-xs text-slate-300 whitespace-nowrap"
             >
               <i class="fa-solid fa-globe text-xs text-[#C5A880]"></i>
               <span>{{ activeLangLabel }}</span>
@@ -133,7 +174,7 @@
     </div>
 
     <!-- MAIN ARCHITECTURAL SERVICES NAVIGATION BAR -->
-    <div class="hidden lg:block bg-white/95 dark:bg-[#0B0E14]/95 backdrop-blur-xl text-slate-800 dark:text-white border-b border-slate-200 dark:border-white/10 transition-colors duration-300">
+    <div class="hidden lg:block bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-white border-b border-slate-200 dark:border-white/10 transition-colors duration-300">
       <div class="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-6 xl:px-8">
         <div class="flex items-center justify-between h-20 gap-3 xl:gap-6 flex-nowrap">
           
