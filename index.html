@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" class="dark h-full antialiased">
+<html lang="en" class="h-full antialiased">
   <head>
     <script>
   (function() {
     try {
       var saved = localStorage.getItem('hq-theme');
-      if (saved === 'light') {
-        document.documentElement.classList.remove('dark');
-      } else {
+      if (saved === 'dark') {
         document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
       }
     } catch(e) {}
   })();
@@ -439,7 +439,7 @@
     <!-- Theme Initialization Script -->
     <script>
       (function() {
-        const savedTheme = localStorage.getItem('hq-theme') || 'dark';
+        const savedTheme = localStorage.getItem('hq-theme');
         if (savedTheme === 'dark') {
           document.documentElement.classList.add('dark');
         } else {

@@ -52,7 +52,7 @@
         </div>
 
         <!-- Left Side (Desktop): Architectural Studio Credentials -->
-        <div class="hidden lg:flex items-center gap-5 font-semibold text-[11px] text-slate-400">
+        <div class="hidden lg:flex items-center gap-5 font-semibold text-xs lg:text-[12.5px] text-slate-400">
           <span class="flex items-center gap-1.5 text-slate-300">
             <i class="fa-solid fa-award text-[#C5A880] text-xs"></i>
             <span>Licensed PCATP &amp; PEC Architects · 15+ Years Experience</span>
@@ -70,19 +70,19 @@
         </div>
 
         <!-- Right Side (Desktop): WhatsApp Desk, Blog, Keywords, Lang, Theme -->
-        <div class="hidden lg:flex items-center gap-4 shrink-0 font-bold text-[11px]">
+        <div class="hidden lg:flex items-center gap-4 shrink-0 font-bold text-xs lg:text-[12.5px]">
           <button 
             type="button" 
             @click="openWhatsApp('923416887454')" 
-            class="hover:text-emerald-400 transition-colors flex items-center gap-1.5 text-emerald-400 font-bold cursor-pointer bg-transparent border-0 p-0 text-[11px]"
+            class="hover:text-emerald-400 transition-colors flex items-center gap-1.5 text-emerald-400 font-bold cursor-pointer bg-transparent border-0 p-0 text-xs lg:text-[12.5px]"
           >
-            <i class="fa-brands fa-whatsapp text-emerald-400 text-xs"></i>
+            <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i>
             <span>Direct WhatsApp Desk: 0341-6887454</span>
           </button>
 
           <span class="text-white/20">|</span>
 
-          <div class="flex items-center gap-4 uppercase tracking-[0.14em] text-slate-400 text-[10px]">
+          <div class="flex items-center gap-4 uppercase tracking-[0.14em] text-slate-400 text-[11.5px]">
             <router-link to="/blog" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">BLOG</router-link>
             <router-link to="/forum" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">FORUM</router-link>
             <router-link to="/keywords-directory" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">KEYWORDS</router-link>
@@ -94,11 +94,11 @@
           <div ref="langDropdownRef" class="relative cursor-pointer">
             <button 
               @click="toggleLangDropdown" 
-              class="flex items-center gap-1.5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] bg-white/5 hover:bg-white/10 px-2.5 py-1 rounded border border-white/10 text-[10px] text-slate-300"
+              class="flex items-center gap-1.5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] bg-white/5 hover:bg-white/10 px-2.5 py-1 rounded border border-white/10 text-xs text-slate-300"
             >
               <i class="fa-solid fa-globe text-xs text-[#C5A880]"></i>
               <span>{{ activeLangLabel }}</span>
-              <i class="fa-solid fa-caret-down text-[9px] text-slate-400"></i>
+              <i class="fa-solid fa-caret-down text-[10px] text-slate-400"></i>
             </button>
 
             <div 
@@ -121,7 +121,7 @@
           <button 
             @click="toggleTheme" 
             aria-label="Settings Theme Toggle"
-            class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] p-1 cursor-pointer text-xs text-slate-400 hover:bg-white/5 rounded"
+            class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] p-1 cursor-pointer text-sm text-slate-400 hover:bg-white/5 rounded"
             title="Toggle Light/Dark Theme"
           >
             <i v-if="isDark" class="fa-solid fa-sun text-amber-300"></i>
@@ -145,17 +145,17 @@
               class="h-14 w-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-300"
             />
             <div class="flex flex-col">
-              <span class="text-lg font-black tracking-[0.16em] text-slate-900 dark:text-white leading-tight group-hover:text-[#946E3A] dark:group-hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors">
+              <span class="text-xl font-black tracking-[0.16em] text-slate-900 dark:text-white leading-tight group-hover:text-[#946E3A] dark:group-hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors">
                 H&amp;Q DESIGN SERVICES
               </span>
-              <span class="text-[9.5px] font-bold tracking-[0.24em] text-[#C5A880] uppercase">
+              <span class="text-[11px] font-bold tracking-[0.24em] text-[#C5A880] uppercase">
                 ARCHITECTURE &amp; INTERIOR STUDIO
               </span>
             </div>
           </router-link>
 
           <!-- Core Service Business Navigation Links -->
-          <nav class="hidden lg:flex items-center gap-7 text-[11.5px] font-extrabold text-slate-700 dark:text-slate-300 uppercase tracking-[0.16em]">
+          <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm xl:text-[15px] font-extrabold text-slate-800 dark:text-slate-200 uppercase tracking-wider">
             
             <router-link 
               to="/" 
@@ -166,7 +166,37 @@
               <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A880] transition-all duration-300 group-hover:w-full"></span>
             </router-link>
 
-            <!-- 1. OUR SERVICES (Core Focus) -->
+            <!-- 1. ARCHITECTURE DESIGN -->
+            <router-link 
+              to="/services#arch" 
+              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
+              active-class="text-[#C5A880] font-black"
+            >
+              <span>ARCHITECTURE DESIGN</span>
+              <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A880] transition-all duration-300 group-hover:w-full"></span>
+            </router-link>
+
+            <!-- 2. INTERIOR DESIGN -->
+            <router-link 
+              to="/services#interior" 
+              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
+              active-class="text-[#C5A880] font-black"
+            >
+              <span>INTERIOR DESIGN</span>
+              <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A880] transition-all duration-300 group-hover:w-full"></span>
+            </router-link>
+
+            <!-- 3. COMMERCIAL -->
+            <router-link 
+              to="/services#commercial" 
+              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
+              active-class="text-[#C5A880] font-black"
+            >
+              <span>COMMERCIAL</span>
+              <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A880] transition-all duration-300 group-hover:w-full"></span>
+            </router-link>
+
+            <!-- 4. SERVICES -->
             <div class="relative group py-2">
               <router-link 
                 to="/services" 
@@ -178,36 +208,36 @@
               </router-link>
 
               <div class="absolute left-0 top-full hidden group-hover:block w-72 bg-white dark:bg-[#121620] text-slate-800 dark:text-slate-200 rounded-2xl shadow-2xl py-3 border border-slate-200 dark:border-white/10 z-50 text-xs normal-case tracking-normal">
-                <router-link to="/services" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
+                <router-link to="/services#arch" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-compass-drafting text-[#C5A880] w-4 text-center"></i>
                   <div>
                     <span class="block">Architectural Floor Planning</span>
                     <span class="text-[10px] text-slate-400 block font-normal">2D Blueprints, Sections, DHA Submissions</span>
                   </div>
                 </router-link>
-                <router-link to="/services" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
+                <router-link to="/services#interior" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-couch text-[#C5A880] w-4 text-center"></i>
                   <div>
                     <span class="block">Luxury Interior Architecture</span>
                     <span class="text-[10px] text-slate-400 block font-normal">Italian Marble, False Ceilings, Bespoke Woodwork</span>
                   </div>
                 </router-link>
-                <router-link to="/services" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
+                <router-link to="/services#commercial" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
+                  <i class="fa-solid fa-building text-[#C5A880] w-4 text-center"></i>
+                  <div>
+                    <span class="block">Commercial &amp; Office Design</span>
+                    <span class="text-[10px] text-slate-400 block font-normal">Glass Plazas, Retail Showrooms, Fitouts</span>
+                  </div>
+                </router-link>
+                <router-link to="/services#3d-render" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-cube text-[#C5A880] w-4 text-center"></i>
                   <div>
                     <span class="block">4K 3D Elevations &amp; VR</span>
                     <span class="text-[10px] text-slate-400 block font-normal">Photorealistic Lumion Exteriors &amp; Walkthroughs</span>
                   </div>
                 </router-link>
-                <router-link to="/services" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
+                <router-link to="/services#renovation" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-hammer text-[#C5A880] w-4 text-center"></i>
-                  <div>
-                    <span class="block">Turnkey Construction</span>
-                    <span class="text-[10px] text-slate-400 block font-normal">Grey Structure to A+ Luxury Turnkey Execution</span>
-                  </div>
-                </router-link>
-                <router-link to="/services" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-3">
-                  <i class="fa-solid fa-wand-magic-sparkles text-[#C5A880] w-4 text-center"></i>
                   <div>
                     <span class="block">Complete House Renovation</span>
                     <span class="text-[10px] text-slate-400 block font-normal">Facade Updates, Bathroom &amp; Kitchen Remodeling</span>
@@ -216,106 +246,7 @@
               </div>
             </div>
 
-            <!-- 2. PORTFOLIO & RECENT WORKS -->
-            <div class="relative group py-2">
-              <router-link 
-                to="/portfolio" 
-                class="flex items-center gap-1.5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors font-extrabold uppercase cursor-pointer"
-                active-class="text-[#C5A880] font-black"
-              >
-                <span>PORTFOLIO</span>
-                <i class="fa-solid fa-angle-down text-[10px] text-slate-400 transition-transform group-hover:rotate-180"></i>
-              </router-link>
-
-              <div class="absolute left-0 top-full hidden group-hover:block w-64 bg-white dark:bg-[#121620] text-slate-800 dark:text-slate-200 rounded-2xl shadow-2xl py-3 border border-slate-200 dark:border-white/10 z-50 text-xs normal-case tracking-normal">
-                <router-link to="/portfolio" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-cubes text-[#C5A880] w-4"></i>
-                  <span>3D Elevations &amp; Blueprints</span>
-                </router-link>
-                <router-link to="/portfolio" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-house-chimney-window text-[#C5A880] w-4"></i>
-                  <span>5M, 10M &amp; 1K Luxury Villas</span>
-                </router-link>
-                <router-link to="/portfolio" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-building text-[#C5A880] w-4"></i>
-                  <span>Commercial Glass Plazas</span>
-                </router-link>
-                <router-link to="/case-studies" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-file-invoice text-[#C5A880] w-4"></i>
-                  <span>Completed Case Studies</span>
-                </router-link>
-              </div>
-            </div>
-
-            <!-- 3. COST ESTIMATOR (Interactive Pricing Tool) -->
-            <router-link 
-              to="/tools?tab=cost-calc" 
-              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 flex items-center gap-1.5 relative group"
-              active-class="text-[#C5A880] font-black"
-            >
-              <i class="fa-solid fa-calculator text-[#C5A880] text-xs"></i>
-              <span>ESTIMATOR</span>
-              <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A880] transition-all duration-300 group-hover:w-full"></span>
-            </router-link>
-
-            <!-- 4. ABOUT STUDIO -->
-            <router-link 
-              to="/about" 
-              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
-              active-class="text-[#C5A880] font-black"
-            >
-              <span>ABOUT STUDIO</span>
-              <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A880] transition-all duration-300 group-hover:w-full"></span>
-            </router-link>
-
-            <!-- 5. CLIENT REVIEWS -->
-            <router-link 
-              to="/reviews" 
-              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 flex items-center gap-1.5 relative group"
-              active-class="text-[#C5A880] font-black"
-            >
-              <span>REVIEWS</span>
-              <span class="px-1.5 py-0.5 rounded-full bg-[#C5A880]/15 text-[#DFC8A5] font-black text-[9px] flex items-center gap-0.5 border border-[#C5A880]/30">
-                <i class="fa-solid fa-star text-[7px] text-[#C5A880]"></i>5.0
-              </span>
-            </router-link>
-
-            <!-- 6. RESOURCES & PORTAL (Preserving all routes like /properties, /projects, /area-guides) -->
-            <div class="relative group py-2">
-              <button class="flex items-center gap-1.5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors font-extrabold uppercase cursor-pointer">
-                <span>PORTAL</span>
-                <i class="fa-solid fa-angle-down text-[10px] text-slate-400 transition-transform group-hover:rotate-180"></i>
-              </button>
-              
-              <div class="absolute right-0 top-full hidden group-hover:block w-64 bg-white dark:bg-[#121620] text-slate-800 dark:text-slate-200 rounded-2xl shadow-2xl py-3 border border-slate-200 dark:border-white/10 z-50 text-xs normal-case tracking-normal">
-                <router-link to="/properties" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-house text-[#C5A880] w-4"></i>
-                  <span>Verified Properties for Sale</span>
-                </router-link>
-                <router-link to="/projects" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-city text-[#C5A880] w-4"></i>
-                  <span>New Housing Projects</span>
-                </router-link>
-                <router-link to="/area-guides" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-location-dot text-[#C5A880] w-4"></i>
-                  <span>Society Area &amp; Bylaw Guides</span>
-                </router-link>
-                <router-link to="/tools" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-ruler-combined text-[#C5A880] w-4"></i>
-                  <span>Plot Finder &amp; Unit Converter</span>
-                </router-link>
-                <router-link to="/trends" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-arrow-trend-up text-[#C5A880] w-4"></i>
-                  <span>Price Index &amp; Market Trends</span>
-                </router-link>
-                <router-link to="/agents" class="block px-4 py-2 hover:bg-white/5 hover:text-[#946E3A] dark:hover:text-[#DFC8A5] font-bold flex items-center gap-2.5">
-                  <i class="fa-solid fa-users text-[#C5A880] w-4"></i>
-                  <span>Consultants &amp; Engineers</span>
-                </router-link>
-              </div>
-            </div>
-
-            <!-- 7. CONTACT US -->
+            <!-- 5. CONTACT US -->
             <router-link 
               to="/contact" 
               class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group"
@@ -408,7 +339,7 @@ const emit = defineEmits(['open-start-project', 'open-add-property'])
 const { currentLang, setLanguage, initI18n } = useI18n()
 
 const mobileMenuOpen = ref(false)
-const isDark = ref(true)
+const isDark = ref(false)
 
 const langHovered = ref(false)
 const langDropdownRef = ref(null)

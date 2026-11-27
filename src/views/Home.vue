@@ -62,13 +62,13 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 xl:gap-12 items-center">
           
           <!-- Left Column: Hero Headline, Value Proposition & Direct Action CTAs -->
-          <div class="lg:col-span-7 xl:col-span-7 space-y-4 sm:space-y-5">
+          <div class="lg:col-span-7 xl:col-span-7 space-y-4 sm:space-y-6">
             <div class="space-y-3 sm:space-y-4">
               <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-black tracking-tight text-white leading-[1.1] drop-shadow-2xl">
                 <span class="gsap-hero-title1 block">{{ heroSlides[currentSlide].titlePart1 }}</span>
                 <span class="gsap-hero-title2 block text-gradient-gold">{{ heroSlides[currentSlide].titlePart2 }}</span>
               </h1>
-              <p class="gsap-hero-desc text-slate-300 text-sm sm:text-base lg:text-lg font-medium leading-relaxed max-w-2xl drop-shadow-md">
+              <p class="gsap-hero-desc text-slate-200 text-base sm:text-lg lg:text-xl font-medium leading-relaxed max-w-2xl drop-shadow-md">
                 {{ heroSlides[currentSlide].description }}
               </p>
             </div>
@@ -77,15 +77,15 @@
             <div class="gsap-hero-ctas flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
               <button 
                 @click="$emit('open-start-project')"
-                class="px-5 sm:px-7 py-3.5 sm:py-4 rounded-full tecture-btn-gold text-xs shadow-2xl flex items-center gap-2.5 cursor-pointer font-bold tracking-wider uppercase"
+                class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full tecture-btn-gold text-xs sm:text-sm shadow-2xl flex items-center gap-2.5 cursor-pointer font-extrabold tracking-wider uppercase"
               >
-                <i class="fa-solid fa-calendar-check text-xs"></i>
+                <i class="fa-solid fa-calendar-check text-sm"></i>
                 <span>Book Free Consultation</span>
               </button>
 
               <router-link 
                 to="/services" 
-                class="px-5 sm:px-7 py-3.5 sm:py-4 rounded-full tecture-btn-outline text-xs flex items-center gap-2.5 cursor-pointer backdrop-blur-md bg-black/30 font-bold tracking-wider uppercase"
+                class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full tecture-btn-outline text-xs sm:text-sm flex items-center gap-2.5 cursor-pointer backdrop-blur-md bg-black/30 font-extrabold tracking-wider uppercase"
               >
                 <i class="fa-solid fa-compass-drafting text-[#C5A880]"></i>
                 <span>Explore All Services</span>
@@ -94,24 +94,24 @@
               <button 
                 type="button"
                 @click="openWhatsApp('923416887454')" 
-                class="px-5 py-3.5 sm:py-4 rounded-full bg-emerald-600/30 hover:bg-emerald-600/50 text-emerald-300 border border-emerald-500/40 text-xs font-bold tracking-wider uppercase transition-all flex items-center gap-2 cursor-pointer backdrop-blur-md"
+                class="px-5 sm:px-6 py-3.5 sm:py-4 rounded-full bg-emerald-600/40 hover:bg-emerald-600/60 text-emerald-300 border border-emerald-500/50 text-xs sm:text-sm font-bold tracking-wider uppercase transition-all flex items-center gap-2 cursor-pointer backdrop-blur-md"
               >
-                <i class="fa-brands fa-whatsapp text-sm text-emerald-400"></i>
+                <i class="fa-brands fa-whatsapp text-base text-emerald-400"></i>
                 <span>WhatsApp Architect Desk</span>
               </button>
             </div>
 
             <!-- Verified Real Estate & Architect Badges -->
-            <div class="pt-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-300 font-medium">
-              <div class="flex items-center gap-1.5">
+            <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-xs sm:text-sm text-slate-200 font-semibold">
+              <div class="flex items-center gap-2">
                 <i class="fa-solid fa-certificate text-[#C5A880]"></i>
                 <span>PCATP &amp; PEC Registered</span>
               </div>
-              <div class="flex items-center gap-1.5">
+              <div class="flex items-center gap-2">
                 <i class="fa-solid fa-star text-amber-400"></i>
                 <span>5.0 Rated (500+ Luxury Projects)</span>
               </div>
-              <div class="flex items-center gap-1.5 text-emerald-400">
+              <div class="flex items-center gap-2 text-emerald-400">
                 <i class="fa-solid fa-circle-check"></i>
                 <span>DHA, Bahria &amp; Park View Approved</span>
               </div>
@@ -120,48 +120,48 @@
 
           <!-- Right Column: Instant Query & Lead Generation Form -->
           <div class="lg:col-span-5 xl:col-span-5 w-full select-text">
-            <div class="relative bg-[#0E131F]/90 sm:bg-[#111726]/95 backdrop-blur-2xl border-2 border-[#C5A880]/40 rounded-3xl p-5 sm:p-6 shadow-2xl overflow-hidden ring-1 ring-white/10">
+            <div class="relative bg-[#0E131F]/90 sm:bg-[#111726]/95 backdrop-blur-2xl border-2 border-[#C5A880]/40 rounded-3xl p-5 sm:p-7 shadow-2xl overflow-hidden ring-1 ring-white/10">
               
               <!-- Ambient Gold Accent Glow -->
               <div class="absolute -top-12 -right-12 w-40 h-40 bg-[#C5A880]/20 rounded-full blur-3xl pointer-events-none"></div>
               <div class="absolute -bottom-10 -left-10 w-36 h-36 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
               <!-- Header of Query Card -->
-              <div class="relative z-10 mb-4 pb-3 border-b border-white/10 flex items-start justify-between gap-3">
+              <div class="relative z-10 mb-4 pb-3.5 border-b border-white/10 flex items-start justify-between gap-3">
                 <div>
-                  <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-[#C5A880]/20 text-[#DFC8A5] border border-[#C5A880]/40 mb-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                  <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-[#C5A880]/20 text-[#DFC8A5] border border-[#C5A880]/40 mb-2">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
                     <span>Direct Architect Desk</span>
                   </div>
-                  <h3 class="text-lg sm:text-xl font-black text-white tracking-tight">
+                  <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight leading-snug">
                     Get Free Design Quote &amp; Plan
                   </h3>
-                  <p class="text-xs text-slate-300 mt-0.5">
+                  <p class="text-xs sm:text-sm text-slate-300 mt-1">
                     Talk directly with our Principal Architect. Fast reply within 15 mins.
                   </p>
                 </div>
-                <div class="hidden sm:flex flex-col items-center justify-center p-2 rounded-2xl bg-white/5 border border-white/10 shrink-0">
-                  <i class="fa-brands fa-whatsapp text-emerald-400 text-2xl"></i>
-                  <span class="text-[9px] font-bold text-slate-300 mt-0.5">Live Desk</span>
+                <div class="hidden sm:flex flex-col items-center justify-center p-2.5 rounded-2xl bg-white/5 border border-white/10 shrink-0">
+                  <i class="fa-brands fa-whatsapp text-emerald-400 text-3xl"></i>
+                  <span class="text-[10px] font-bold text-slate-300 mt-1">Live Desk</span>
                 </div>
               </div>
 
               <!-- Submitted Success State -->
-              <div v-if="heroQuerySubmitted" class="relative z-10 py-6 text-center space-y-3">
-                <div class="w-14 h-14 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto text-2xl ring-4 ring-emerald-500/20 animate-bounce">
+              <div v-if="heroQuerySubmitted" class="relative z-10 py-6 text-center space-y-3.5">
+                <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto text-3xl ring-4 ring-emerald-500/20 animate-bounce">
                   <i class="fa-solid fa-check"></i>
                 </div>
-                <h4 class="text-lg font-bold text-white">Inquiry Received!</h4>
-                <p class="text-xs text-slate-300 max-w-xs mx-auto leading-relaxed">
+                <h4 class="text-xl font-black text-white">Inquiry Received!</h4>
+                <p class="text-sm text-slate-300 max-w-xs mx-auto leading-relaxed">
                   Thank you, <strong class="text-white">{{ heroQueryForm.name }}</strong>! We have forwarded your project details to our chief architect on WhatsApp (<strong class="text-[#DFC8A5]">0341-6887454</strong>).
                 </p>
-                <div class="pt-2 flex flex-col gap-2">
+                <div class="pt-2 flex flex-col gap-2.5">
                   <button 
                     type="button"
                     @click="openWhatsApp('923416887454', `Hi H&Q Architects, I just submitted an inquiry for ${heroQueryForm.service} (${heroQueryForm.scale}). Please connect with me.`)"
-                    class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all cursor-pointer"
+                    class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-sm flex items-center justify-center gap-2 transition-all cursor-pointer shadow-lg shadow-emerald-900/40"
                   >
-                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
                     <span>Open WhatsApp Now</span>
                   </button>
                   <button 
@@ -175,52 +175,52 @@
               </div>
 
               <!-- Query Form -->
-              <form v-else @submit.prevent="handleHeroQuerySubmit" class="relative z-10 space-y-3">
+              <form v-else @submit.prevent="handleHeroQuerySubmit" class="relative z-10 space-y-3.5">
                 <!-- Name & Phone -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   <div>
-                    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
                       Your Name <span class="text-rose-400">*</span>
                     </label>
                     <div class="relative">
-                      <i class="fa-solid fa-user absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                      <i class="fa-solid fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
                       <input 
                         v-model="heroQueryForm.name"
                         type="text" 
                         required 
                         placeholder="Your Full Name"
-                        class="w-full pl-8 pr-3 py-2 text-xs rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] transition-all"
+                        class="w-full pl-9 pr-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] transition-all font-medium"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
                       Phone / WhatsApp <span class="text-rose-400">*</span>
                     </label>
                     <div class="relative">
-                      <i class="fa-solid fa-phone absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                      <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
                       <input 
                         v-model="heroQueryForm.phone"
                         type="tel" 
                         required 
                         placeholder="0341-6887454"
-                        class="w-full pl-8 pr-3 py-2 text-xs rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] transition-all"
+                        class="w-full pl-9 pr-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] transition-all font-medium"
                       />
                     </div>
                   </div>
                 </div>
 
                 <!-- Service & Plot Size / Society -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   <div>
-                    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
                       Required Service
                     </label>
                     <div class="relative">
                       <select 
                         v-model="heroQueryForm.service"
-                        class="w-full px-3 py-2 text-xs rounded-xl bg-[#141A29] border border-white/15 text-slate-200 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] cursor-pointer"
+                        class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-[#141A29] border border-white/20 text-slate-100 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] cursor-pointer font-medium"
                       >
                         <option value="Architecture &amp; House Planning">Architecture &amp; House Planning</option>
                         <option value="Luxury Interior Architecture">Luxury Interior Architecture</option>
@@ -233,13 +233,13 @@
                   </div>
 
                   <div>
-                    <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
                       Plot Scale / Location
                     </label>
                     <div class="relative">
                       <select 
                         v-model="heroQueryForm.scale"
-                        class="w-full px-3 py-2 text-xs rounded-xl bg-[#141A29] border border-white/15 text-slate-200 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] cursor-pointer"
+                        class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-[#141A29] border border-white/20 text-slate-100 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] cursor-pointer font-medium"
                       >
                         <option value="1 Kanal Villa (DHA / Bahria)">1 Kanal Villa</option>
                         <option value="10 Marla Luxury Residence">10 Marla Residence</option>
@@ -254,14 +254,14 @@
 
                 <!-- Message / Specific Requirement -->
                 <div>
-                  <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-1">
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
                     Your Requirements / Society (e.g. DHA, Bahria)
                   </label>
                   <textarea 
                     v-model="heroQueryForm.message"
                     rows="2"
                     placeholder="e.g. DHA Phase 6 plot, looking for Modern Spanish interior & floor plan..."
-                    class="w-full px-3 py-2 text-xs rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] transition-all resize-none"
+                    class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:border-[#C5A880] focus:ring-1 focus:ring-[#C5A880] transition-all resize-none font-medium"
                   ></textarea>
                 </div>
 
@@ -269,22 +269,22 @@
                 <button 
                   type="submit" 
                   :disabled="heroQueryLoading"
-                  class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#C5A880] via-[#DFC8A5] to-[#A58455] hover:from-[#DFC8A5] hover:to-[#C5A880] text-[#0B0E14] font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-xl hover:shadow-[#C5A880]/30 transition-all cursor-pointer transform hover:-translate-y-0.5 disabled:opacity-50"
+                  class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-[#C5A880] via-[#DFC8A5] to-[#A58455] hover:from-[#DFC8A5] hover:to-[#C5A880] text-[#0B0E14] font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-xl hover:shadow-[#C5A880]/30 transition-all cursor-pointer transform hover:-translate-y-0.5 disabled:opacity-50"
                 >
                   <span v-if="heroQueryLoading" class="animate-spin mr-1">⌛</span>
-                  <i v-else class="fa-brands fa-whatsapp text-base"></i>
+                  <i v-else class="fa-brands fa-whatsapp text-lg"></i>
                   <span>Send Instant Query &amp; Get Free Quote</span>
                 </button>
 
                 <!-- Micro Trust Bar -->
-                <div class="flex items-center justify-between text-[10px] text-slate-400 pt-1 border-t border-white/10">
-                  <span class="flex items-center gap-1">
+                <div class="flex items-center justify-between text-xs text-slate-300 font-semibold pt-2 border-t border-white/10">
+                  <span class="flex items-center gap-1.5">
                     <i class="fa-solid fa-bolt text-[#C5A880]"></i> 15-Min Response
                   </span>
-                  <span class="flex items-center gap-1">
+                  <span class="flex items-center gap-1.5">
                     <i class="fa-solid fa-lock text-emerald-400"></i> 100% Privacy
                   </span>
-                  <span class="flex items-center gap-1">
+                  <span class="flex items-center gap-1.5">
                     <i class="fa-solid fa-headset text-[#DFC8A5]"></i> Free Consultation
                   </span>
                 </div>
@@ -361,26 +361,26 @@
 
     <!-- 2. QUICK ARCHITECTURAL SERVICE INQUIRY & ESTIMATE WIDGET -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-8 relative z-20">
-      <div class="p-5 sm:p-7 rounded-3xl bg-white/95 dark:bg-[#121620]/95 backdrop-blur-2xl border border-slate-200 dark:border-white/15 shadow-2xl space-y-4">
+      <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-[#121620]/95 backdrop-blur-2xl border border-slate-200 dark:border-white/15 shadow-2xl space-y-5">
         
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-white/10 pb-4">
           <div class="space-y-1">
-            <span class="tecture-tag text-[#C5A880]">INSTANT DESIGN INQUIRY</span>
-            <h3 class="text-lg font-black text-slate-900 dark:text-white">Request an Architectural &amp; Interior Design Proposal</h3>
+            <span class="tecture-tag text-[#C5A880] text-xs">INSTANT DESIGN INQUIRY</span>
+            <h3 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">Request an Architectural &amp; Interior Design Proposal</h3>
           </div>
-          <div class="text-[11px] font-bold text-[#8C6A38] dark:text-[#DFC8A5] flex items-center gap-1.5">
+          <div class="text-xs sm:text-sm font-bold text-[#8C6A38] dark:text-[#DFC8A5] flex items-center gap-1.5">
             <i class="fa-solid fa-certificate text-[#C5A880]"></i>
             <span>Guaranteed Fixed Consultation Rate &amp; BOQ</span>
           </div>
         </div>
 
         <!-- Service Inquiry Form Controls -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs font-bold">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm font-bold">
           
           <!-- Service Type -->
           <div class="space-y-1.5">
-            <label class="tecture-tag text-slate-700 dark:text-slate-400 block">Service Needed</label>
-            <select v-model="quickServiceType" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] text-slate-900 dark:text-white border border-slate-200 dark:border-white/15 focus:outline-none focus:border-[#C5A880] shadow-inner font-semibold cursor-pointer">
+            <label class="tecture-tag text-slate-700 dark:text-slate-400 block text-xs">Service Needed</label>
+            <select v-model="quickServiceType" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] text-slate-900 dark:text-white border border-slate-200 dark:border-white/15 focus:outline-none focus:border-[#C5A880] shadow-inner font-semibold cursor-pointer text-sm">
               <option value="Architectural Design & Floor Plans">Architectural Floor Plans &amp; Blueprints</option>
               <option value="Luxury Interior Design">Luxury Interior Architecture &amp; Styling</option>
               <option value="4K 3D Exterior Elevation">4K 3D Exterior Elevation &amp; VR</option>
@@ -391,8 +391,8 @@
 
           <!-- Plot Dimension -->
           <div class="space-y-1.5">
-            <label class="tecture-tag text-slate-700 dark:text-slate-400 block">Plot Dimension</label>
-            <select v-model="quickPlotSize" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] text-slate-900 dark:text-white border border-slate-200 dark:border-white/15 focus:outline-none focus:border-[#C5A880] shadow-inner font-semibold cursor-pointer">
+            <label class="tecture-tag text-slate-700 dark:text-slate-400 block text-xs">Plot Dimension</label>
+            <select v-model="quickPlotSize" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] text-slate-900 dark:text-white border border-slate-200 dark:border-white/15 focus:outline-none focus:border-[#C5A880] shadow-inner font-semibold cursor-pointer text-sm">
               <option value="5 Marla (25x45)">5 Marla (25x45)</option>
               <option value="10 Marla (35x70)">10 Marla (35x70)</option>
               <option value="1 Kanal (50x90)">1 Kanal (50x90)</option>
@@ -403,8 +403,8 @@
 
           <!-- Society / Location -->
           <div class="space-y-1.5">
-            <label class="tecture-tag text-slate-700 dark:text-slate-400 block">Location / Society</label>
-            <select v-model="quickLocation" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] text-slate-900 dark:text-white border border-slate-200 dark:border-white/15 focus:outline-none focus:border-[#C5A880] shadow-inner font-semibold cursor-pointer">
+            <label class="tecture-tag text-slate-700 dark:text-slate-400 block text-xs">Location / Society</label>
+            <select v-model="quickLocation" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] text-slate-900 dark:text-white border border-slate-200 dark:border-white/15 focus:outline-none focus:border-[#C5A880] shadow-inner font-semibold cursor-pointer text-sm">
               <option value="DHA Lahore">DHA Lahore (Phase 1-9)</option>
               <option value="Bahria Town Lahore">Bahria Town Lahore</option>
               <option value="Gulberg Lahore">Gulberg III, Lahore</option>
@@ -419,9 +419,9 @@
           <div class="flex items-end">
             <button 
               @click="submitQuickInquiry"
-              class="w-full py-3.5 rounded-2xl tecture-btn-gold text-xs shadow-xl flex items-center justify-center gap-2 cursor-pointer"
+              class="w-full py-3.5 rounded-2xl tecture-btn-gold text-sm font-black shadow-xl flex items-center justify-center gap-2 cursor-pointer uppercase tracking-wider"
             >
-              <i class="fa-brands fa-whatsapp text-sm"></i>
+              <i class="fa-brands fa-whatsapp text-base"></i>
               <span>Get Service Quote Now</span>
             </button>
           </div>
@@ -1032,45 +1032,45 @@
       </div>
     </section>
 
-    <!-- 11. GOOGLE CLIENT REVIEWS (5.0★) -->
-    <GoogleReviews />
-
-    <!-- Google AdSense Policy-Compliant Banner -->
-    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <AdSenseUnit format="horizontal" />
-    </div>
-
-    <!-- 12. CALL TO ACTION: VISIT OUR LAHORE STUDIO -->
+    <!-- 10. CALL TO ACTION: VISIT OUR LAHORE STUDIO -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       <div class="p-8 sm:p-14 rounded-3xl bg-[#0B0E14] dark:bg-[#121620] border border-[#C5A880]/30 text-center space-y-6 shadow-2xl relative overflow-hidden">
         <div class="absolute -top-24 -left-24 w-80 h-80 bg-[#C5A880]/15 rounded-full blur-3xl pointer-events-none"></div>
-        <span class="tecture-tag text-[#C5A880] block">BEGIN YOUR PROJECT</span>
+        <span class="tecture-tag text-[#C5A880] block text-xs">BEGIN YOUR PROJECT</span>
         <h3 class="text-3xl sm:text-5xl font-black text-white">
           Ready to Craft Your Architectural Masterpiece?
         </h3>
-        <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
+        <p class="text-slate-200 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
           Book an in-person design consultation with our Chief Architects in Lahore. Bring your plot dimensions or preliminary sketches, and let's craft a timeless living space. We serve clients across <router-link to="/area-guides?society=dha-lahore" class="underline hover:text-[#DFC8A5]">DHA Lahore</router-link>, <router-link to="/area-guides?society=bahria-town-lahore" class="underline hover:text-[#DFC8A5]">Bahria Town</router-link>, <router-link to="/properties?society=Gulberg+Lahore" class="underline hover:text-[#DFC8A5]">Gulberg</router-link>, and <router-link to="/properties?city=Islamabad" class="underline hover:text-[#DFC8A5]">Islamabad</router-link>.
         </p>
         <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
           <button 
             @click="$emit('open-start-project')"
-            class="px-8 py-4 rounded-full tecture-btn-gold text-xs shadow-xl flex items-center gap-2 cursor-pointer"
+            class="px-8 py-4 rounded-full tecture-btn-gold text-xs sm:text-sm font-extrabold tracking-wider uppercase shadow-xl flex items-center gap-2 cursor-pointer"
           >
-            <i class="fa-solid fa-calendar-check text-xs"></i>
+            <i class="fa-solid fa-calendar-check text-sm"></i>
             <span>Schedule Studio Consultation</span>
           </button>
 
           <button 
             type="button"
             @click="openWhatsApp('923416887454')" 
-            class="px-8 py-4 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold tracking-wider uppercase transition-all shadow-xl flex items-center gap-2 cursor-pointer border-0"
+            class="px-8 py-4 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase transition-all shadow-xl flex items-center gap-2 cursor-pointer border-0"
           >
-            <i class="fa-brands fa-whatsapp text-sm"></i>
+            <i class="fa-brands fa-whatsapp text-base"></i>
             <span>Chat Directly on WhatsApp</span>
           </button>
         </div>
       </div>
     </section>
+
+    <!-- 11. GOOGLE CLIENT REVIEWS (5.0★) - AT BOTTOM OF HOME SCREEN -->
+    <GoogleReviews />
+
+    <!-- Google AdSense Policy-Compliant Banner -->
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <AdSenseUnit format="horizontal" />
+    </div>
 
     <!-- 13. COMPREHENSIVE 100+ INTERNAL LINKING NETWORK (Full SEO Preservation) -->
     <InternalLinkingHub />

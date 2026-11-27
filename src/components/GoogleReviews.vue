@@ -24,22 +24,22 @@
                 <div class="flex text-amber-400 text-base">
                   <i v-for="i in 5" :key="i" class="fa-solid fa-star"></i>
                 </div>
-                <div class="text-[11px] font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
+                <div class="text-xs font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
                   <i class="fa-solid fa-circle-check"></i>
                   <span>EXCELLENT · Verified Google Reviews</span>
                 </div>
               </div>
             </div>
 
-            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#C5A880]/15 text-[#8C6A38] dark:text-[#DFC8A5] border border-[#C5A880]/30 hidden sm:inline-block">
+            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-[#C5A880]/15 text-[#8C6A38] dark:text-[#DFC8A5] border border-[#C5A880]/30 hidden sm:inline-block">
               100% Recommended Studio
             </span>
           </div>
 
-          <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
             What Clients Say About <span class="text-gradient-gold">H&amp;Q Design Services</span>
           </h2>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
             Authentic, verified reviews from homeowners, real estate developers, and overseas Pakistanis across DHA Lahore, Bahria Town, and Gulberg who trusted H&amp;Q with their architectural dreams.
           </p>
         </div>
@@ -51,7 +51,7 @@
             :href="businessData.writeReviewUrl" 
             target="_blank" 
             rel="noopener noreferrer"
-            class="px-5 py-3 rounded-full tecture-btn-gold text-xs shadow-lg flex items-center justify-center gap-2 cursor-pointer"
+            class="px-6 py-3.5 rounded-full tecture-btn-gold text-xs sm:text-sm shadow-lg flex items-center justify-center gap-2 cursor-pointer font-bold tracking-wider uppercase"
           >
             <i class="fa-solid fa-pen-to-square"></i>
             <span>Write a Google Review</span>
@@ -62,7 +62,7 @@
             :href="businessData.mapsUrl" 
             target="_blank" 
             rel="noopener noreferrer"
-            class="px-5 py-3 rounded-full tecture-btn-outline text-xs flex items-center justify-center gap-2 cursor-pointer"
+            class="px-6 py-3.5 rounded-full tecture-btn-outline text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer font-bold tracking-wider uppercase"
           >
             <i class="fa-solid fa-map-location-dot text-[#C5A880]"></i>
             <span>View on Google Maps</span>
@@ -135,7 +135,7 @@
         <div 
           v-for="(review, rIdx) in displayedReviews" 
           :key="'review-' + review.id + '-' + rIdx"
-          class="w-[300px] sm:w-[370px] shrink-0 p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 shadow-lg hover:shadow-2xl hover:border-[#C5A880]/60 transition-all flex flex-col justify-between space-y-4 group"
+          class="w-[320px] sm:w-[420px] shrink-0 p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 shadow-lg hover:shadow-2xl hover:border-[#C5A880]/60 transition-all flex flex-col justify-between space-y-4 group"
         >
           <!-- Reviewer Card Top -->
           <div class="space-y-3">
@@ -147,11 +147,11 @@
                   {{ review.initials }}
                 </div>
                 <div>
-                  <h3 class="text-sm font-black text-slate-900 dark:text-white group-hover:text-[#946E3A] dark:group-hover:text-[#DFC8A5] transition-colors line-clamp-1">
+                  <h3 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#946E3A] dark:group-hover:text-[#DFC8A5] transition-colors line-clamp-1">
                     {{ review.author_name }}
                   </h3>
-                  <div class="flex items-center gap-1 text-[11px] text-slate-500 dark:text-slate-400 font-medium">
-                    <i class="fa-solid fa-circle-check text-[#088C7E] text-[10px]"></i>
+                  <div class="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400 font-semibold">
+                    <i class="fa-solid fa-circle-check text-[#088C7E] text-xs"></i>
                     <span class="truncate">{{ review.author_title || 'Verified Client' }}</span>
                   </div>
                 </div>
@@ -173,25 +173,25 @@
               <div class="flex text-amber-400 gap-1 text-sm">
                 <i v-for="i in review.rating" :key="i" class="fa-solid fa-star"></i>
               </div>
-              <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">{{ review.relative_time_description }}</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">{{ review.relative_time_description }}</span>
             </div>
 
             <!-- Project Tag -->
             <div v-if="review.project_tag" class="pt-0.5">
-              <span class="inline-block px-2.5 py-1 rounded-lg text-[10px] font-extrabold bg-slate-100 dark:bg-white/5 text-[#8C6A38] dark:text-[#DFC8A5] border border-slate-200 dark:border-white/10">
-                <i class="fa-solid fa-compass-drafting mr-1"></i>{{ review.project_tag }}
+              <span class="inline-block px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 dark:bg-white/5 text-[#8C6A38] dark:text-[#DFC8A5] border border-slate-200 dark:border-white/10">
+                <i class="fa-solid fa-compass-drafting mr-1 text-[#C5A880]"></i>{{ review.project_tag }}
               </span>
             </div>
 
             <!-- Review Content -->
-            <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed font-normal line-clamp-4">
+            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed font-normal line-clamp-4">
               "{{ review.text }}"
             </p>
 
           </div>
 
           <!-- Review Card Bottom Footbar -->
-          <div class="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between text-xs font-bold">
+          <div class="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between text-xs sm:text-sm font-bold">
             <button 
               @click="likeReview(review.id)" 
               class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 hover:text-[#C5A880] transition-colors cursor-pointer"
@@ -205,10 +205,10 @@
               :href="businessData.mapsUrl" 
               target="_blank" 
               rel="noopener noreferrer"
-              class="text-[#8C6A38] dark:text-[#DFC8A5] hover:underline flex items-center gap-1 text-[11px]"
+              class="text-[#8C6A38] dark:text-[#DFC8A5] hover:underline flex items-center gap-1 text-xs font-semibold"
             >
               <span>Verified on Maps</span>
-              <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
             </a>
           </div>
 

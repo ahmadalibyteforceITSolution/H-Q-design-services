@@ -27,7 +27,8 @@
         <div 
           v-for="(service, idx) in fullServices" 
           :key="service.id"
-          class="p-8 sm:p-10 rounded-3xl tecture-card flex flex-col justify-between space-y-6 group"
+          :id="service.id"
+          class="p-8 sm:p-10 rounded-3xl tecture-card flex flex-col justify-between space-y-6 group scroll-mt-28"
         >
           <div class="space-y-4">
             <div class="flex items-center justify-between">
