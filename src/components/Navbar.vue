@@ -188,7 +188,7 @@
           </router-link>
 
           <!-- Core Service Business Navigation Links -->
-          <nav class="hidden lg:flex items-center gap-4 xl:gap-7 2xl:gap-9 text-xs xl:text-sm font-extrabold text-slate-800 dark:text-slate-200 uppercase tracking-wider shrink-0 whitespace-nowrap">
+          <nav class="hidden lg:flex items-center gap-3 xl:gap-6 2xl:gap-8 text-xs xl:text-[13px] 2xl:text-sm font-extrabold text-slate-800 dark:text-slate-200 uppercase tracking-wider shrink-0 whitespace-nowrap">
             
             <router-link 
               to="/" 
@@ -219,13 +219,13 @@
               <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A880] transition-all duration-300 group-hover:w-full"></span>
             </router-link>
 
-            <!-- 3. COMMERCIAL -->
+            <!-- 3. COMMERCIAL DESIGN -->
             <router-link 
               to="/services#commercial" 
               class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#C5A880] font-black"
             >
-              <span>COMMERCIAL</span>
+              <span>COMMERCIAL DESIGN</span>
               <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A880] transition-all duration-300 group-hover:w-full"></span>
             </router-link>
 
@@ -279,7 +279,17 @@
               </div>
             </div>
 
-            <!-- 5. CONTACT US -->
+            <!-- 5. ABOUT US -->
+            <router-link 
+              to="/about" 
+              class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group whitespace-nowrap"
+              active-class="text-[#C5A880] font-black"
+            >
+              <span>ABOUT US</span>
+              <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C5A880] transition-all duration-300 group-hover:w-full"></span>
+            </router-link>
+
+            <!-- 6. CONTACT -->
             <router-link 
               to="/contact" 
               class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors py-2 relative group whitespace-nowrap"
