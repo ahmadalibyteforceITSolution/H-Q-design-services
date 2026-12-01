@@ -5,3 +5,5 @@ dist
 .env.local
 .env.*.local
 clean_interior_renders/
+social-exports/
+.social-published.json

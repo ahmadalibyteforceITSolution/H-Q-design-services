@@ -1,7 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
-import { allBlogs, getCategoryForKeyword } from '../src/data/blogData.js'
+import { allBlogs, architectureImages, getCategoryForKeyword } from '../src/data/blogData.js'
 import { allFlatKeywords, slugifyKeyword } from '../src/data/keywordsData.js'
 
 // Setup path equivalents in ES Modules
@@ -17,8 +17,8 @@ const getBaseUrl = () => {
 }
 
 const baseUrl = getBaseUrl()
-const feedBlogs = allBlogs.slice(0, 150)
-const feedKeywords = allFlatKeywords.slice(0, 150)
+const feedBlogs = allBlogs.slice(0, 500)
+const feedKeywords = allFlatKeywords.slice(0, 200)
 
 const escapeXml = (unsafe) => {
   if (!unsafe) return ''
@@ -47,11 +47,11 @@ const formatRfc822 = (dateStr) => {
 }
 
 let xml = `<?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>${escapeXml('H&Q Design Services | Architecture & Interior Design Studio Lahore')}</title>
   <link>${baseUrl}</link>
-  <description>${escapeXml("Pakistan's premier architecture & interior design studio in Lahore. 1,000+ architectural guides, 3D elevation renders, and floor plans in DHA, Gulberg, & Bahria Town.")}</description>
+  <description>${escapeXml("Pakistan's premier architecture & interior design studio in Lahore. 3,000+ architectural guides, 3D elevation renders, and floor plans in DHA, Gulberg, & Bahria Town.")}</description>
   <language>en</language>
   <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
   <atom:link href="${baseUrl}/feed.xml" rel="self" type="application/rss+xml" />
@@ -64,6 +64,7 @@ feedBlogs.forEach(b => {
   if (addedFeedUrls.has(itemLink)) return
   addedFeedUrls.add(itemLink)
   const pubDate = formatRfc822(b.date)
+  const imgUrl = b.image || `${baseUrl}/logo.png`
   
   xml += `  <item>
     <title>${escapeXml(b.title)}</title>
@@ -72,17 +73,20 @@ feedBlogs.forEach(b => {
     <pubDate>${pubDate}</pubDate>
     <category>${escapeXml(b.category)}</category>
     <description>${escapeXml(b.excerpt)}</description>
+    <enclosure url="${escapeXml(imgUrl)}" type="image/jpeg" length="0" />
+    <media:content url="${escapeXml(imgUrl)}" medium="image" type="image/jpeg" width="1200" height="800" />
   </item>
 `
 })
 
 const todayRfc = new Date().toUTCString()
-feedKeywords.forEach(kw => {
+feedKeywords.forEach((kw, idx) => {
   const slug = slugifyKeyword(kw)
   const itemLink = `${baseUrl}/keywords/${slug}`
   if (addedFeedUrls.has(itemLink)) return
   addedFeedUrls.add(itemLink)
   const cat = getCategoryForKeyword(kw)
+  const imgUrl = architectureImages[idx % architectureImages.length]
   
   xml += `  <item>
     <title>${escapeXml(kw + ' - 2026 Architectural Plan & Cost Matrix')}</title>
@@ -91,6 +95,8 @@ feedKeywords.forEach(kw => {
     <pubDate>${todayRfc}</pubDate>
     <category>${escapeXml(cat)}</category>
     <description>${escapeXml('Comprehensive 2026 architectural designs, 3D elevations, floor plans, and construction cost estimates for ' + kw + ' in Pakistan.')}</description>
+    <enclosure url="${escapeXml(imgUrl)}" type="image/jpeg" length="0" />
+    <media:content url="${escapeXml(imgUrl)}" medium="image" type="image/jpeg" width="1200" height="800" />
   </item>
 `
 })

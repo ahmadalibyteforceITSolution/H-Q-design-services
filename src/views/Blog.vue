@@ -90,14 +90,35 @@
             </div>
           </div>
 
-          <div class="px-6 pb-6 pt-3 border-t border-slate-200 dark:border-white/10">
+          <div class="px-6 pb-6 pt-3 border-t border-slate-200 dark:border-white/10 flex items-center justify-between gap-2">
             <router-link 
               :to="`/blog/${post.slug}`" 
-              class="text-xs font-extrabold text-[#8C6A38] dark:text-[#DFC8A5] hover:underline flex items-center justify-between"
+              class="text-xs font-extrabold text-[#8C6A38] dark:text-[#DFC8A5] hover:underline flex items-center gap-1.5"
             >
               <span>Read Full Guide</span>
               <i class="fa-solid fa-arrow-right text-xs"></i>
             </router-link>
+
+            <div class="flex items-center gap-1.5">
+              <a 
+                :href="'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://www.hqdesignservices.com/blog/' + post.slug)"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-7 h-7 rounded-lg flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white text-xs transition-colors"
+                title="Share to Facebook Page"
+              >
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a 
+                :href="'https://pinterest.com/pin/create/button/?url=' + encodeURIComponent('https://www.hqdesignservices.com/blog/' + post.slug) + '&media=' + encodeURIComponent(post.image) + '&description=' + encodeURIComponent(post.title + ' - ' + post.excerpt)"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-7 h-7 rounded-lg flex items-center justify-center bg-red-600 hover:bg-red-500 text-white text-xs transition-colors"
+                title="Pin on Pinterest"
+              >
+                <i class="fa-brands fa-pinterest-p"></i>
+              </a>
+            </div>
           </div>
         </article>
       </div>

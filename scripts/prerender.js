@@ -81,12 +81,15 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
     html = html.replace('</head>', `  ${canonicalTag}\n</head>`)
   }
 
-  // Replace Open Graph Tags
+  // Replace Open Graph Tags (Facebook & Pinterest Rich Pins)
+  const ogType = routePath && (routePath.startsWith('blog/') || routePath.startsWith('keywords/')) ? 'article' : 'website'
+  html = html.replace(/<meta property="og:type" content=".*?"\s*\/?>/i, `<meta property="og:type" content="${ogType}">`)
   html = html.replace(/<meta property="og:title" content=".*?"\s*\/?>/i, `<meta property="og:title" content="${escapeXml(pageTitle)}">`)
   html = html.replace(/<meta property="og:description" content=".*?"\s*\/?>/i, `<meta property="og:description" content="${escapeXml(pageDesc)}">`)
   html = html.replace(/<meta property="og:url" content=".*?"\s*\/?>/i, `<meta property="og:url" content="${escapeXml(canonicalUrl)}">`)
   if (pageImage) {
     html = html.replace(/<meta property="og:image" content=".*?"\s*\/?>/i, `<meta property="og:image" content="${escapeXml(pageImage)}">`)
+    html = html.replace(/<meta property="og:image:alt" content=".*?"\s*\/?>/i, `<meta property="og:image:alt" content="${escapeXml(pageTitle)}">`)
   }
 
   // Replace Twitter Tags

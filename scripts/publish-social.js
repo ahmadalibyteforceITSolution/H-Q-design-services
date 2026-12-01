@@ -1,0 +1,282 @@
+import 'dotenv/config'
+import fs from 'fs'
+import path from 'path'
+import { fileURLToPath } from 'url'
+import { allBlogs } from '../src/data/blogData.js'
+
+const __filename = fileURLToPath(import.meta.url)
+const __dirname = path.dirname(__filename)
+const projectRoot = path.join(__dirname, '..')
+
+const SITE_URL = (process.env.SITE_URL || 'https://www.hqdesignservices.com').replace(/\/$/, '')
+const FB_PAGE_ID = process.env.FB_PAGE_ID || '100063665456115'
+const FB_PAGE_ACCESS_TOKEN = process.env.FB_PAGE_ACCESS_TOKEN || ''
+const PINTEREST_ACCESS_TOKEN = process.env.PINTEREST_ACCESS_TOKEN || ''
+const PINTEREST_BOARD_ID = process.env.PINTEREST_BOARD_ID || ''
+const PINTEREST_BOARD_NAME = process.env.PINTEREST_BOARD_NAME || 'H&Q Architecture & House Designs Lahore'
+
+const STATE_FILE = path.join(projectRoot, '.social-published.json')
+const EXPORT_DIR = path.join(projectRoot, 'social-exports')
+
+const args = process.argv.slice(2)
+const getArg = (prefix, fallback = null) => {
+  const match = args.find(a => a.startsWith(prefix + '='))
+  return match ? match.slice(prefix.length + 1) : fallback
+}
+const hasFlag = (flag) => args.includes(flag)
+
+const modeExport = hasFlag('--export')
+const dryRun = hasFlag('--dry-run')
+const platform = (getArg('--platform', 'all') || 'all').toLowerCase()
+const limit = parseInt(getArg('--limit', '20'), 10)
+const offset = parseInt(getArg('--offset', '0'), 10)
+const delayMs = parseInt(getArg('--delay', '2500'), 10)
+
+const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms))
+
+const loadState = () => {
+  if (fs.existsSync(STATE_FILE)) {
+    try {
+      return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'))
+    } catch {
+      return { facebook: [], pinterest: [] }
+    }
+  }
+  return { facebook: [], pinterest: [] }
+}
+
+const saveState = (state) => {
+  fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2), 'utf8')
+}
+
+const buildHashtags = (post) => {
+  const kw = (post.keyword || '').toLowerCase()
+  const tags = [
+    '#HQDesignServices',
+    '#ArchitectsInLahore',
+    '#HouseDesignPakistan',
+    '#3DElevation',
+    '#InteriorDesignLahore',
+    '#DHALahore'
+  ]
+  if (kw.includes('5 marla')) tags.push('#5MarlaHouseDesign')
+  if (kw.includes('10 marla')) tags.push('#10MarlaHouseDesign')
+  if (kw.includes('1 kanal')) tags.push('#1KanalHousePlan')
+  if (kw.includes('spanish')) tags.push('#SpanishVilla')
+  if (kw.includes('commercial')) tags.push('#CommercialArchitecture')
+  if (kw.includes('cost')) tags.push('#ConstructionCostPakistan')
+  return tags.join(' ')
+}
+
+const buildFacebookPayload = (post) => {
+  const url = `${SITE_URL}/blog/${post.slug}`
+  const hashtags = buildHashtags(post)
+  return {
+    link: url,
+    message: `${post.title}\n\n${post.excerpt}\n\nRead full 2026 floor plans, 3D elevation details & BOQ cost estimates:\n${url}\n\nCall / WhatsApp Studio Lahore: 0341-6887454\n\n${hashtags}`
+  }
+}
+
+const buildPinterestPayload = (post) => {
+  const url = `${SITE_URL}/blog/${post.slug}`
+  const hashtags = buildHashtags(post)
+  const title = post.title.slice(0, 100)
+  const description = `${post.excerpt} ${hashtags} | H&Q Design Services Lahore (0341-6887454)`.slice(0, 500)
+  return {
+    board_id: PINTEREST_BOARD_ID,
+    title,
+    description,
+    link: url,
+    alt_text: `${post.title} by H&Q Design Services Lahore`,
+    media_source: {
+      source_type: 'image_url',
+      url: post.image
+    }
+  }
+}
+
+const csvEscape = (value) => {
+  const str = String(value ?? '').replace(/\r?\n/g, ' ')
+  return `"${str.replace(/"/g, '""')}"`
+}
+
+const runExportCsv = () => {
+  fs.mkdirSync(EXPORT_DIR, { recursive: true })
+
+  // 1. Pinterest Bulk Create CSVs (200 pins per file per Pinterest Bulk Upload spec + combined file)
+  const pinHeader = ['Title', 'Media URL', 'Pinterest board', 'Thumbnail', 'Description', 'Link', 'Publish date', 'Keywords'].join(',')
+  const pinRows = []
+  const fbHeader = ['Slug', 'Post Title', 'Category', 'Link', 'Image URL', 'Facebook Page ID', 'Scheduled ISO Date', 'Facebook Post Message'].join(',')
+  const fbRows = []
+
+  const startDate = new Date()
+
+  allBlogs.forEach((post, idx) => {
+    const url = `${SITE_URL}/blog/${post.slug}`
+    const hashtags = buildHashtags(post)
+    const scheduleDate = new Date(startDate.getTime() + idx * 4 * 60 * 60 * 1000) // staggered every 4 hours
+    const isoDate = scheduleDate.toISOString().slice(0, 16).replace('T', ' ')
+
+    const pinTitle = post.title.slice(0, 100)
+    const pinDesc = `${post.excerpt} ${hashtags}`.slice(0, 500)
+    const pinKeywords = [post.keyword, post.category, 'Architect in Lahore', 'House Design Pakistan', '3D Front Elevation', 'H&Q Design Services'].filter(Boolean).join(', ')
+
+    pinRows.push([
+      csvEscape(pinTitle),
+      csvEscape(post.image),
+      csvEscape(PINTEREST_BOARD_NAME),
+      csvEscape(''),
+      csvEscape(pinDesc),
+      csvEscape(url),
+      csvEscape(isoDate),
+      csvEscape(pinKeywords)
+    ].join(','))
+
+    const fbMsg = buildFacebookPayload(post).message
+    fbRows.push([
+      csvEscape(post.slug),
+      csvEscape(post.title),
+      csvEscape(post.category),
+      csvEscape(url),
+      csvEscape(post.image),
+      csvEscape(FB_PAGE_ID),
+      csvEscape(scheduleDate.toISOString()),
+      csvEscape(fbMsg)
+    ].join(','))
+  })
+
+  // Write master files
+  fs.writeFileSync(path.join(EXPORT_DIR, 'pinterest-all-blogs.csv'), [pinHeader, ...pinRows].join('\n'), 'utf8')
+  fs.writeFileSync(path.join(EXPORT_DIR, 'facebook-all-blogs.csv'), [fbHeader, ...fbRows].join('\n'), 'utf8')
+
+  // Write 200-pin chunks for Pinterest's Bulk Create 200-row upload limit
+  const chunkSize = 200
+  let batchCount = 0
+  for (let i = 0; i < pinRows.length; i += chunkSize) {
+    batchCount++
+    const chunk = pinRows.slice(i, i + chunkSize)
+    fs.writeFileSync(
+      path.join(EXPORT_DIR, `pinterest-bulk-batch-${String(batchCount).padStart(2, '0')}.csv`),
+      [pinHeader, ...chunk].join('\n'),
+      'utf8'
+    )
+  }
+
+  console.log(`Exported ${allBlogs.length} blogs to ${EXPORT_DIR}:`)
+  console.log(`- facebook-all-blogs.csv (${fbRows.length} rows for Facebook Page ID ${FB_PAGE_ID})`)
+  console.log(`- pinterest-all-blogs.csv (${pinRows.length} rows) + ${batchCount} x 200-row Pinterest Bulk Upload batches`)
+}
+
+const postToFacebook = async (post) => {
+  const payload = buildFacebookPayload(post)
+  if (dryRun) {
+    console.log(`[DRY-RUN][Facebook Page ${FB_PAGE_ID}]`, payload.link)
+    return { ok: true, id: 'dry-run' }
+  }
+  const res = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      ...payload,
+      access_token: FB_PAGE_ACCESS_TOKEN
+    })
+  })
+  const data = await res.json()
+  if (!res.ok || data.error) {
+    throw new Error(data.error?.message || `HTTP ${res.status}`)
+  }
+  return { ok: true, id: data.id }
+}
+
+const postToPinterest = async (post) => {
+  const payload = buildPinterestPayload(post)
+  if (dryRun) {
+    console.log(`[DRY-RUN][Pinterest Board ${PINTEREST_BOARD_ID || 'UNSET'}]`, payload.title, '->', payload.link)
+    return { ok: true, id: 'dry-run' }
+  }
+  const res = await fetch('https://api.pinterest.com/v5/pins', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'Authorization': `Bearer ${PINTEREST_ACCESS_TOKEN}`
+    },
+    body: JSON.stringify(payload)
+  })
+  const data = await res.json()
+  if (!res.ok) {
+    throw new Error(data.message || JSON.stringify(data))
+  }
+  return { ok: true, id: data.id }
+}
+
+const runApiPublish = async () => {
+  const doFacebook = platform === 'all' || platform === 'facebook'
+  const doPinterest = platform === 'all' || platform === 'pinterest'
+
+  if (!dryRun) {
+    if (doFacebook && !FB_PAGE_ACCESS_TOKEN) {
+      console.error('Missing FB_PAGE_ACCESS_TOKEN in .env (FB_PAGE_ID=' + FB_PAGE_ID + '). Use --dry-run or --export to generate bulk CSVs.')
+      process.exit(1)
+    }
+    if (doPinterest && (!PINTEREST_ACCESS_TOKEN || !PINTEREST_BOARD_ID)) {
+      console.error('Missing PINTEREST_ACCESS_TOKEN or PINTEREST_BOARD_ID in .env. Use --dry-run or --export to generate Pinterest bulk CSVs.')
+      process.exit(1)
+    }
+  }
+
+  const state = loadState()
+  const fbDone = new Set(state.facebook || [])
+  const pinDone = new Set(state.pinterest || [])
+
+  const candidates = allBlogs.slice(offset)
+  let processed = 0
+
+  for (const post of candidates) {
+    if (processed >= limit) break
+
+    const needsFb = doFacebook && !fbDone.has(post.slug)
+    const needsPin = doPinterest && !pinDone.has(post.slug)
+    if (!needsFb && !needsPin) continue
+
+    processed++
+    if (needsFb) {
+      try {
+        const out = await postToFacebook(post)
+        console.log(`✅ Facebook published: ${post.slug} (${out.id})`)
+        if (!dryRun) {
+          fbDone.add(post.slug)
+          state.facebook = Array.from(fbDone)
+          saveState(state)
+        }
+      } catch (err) {
+        console.error(`❌ Facebook failed (${post.slug}): ${err.message}`)
+      }
+    }
+
+    if (needsPin) {
+      try {
+        const out = await postToPinterest(post)
+        console.log(`✅ Pinterest pinned: ${post.slug} (${out.id})`)
+        if (!dryRun) {
+          pinDone.add(post.slug)
+          state.pinterest = Array.from(pinDone)
+          saveState(state)
+        }
+      } catch (err) {
+        console.error(`❌ Pinterest failed (${post.slug}): ${err.message}`)
+      }
+    }
+
+    if (!dryRun && processed < limit) {
+      await sleep(delayMs)
+    }
+  }
+
+  console.log(`Done. Processed ${processed} blog posts (mode: ${dryRun ? 'dry-run' : 'live'}).`)
+}
+
+if (modeExport) {
+  runExportCsv()
+} else {
+  runApiPublish()
+}
