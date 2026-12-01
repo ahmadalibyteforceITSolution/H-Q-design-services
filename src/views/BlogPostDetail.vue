@@ -367,35 +367,15 @@ const activePost = computed(() => {
   const found = allBlogs.find(b => b.slug === slug)
   if (found) return found
 
-  // 2. Check if clean topic slug matches an existing blog (ignoring legacy ID differences)
+  // 2. Check if clean topic slug matches an existing curated blog
   const cleanTopicSlug = slug.replace(/^article-\d+-/i, '').replace(/^article-/i, '')
-  const foundByCleanSlug = allBlogs.find(b => b.slug.replace(/^article-\d+-/i, '').replace(/^article-/i, '') === cleanTopicSlug)
-  if (foundByCleanSlug) {
-    return {
-      ...foundByCleanSlug,
-      slug: slug // Keep the requested slug so canonical tag matches the requested URL
-    }
-  }
+  const foundByCleanSlug = allBlogs.find(b => b.slug === cleanTopicSlug)
+  if (foundByCleanSlug) return foundByCleanSlug
 
-  // 3. Dynamic generation for any requested slug or keyword
-  const cleanTopic = slug.replace(/^article-\d+-/i, '').replace(/^article-/i, '').replace(/-/g, ' ').trim()
-  const displayTitle = toTitleCase(cleanTopic) || 'Modern Architecture & 2026 Construction Guide'
-  const category = getCategoryForKeyword(cleanTopic || 'House Design')
-  const matchId = slug.match(/^article-(\d+)-/i)
-  const id = matchId ? parseInt(matchId[1], 10) : 1
-  const content = generateArticleContent(displayTitle, category, id)
-
+  // 3. Unknown / legacy deleted slug: do NOT fabricate templated thin content
   return {
-    id: id,
-    slug: slug,
-    title: `${displayTitle} - Architecture & 2026 Construction Guide`,
-    category: category,
-    date: 'September 2026',
-    readTime: '6 min read',
-    image: architectureImages[id % architectureImages.length],
-    excerpt: `Complete 2026 architectural analysis, floor plans, and turnkey construction guidelines for ${displayTitle}. Reviewed by H&Q Senior Architects in Pakistan.`,
-    content: content,
-    keyword: displayTitle
+    ...allBlogs[0],
+    isMissingSlug: true
   }
 })
 
@@ -417,7 +397,23 @@ watchEffect(() => {
     const pageTitle = `${post.title} | H&Q Design Services Studio Lahore`
     const pageDesc = post.excerpt || `Comprehensive architectural design, floor plans, and 2026 construction cost analysis for ${post.title}.`
     const pageImage = post.image
-    const canonicalUrl = `https://www.hqdesignservices.com/blog/${post.slug}`
+    const canonicalUrl = post.isMissingSlug
+      ? 'https://www.hqdesignservices.com/blog'
+      : `https://www.hqdesignservices.com/blog/${post.slug}`
+
+    // Robots meta: ensure missing/legacy slugs are never indexed as soft-404 thin pages
+    let robotsMeta = document.querySelector('meta[name="robots"]')
+    if (!robotsMeta) {
+      robotsMeta = document.createElement('meta')
+      robotsMeta.setAttribute('name', 'robots')
+      document.head.appendChild(robotsMeta)
+    }
+    robotsMeta.setAttribute(
+      'content',
+      post.isMissingSlug
+        ? 'noindex, follow'
+        : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+    )
 
     // Document Title
     document.title = pageTitle
