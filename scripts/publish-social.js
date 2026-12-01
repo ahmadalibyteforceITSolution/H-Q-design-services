@@ -168,18 +168,37 @@ const runExportCsv = () => {
   console.log(`- pinterest-all-blogs.csv (${pinRows.length} rows) + ${batchCount} x 200-row Pinterest Bulk Upload batches`)
 }
 
+let resolvedFbPageToken = null
+const getFacebookPageToken = async () => {
+  if (resolvedFbPageToken) return resolvedFbPageToken
+  if (!FB_PAGE_ACCESS_TOKEN) return ''
+  try {
+    const res = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}?fields=access_token&access_token=${encodeURIComponent(FB_PAGE_ACCESS_TOKEN)}`)
+    const data = await res.json()
+    if (res.ok && data?.access_token) {
+      resolvedFbPageToken = data.access_token
+      return resolvedFbPageToken
+    }
+  } catch {
+    // Already a Page token
+  }
+  resolvedFbPageToken = FB_PAGE_ACCESS_TOKEN
+  return resolvedFbPageToken
+}
+
 const postToFacebook = async (post) => {
   const payload = buildFacebookPayload(post)
   if (dryRun) {
     console.log(`[DRY-RUN][Facebook Page ${FB_PAGE_ID}]`, payload.link)
     return { ok: true, id: 'dry-run' }
   }
+  const pageToken = await getFacebookPageToken()
   const res = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
       ...payload,
-      access_token: FB_PAGE_ACCESS_TOKEN
+      access_token: pageToken
     })
   })
   const data = await res.json()

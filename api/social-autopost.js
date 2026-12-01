@@ -28,10 +28,29 @@ const buildHashtags = (post) => {
   return tags.join(' ');
 };
 
+let resolvedFbPageToken = null;
+const getFacebookPageToken = async () => {
+  if (resolvedFbPageToken) return resolvedFbPageToken;
+  if (!FB_PAGE_ACCESS_TOKEN) return '';
+  try {
+    const res = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}?fields=access_token&access_token=${encodeURIComponent(FB_PAGE_ACCESS_TOKEN)}`);
+    const data = await res.json();
+    if (res.ok && data?.access_token) {
+      resolvedFbPageToken = data.access_token;
+      return resolvedFbPageToken;
+    }
+  } catch {
+    // Fall back to using the provided token directly (already a Page token)
+  }
+  resolvedFbPageToken = FB_PAGE_ACCESS_TOKEN;
+  return resolvedFbPageToken;
+};
+
 const publishFacebook = async (post) => {
   const url = `${SITE_URL}/blog/${post.slug}`;
   const hashtags = buildHashtags(post);
   const message = `${post.title}\n\n${post.excerpt}\n\nRead full 2026 floor plans & BOQ:\n${url}\n\nCall / WhatsApp: 0341-6887454\n\n${hashtags}`;
+  const pageToken = await getFacebookPageToken();
 
   const res = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed`, {
     method: 'POST',
@@ -39,7 +58,7 @@ const publishFacebook = async (post) => {
     body: JSON.stringify({
       link: url,
       message,
-      access_token: FB_PAGE_ACCESS_TOKEN,
+      access_token: pageToken,
     }),
   });
   const data = await res.json();
