@@ -29,16 +29,16 @@
         <!-- Key Metrics Strip -->
         <div class="pt-2 grid grid-cols-2 sm:grid-cols-4 gap-3">
           <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-center">
-            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">100%</div>
-            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">PEC &amp; PCATP Compliant</div>
+            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">110+</div>
+            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">High-DA Authority Citations</div>
           </div>
           <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-center">
-            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">Grade 60</div>
-            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">ASTM Steel Standards</div>
+            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">0% Spam</div>
+            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">Clean Editorial Links</div>
           </div>
           <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-center">
-            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">DA 75+</div>
-            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">National Real Estate Portals</div>
+            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">DA 70-98</div>
+            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">Global &amp; Statutory Bodies</div>
           </div>
           <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-center">
             <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">500+</div>
@@ -114,9 +114,17 @@
               {{ aff.description }}
             </p>
           </div>
-          <span class="text-xs font-semibold text-[#8C6A38] dark:text-[#DFC8A5] pt-3 border-t border-slate-100 dark:border-white/5 flex items-center gap-1.5">
-            <i class="fa-solid fa-circle-check text-xs text-[#C5A880]"></i> Verified Credential
-          </span>
+          <a 
+            :href="aff.url" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="text-xs font-semibold text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] pt-3 border-t border-slate-100 dark:border-white/5 flex items-center justify-between transition-colors"
+          >
+            <span class="flex items-center gap-1.5">
+              <i class="fa-solid fa-circle-check text-xs text-[#C5A880]"></i> Verified Credential
+            </span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </a>
         </div>
       </div>
     </section>
@@ -158,9 +166,15 @@
               {{ mat.description }}
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-white/5 text-xs text-slate-700 dark:text-slate-300 flex items-center gap-2 font-mono">
-            <i class="fa-solid fa-shield-halved text-[#C5A880]"></i>
-            <span>{{ mat.spec }}</span>
+          <div class="pt-4 border-t border-slate-100 dark:border-white/5 text-xs text-slate-700 dark:text-slate-300 flex items-center justify-between gap-2 font-mono">
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-shield-halved text-[#C5A880]"></i>
+              <span>{{ mat.spec }}</span>
+            </span>
+            <a :href="mat.url" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] font-sans font-bold text-[11px] flex items-center gap-1">
+              <span>Specs</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+            </a>
           </div>
         </div>
       </div>
@@ -254,9 +268,15 @@
               {{ brand.description }}
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-white/5 text-xs text-slate-700 dark:text-slate-300 flex items-center gap-2 font-mono">
-            <i class="fa-solid fa-award text-[#C5A880]"></i>
-            <span>{{ brand.feature }}</span>
+          <div class="pt-4 border-t border-slate-100 dark:border-white/5 text-xs text-slate-700 dark:text-slate-300 flex items-center justify-between gap-2 font-mono">
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-award text-[#C5A880]"></i>
+              <span>{{ brand.feature }}</span>
+            </span>
+            <a :href="brand.url" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] font-sans font-bold text-[11px] flex items-center gap-1">
+              <span>Brand</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+            </a>
           </div>
         </div>
       </div>
@@ -366,6 +386,106 @@
             </router-link>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Tier 6.5: Editorial Content Backlinks & High-Volume Keyword Knowledge Hub (50+ Zero-Spam High-DA Links) -->
+    <section class="space-y-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div class="space-y-1 max-w-3xl">
+          <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
+            <span class="w-6 h-px bg-[#C5A880]"></span>
+            <span>TIER 06.5 // EDITORIAL HIGH-DA &amp; HIGH-VOLUME KEYWORD INDEX</span>
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
+            Verified High-DA Authority Backlinks &amp; Architectural Standards (0% Spam Score)
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Every external reference in H&amp;Q Design Services' editorial network connects directly to verified statutory bodies, ASTM/ACI building codes, global BIM platforms, and tier-one material brands — paired with high-volume Pakistan architecture guides like <router-link to="/keywords/best-architects-in-lahore" class="text-[#8C6A38] dark:text-[#DFC8A5] underline font-bold">Best Architects in Lahore</router-link>, <router-link to="/keywords/5-marla-house-design" class="text-[#8C6A38] dark:text-[#DFC8A5] underline font-bold">5 Marla House Design</router-link>, <router-link to="/keywords/10-marla-spanish-villa" class="text-[#8C6A38] dark:text-[#DFC8A5] underline font-bold">10 Marla Spanish Villa</router-link>, and <router-link to="/keywords/1-kanal-house-plan" class="text-[#8C6A38] dark:text-[#DFC8A5] underline font-bold">1 Kanal House Plan</router-link>.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <span class="px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-700 dark:text-emerald-400 text-[11px] font-black uppercase tracking-wider">
+            <i class="fa-solid fa-shield-check mr-1"></i> {{ highAuthorityContentBacklinks.length }} Clean High-DA Links · 0% Spam
+          </span>
+        </div>
+      </div>
+
+      <!-- Cluster Filter Pills -->
+      <div class="flex flex-wrap gap-2">
+        <button
+          v-for="cluster in backlinkClusters"
+          :key="cluster"
+          type="button"
+          @click="selectedCluster = cluster"
+          class="px-4 py-2 rounded-full text-xs font-extrabold uppercase tracking-wider transition-all cursor-pointer border"
+          :class="selectedCluster === cluster 
+            ? 'tecture-btn-gold border-[#C5A880] shadow-md' 
+            : 'bg-white dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#C5A880]/50'"
+        >
+          {{ cluster }}
+        </button>
+      </div>
+
+      <!-- Contextual Editorial Authority Content Paragraph -->
+      <div class="p-6 sm:p-8 rounded-3xl tecture-card space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed border border-slate-200 dark:border-white/10">
+        <p>
+          As a premier <router-link to="/keywords/best-architects-in-lahore" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">architecture studio in Lahore</router-link>, H&amp;Q Design Services anchors its design methodology in internationally audited standards. All 2D municipal drawings satisfy <a href="https://www.pcatp.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">PCATP architectural registration</a>, <a href="https://lda.gop.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">LDA Lahore building bylaws</a>, <a href="https://dhalahore.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">DHA Lahore Phase 1–9 COS guidelines</a>, <a href="https://www.cda.gov.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">CDA Islamabad FAR regulations</a>, and <a href="https://sbca.gos.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">SBCA Karachi structural norms</a>.
+        </p>
+        <p>
+          Our structural engineering wing validates Grade 60 steel reinforcement and concrete durability against <a href="https://www.pec.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">PEC engineering standards</a>, <a href="https://www.astm.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">ASTM International testing specifications</a>, <a href="https://www.concrete.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">ACI 318 concrete codes</a>, and <a href="https://www.iccsafe.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">International Building Code (IBC)</a> commercial fire safety criteria, while integrating <a href="https://www.usgbc.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">LEED green building efficiency</a> and <a href="https://www.aedb.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">AEDB solar net-metering</a> into our <router-link to="/tools?tab=cost-calc" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">2026 House Construction Cost Calculator</router-link>.
+        </p>
+      </div>
+
+      <!-- 54 High-DA Authority Content Backlink Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <article 
+          v-for="(item, idx) in filteredContentBacklinks" 
+          :key="item.url + '-' + idx"
+          class="p-6 rounded-2xl tecture-card flex flex-col justify-between space-y-4 hover:border-[#C5A880]/50 transition-all duration-300 group"
+        >
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <span class="px-2.5 py-0.5 rounded-full bg-[#C5A880]/15 border border-[#C5A880]/30 text-[#8C6A38] dark:text-[#DFC8A5] text-[10px] font-black uppercase tracking-wider">
+                {{ item.keyword }}
+              </span>
+              <div class="flex items-center gap-1.5 text-[10px] font-mono font-bold">
+                <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300">DA {{ item.da }}</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">Spam {{ item.spamScore }}</span>
+              </div>
+            </div>
+
+            <h3 class="font-extrabold text-slate-900 dark:text-white text-sm sm:text-base leading-snug group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5] transition-colors">
+              {{ item.title }}
+            </h3>
+
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              {{ item.context }}
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 dark:border-white/5 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <a 
+              :href="item.url" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="font-bold text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] transition-colors inline-flex items-center gap-1.5 truncate max-w-[65%]"
+              :title="item.anchorText"
+            >
+              <span class="truncate">{{ item.anchorText }}</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px] shrink-0"></i>
+            </a>
+
+            <router-link 
+              :to="item.internalPath"
+              class="text-[11px] font-bold text-slate-500 hover:text-slate-900 dark:hover:text-white inline-flex items-center gap-1 shrink-0"
+            >
+              <span>Guide</span>
+              <i class="fa-solid fa-arrow-right text-[9px]"></i>
+            </router-link>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -480,9 +600,20 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { ref, computed } from 'vue'
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import { openWhatsApp } from '../utils/whatsapp.js'
+import { highAuthorityContentBacklinks } from '../data/citationsData.js'
+
+const selectedCluster = ref('All')
+const backlinkClusters = computed(() => [
+  'All',
+  ...Array.from(new Set(highAuthorityContentBacklinks.map(item => item.cluster)))
+])
+const filteredContentBacklinks = computed(() => {
+  if (selectedCluster.value === 'All') return highAuthorityContentBacklinks
+  return highAuthorityContentBacklinks.filter(item => item.cluster === selectedCluster.value)
+})
 
 const copiedSnippet = ref(false)
 const copiedWidget = ref(false)
@@ -508,24 +639,28 @@ const regulatoryAffiliations = [
     name: 'PCATP Pakistan',
     badge: 'Statutory Body',
     icon: 'fa-solid fa-compass-drafting',
+    url: 'https://www.pcatp.org.pk',
     description: 'Pakistan Council of Architects and Town Planners registration ensuring strictly compliant architectural designs and ethical practice.'
   },
   {
     name: 'PEC Registered Engineers',
     badge: 'Structural Safety',
     icon: 'fa-solid fa-building-columns',
+    url: 'https://www.pec.org.pk',
     description: 'Pakistan Engineering Council certified structural vetting for earthquake Zone 2B compliance and soil load bearing vetting.'
   },
   {
     name: 'DHA Lahore Approved',
     badge: 'Municipal Authority',
     icon: 'fa-solid fa-city',
+    url: 'https://dhalahore.org',
     description: 'Full municipal compliance with DHA Lahore building bylaws, compulsory open spaces (COS), and height clearance regulations.'
   },
   {
     name: 'LDA Compliant Submissions',
     badge: 'Town Planning',
     icon: 'fa-solid fa-map-location-dot',
+    url: 'https://lda.gop.pk',
     description: 'Lahore Development Authority approved architectural layouts, sewerage clearance certificates, and structural stability documentation.'
   }
 ]
@@ -534,18 +669,21 @@ const materialPartners = [
   {
     name: 'Mughal & Amreli Steels',
     category: 'Deformed Rebar',
+    url: 'https://www.amrelisteels.com',
     description: 'Prime ASTM A615 Grade 60 deformed steel bars providing maximum tensile strength and earthquake-resistant reinforcement for residential foundations and RCC slabs.',
     spec: 'ASTM A615 Grade 60 Standard'
   },
   {
     name: 'DG & Maple Leaf Cement',
     category: 'Structural Cement',
+    url: 'https://www.dgcement.com',
     description: 'Ordinary Portland Cement (OPC) and Sulphate Resistant Cement (SRC) for underground water tanks, retaining basement walls, and continuous raft foundations.',
     spec: 'High Early Strength OPC & SRC'
   },
   {
     name: 'Master Tiles & Ceramics',
     category: 'Glazed Porcelain',
+    url: 'https://mastertiles.com',
     description: 'High-density glazed porcelain floor tiles (60x120cm, 80x160cm) and exterior rough textured stone-finish tiles for weather-resistant front facades.',
     spec: 'Zero Porosity Porcelain 60x120cm'
   }
@@ -606,18 +744,21 @@ const luxuryBrands = [
   {
     name: 'Grohe & Kohler Sanitary',
     tag: 'German / US Luxury',
+    url: 'https://www.grohe.com',
     description: 'Concealed thermostatic shower mixers, wall-hung rimless toilets, touchless sensor faucets, and matte black brassware for spa master bathrooms.',
     feature: '10-Year Anti-Limescale Warranty'
   },
   {
-    name: 'Chawla Thermal-Break Aluminium',
+    name: 'Saint-Gobain & Chawla Glazing',
     tag: 'Architectural Glazing',
+    url: 'https://www.saint-gobain.com',
     description: '1.6mm - 2.0mm powder-coated aluminum profiles with Low-E double-glazed insulated glass units (IGU) delivering 65% thermal insulation and noise suppression.',
     feature: 'Double-Glazed Soundproof Low-E'
   },
   {
     name: 'Schneider & Philips Automation',
     tag: 'Smart Home Living',
+    url: 'https://www.se.com',
     description: 'Integrated home automation systems including mood lighting control, magnetic track lights, motorized curtain tracks, and smart video intercoms.',
     feature: 'Zigbee & App Smart Control'
   }

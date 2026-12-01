@@ -1,3 +1,20 @@
+import { highAuthorityContentBacklinks } from '../src/data/citationsData.js'
+
+const staticAuthorityLinksHtml = highAuthorityContentBacklinks.map(item => `
+  <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 space-y-1.5">
+    <div class="flex items-center justify-between text-[10px] font-bold uppercase text-[#088C7E]">
+      <span>${item.keyword}</span>
+      <span>DA ${item.da} · Spam ${item.spamScore}</span>
+    </div>
+    <h3 class="text-sm font-bold text-slate-900 dark:text-white">${item.title}</h3>
+    <p class="text-xs text-slate-600 dark:text-slate-400">${item.context}</p>
+    <div class="pt-1 flex items-center justify-between text-xs">
+      <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="font-bold text-[#088C7E] hover:underline">${item.anchorText}</a>
+      <a href="${item.internalPath}" class="text-slate-500 hover:underline">Guide →</a>
+    </div>
+  </div>
+`).join('')
+
 export const staticPagesDetailed = [
   {
     route: 'privacy-policy',
@@ -111,6 +128,13 @@ export const staticPagesDetailed = [
               <span>Fuel Subsidy Pakistan 2026: Check New Petrol Token System & Eligibility Rules – The Opinion Pakistan</span>
               <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
             </a>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <h2 class="text-2xl font-black text-slate-900 dark:text-white">Verified High-DA Authority Backlinks & High-Volume Architectural Keywords (${highAuthorityContentBacklinks.length} Clean Links · 0% Spam Score)</h2>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">Curated zero-spam-score editorial references linking to PCATP, PEC, LDA, DHA Lahore, CDA, SBCA, ASTM, ACI, ArchDaily, Dezeen, Autodesk, Lumion, GROHE, Kohler, Amreli Steels, and DG Cement alongside high-volume guides for Best Architects in Lahore, 5 Marla House Design, 10 Marla Spanish Villa, 1 Kanal House Plan, and 2026 House Construction Cost in Pakistan.</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${staticAuthorityLinksHtml}
           </div>
         </div>
       </div>

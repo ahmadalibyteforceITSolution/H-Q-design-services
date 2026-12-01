@@ -1,6 +1,7 @@
 // H&Q Design Services - Comprehensive Architecture, Interior Design, Real Estate & Construction Guides
 import { topKeywordsData, allFlatKeywords } from './keywordsData.js'
 import { propertiesData } from './propertiesData.js'
+import { highAuthorityContentBacklinks } from './citationsData.js'
 
 // Curated Architectural, Interior Design & Real Estate Imagery Pool
 export const architectureImages = [
@@ -317,6 +318,26 @@ export const generateArticleContent = (topic, category, id) => {
     </div>
   `).join('')
 
+  // 3.5 Curate 4 Contextual High-DA, 0% Spam Score Authority Backlinks for this Article
+  const totalBacklinks = highAuthorityContentBacklinks.length
+  const curatedAuthorities = [0, 1, 2, 3].map(offset => {
+    const idx = (safeId * 5 + offset * 7) % totalBacklinks
+    return highAuthorityContentBacklinks[idx]
+  })
+  const authorityLinksHtml = curatedAuthorities.map(auth => `
+    <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5">
+      <div class="flex items-center justify-between gap-2 text-[10px] font-bold uppercase tracking-wider">
+        <span class="text-[#088C7E]">${auth.keyword}</span>
+        <span class="text-slate-500">DA ${auth.da} · Spam ${auth.spamScore}</span>
+      </div>
+      <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">${auth.context}</p>
+      <div class="pt-1 flex items-center justify-between gap-2 text-xs">
+        <a href="${auth.url}" target="_blank" rel="noopener noreferrer" class="font-bold text-[#088C7E] dark:text-emerald-400 underline hover:text-emerald-300 truncate">${auth.anchorText}</a>
+        <a href="${auth.internalPath}" class="text-[11px] font-bold text-slate-500 hover:text-slate-900 dark:hover:text-white shrink-0">H&amp;Q Guide →</a>
+      </div>
+    </div>
+  `).join('')
+
   return `
     <div class="space-y-8">
       
@@ -549,6 +570,19 @@ export const generateArticleContent = (topic, category, id) => {
               Yes. We offer complete A+ turnkey construction contracts with fixed pricing benchmarks (${turnkeyRate}) that cover grey structure, imported finishes, custom woodwork, and full municipal approvals. Read our verified <a href="/reviews" class="text-[#088C7E] dark:text-emerald-400 font-semibold underline hover:text-emerald-300">client reviews (5.0 ★)</a> or review past <a href="/case-studies" class="text-[#088C7E] dark:text-emerald-400 font-semibold underline hover:text-emerald-300">residential villa case studies</a>.
             </p>
           </div>
+        </div>
+      </div>
+
+      <!-- Section 7.5: Verified High-DA Engineering & Architectural References (0% Spam Score) -->
+      <div class="space-y-4">
+        <h3 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white flex items-center gap-2">
+          <i class="fa-solid fa-shield-check text-[#088C7E]"></i> Authoritative Standards &amp; High-DA References for ${topic}
+        </h3>
+        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          All architectural blueprints, <a href="/keywords/best-architects-in-lahore" class="text-[#088C7E] dark:text-emerald-400 font-semibold underline">Lahore architectural floor plans</a>, and <a href="/keywords/house-construction-cost-in-pakistan" class="text-[#088C7E] dark:text-emerald-400 font-semibold underline">2026 Pakistan construction cost estimates</a> at <a href="/partners" class="text-[#088C7E] dark:text-emerald-400 font-semibold underline">H&amp;Q Partner Network</a> adhere to audited statutory, structural, and global architectural benchmarks:
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          ${authorityLinksHtml}
         </div>
       </div>
 
