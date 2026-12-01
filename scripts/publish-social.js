@@ -8,11 +8,12 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 const projectRoot = path.join(__dirname, '..')
 
+const cleanEnv = (val) => String(val || '').trim().replace(/^["']|["']$/g, '')
 const SITE_URL = (process.env.SITE_URL || 'https://www.hqdesignservices.com').replace(/\/$/, '')
-const FB_PAGE_ID = process.env.FB_PAGE_ID || '473657479322224'
-const FB_PAGE_ACCESS_TOKEN = process.env.FB_PAGE_ACCESS_TOKEN || ''
-const PINTEREST_ACCESS_TOKEN = process.env.PINTEREST_ACCESS_TOKEN || ''
-const PINTEREST_BOARD_ID = process.env.PINTEREST_BOARD_ID || ''
+const FB_PAGE_ID = cleanEnv(process.env.FB_PAGE_ID) || '473657479322224'
+const FB_PAGE_ACCESS_TOKEN = cleanEnv(process.env.FB_PAGE_ACCESS_TOKEN)
+const PINTEREST_ACCESS_TOKEN = cleanEnv(process.env.PINTEREST_ACCESS_TOKEN)
+const PINTEREST_BOARD_ID = cleanEnv(process.env.PINTEREST_BOARD_ID)
 const PINTEREST_BOARD_NAME = process.env.PINTEREST_BOARD_NAME || 'H&Q Architecture & House Designs Lahore'
 
 const STATE_FILE = path.join(projectRoot, '.social-published.json')

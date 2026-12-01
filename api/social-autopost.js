@@ -1,12 +1,13 @@
 import SocialPostLog from './models/SocialPostLog.js';
 import { allBlogs } from '../src/data/blogData.js';
 
+const cleanToken = (val) => String(val || '').trim().replace(/^["']|["']$/g, '');
 const SITE_URL = (process.env.SITE_URL || 'https://www.hqdesignservices.com').replace(/\/$/, '');
-const FB_PAGE_ID = process.env.FB_PAGE_ID || '473657479322224';
-const FB_PAGE_ACCESS_TOKEN = process.env.FB_PAGE_ACCESS_TOKEN || '';
-const PINTEREST_ACCESS_TOKEN = process.env.PINTEREST_ACCESS_TOKEN || '';
-const PINTEREST_BOARD_ID = process.env.PINTEREST_BOARD_ID || '';
-const CRON_SECRET = process.env.CRON_SECRET || '';
+const FB_PAGE_ID = cleanToken(process.env.FB_PAGE_ID) || '473657479322224';
+const FB_PAGE_ACCESS_TOKEN = cleanToken(process.env.FB_PAGE_ACCESS_TOKEN);
+const PINTEREST_ACCESS_TOKEN = cleanToken(process.env.PINTEREST_ACCESS_TOKEN);
+const PINTEREST_BOARD_ID = cleanToken(process.env.PINTEREST_BOARD_ID);
+const CRON_SECRET = cleanToken(process.env.CRON_SECRET);
 
 const buildHashtags = (post) => {
   const kw = (post.keyword || '').toLowerCase();
