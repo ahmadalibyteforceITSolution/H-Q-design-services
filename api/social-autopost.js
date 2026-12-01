@@ -1,0 +1,206 @@
+import SocialPostLog from './models/SocialPostLog.js';
+import { allBlogs } from '../src/data/blogData.js';
+
+const SITE_URL = (process.env.SITE_URL || 'https://www.hqdesignservices.com').replace(/\/$/, '');
+const FB_PAGE_ID = process.env.FB_PAGE_ID || '100063665456115';
+const FB_PAGE_ACCESS_TOKEN = process.env.FB_PAGE_ACCESS_TOKEN || '';
+const PINTEREST_ACCESS_TOKEN = process.env.PINTEREST_ACCESS_TOKEN || '';
+const PINTEREST_BOARD_ID = process.env.PINTEREST_BOARD_ID || '';
+const CRON_SECRET = process.env.CRON_SECRET || '';
+
+const buildHashtags = (post) => {
+  const kw = (post.keyword || '').toLowerCase();
+  const tags = [
+    '#HQDesignServices',
+    '#ArchitectsInLahore',
+    '#HouseDesignPakistan',
+    '#3DElevation',
+    '#InteriorDesignLahore',
+    '#DHALahore',
+  ];
+  if (kw.includes('5 marla')) tags.push('#5MarlaHouseDesign');
+  if (kw.includes('10 marla')) tags.push('#10MarlaHouseDesign');
+  if (kw.includes('1 kanal')) tags.push('#1KanalHousePlan');
+  if (kw.includes('spanish')) tags.push('#SpanishVilla');
+  if (kw.includes('commercial')) tags.push('#CommercialArchitecture');
+  if (kw.includes('cost')) tags.push('#ConstructionCostPakistan');
+  return tags.join(' ');
+};
+
+const publishFacebook = async (post) => {
+  const url = `${SITE_URL}/blog/${post.slug}`;
+  const hashtags = buildHashtags(post);
+  const message = `${post.title}\n\n${post.excerpt}\n\nRead full 2026 floor plans & BOQ:\n${url}\n\nCall / WhatsApp: 0341-6887454\n\n${hashtags}`;
+
+  const res = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      link: url,
+      message,
+      access_token: FB_PAGE_ACCESS_TOKEN,
+    }),
+  });
+  const data = await res.json();
+  if (!res.ok || data.error) {
+    throw new Error(data.error?.message || `Facebook HTTP ${res.status}`);
+  }
+  return data.id;
+};
+
+const publishPinterest = async (post) => {
+  const url = `${SITE_URL}/blog/${post.slug}`;
+  const hashtags = buildHashtags(post);
+  const payload = {
+    board_id: PINTEREST_BOARD_ID,
+    title: post.title.slice(0, 100),
+    description: `${post.excerpt} ${hashtags} | H&Q Design Services Lahore`.slice(0, 500),
+    link: url,
+    alt_text: `${post.title} - H&Q Design Services Lahore`,
+    media_source: {
+      source_type: 'image_url',
+      url: post.image,
+    },
+  };
+
+  const res = await fetch('https://api.pinterest.com/v5/pins', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${PINTEREST_ACCESS_TOKEN}`,
+    },
+    body: JSON.stringify(payload),
+  });
+  const data = await res.json();
+  if (!res.ok) {
+    throw new Error(data.message || JSON.stringify(data));
+  }
+  return data.id;
+};
+
+export default async function handler(req, res) {
+  if (req.method !== 'GET' && req.method !== 'POST') {
+    return res.status(405).json({ error: 'Method not allowed' });
+  }
+
+  if (CRON_SECRET) {
+    const auth = req.headers.authorization || '';
+    if (auth !== `Bearer ${CRON_SECRET}`) {
+      return res.status(401).json({ error: 'Unauthorized' });
+    }
+  }
+
+  const doFacebook = Boolean(FB_PAGE_ACCESS_TOKEN);
+  const doPinterest = Boolean(PINTEREST_ACCESS_TOKEN && PINTEREST_BOARD_ID);
+
+  if (!doFacebook && !doPinterest) {
+    return res.status(200).json({
+      success: false,
+      configured: false,
+      message: 'Set FB_PAGE_ACCESS_TOKEN and/or PINTEREST_ACCESS_TOKEN + PINTEREST_BOARD_ID in Vercel Environment Variables to enable automatic daily blog posting.',
+      facebookPageId: FB_PAGE_ID,
+      totalBlogsAvailable: allBlogs.length,
+    });
+  }
+
+  const batchSize = Math.min(parseInt(req.query?.limit || '10', 10) || 10, 25);
+  const results = { facebook: [], pinterest: [], errors: [] };
+
+  try {
+    let fbPostedSet = new Set();
+    let pinPostedSet = new Set();
+    let dbReady = false;
+
+    if (process.env.MONGO_URI) {
+      const { default: dbConnect } = await import('./dbConnect.js');
+      await dbConnect();
+      dbReady = true;
+      const existingLogs = await SocialPostLog.find({}, 'slug platform').lean();
+      existingLogs.forEach((log) => {
+        if (log.platform === 'facebook') fbPostedSet.add(log.slug);
+        if (log.platform === 'pinterest') pinPostedSet.add(log.slug);
+      });
+    } else {
+      // Deterministic daily rotation offset fallback when MONGO_URI is not configured
+      const dayIndex = Math.floor(Date.now() / (24 * 60 * 60 * 1000));
+      const startOffset = (dayIndex * batchSize) % allBlogs.length;
+      const slice = allBlogs.slice(startOffset, startOffset + batchSize);
+      for (const post of slice) {
+        if (doFacebook) {
+          try {
+            const id = await publishFacebook(post);
+            results.facebook.push({ slug: post.slug, id });
+          } catch (err) {
+            results.errors.push({ platform: 'facebook', slug: post.slug, error: err.message });
+          }
+        }
+        if (doPinterest) {
+          try {
+            const id = await publishPinterest(post);
+            results.pinterest.push({ slug: post.slug, id });
+          } catch (err) {
+            results.errors.push({ platform: 'pinterest', slug: post.slug, error: err.message });
+          }
+        }
+      }
+      return res.status(200).json({
+        success: true,
+        mode: 'deterministic-rotation',
+        totalBlogs: allBlogs.length,
+        results,
+      });
+    }
+
+    let count = 0;
+    for (const post of allBlogs) {
+      if (count >= batchSize) break;
+      const needFb = doFacebook && !fbPostedSet.has(post.slug);
+      const needPin = doPinterest && !pinPostedSet.has(post.slug);
+      if (!needFb && !needPin) continue;
+
+      count++;
+      if (needFb) {
+        try {
+          const id = await publishFacebook(post);
+          results.facebook.push({ slug: post.slug, id });
+          if (dbReady) {
+            await SocialPostLog.updateOne(
+              { slug: post.slug, platform: 'facebook' },
+              { $set: { externalPostId: id, publishedAt: new Date() } },
+              { upsert: true }
+            );
+          }
+        } catch (err) {
+          results.errors.push({ platform: 'facebook', slug: post.slug, error: err.message });
+        }
+      }
+
+      if (needPin) {
+        try {
+          const id = await publishPinterest(post);
+          results.pinterest.push({ slug: post.slug, id });
+          if (dbReady) {
+            await SocialPostLog.updateOne(
+              { slug: post.slug, platform: 'pinterest' },
+              { $set: { externalPostId: id, publishedAt: new Date() } },
+              { upsert: true }
+            );
+          }
+        } catch (err) {
+          results.errors.push({ platform: 'pinterest', slug: post.slug, error: err.message });
+        }
+      }
+    }
+
+    return res.status(200).json({
+      success: true,
+      mode: 'mongodb-tracked',
+      totalBlogs: allBlogs.length,
+      facebookPublishedTotal: fbPostedSet.size + results.facebook.length,
+      pinterestPublishedTotal: pinPostedSet.size + results.pinterest.length,
+      results,
+    });
+  } catch (err) {
+    return res.status(500).json({ error: err.message, results });
+  }
+}

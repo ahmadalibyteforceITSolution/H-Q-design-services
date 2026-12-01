@@ -119,5 +119,11 @@
         }
       ]
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/social-autopost",
+      "schedule": "0 8 * * *"
+    }
   ]
 }

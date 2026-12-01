@@ -210,17 +210,22 @@ const postToPinterest = async (post) => {
 }
 
 const runApiPublish = async () => {
-  const doFacebook = platform === 'all' || platform === 'facebook'
-  const doPinterest = platform === 'all' || platform === 'pinterest'
+  const wantFacebook = platform === 'all' || platform === 'facebook'
+  const wantPinterest = platform === 'all' || platform === 'pinterest'
+
+  const doFacebook = wantFacebook && (dryRun || Boolean(FB_PAGE_ACCESS_TOKEN))
+  const doPinterest = wantPinterest && (dryRun || Boolean(PINTEREST_ACCESS_TOKEN && PINTEREST_BOARD_ID))
 
   if (!dryRun) {
-    if (doFacebook && !FB_PAGE_ACCESS_TOKEN) {
-      console.error('Missing FB_PAGE_ACCESS_TOKEN in .env (FB_PAGE_ID=' + FB_PAGE_ID + '). Use --dry-run or --export to generate bulk CSVs.')
-      process.exit(1)
+    if (wantFacebook && !FB_PAGE_ACCESS_TOKEN) {
+      console.warn('⚠️  Skipping Facebook: FB_PAGE_ACCESS_TOKEN not configured (FB_PAGE_ID=' + FB_PAGE_ID + ').')
     }
-    if (doPinterest && (!PINTEREST_ACCESS_TOKEN || !PINTEREST_BOARD_ID)) {
-      console.error('Missing PINTEREST_ACCESS_TOKEN or PINTEREST_BOARD_ID in .env. Use --dry-run or --export to generate Pinterest bulk CSVs.')
-      process.exit(1)
+    if (wantPinterest && (!PINTEREST_ACCESS_TOKEN || !PINTEREST_BOARD_ID)) {
+      console.warn('⚠️  Skipping Pinterest: PINTEREST_ACCESS_TOKEN or PINTEREST_BOARD_ID not configured.')
+    }
+    if (!doFacebook && !doPinterest) {
+      console.log('No social API tokens configured yet. Use --dry-run or --export, or add secrets to .env / GitHub Secrets.')
+      return
     }
   }
 
