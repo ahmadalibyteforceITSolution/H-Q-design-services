@@ -298,6 +298,9 @@
           <a href="https://www.tiktok.com/@hqdesignservices?lang=en" target="_blank" rel="noopener" class="hover:text-[#DFC8A5] transition-colors text-base" title="TikTok">
             <i class="fa-brands fa-tiktok"></i>
           </a>
+          <a href="https://www.pinterest.com/hq_design_services/" target="_blank" rel="noopener" class="hover:text-red-500 transition-colors text-base" title="Pinterest">
+            <i class="fa-brands fa-pinterest-p"></i>
+          </a>
           <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hqdesignservice@gmail.com" target="_blank" rel="noopener" class="hover:text-[#DFC8A5] transition-colors text-base" title="Email via Gmail">
             <i class="fa-solid fa-envelope"></i>
           </a>

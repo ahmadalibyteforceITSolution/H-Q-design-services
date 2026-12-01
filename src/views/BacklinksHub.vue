@@ -790,7 +790,7 @@ const globalNetworks = [
     name: 'Pinterest Design Board',
     da: '94',
     icon: 'fa-brands fa-pinterest',
-    url: 'https://www.pinterest.com',
+    url: 'https://www.pinterest.com/hq_design_services/',
     description: 'High-intent visual discovery engine driving thousands of daily organic impressions for luxury home decor.'
   }
 ]

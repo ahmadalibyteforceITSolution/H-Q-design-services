@@ -125,6 +125,20 @@
           </div>
         </a>
 
+        <!-- 6.5 Pinterest -->
+        <a 
+          href="https://www.pinterest.com/hq_design_services/" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          aria-label="Visit H&amp;Q Design Services on Pinterest"
+          class="group relative w-full h-11 sm:h-12 bg-[#E60023] hover:bg-[#AD081B] text-white flex items-center justify-center transition-colors text-base sm:text-lg cursor-pointer"
+        >
+          <i class="fa-brands fa-pinterest-p group-hover:scale-110 transition-transform"></i>
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
+            Pinterest 3D Elevations
+          </div>
+        </a>
+
         <!-- 7. Studio Location / Google Maps Pin -->
         <a 
           href="https://maps.google.com/?q=DHA+Phase+6+Lahore" 
