@@ -27,6 +27,7 @@ const getArg = (prefix, fallback = null) => {
 const hasFlag = (flag) => args.includes(flag)
 
 const modeExport = hasFlag('--export')
+const modeCommentExisting = hasFlag('--comment-existing')
 const dryRun = hasFlag('--dry-run')
 const platform = (getArg('--platform', 'all') || 'all').toLowerCase()
 const limit = parseInt(getArg('--limit', '20'), 10)
@@ -69,12 +70,18 @@ const buildHashtags = (post) => {
   return tags.join(' ')
 }
 
+const buildWhatsAppLink = (post) => {
+  const msg = encodeURIComponent(`Assalam-o-Alaikum H&Q Design Services! I want a consultation regarding: ${post.title}`)
+  return `https://wa.me/923416887454?text=${msg}`
+}
+
 const buildFacebookPayload = (post) => {
   const url = `${SITE_URL}/blog/${post.slug}`
   const hashtags = buildHashtags(post)
+  const waUrl = buildWhatsAppLink(post)
   return {
     link: url,
-    message: `${post.title}\n\n${post.excerpt}\n\nRead full 2026 floor plans, 3D elevation details & BOQ cost estimates:\n${url}\n\nCall / WhatsApp Studio Lahore: 0341-6887454\n\n${hashtags}`
+    message: `${post.title}\n\n${post.excerpt}\n\nRead full 2026 floor plans, 3D elevation details & BOQ cost estimates:\n${url}\n\nWhatsApp Direct Chat: ${waUrl}\nCall Studio Lahore: 0341-6887454\n\n${hashtags}`
   }
 }
 
@@ -186,11 +193,38 @@ const getFacebookPageToken = async () => {
   return resolvedFbPageToken
 }
 
+const buildFirstComment = (post) => {
+  const url = `${SITE_URL}/blog/${post.slug}`
+  const waUrl = buildWhatsAppLink(post)
+  return `Looking for ${post.keyword || post.title} floor plans, 4K 3D front elevations, or 2026 turnkey construction rates?\n\n• Read Full Guide: ${url}\n• 2026 Cost Calculator: ${SITE_URL}/tools?tab=cost-calc\n• 3D Portfolio: ${SITE_URL}/portfolio\n• WhatsApp Direct Consultation: ${waUrl}\n• Call Studio Lahore (DHA & Park View City): 0341-6887454`
+}
+
+const commentOnFacebookPost = async (postId, post, pageToken) => {
+  if (dryRun) {
+    console.log(`[DRY-RUN][Facebook Comment on ${postId}]`, buildFirstComment(post).slice(0, 90) + '...')
+    return { ok: true, id: 'dry-run-comment' }
+  }
+  const res = await fetch(`https://graph.facebook.com/v21.0/${postId}/comments`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      message: buildFirstComment(post),
+      access_token: pageToken
+    })
+  })
+  const data = await res.json()
+  if (!res.ok || data.error) {
+    throw new Error(data.error?.message || `Comment HTTP ${res.status}`)
+  }
+  return { ok: true, id: data.id }
+}
+
 const postToFacebook = async (post) => {
   const payload = buildFacebookPayload(post)
   if (dryRun) {
     console.log(`[DRY-RUN][Facebook Page ${FB_PAGE_ID}]`, payload.link)
-    return { ok: true, id: 'dry-run' }
+    await commentOnFacebookPost('dry-run-post', post, 'dry-run')
+    return { ok: true, id: 'dry-run', commentId: 'dry-run-comment' }
   }
   const pageToken = await getFacebookPageToken()
   const res = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed`, {
@@ -205,7 +239,15 @@ const postToFacebook = async (post) => {
   if (!res.ok || data.error) {
     throw new Error(data.error?.message || `HTTP ${res.status}`)
   }
-  return { ok: true, id: data.id }
+
+  let commentId = null
+  try {
+    const c = await commentOnFacebookPost(data.id, post, pageToken)
+    commentId = c.id
+  } catch (err) {
+    console.warn(`⚠️  Comment skipped for ${data.id}: ${err.message}`)
+  }
+  return { ok: true, id: data.id, commentId }
 }
 
 const postToPinterest = async (post) => {
@@ -300,8 +342,47 @@ const runApiPublish = async () => {
   console.log(`Done. Processed ${processed} blog posts (mode: ${dryRun ? 'dry-run' : 'live'}).`)
 }
 
+const runCommentExisting = async () => {
+  if (!FB_PAGE_ACCESS_TOKEN) {
+    console.error('Missing FB_PAGE_ACCESS_TOKEN in environment.')
+    process.exit(1)
+  }
+  const pageToken = await getFacebookPageToken()
+  const feedRes = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed?fields=id,message,comments.limit(5){from,message}&limit=${Math.min(limit, 50)}&access_token=${encodeURIComponent(pageToken)}`)
+  const feedData = await feedRes.json()
+  if (!feedRes.ok || feedData.error) {
+    throw new Error(feedData.error?.message || `Feed HTTP ${feedRes.status}`)
+  }
+
+  let commented = 0
+  for (const fbPost of (feedData.data || [])) {
+    const existingComments = fbPost.comments?.data || []
+    const alreadyCommented = existingComments.some(c => c.from?.id === FB_PAGE_ID)
+    if (alreadyCommented) continue
+
+    const matchedBlog = allBlogs.find(b => fbPost.message && fbPost.message.includes(b.slug)) || {
+      slug: 'house-construction-cost-in-pakistan',
+      keyword: 'H&Q Design Services Architecture',
+      title: 'H&Q Design Services Lahore'
+    }
+
+    try {
+      const c = await commentOnFacebookPost(fbPost.id, matchedBlog, pageToken)
+      console.log(`✅ Commented on ${fbPost.id} (${c.id})`)
+      commented++
+      if (!dryRun) await sleep(delayMs)
+    } catch (err) {
+      console.error(`❌ Comment failed on ${fbPost.id}: ${err.message}`)
+      break
+    }
+  }
+  console.log(`Done commenting on ${commented} existing Facebook Page posts.`)
+}
+
 if (modeExport) {
   runExportCsv()
+} else if (modeCommentExisting) {
+  runCommentExisting()
 } else {
   runApiPublish()
 }

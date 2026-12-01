@@ -100,6 +100,14 @@
             </router-link>
 
             <div class="flex items-center gap-1.5">
+              <button
+                type="button"
+                @click="openWhatsApp('923416887454', `Hello H&Q Design Services! I would like a consultation regarding: ${post.title} (https://www.hqdesignservices.com/blog/${post.slug})`)"
+                class="w-7 h-7 rounded-lg flex items-center justify-center bg-emerald-600 hover:bg-emerald-500 text-white text-xs transition-colors cursor-pointer border-0"
+                title="Consult on WhatsApp"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+              </button>
               <a 
                 :href="'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://www.hqdesignservices.com/blog/' + post.slug)"
                 target="_blank"
@@ -205,6 +213,7 @@ import { ref, computed } from 'vue'
 import { allBlogs } from '../data/blogData.js'
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import AdSenseUnit from '../components/AdSenseUnit.vue'
+import { openWhatsApp } from '../utils/whatsapp.js'
 
 const searchQuery = ref('')
 const selectedCat = ref('All')

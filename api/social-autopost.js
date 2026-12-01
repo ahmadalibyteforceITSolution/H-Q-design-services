@@ -46,10 +46,38 @@ const getFacebookPageToken = async () => {
   return resolvedFbPageToken;
 };
 
+const buildWhatsAppLink = (post) => {
+  const msg = encodeURIComponent(`Assalam-o-Alaikum H&Q Design Services! I want a consultation regarding: ${post.title}`);
+  return `https://wa.me/923416887454?text=${msg}`;
+};
+
+const buildFirstComment = (post) => {
+  const url = `${SITE_URL}/blog/${post.slug}`;
+  const waUrl = buildWhatsAppLink(post);
+  return `Looking for ${post.keyword || post.title} floor plans, 4K 3D front elevations, or 2026 turnkey construction rates?\n\n• Read Full Guide: ${url}\n• 2026 Cost Calculator: ${SITE_URL}/tools?tab=cost-calc\n• 3D Portfolio: ${SITE_URL}/portfolio\n• WhatsApp Direct Consultation: ${waUrl}\n• Call Studio Lahore (DHA & Park View City): 0341-6887454`;
+};
+
+const publishFacebookComment = async (postId, post, pageToken) => {
+  const res = await fetch(`https://graph.facebook.com/v21.0/${postId}/comments`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      message: buildFirstComment(post),
+      access_token: pageToken,
+    }),
+  });
+  const data = await res.json();
+  if (!res.ok || data.error) {
+    throw new Error(data.error?.message || `Comment HTTP ${res.status}`);
+  }
+  return data.id;
+};
+
 const publishFacebook = async (post) => {
   const url = `${SITE_URL}/blog/${post.slug}`;
   const hashtags = buildHashtags(post);
-  const message = `${post.title}\n\n${post.excerpt}\n\nRead full 2026 floor plans & BOQ:\n${url}\n\nCall / WhatsApp: 0341-6887454\n\n${hashtags}`;
+  const waUrl = buildWhatsAppLink(post);
+  const message = `${post.title}\n\n${post.excerpt}\n\nRead full 2026 floor plans & BOQ:\n${url}\n\nWhatsApp Direct Chat: ${waUrl}\nCall Studio Lahore: 0341-6887454\n\n${hashtags}`;
   const pageToken = await getFacebookPageToken();
 
   const res = await fetch(`https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed`, {
@@ -65,7 +93,16 @@ const publishFacebook = async (post) => {
   if (!res.ok || data.error) {
     throw new Error(data.error?.message || `Facebook HTTP ${res.status}`);
   }
-  return data.id;
+
+  let commentId = null;
+  let commentWarning = null;
+  try {
+    commentId = await publishFacebookComment(data.id, post, pageToken);
+  } catch (err) {
+    commentWarning = err.message;
+  }
+
+  return { id: data.id, commentId, commentWarning };
 };
 
 const publishPinterest = async (post) => {
@@ -148,8 +185,8 @@ export default async function handler(req, res) {
       for (const post of slice) {
         if (doFacebook) {
           try {
-            const id = await publishFacebook(post);
-            results.facebook.push({ slug: post.slug, id });
+            const fbOut = await publishFacebook(post);
+            results.facebook.push({ slug: post.slug, ...fbOut });
           } catch (err) {
             results.errors.push({ platform: 'facebook', slug: post.slug, error: err.message });
           }
@@ -181,12 +218,12 @@ export default async function handler(req, res) {
       count++;
       if (needFb) {
         try {
-          const id = await publishFacebook(post);
-          results.facebook.push({ slug: post.slug, id });
+          const fbOut = await publishFacebook(post);
+          results.facebook.push({ slug: post.slug, ...fbOut });
           if (dbReady) {
             await SocialPostLog.updateOne(
               { slug: post.slug, platform: 'facebook' },
-              { $set: { externalPostId: id, publishedAt: new Date() } },
+              { $set: { externalPostId: fbOut.id, publishedAt: new Date() } },
               { upsert: true }
             );
           }
