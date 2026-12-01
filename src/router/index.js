@@ -22,6 +22,7 @@ import Disclaimer from '../views/Disclaimer.vue'
 import KeywordDetail from '../views/KeywordDetail.vue'
 import EmbedCalculator from '../views/EmbedCalculator.vue'
 import Reviews from '../views/Reviews.vue'
+import NotFound from '../views/NotFound.vue'
 import { getKeywordBySlug, slugifyKeyword } from '../data/keywordsData.js'
 
 const routes = [
@@ -183,7 +184,8 @@ const routes = [
     meta: {
       title: 'Industry Partners & Collaborations | H&Q Studio',
       description: 'Explore H&Q Design Services verified architectural engineering partners, building material manufacturers, sanitary brands, and real estate associates.',
-      keywords: 'architecture partners, engineering consultants Lahore, building material suppliers, construction partners Pakistan'
+      keywords: 'architecture partners, engineering consultants Lahore, building material suppliers, construction partners Pakistan',
+      noindex: true
     }
   },
   {
@@ -193,7 +195,8 @@ const routes = [
     meta: {
       title: 'Architecture & Construction Knowledge Glossary | H&Q Studio',
       description: 'Comprehensive architectural glossary and spatial planning resource covering 3 Marla to 4 Kanal layouts, 3D elevations, structural engineering, and construction costs.',
-      keywords: 'architecture glossary, construction terminology Lahore, house planning standards, building bylaws Pakistan'
+      keywords: 'architecture glossary, construction terminology Lahore, house planning standards, building bylaws Pakistan',
+      noindex: true
     }
   },
   {
@@ -203,7 +206,8 @@ const routes = [
     meta: {
       title: 'Architectural Design Guide & Specifications | H&Q Studio',
       description: 'Comprehensive 2026 architectural design, floor plans, and construction cost estimates for trending topics in Pakistan.',
-      keywords: 'architectural design, 3D elevation Lahore, turnkey construction Pakistan'
+      keywords: 'architectural design, 3D elevation Lahore, turnkey construction Pakistan',
+      noindex: true
     }
   },
   {
@@ -247,7 +251,8 @@ const routes = [
     meta: {
       title: 'Construction Cost Calculator Widget | H&Q Studio',
       description: 'Embeddable 2026 house construction cost calculator for real estate and construction websites.',
-      hideHeaderFooter: true
+      hideHeaderFooter: true,
+      noindex: true
     }
   },
   {
@@ -261,16 +266,13 @@ const routes = [
     }
   },
   {
-    path: '/article-:slug(.*)',
-    redirect: to => `/blog/article-${to.params.slug}`
-  },
-  {
     path: '/:pathMatch(.*)*',
-    name: 'DynamicCatchAll',
-    component: BlogPostDetail,
+    name: 'NotFound',
+    component: NotFound,
     meta: {
-      title: 'Architectural Design Guide & Real Estate | H&Q',
-      description: 'Detailed architectural analysis and house layout recommendations from H&Q chief architects in Lahore, Pakistan.'
+      title: 'Page Not Found (404) | H&Q Design Services',
+      description: 'The requested page could not be found. Browse H&Q Design Services architectural portfolio, services, and editorial guides.',
+      noindex: true
     }
   }
 ]
@@ -301,14 +303,18 @@ router.afterEach((to) => {
   const cleanPath = to.path === '/' ? '/' : to.path.replace(/\/+$/, '')
   let canonicalUrl = `${baseUrl}${cleanPath}`
 
-  // Ensure Meta Robots tag is index, follow
+  // Ensure Meta Robots tag respects noindex for thin/utility/404 routes
   let robotsMeta = document.querySelector('meta[name="robots"]')
   if (!robotsMeta) {
     robotsMeta = document.createElement('meta')
     robotsMeta.setAttribute('name', 'robots')
     document.head.appendChild(robotsMeta)
   }
-  robotsMeta.setAttribute('content', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')
+  if (to.meta?.noindex) {
+    robotsMeta.setAttribute('content', 'noindex, follow')
+  } else {
+    robotsMeta.setAttribute('content', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')
+  }
 
   // Dynamic Keyword Detail metadata resolution
   if (to.name === 'KeywordDetail' && to.params.slug) {

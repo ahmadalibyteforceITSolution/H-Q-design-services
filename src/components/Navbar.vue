@@ -124,9 +124,9 @@
           <span class="text-white/20">|</span>
 
           <div class="flex items-center gap-3.5 uppercase tracking-[0.14em] text-slate-400 text-[11.5px] whitespace-nowrap">
-            <router-link to="/blog" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">BLOG</router-link>
-            <router-link to="/forum" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">FORUM</router-link>
-            <router-link to="/keywords-directory" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">KEYWORDS</router-link>
+            <router-link to="/blog" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">GUIDES</router-link>
+            <router-link to="/portfolio" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">PORTFOLIO</router-link>
+            <router-link to="/tools" class="hover:text-[#946E3A] dark:hover:text-[#DFC8A5] transition-colors" active-class="text-[#C5A880] font-black">COST CALCULATOR</router-link>
           </div>
 
           <span class="text-white/20">|</span>

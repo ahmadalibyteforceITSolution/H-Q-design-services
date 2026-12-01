@@ -11,10 +11,10 @@
             <i class="fa-solid fa-compass-drafting text-[#C5A880]"></i> H&amp;Q Architecture &amp; Design Knowledge Base
           </span>
           <h1 class="text-4xl sm:text-5xl font-black tracking-tight leading-tight">
-            Explore 1,000+ Architectural &amp; <span class="text-gradient-gold">Interior Guides</span>
+            Architectural &amp; <span class="text-gradient-gold">Interior Editorial Guides</span>
           </h1>
           <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-            The most extensive architectural library in Pakistan. In-depth analysis on 3 Marla to 4 Kanal floor plans, DHA bylaws, 4K 3D visualization, turnkey interior finishes, and 2026 construction rates.
+            In-depth, architect-written guides on 5 Marla to 1 Kanal floor plans, DHA &amp; Bahria Town building bylaws, 4K 3D visualization, luxury kitchen &amp; bedroom interiors, and 2026 construction cost planning.
           </p>
         </div>
       </div>

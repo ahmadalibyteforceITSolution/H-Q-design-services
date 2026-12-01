@@ -2,481 +2,193 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.hqdesignservices.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/services</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/portfolio</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/reviews</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/keywords-directory</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/tools</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/contact</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/about</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/area-guides</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/properties</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.90</priority>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/projects</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.hqdesignservices.com/trends</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.hqdesignservices.com/agents</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.hqdesignservices.com/blog</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/trends</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/agents</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/forum</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.hqdesignservices.com/case-studies</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/partners</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/privacy-policy</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/terms-of-service</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.hqdesignservices.com/disclaimer</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/fuel-subsidy-pakistan-2026-check-new-petrol-token-system-and-eligibility-rules</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/5-marla-house-construction-cost-lahore-2026</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-1-house-construction-cost-in-pakistan</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/dha-lahore-building-bylaws-2026-complete-guide</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-2-house-construction-cost-in-pakistan-2026</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/10-marla-modern-house-floor-plan-design-guide</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-3-best-architects-in-lahore</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/1-kanal-luxury-villa-architecture-elevation-guide</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-4-interior-designers-in-lahore</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/luxury-kitchen-interior-design-materials-pakistan</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-5-architects-in-dha-lahore</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/grey-structure-quality-checklist-pakistan</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-6-3d-house-elevation-design</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/commercial-plaza-office-design-guide-lahore</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-7-interior-designers-in-karachi</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/how-4k-3d-architectural-visualization-saves-money</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-8-luxury-villas-karachi</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/luxury-master-bedroom-interior-design-trends-2026</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-9-commercial-architects-karachi</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/house-renovation-remodeling-guide-lahore</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-10-3d-elevation-karachi</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/roof-heatproofing-thermal-insulation-pakistan</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-11-3-marla-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/bahria-town-lahore-construction-rules-bylaws</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-12-5-marla-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/luxury-bathroom-interior-design-waterproofing-guide</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-13-5-marla-spanish-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/living-room-double-height-foyer-interior-guide</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.hqdesignservices.com/blog/article-14-7-marla-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-15-10-marla-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-16-10-marla-spanish-villa</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-17-1-kanal-house-plan</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-18-1-kanal-classical-house</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-19-2-kanal-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-20-corner-plot-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-21-basement-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-22-modern-front-elevation</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-23-spanish-front-elevation</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-24-commercial-plaza-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-25-farmhouse-design-pakistan</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-26-swimming-pool-villa-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-27-duplex-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-28-4k-photorealistic-renders</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-29-3d-front-elevation-lahore</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-30-3-marla-house-map-bahria-town</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-31-10-marla-35x70-spanish-elevation</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-32-dha-lahore-covered-area-calculation</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-33-municipal-submission-drawings</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-34-structural-engineer-dha-lahore</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-35-luxury-bedroom-interior-lahore</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-36-turnkey-construction-contractor</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-37-3-marla-modern-elevation</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-38-3-marla-double-story-plan</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-39-3-marla-single-story-layout</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-40-3-marla-3d-elevation-render</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-41-3-marla-house-with-car-porch</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-42-3-marla-low-budget-house-plan</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-43-3-marla-2-bedroom-house</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-44-3-marla-3-bedroom-villa</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-45-3-marla-small-plot-architecture</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-46-3-marla-modern-facade</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-47-3-marla-corner-plot-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-48-3-marla-spanish-house-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-49-3-marla-luxury-interior-plan</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-50-3-marla-front-elevation-design</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-51-3-marla-grey-structure-plan</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-52-3-marla-house-plan-in-lahore</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-53-3-marla-house-map-dha-lahore</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-54-3-marla-lda-approved-map</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-55-3-marla-20x35-house-plan</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-56-3-marla-20x35-elevation</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-57-3-marla-open-kitchen-plan</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-58-3-marla-modern-bedroom-interior</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.hqdesignservices.com/blog/article-59-3-marla-fast-construction-plan</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://www.hqdesignservices.com/blog/hiring-pcatp-architect-vs-contractor-pakistan</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>

@@ -4,20 +4,24 @@
 User-agent: *
 Allow: /
 Allow: /blog/
-Allow: /properties/
-Allow: /projects/
-Allow: /services/
-Allow: /portfolio/
-Allow: /area-guides/
-Allow: /tools/
-Allow: /trends/
-Allow: /keywords/
-Allow: /keywords-directory
+Allow: /services
+Allow: /portfolio
+Allow: /area-guides
+Allow: /tools
+Allow: /case-studies
+Allow: /about
+Allow: /contact
+Allow: /reviews
 Disallow: /api/
 Disallow: /admin/
 Disallow: /private/
 Disallow: /draft/
 Disallow: /go/
+Disallow: /keywords/
+Disallow: /keywords-directory
+Disallow: /partners
+Disallow: /forum
+Disallow: /embed/
 
 User-agent: Googlebot
 Allow: /
@@ -26,21 +30,14 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /draft/
 Disallow: /go/
+Disallow: /keywords/
+Disallow: /keywords-directory
+Disallow: /partners
+Disallow: /forum
+Disallow: /embed/
 
-User-agent: Bingbot
-Allow: /
-Disallow: /api/
-Disallow: /admin/
-Disallow: /private/
-Disallow: /draft/
-Disallow: /go/
-
-User-agent: SemrushBot
+User-agent: Mediapartners-Google
 Allow: /
 
-User-agent: SemrushBot-SA
-Allow: /
-
-# Sitemap and RSS Index
+# Sitemap
 Sitemap: https://www.hqdesignservices.com/sitemap.xml
-Sitemap: https://www.hqdesignservices.com/sitemap_index.xml

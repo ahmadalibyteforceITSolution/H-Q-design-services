@@ -1,0 +1,575 @@
+// Curated, original architectural, interior design & construction editorial guides
+// Written specifically for homeowners, investors, and developers in Pakistan.
+
+export const editorialBlogs = [
+  {
+    id: 1,
+    slug: '5-marla-house-construction-cost-lahore-2026',
+    title: '5 Marla House Construction Cost in Lahore (2026)',
+    category: '2026 Construction Rates & Costs',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'September 18, 2026',
+    readTime: '8 min read',
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80',
+    keyword: '5 Marla House Construction Cost Lahore',
+    excerpt: 'Itemized 2026 grey structure and turnkey finishing cost breakdown for a standard 25x45 ft double-storey 5 Marla house in DHA, Bahria Town, and LDA societies.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Building a 5 Marla (25' × 45', 1,125 sq. ft. plot) double-storey house in Lahore remains the most popular residential investment for families and overseas Pakistanis. With material prices stabilizing in 2026, understanding the exact split between grey structure and A-grade finishing prevents costly mid-project surprises.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Standard Covered Area &amp; Layout Assumptions</h2>
+        <p>
+          Under standard LDA and Bahria Town bylaws, a 5 Marla double-storey home with a mumty (stair tower) yields roughly <strong>1,950 to 2,150 sq. ft.</strong> of total covered area. This comfortably accommodates a single-car porch, drawing/dining lounge, 4 bedrooms with attached baths, two kitchens, and a rooftop utility area.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Grey Structure Cost Breakdown (2026 Market Rates)</h2>
+        <p>
+          In 2026, a structural-grade grey structure in Lahore averages <strong>PKR 2,900 to PKR 3,300 per sq. ft.</strong>, bringing the total grey structure budget to <strong>PKR 5.8 Million – PKR 6.9 Million</strong>.
+        </p>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-white/10">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-100 dark:bg-white/5 text-slate-900 dark:text-white font-bold">
+              <tr>
+                <th class="p-3.5">Material / Trade Component</th>
+                <th class="p-3.5">Estimated Quantity</th>
+                <th class="p-3.5">Estimated Cost (PKR)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+              <tr><td class="p-3.5 font-semibold">Awal Clay Bricks (A-Class)</td><td class="p-3.5">50,000 – 55,000 Bricks</td><td class="p-3.5">950,000 – 1,050,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Grade 60 Deformed Steel (Mughal/Amreli)</td><td class="p-3.5">3.5 – 4.0 Metric Tons</td><td class="p-3.5">980,000 – 1,120,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Portland Cement (Maple Leaf / DG / Bestway)</td><td class="p-3.5">600 – 650 Bags</td><td class="p-3.5">840,000 – 920,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Ravi &amp; Chenab Sand + Margalla Crush</td><td class="p-3.5">Excavation &amp; Concrete Mix</td><td class="p-3.5">720,000 – 850,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Plumbing (PPRC/uPVC) &amp; Electrical Conduits</td><td class="p-3.5">Complete Concealed Rough-in</td><td class="p-3.5">480,000 – 560,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Labor Contract (With Shuttering &amp; Supervision)</td><td class="p-3.5">~2,050 Sq. Ft.</td><td class="p-3.5">1,150,000 – 1,350,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Termite Proofing, DPC, Gate &amp; Choukat Frames</td><td class="p-3.5">16-Gauge Steel Frames</td><td class="p-3.5">680,000 – 820,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Finishing Costs: Standard vs. A+ Luxury</h2>
+        <p>
+          Finishing is where budgets diverge most significantly depending on tile origin, woodwork veneers, aluminum glazing, and sanitary fittings:
+        </p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>A-Category Standard Turnkey (PKR 5,500 – 6,400 / sq. ft.):</strong> Local Master/Time Ceramics porcelain tiles, ash-wood/UV-sheet kitchen cabinets, Porta/Faisal sanitary ware, Pakistan Cables wiring, and 1.6mm aluminum windows. Total turnkey budget: <strong>PKR 11.3M – 13.2M</strong>.</li>
+          <li><strong>A+ Designer Luxury Turnkey (PKR 7,200 – 8,800 / sq. ft.):</strong> Large-format Spanish/Italian porcelain slabs, Grohe/Hansgrohe concealed diverters, solid ash/walnut doors, double-glazed thermal aluminum windows, and designer false ceilings with cove lighting. Total budget: <strong>PKR 14.8M – 18.0M</strong>.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">4. Architect Tips to Save 10–15% Without Cutting Quality</h2>
+        <p>
+          Never compromise on foundation steel, cement ratio, or concealed plumbing pipes—repairs inside walls cost 5× more later. Instead, optimize your architectural floor plan to eliminate wasted corridor space, align wet areas (bathrooms and kitchens) vertically across ground and first floors to cut plumbing runs, and finalize your 3D elevation before brickwork begins to avoid demolition rework.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 2,
+    slug: 'dha-lahore-building-bylaws-2026-complete-guide',
+    title: 'DHA Lahore Building Bylaws 2026: Setbacks & NOC',
+    category: 'Housing Societies & Bylaws',
+    author: 'Engr. Bilal Tariq (PEC)',
+    date: 'September 14, 2026',
+    readTime: '9 min read',
+    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80',
+    keyword: 'DHA Lahore Building Bylaws 2026',
+    excerpt: 'Official architectural breakdown of DHA Lahore compulsory open spaces (COS), height limits, basement rules, and drawing submission checklist for 5 Marla to 2 Kanal plots.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Defence Housing Authority (DHA) Lahore enforces some of the strictest and most transparent residential construction bylaws in Pakistan. Submitting a non-compliant architectural drawing leads to immediate rejection by the Building Control Branch (BCB) and delays your construction timeline by weeks.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Compulsory Open Space (COS) / Setbacks by Plot Size</h2>
+        <p>
+          Setbacks guarantee natural daylight, cross-ventilation, and privacy between neighboring villas. DHA inspects physical setback lines during the demarcation and plinth-level verification stages.
+        </p>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-white/10">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-100 dark:bg-white/5 text-slate-900 dark:text-white font-bold">
+              <tr>
+                <th class="p-3.5">Plot Category</th>
+                <th class="p-3.5">Front Setback</th>
+                <th class="p-3.5">Rear Setback</th>
+                <th class="p-3.5">Side Setback</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+              <tr><td class="p-3.5 font-semibold">5 Marla (25' × 45')</td><td class="p-3.5">5 ft</td><td class="p-3.5">5 ft</td><td class="p-3.5">Not Required (Corner: 5 ft)</td></tr>
+              <tr><td class="p-3.5 font-semibold">10 Marla (35' × 65')</td><td class="p-3.5">10 ft</td><td class="p-3.5">7 ft</td><td class="p-3.5">5 ft (One Side)</td></tr>
+              <tr><td class="p-3.5 font-semibold">1 Kanal (50' × 90')</td><td class="p-3.5">20 ft</td><td class="p-3.5">10 ft</td><td class="p-3.5">5 ft (Both Sides / 10 ft One Side)</td></tr>
+              <tr><td class="p-3.5 font-semibold">2 Kanal (75' × 120')</td><td class="p-3.5">25 ft</td><td class="p-3.5">10 ft</td><td class="p-3.5">10 ft (Both Sides)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Maximum Height, Floors &amp; Basement Regulations</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Building Height:</strong> Standard residential villas are capped at 32 feet from the crown of the road to the top of the first-floor roof parapet (excluding the permitted stair mumty height).</li>
+          <li><strong>Basement Excavation:</strong> Permitted on 10 Marla, 1 Kanal, and 2 Kanal plots subject to a soil investigation report, PEC-certified structural stability drawings, and an indemnity bond protecting adjacent structures.</li>
+          <li><strong>Projections &amp; Cantilevers:</strong> Front balconies and architectural louvers may project up to 3 feet within the front setback area without violating air-rights, provided no enclosed habitable room extends past the building line.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Step-by-Step DHA Drawing Submission Checklist</h2>
+        <ol class="list-decimal pl-6 space-y-2">
+          <li>Apply for physical plot demarcation and collect the official site plan from DHA Transfer &amp; Record Branch.</li>
+          <li>Commission a PCATP-registered architect to prepare 2D architectural submission drawings (plans, elevations, sections, and site plan).</li>
+          <li>Engage a PEC-registered structural engineer for soil testing and structural framing drawings (mandatory for 1 Kanal+ and all basement projects).</li>
+          <li>Submit hardcopy ammonia/CAD prints plus softcopy DWG files at DHA BCB along with challan fees and fire/MEP declarations.</li>
+          <li>Once approved, obtain the Water Connection and DPC (Damp Proof Course) inspection sign-off before raising masonry walls.</li>
+        </ol>
+      </div>
+    `
+  },
+  {
+    id: 3,
+    slug: '10-marla-modern-house-floor-plan-design-guide',
+    title: '10 Marla House Floor Plan: Layout & Zoning Guide',
+    category: 'House Sizes & Layout Plans',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'September 10, 2026',
+    readTime: '7 min read',
+    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80',
+    keyword: '10 Marla House Floor Plan Design',
+    excerpt: 'How to plan a 35x65 ft 10 Marla residential floor plan with 5 bedrooms, double-height lobby, dirty kitchen, and optional rental upper-portion privacy.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          A 10 Marla plot (typically 35' × 65', or 2,275 sq. ft.) sits in the sweet spot of Pakistani residential architecture: large enough for a double-car porch, a grand foyer, and five spacious bedrooms, yet compact enough that poor circulation planning can make rooms feel cramped.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Ground Floor Spatial Zoning (Public vs. Private)</h2>
+        <p>
+          An effective 10 Marla ground floor divides naturally into three zones:
+        </p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Front Hospitality Zone:</strong> Car porch (fits 2 sedans side-by-side or 1 large SUV + 1 sedan), entrance foyer with powder room, and a formal drawing/dining room with sliding glass partitions so it can open into the main lounge for family gatherings.</li>
+          <li><strong>Central Family Core:</strong> A spacious TV lounge anchored around a double-height atrium or courtyard lightwell, paired with a show kitchen (island counter) and an adjacent enclosed grease/dirty kitchen opening directly into the 5-ft side alley.</li>
+          <li><strong>Rear Private Zone:</strong> Two quiet bedrooms at the back—ideally a 14' × 16' master suite and a 12' × 14' guest/parents' bedroom—both opening onto the rear 7-ft landscaped lawn for natural light and airflow.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. First Floor &amp; Optional Double-Unit Flexibility</h2>
+        <p>
+          Many Lahore homeowners want the option to live as a single family today while preserving the ability to rent the upper portion in the future. Placing the main staircase inside the front entrance lobby—with a solid architectural door separating the ground-floor lounge—lets you convert between single-family and dual-unit living without structural changes.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Ventilation &amp; Orientation for Lahore's Climate</h2>
+        <p>
+          In Punjab's intense summer heat (45°C+), west-facing bedrooms absorb afternoon thermal gain. Wherever plot orientation forces a west facade, we recommend recessed balconies, deep concrete sun-breakers (brise-soleil), cavity walls with XPS insulation, and double-glazed low-E windows to reduce AC electricity bills by up to 30%.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 4,
+    slug: '1-kanal-luxury-villa-architecture-elevation-guide',
+    title: '1 Kanal Luxury Villa Design: Modern vs. Spanish',
+    category: 'Architectural Styles & 3D',
+    author: 'Ar. Zainab Mansoor',
+    date: 'September 6, 2026',
+    readTime: '8 min read',
+    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80',
+    keyword: '1 Kanal Luxury Villa Design',
+    excerpt: 'Comparing Modern Contemporary, Classical Spanish, and Neo-Classical 1 Kanal villa elevations in DHA & Bahria Town—covering facade materials, costs, and resale value.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Designing a 1 Kanal (50' × 90', 4,500 sq. ft.) residence is as much about architectural identity as it is about spatial comfort. In DHA Phase 6–8, Bahria Town, and Islamabad sectors, three facade philosophies dominate the luxury market: Modern Contemporary, Spanish Mediterranean, and Neo-Classical.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Modern Contemporary Elevation</h2>
+        <p>
+          Defined by bold cantilevered RCC slabs, clean geometric planes, floor-to-ceiling black aluminum glazing, travertine stone cladding, and warm cedar/WPC louver accents. Modern elevations maximize daylight inside the house, offer lower exterior maintenance, and pair naturally with minimalist open-plan interiors.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Spanish &amp; Mediterranean Villa Style</h2>
+        <p>
+          Characterized by clay terracotta roof tiles, arched colonnades, wrought-iron balcony railings, textured stucco plaster, and warm beige travertine moldings. Spanish villas retain strong traditional appeal in Pakistan and age gracefully, though custom mouldings and imported roof tiles add roughly 8–12% to facade finishing costs.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Neo-Classical Architectural Facades</h2>
+        <p>
+          Inspired by European symmetry, featuring double-height fluted columns, pediments, carved GRC (Glass-Fiber Reinforced Concrete) cornices, and grand portico entrances. Because Neo-Classical facades rely on strict proportion and high-precision GRC casting, detailed 4K 3D modeling prior to construction is essential to avoid awkward proportions on site.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">4. Choosing Based on Plot Orientation &amp; Resale Liquidity</h2>
+        <p>
+          For plots facing parks or boulevards, Modern and Neo-Classical elevations command the highest visual presence and resale velocity in DHA Lahore. Regardless of style, always integrate concealed exterior drainage spouts, UV-resistant exterior weather-shield paints, and warm 3000K architectural uplighting so the elevation looks as striking at night as in daylight.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 5,
+    slug: 'luxury-kitchen-interior-design-materials-pakistan',
+    title: 'Modern Kitchen Design in Pakistan: Layout & Materials',
+    category: 'Luxury Interior Design',
+    author: 'ID. Ayesha Siddiqui',
+    date: 'September 2, 2026',
+    readTime: '7 min read',
+    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80',
+    keyword: 'Modern Kitchen Interior Design Pakistan',
+    excerpt: 'Choosing between acrylic, UV, matte laminate, and solid wood cabinetry, plus quartz vs. granite countertops and dual show/dirty kitchen layouts.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          In Pakistani homes, the kitchen is the hardest-working room in the house—handling heavy daily spice cooking, high humidity, and constant traffic. Designing a kitchen that looks like an Italian showroom while surviving real-world cooking requires smart zoning and moisture-resistant materials.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. The Dual-Kitchen Strategy (Show Kitchen + Dirty Kitchen)</h2>
+        <p>
+          For 10 Marla and 1 Kanal residences, separating the <strong>Show Kitchen</strong> (open to the family lounge with an island bar, built-in oven, microwave, and coffee station) from a compact enclosed <strong>Grease/Dirty Kitchen</strong> (fitted with a high-suction 1200+ m³/hr chimney hood, heavy burners, and deep stainless steel sink) keeps cooking aromas out of the living room while preserving visual luxury.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Best Cabinetry Carcass &amp; Shutter Materials</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Carcass (Inner Box):</strong> Always specify moisture-resistant laminated MDF or marine-grade plywood (especially under the sink module) rather than raw chipboard, which swells upon water contact.</li>
+          <li><strong>High-Gloss Acrylic &amp; Super-Matte PET:</strong> Seamless, easy to wipe clean, and ideal for contemporary handle-less (Gola profile) kitchens.</li>
+          <li><strong>Ash Wood Veneer &amp; Shaker Solid Wood:</strong> Timeless warmth for transitional and Spanish interiors; finish with matte polyurethane (PU) lacquer to resist grease and yellowing.</li>
+          <li><strong>Hardware:</strong> Invest in soft-close concealed hinges and full-extension tandem drawer channels (Blum, Hettich, or Hafele)—cheap hardware fails within 18 months.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Countertops: Quartz vs. Natural Granite</h2>
+        <p>
+          Engineered quartz (such as Calacatta or Carrara veining) delivers a clean, non-porous luxury look for show kitchens, whereas black or dark-flecked natural granite (Black Galaxy, Jet Black) remains unbeatable in the dirty kitchen for heat resistance against hot pots and zero turmeric staining.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 6,
+    slug: 'grey-structure-quality-checklist-pakistan',
+    title: 'Grey Structure Quality Checklist for Homeowners',
+    category: '2026 Construction Rates & Costs',
+    author: 'Engr. Bilal Tariq (PEC)',
+    date: 'August 28, 2026',
+    readTime: '8 min read',
+    image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80',
+    keyword: 'Grey Structure Construction Checklist Pakistan',
+    excerpt: 'Critical engineering checks during excavation, termite treatment, steel binding, concrete curing, and waterproofing that protect your home for 50+ years.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          A house's structural lifespan is decided during the first 4–6 months of grey structure construction. Once plaster and paint cover the walls, hidden shortcuts in steel reinforcement, damp-proofing, or concrete curing turn into cracks, seepage, and expensive repairs.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Excavation, Compaction &amp; Anti-Termite Barrier</h2>
+        <p>
+          Before laying lean concrete (PCC), ensure the excavated trench soil is compacted in 6-inch layers with proper watering and sprayed thoroughly with certified anti-termite chemical (such as Biflex/Fipronil) across the bed, trench sides, and later beneath the ground-floor sub-base.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Dual Damp-Proof Course (DPC) Against Rising Damp</h2>
+        <p>
+          Salinity and groundwater seepage destroy ground-floor paint and woodwork across Lahore. Apply a 1.5-inch rich concrete (1:2:4) DPC layer with waterproofing admixture, followed by two coats of hot bitumen and a heavy-gauge polythene sheet at plinth level—and repeat a vertical bitumen coat on foundation walls touching soil.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Steel Binding &amp; Slab Casting Supervision</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Verify Grade 60 deformed steel bar diameters, spacing, and crank/extra top bars against the structural engineer's drawing before pouring.</li>
+          <li>Place 3/4-inch concrete spacer blocks under slab steel so rebar never sits exposed on the shuttering.</li>
+          <li>Use a mechanical needle vibrator during every column, beam, and slab pour to eliminate honeycombing air pockets.</li>
+          <li>Pond the roof slab with water for a full 10–14 days of curing so concrete achieves its designed 3,500–4,000 PSI compressive strength.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    id: 7,
+    slug: 'commercial-plaza-office-design-guide-lahore',
+    title: 'Commercial Plaza & Corporate Office Design Guide',
+    category: 'Architectural Styles & 3D',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'August 24, 2026',
+    readTime: '7 min read',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    keyword: 'Commercial Plaza Design Lahore',
+    excerpt: 'Planning 4 Marla and 8 Marla commercial plazas in DHA and Gulberg: floor-area-ratio (FAR), elevator cores, glass curtain walls, and rental ROI optimization.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Commercial plots in DHA Lahore (CCA), Bahria Town, and Gulberg carry high land values, meaning every square foot of rentable carpet area directly impacts your annual rental yield. Great commercial architecture balances striking street-level curb appeal with column-free interior flexibility.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Maximizing Net Rentable Area (Core Efficiency)</h2>
+        <p>
+          Position the staircase, passenger elevator shaft, MEP service ducts, and washrooms along the rear or blind side wall of the plot. This keeps the entire street-facing frontage unobstructed for flagship retail showrooms, banks, or open-plan corporate offices.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Facade Engineering: Double-Glazed Curtain Walls</h2>
+        <p>
+          Full-height glass facades give commercial plazas a modern corporate presence, but single-pane glass turns offices into greenhouses during Lahore summers. Specify thermally broken aluminum mullions with double-glazed Low-E reflective glass (6mm + 12mm argon air gap + 6mm) paired with ACP or HPL cladding to reduce HVAC tonnage by 25–35%.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Fire Safety, HVAC &amp; Acoustic Planning</h2>
+        <p>
+          Modern corporate tenants require VRF/VRV concealed air-conditioning provisions, dedicated server/UPS rooms, fire-rated exit doors, and acoustic ceiling baffles in conference rooms. Designing MEP ducts in 3D BIM alongside the structural frame avoids low ceiling heights and expensive core-cutting later.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 8,
+    slug: 'how-4k-3d-architectural-visualization-saves-money',
+    title: 'How 4K 3D Renders Prevent Costly Design Mistakes',
+    category: 'Architectural Styles & 3D',
+    author: 'Ar. Zainab Mansoor',
+    date: 'August 19, 2026',
+    readTime: '6 min read',
+    image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80',
+    keyword: '3D Architectural Visualization Pakistan',
+    excerpt: 'Why visualizing exterior elevations, interior lighting, and material palettes in 4K 3D before construction saves 10-20% in rework and material waste.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Most homeowners struggle to interpret 2D AutoCAD lines, ceiling heights, and spatial proportions on paper. When construction starts without photorealistic 3D interior and exterior renders, owners frequently request wall demolitions, ceiling redesigns, or tile replacements mid-build—blowing up both schedule and budget.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Testing Real Materials &amp; Natural Sunlight</h2>
+        <p>
+          Physically accurate 3D rendering engines (3ds Max, V-Ray, Corona, and Lumion) simulate real sun angles for your plot's exact compass orientation. You can see how travertine stone, dark walnut paneling, and brass trim react to morning daylight versus warm 3000K evening cove lighting before ordering a single slab.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Clear Communication With Site Contractors</h2>
+        <p>
+          Giving your carpenter, tile mason, and electrician printed 4K interior views alongside dimensioned working drawings eliminates guesswork. Everyone on site shares the exact same visual target, dramatically improving finish precision.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Ideal for Overseas Pakistanis Building Remotely</h2>
+        <p>
+          For clients living in the UK, USA, UAE, or Saudi Arabia, 360° panoramic walkthroughs and video flythroughs allow full design sign-off from abroad with total confidence before funds are committed to procurement.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 9,
+    slug: 'luxury-master-bedroom-interior-design-trends-2026',
+    title: 'Luxury Master Bedroom Interior Design Guide (2026)',
+    category: 'Luxury Interior Design',
+    author: 'ID. Ayesha Siddiqui',
+    date: 'August 15, 2026',
+    readTime: '6 min read',
+    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200&q=80',
+    keyword: 'Master Bedroom Interior Design Lahore',
+    excerpt: 'Design principles for calm, hotel-grade master bedroom suites: acoustic feature walls, layered lighting, walk-in wardrobes, and natural material palettes.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Contemporary luxury bedrooms in Pakistan have shifted away from heavy ornate gypsum ceilings and glossy wallpapers toward serene, tactile spaces inspired by boutique 5-star hotels: warm oak veneers, fluted acoustic wall panels, upholstered bed backs, and soft indirect lighting.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Layered Lighting Instead of Harsh Overhead Bulbs</h2>
+        <p>
+          Replace bright 6500K cool-white tube lights with three controllable warm-white (2700K–3000K) lighting layers: recessed anti-glare perimeter downlights, concealed curtain pelmet &amp; bed-head cove LEDs, and bedside pendant or wall-mounted reading sconces with dual-way switches reachable from bed.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Walk-In Closet &amp; Glass Wardrobe Integration</h2>
+        <p>
+          In 10 Marla and 1 Kanal bedrooms, framing a dedicated dressing zone with bronze-tinted aluminum glass wardrobe doors and motion-activated internal LED strips elevates daily functionality while keeping the sleeping area completely clutter-free.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Flooring &amp; Acoustic Comfort</h2>
+        <p>
+          High-density AC4/AC5 wooden laminate flooring or matte wood-look porcelain tiles add immediate visual warmth, paired with floor-to-ceiling sheer + blackout drapery on concealed ceiling tracks for restful sleep and thermal insulation.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 10,
+    slug: 'house-renovation-remodeling-guide-lahore',
+    title: 'Complete House Renovation Guide: Older Homes in Lahore',
+    category: 'House Sizes & Layout Plans',
+    author: 'Engr. Bilal Tariq (PEC)',
+    date: 'August 10, 2026',
+    readTime: '7 min read',
+    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80',
+    keyword: 'House Renovation Services Lahore',
+    excerpt: 'How to modernize 15-to-30-year-old homes in Model Town, Gulberg, and DHA Phases 1-4—structural assessment, plumbing upgrades, and front elevation makeovers.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Many older homes in Model Town, Gulberg, Johar Town, and DHA Phases 1–4 sit on prime, irreplaceable plots with solid brickwork, yet suffer from outdated dark interiors, leaking galvanized (GI) pipes, and dated facades. A well-engineered renovation can transform a 25-year-old residence for 40–55% of the cost of rebuilding from scratch.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Mandatory Pre-Renovation Structural Audit</h2>
+        <p>
+          Before removing any interior wall to create an open-plan lounge, a structural engineer must verify whether the wall is load-bearing. Load-bearing walls require proper steel I-beam or RCC lintel shoring to prevent roof slab deflection and cracking.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Upgrading Concealed Plumbing &amp; Electrical Wiring</h2>
+        <p>
+          Never lay expensive new Italian tiles over 20-year-old rusted GI water pipes or brittle electrical cables. Always strip bathrooms and kitchens down to brickwork, install pressure-tested PPRC water lines and uPVC drainage, apply elastomeric bathroom waterproofing, and rewire distribution boards with modern RCCB earth-leakage breakers.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. High-Impact Front Elevation Modernization</h2>
+        <p>
+          Replacing small wooden windows with larger matte-black aluminum sliders, adding clean architectural box projections, travertine cladding, a modern CNC-cut steel main gate, and exterior uplighting immediately boosts property curb appeal and market valuation.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 11,
+    slug: 'roof-heatproofing-thermal-insulation-pakistan',
+    title: 'Roof Heatproofing & Thermal Insulation for Pakistani Homes',
+    category: '2026 Construction Rates & Costs',
+    author: 'Engr. Bilal Tariq (PEC)',
+    date: 'August 5, 2026',
+    readTime: '6 min read',
+    image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1200&q=80',
+    keyword: 'Roof Insulation Heatproofing Pakistan',
+    excerpt: 'How XPS extruded polystyrene boards, bitumen waterproofing membranes, and solar-reflective roof tiles cut summer indoor temperatures by 6-8°C and lower AC bills.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          In Lahore, Multan, and Islamabad, over 60% of a house's summer heat load enters directly through the concrete roof slab. With rising electricity tariffs, building proper thermal insulation into the roof assembly pays for itself within 2 to 3 summers through reduced air-conditioning loads.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. The Gold-Standard 5-Layer Insulated Roof Assembly</h2>
+        <ol class="list-decimal pl-6 space-y-2">
+          <li><strong>RCC Roof Slab:</strong> Properly cured and cleaned concrete deck.</li>
+          <li><strong>Waterproofing Layer:</strong> Hot-applied bitumen coat + 3mm–4mm torch-on bituminous membrane (or crystalline waterproofing slurry) turned 6 inches up the parapet walls.</li>
+          <li><strong>Thermal Insulation:</strong> 1.5-inch to 2-inch high-density XPS (Extruded Polystyrene, 32–36 kg/m³) tongue-and-groove boards laid tightly with zero gaps.</li>
+          <li><strong>Protective Polythene &amp; Screed Slope:</strong> Vapor barrier sheet followed by a sloped mud/screed bed directing monsoon rainwater toward roof drains.</li>
+          <li><strong>Top Wearing Course:</strong> Light-colored clay roof tiles or high-SRI heat-reflective ceramic terrace tiles grouted with waterproof polymer grout.</li>
+        </ol>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Wall Insulation &amp; Double Glazing Synergy</h2>
+        <p>
+          Combine roof insulation with double-glazed UPVC/aluminum windows and insulated south/west exterior walls to keep first-floor bedrooms noticeably cooler even during 46°C June heatwaves.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 12,
+    slug: 'bahria-town-lahore-construction-rules-bylaws',
+    title: 'Bahria Town Lahore Construction Bylaws & Approval Guide',
+    category: 'Housing Societies & Bylaws',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'July 30, 2026',
+    readTime: '7 min read',
+    image: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?w=1200&q=80',
+    keyword: 'Bahria Town Lahore Construction Bylaws',
+    excerpt: 'Key architectural rules for building in Bahria Town Lahore Sectors A–F: drawing approvals, elevation aesthetics, setback margins, and utility connection steps.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Bahria Town Lahore maintains cohesive streetscapes and reliable underground utilities across Sectors A through F and Bahria Orchard. Understanding Bahria Town's Design Wing regulations before drafting your house plans streamlines approval and avoids site stop-work notices.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Possession, Demarcation &amp; Design Wing Submission</h2>
+        <p>
+          Before excavating, owners must clear all plot dues and obtain a Possession Letter and Site Plan from the Bahria Town Head Office. Architectural submission drawings (prepared by a qualified architect) are then submitted to the Design Wing for bylaw verification. Approval typically takes 10 to 15 working days.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Elevation &amp; External Material Compliance</h2>
+        <p>
+          Bahria Town restricts garish exterior colors, exposed rooftop water tanks without architectural screening, and unauthorized encroachment onto street verges or green belts. Boundary walls must strictly follow the prescribed height limit so street sightlines remain uniform.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Utility Connections &amp; Completion Certificate</h2>
+        <p>
+          Temporary electricity and water meters are issued upon drawing approval. Upon finishing construction, Bahria Town inspects the completed structure against the approved drawings before issuing the Completion Certificate and permanent domestic utility meters.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 13,
+    slug: 'luxury-bathroom-interior-design-waterproofing-guide',
+    title: 'Luxury Bathroom Design & Waterproofing Standards',
+    category: 'Luxury Interior Design',
+    author: 'ID. Ayesha Siddiqui',
+    date: 'July 24, 2026',
+    readTime: '6 min read',
+    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80',
+    keyword: 'Luxury Bathroom Interior Design Pakistan',
+    excerpt: 'How to design spa-inspired wet/dry bathrooms with concealed cisterns, wall-hung vanities, large-format porcelain, and zero-leakage waterproofing.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Modern luxury bathrooms are designed around a clean wet-and-dry separation. Separating the shower enclosure with 10mm tempered glass keeps the vanity, mirror, and WC area completely dry, hygienic, and free from moisture damage.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Zero-Leakage Waterproofing Before Tiling</h2>
+        <p>
+          Bathroom leakage into downstairs ceilings is the #1 maintenance headache in Pakistani houses. Always waterproof the sunken slab and lower 18 inches of shower walls with a two-component polymer-modified cementitious membrane (such as SikaTop Seal or Fosroc Brushbond), and conduct a 48-hour flood test before fixing floor tiles.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Concealed Fixtures &amp; Floating Vanities</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Wall-Hung WCs:</strong> Pair Grohe or Geberit concealed cistern frames with rimless wall-hung bowls for effortless floor cleaning and sleek modern lines.</li>
+          <li><strong>Recessed Shower Niches:</strong> Build tiled recessed wall niches inside the shower zone with warm waterproof LED strips instead of bolt-on metal caddies that rust over time.</li>
+          <li><strong>Backlit Mirrors &amp; Quartz Counters:</strong> Floating vanities with moisture-resistant PVC/marine-ply carcasses and backlit demister mirrors create a boutique spa atmosphere.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    id: 14,
+    slug: 'living-room-double-height-foyer-interior-guide',
+    title: 'Living Room & Double-Height Foyer Interior Design',
+    category: 'Luxury Interior Design',
+    author: 'ID. Ayesha Siddiqui',
+    date: 'July 18, 2026',
+    readTime: '6 min read',
+    image: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=1200&q=80',
+    keyword: 'Living Room Interior Design Lahore',
+    excerpt: 'Creating dramatic first impressions with double-height foyers, statement chandeliers, media wall proportions, and balanced furniture layouts.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          The entrance foyer and main living lounge set the architectural tone for your entire home. Even on a 10 Marla or 1 Kanal plot, introducing a double-height void over the lobby or dining area brings abundant daylight deep into the floor plan and creates an unmistakable sense of grandeur.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Balancing Scale in Double-Height Spaces</h2>
+        <p>
+          Standard furniture and small wall art get visually lost beneath a 22-foot ceiling. Anchor double-height walls with full-height book-matched porcelain marble slabs, vertical timber fluting, or tall architectural paneling, complemented by a cascading multi-tier chandelier suspended to the correct eye-level focal height.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Functional Media Wall &amp; Acoustic Balance</h2>
+        <p>
+          In open lounges with marble floors and large glass windows, echo can become uncomfortable. Balance hard reflective surfaces with woven area rugs, upholstered linen/velvet seating, lined full-height curtains, and slatted wood-backed acoustic felt panels behind the TV console.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 15,
+    slug: 'hiring-pcatp-architect-vs-contractor-pakistan',
+    title: 'Hiring a PCATP Architect vs. Direct Contractor',
+    category: 'Housing Societies & Bylaws',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'July 12, 2026',
+    readTime: '7 min read',
+    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&q=80',
+    keyword: 'Best Architects in Lahore PCATP',
+    excerpt: 'Why hiring a licensed PCATP architect for working drawings, BOQ tender documents, and site supervision saves far more than the design fee.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Many first-time homebuilders in Pakistan hesitate to pay an architectural design fee—which typically represents just 2% to 4% of the total construction budget—and hand the project directly to a local contractor with a rough sketch. In almost every case, that shortcut ends up costing significantly more.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Complete Working Drawings Eliminate Contractor Ambiguity</h2>
+        <p>
+          A licensed PCATP architecture studio delivers far more than a floor plan. Your construction set includes structural reinforcement drawings, electrical &amp; lighting layouts, plumbing &amp; drainage maps, door/window schedules, elevation dimensions, and a detailed Bill of Quantities (BOQ). With a BOQ in hand, you can compare contractor bids apples-to-apples without hidden extras.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Higher Resale Value &amp; Smarter Space Utilization</h2>
+        <p>
+          A thoughtfully designed house feels 20% larger than a poorly laid-out home of the exact same square footage. Better daylight, logical room flow, and a cohesive front elevation directly translate into higher rental income and faster resale at a premium price in DHA, Bahria Town, and Gulberg.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Independent Site Supervision Protects Your Investment</h2>
+        <p>
+          During critical milestones—foundation steel, slab casting, waterproofing, and finishing—periodic architect site visits ensure materials and workmanship strictly match the approved specifications rather than contractor convenience.
+        </p>
+      </div>
+    `
+  }
+]

@@ -1,313 +1,75 @@
 <template>
-  <section class="w-full py-8" aria-label="Internal Linking Directory">
-    <div class="rounded-3xl bg-white dark:bg-[#0E131F] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white p-6 sm:p-10 shadow-2xl space-y-8 transition-colors duration-300">
-      
-      <!-- Section Header -->
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-white/10 pb-6">
-        <div class="space-y-2">
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="px-3 py-1 rounded-full text-[10px] font-extrabold uppercase bg-[#C5A880]/15 text-[#8C6A38] dark:text-[#DFC8A5] border border-[#C5A880]/30 tracking-wider flex items-center gap-1.5 shadow-sm">
-              <i class="fa-solid fa-network-wired text-[#C5A880]"></i>
-              <span>Pakistan Real Estate &amp; Architecture Network (100+ Portals)</span>
-            </span>
-            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">Complete Internal Linking Hub</span>
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white tracking-tight">
-            Explore <span class="text-gradient-gold">Architectural Services</span>, 3D Blueprints &amp; Verified Properties
+  <section class="w-full py-6" aria-label="Studio Resources">
+    <div class="rounded-3xl bg-white dark:bg-[#0E131F] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white p-6 sm:p-8 shadow-lg space-y-6 transition-colors duration-300">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-white/10 pb-5">
+        <div class="space-y-1.5">
+          <span class="tecture-tag text-[#8C6A38] dark:text-[#DFC8A5]">H&amp;Q Studio Resources</span>
+          <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight">
+            Explore Our Core Architectural Services &amp; Tools
           </h2>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 max-w-3xl leading-relaxed">
-            Quickly navigate across our comprehensive 100+ page ecosystem: 3D front elevations, verified property listings across Lahore, Islamabad, Rawalpindi &amp; Karachi, 2026 turnkey construction cost calculators, housing society bylaws, and regulatory citations.
-          </p>
         </div>
-
-        <router-link 
-          to="/contact" 
-          class="px-5 py-3 rounded-2xl tecture-btn-gold text-xs font-black uppercase tracking-wider transition-all hover:scale-105 shadow-xl flex items-center gap-2 shrink-0 w-fit"
+        <router-link
+          to="/contact"
+          class="px-5 py-2.5 rounded-full tecture-btn-gold text-xs font-black uppercase tracking-wider shadow-md flex items-center gap-2 shrink-0 w-fit"
         >
           <i class="fa-solid fa-calendar-check"></i>
-          <span>Book Architect Consultation →</span>
+          <span>Book Consultation</span>
         </router-link>
       </div>
 
-      <!-- 6-Column Mega Internal Linking Grid (100+ Links) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-xs">
-        
-        <!-- Category 1: Core Design & Architectural Hubs (16 Links) -->
-        <div class="p-5 rounded-3xl bg-slate-50/70 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 space-y-3.5 hover:border-[#C5A880]/50 transition-all shadow-sm">
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-white/10 pb-3">
-            <div class="flex items-center gap-2.5 text-sm font-black text-slate-900 dark:text-white">
-              <div class="w-8 h-8 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/30 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-compass-drafting text-[#C5A880] text-xs"></i>
-              </div>
-              <span>Architecture &amp; Design</span>
-            </div>
-            <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-slate-200/60 dark:bg-white/5 text-slate-600 dark:text-slate-400">16 Portals</span>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+        <router-link
+          to="/services"
+          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 hover:border-[#C5A880] transition-all space-y-2 group"
+        >
+          <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5]">
+            <i class="fa-solid fa-compass-drafting text-[#C5A880]"></i>
+            <span>Design Services</span>
           </div>
-          <ul class="space-y-1 text-slate-600 dark:text-slate-300">
-            <li><router-link to="/services" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Architectural Design Services Lahore</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/portfolio" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">3D Elevations &amp; Modern House Plans</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/case-studies" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Completed Villa Case Studies</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/reviews" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 text-amber-500 dark:text-amber-300 font-bold hover:underline transition-all"><span class="truncate">Google Client Reviews (5.0 ★)</span><i class="fa-solid fa-star text-[10px] text-amber-400 shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/about" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">About H&amp;Q Design Studio</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Verified Pakistan Properties Portal</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/projects" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">New Housing Projects &amp; Master Communities</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/area-guides" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Society Bylaws &amp; Area Guides</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/trends" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Real Estate Price Index &amp; Trends 2026</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/agents" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Licensed Architects &amp; Property Agents</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/forum" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Community Real Estate Q&amp;A Forum</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/partners" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Building Material Manufacturers &amp; Partners</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Architectural &amp; Real Estate Blog (2,000+)</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords-directory" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">10-Cluster Keywords Glossary Hub</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/contact" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Contact Studio &amp; Book Site Visit</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/embed/calculator" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Free Embeddable Construction Calculator</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-          </ul>
-        </div>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            Residential floor plans, luxury interiors, 4K 3D elevations, and commercial fitouts.
+          </p>
+        </router-link>
 
-        <!-- Category 2: Lahore Prime Housing Societies (18 Links) -->
-        <div class="p-5 rounded-3xl bg-slate-50/70 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 space-y-3.5 hover:border-[#C5A880]/50 transition-all shadow-sm">
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-white/10 pb-3">
-            <div class="flex items-center gap-2.5 text-sm font-black text-slate-900 dark:text-white">
-              <div class="w-8 h-8 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/30 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-tree-city text-[#C5A880] text-xs"></i>
-              </div>
-              <span>Lahore Real Estate</span>
-            </div>
-            <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-slate-200/60 dark:bg-white/5 text-slate-600 dark:text-slate-400">18 Societies</span>
+        <router-link
+          to="/portfolio"
+          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 hover:border-[#C5A880] transition-all space-y-2 group"
+        >
+          <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5]">
+            <i class="fa-solid fa-cubes text-[#C5A880]"></i>
+            <span>3D Portfolio</span>
           </div>
-          <ul class="space-y-1 text-slate-600 dark:text-slate-300">
-            <li><router-link to="/properties?city=Lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Lahore Properties for Sale &amp; Rent</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/area-guides?society=dha-lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">DHA Lahore Phase 1 to 9 Building Bylaws</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Houses for Sale in DHA Phase 5 Lahore</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">10 Marla Spanish Villa in DHA Phase 6</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">1 Kanal Modern Palace in DHA Phase 7</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">2 Kanal Presidential Estate in DHA Phase 8</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">1 Kanal Residential Plot DHA Phase 9 Prism</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Bahria+Town" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bahria Town Lahore Sector C &amp; Sector E</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/area-guides?society=bahria-town-lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bahria Town Lahore Master Guide &amp; Rates</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Lake+City" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Lake City Lahore Golf Estate 10 Marla Villas</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Park+View+City" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Park View City Lahore Crystal &amp; Tulip Plots</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Gulberg+Lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Main Boulevard Gulberg III Commercial Plazas</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Model+Town+Lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Model Town Lahore Heritage &amp; Spanish Villas</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=New+Lahore+City" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">New Lahore City Canal Road 3 &amp; 5 Marla Homes</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Central+Park+Lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Central Park Ferozepur Road 10 Marla Plots</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/interior-designers-in-lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Luxury Interior Designers in DHA Lahore</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/house-construction-cost-in-pakistan" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Grey Structure Construction Cost in Lahore</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/best-architects-in-lahore" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">PCATP Best Architects in Lahore Profile</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-          </ul>
-        </div>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            Browse completed 5 Marla, 10 Marla, and 1 Kanal villa elevations and interiors.
+          </p>
+        </router-link>
 
-        <!-- Category 3: Islamabad & Rawalpindi Societies (18 Links) -->
-        <div class="p-5 rounded-3xl bg-slate-50/70 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 space-y-3.5 hover:border-[#C5A880]/50 transition-all shadow-sm">
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-white/10 pb-3">
-            <div class="flex items-center gap-2.5 text-sm font-black text-slate-900 dark:text-white">
-              <div class="w-8 h-8 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/30 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-mountain-city text-[#C5A880] text-xs"></i>
-              </div>
-              <span>Islamabad &amp; Rawalpindi</span>
-            </div>
-            <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-slate-200/60 dark:bg-white/5 text-slate-600 dark:text-slate-400">18 Portals</span>
+        <router-link
+          to="/tools?tab=cost-calc"
+          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 hover:border-[#C5A880] transition-all space-y-2 group"
+        >
+          <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5]">
+            <i class="fa-solid fa-calculator text-[#C5A880]"></i>
+            <span>Cost Calculator</span>
           </div>
-          <ul class="space-y-1 text-slate-600 dark:text-slate-300">
-            <li><router-link to="/properties?city=Islamabad" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Islamabad Luxury Houses &amp; Plots Portal</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?city=Rawalpindi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Rawalpindi Commercial &amp; Residential</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Islamabad" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">DHA Islamabad Phase 2 1 Kanal Villa</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Islamabad" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">DHA Phase 5 Expressway 10 Marla Home</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Islamabad" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">DHA Phase 1 Rawalpindi 1 Kanal House</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Bahria+Enclave" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bahria Enclave Margalla View Homes</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Bahria+Town+Rawalpindi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bahria Town Rawalpindi Phase 7 10M Villa</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Bahria+Town+Rawalpindi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bahria Phase 8 Double Storey 5 Marla</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Bahria+Town+Rawalpindi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Civic Center Bahria Phase 4 Shops</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Gulberg+Greens" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Gulberg Greens 4 Kanal Luxury Farmhouse</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Capital+Smart+City" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Capital Smart City Overseas Prime 10M Plot</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Faisal+Hills" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Faisal Hills Taxila Residential Plots</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Top+City-1" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Top City-1 Airport Metro Connected Plots</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/cda-approved-societies-islamabad-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Complete List of CDA Approved Societies 2026</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/rda-approved-societies-rawalpindi-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">RDA Approved Housing Schemes in Rawalpindi</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/dha-islamabad-building-bylaws-guide" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">DHA Islamabad Compulsory Open Space Bylaws</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/capital-smart-city-noc-masterplan-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Capital Smart City Smart Villa Blueprints</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/bahria-enclave-islamabad-plot-rates-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bahria Enclave Plot Price Trends 2026</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-          </ul>
-        </div>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            Estimate 2026 grey structure and turnkey finishing budgets for your plot size.
+          </p>
+        </router-link>
 
-        <!-- Category 4: Karachi Prime Real Estate & Seafront Locations (16 Links) -->
-        <div class="p-5 rounded-3xl bg-slate-50/70 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 space-y-3.5 hover:border-[#C5A880]/50 transition-all shadow-sm">
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-white/10 pb-3">
-            <div class="flex items-center gap-2.5 text-sm font-black text-slate-900 dark:text-white">
-              <div class="w-8 h-8 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/30 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-water text-[#C5A880] text-xs"></i>
-              </div>
-              <span>Karachi Real Estate</span>
-            </div>
-            <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-slate-200/60 dark:bg-white/5 text-slate-600 dark:text-slate-400">16 Portals</span>
+        <router-link
+          to="/blog"
+          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 hover:border-[#C5A880] transition-all space-y-2 group"
+        >
+          <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5]">
+            <i class="fa-solid fa-book-open text-[#C5A880]"></i>
+            <span>Editorial Guides</span>
           </div>
-          <ul class="space-y-1 text-slate-600 dark:text-slate-300">
-            <li><router-link to="/properties?city=Karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Karachi Properties &amp; Luxury Apartments</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Bahria+Town+Karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bahria Town Precinct 1 250 Sq. Yds Villa</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Bahria+Town+Karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bahria Town Precinct 10A 125 Sq. Yds</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">DHA Karachi Phase 6 Spanish Villa</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=DHA+Karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">DHA Phase 8 Marine Drive Sea View Palace</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Clifton+Karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Clifton Block 4 Sea View Condominiums</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/properties?society=Scheme+33+Karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Scheme 33 Karachi 120 Sq. Yards Leased Plot</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/bahria-town-karachi-2026-rates-update" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bahria Town Karachi Current Rates 2026</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/dha-karachi-phase-8-plot-prices-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">DHA Phase 8 Beachfront Valuation Guide</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/sbca-approved-high-rise-projects-karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">SBCA Approved High-Rise in Clifton</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/scheme-33-karachi-noc-verification" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Scheme 33 KDA Sub-Registrar Lease Check</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/construction-cost-in-karachi-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Construction Cost / Sq Ft in Karachi Coast</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/interior-designers-in-karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Coastal Interior Design &amp; Anti-Rust Specs</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/luxury-villas-karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bespoke Beach House Architectural Plans</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/commercial-architects-karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">SBCA Compliant Commercial Blueprints</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/3d-elevation-karachi" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Elevation Design for 120 &amp; 250 Sq Yds</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-          </ul>
-        </div>
-
-        <!-- Category 5: House Plans, Blueprints & 3D Elevations (17 Links) -->
-        <div class="p-5 rounded-3xl bg-slate-50/70 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 space-y-3.5 hover:border-[#C5A880]/50 transition-all shadow-sm">
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-white/10 pb-3">
-            <div class="flex items-center gap-2.5 text-sm font-black text-slate-900 dark:text-white">
-              <div class="w-8 h-8 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/30 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-shapes text-[#C5A880] text-xs"></i>
-              </div>
-              <span>House Maps &amp; 3D Blueprints</span>
-            </div>
-            <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-slate-200/60 dark:bg-white/5 text-slate-600 dark:text-slate-400">17 Layouts</span>
-          </div>
-          <ul class="space-y-1 text-slate-600 dark:text-slate-300">
-            <li><router-link to="/keywords/3-marla-house-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">3 Marla Modern House Plan (20x35)</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/5-marla-house-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">5 Marla Double Story House (25x45)</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/5-marla-spanish-house-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">5 Marla Spanish Elevation with Terrace</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/7-marla-house-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">7 Marla Contemporary Luxury Plan (30x50)</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/10-marla-house-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">10 Marla Double Story Layout (35x65)</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/10-marla-spanish-villa" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">10 Marla Spanish Villa with Pool</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/1-kanal-house-plan" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">1 Kanal Minimalist Blueprint (50x90)</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/1-kanal-classical-house" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">1 Kanal Classical Victorian Elevation</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/2-kanal-house-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">2 Kanal Presidential Palace &amp; Estate</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/corner-plot-house-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Corner Plot Double Front Elevations</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/basement-house-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Full Basement Design with Waterproofing</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/modern-front-elevation" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">2026 Modern Elevation with Rockwall</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/spanish-front-elevation" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Spanish Elevation with Terracotta Arches</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/commercial-plaza-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">4 &amp; 8 Marla Commercial Plazas</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/farmhouse-design-pakistan" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Modern Farmhouse Plans for Bedian Road</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/swimming-pool-villa-design" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Luxury Villa with Indoor Heated Pool</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/4k-photorealistic-renders" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">4K Day &amp; Night 3D Visualizations</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-          </ul>
-        </div>
-
-        <!-- Category 6: 2026 Construction Costs, Calculators & Official Citations (18 Links) -->
-        <div class="p-5 rounded-3xl bg-slate-50/70 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 space-y-3.5 hover:border-[#C5A880]/50 transition-all shadow-sm">
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-white/10 pb-3">
-            <div class="flex items-center gap-2.5 text-sm font-black text-slate-900 dark:text-white">
-              <div class="w-8 h-8 rounded-xl bg-[#C5A880]/15 border border-[#C5A880]/30 flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-calculator text-[#C5A880] text-xs"></i>
-              </div>
-              <span>2026 Material Rates &amp; Citations</span>
-            </div>
-            <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded-md bg-slate-200/60 dark:bg-white/5 text-slate-600 dark:text-slate-400">18 Guides</span>
-          </div>
-          <ul class="space-y-1 text-slate-600 dark:text-slate-300">
-            <li><router-link to="/tools?tab=cost-calc" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 text-[#8C6A38] dark:text-[#DFC8A5] font-bold transition-all"><span class="truncate">2026 Construction Cost Calculator</span><i class="fa-solid fa-calculator text-[10px] text-[#C5A880] shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/tools?tab=unit-converter" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Marla, Kanal, Sq. Ft &amp; Yards Converter</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/tools?tab=mortgage-calc" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bank Islamic Home Finance EMI Calculator</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/tools?tab=plot-finder" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Society Master Plot Finder &amp; Sector Maps</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/keywords/house-construction-cost-in-pakistan" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">5 Marla Construction Cost Breakdown</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/10-marla-house-construction-cost-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">10 Marla Turnkey Finishing BOQ</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/steel-rate-in-pakistan-today-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Mughal &amp; Amreli Grade 60 Steel Rate</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/cement-bag-price-in-pakistan-today" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Bestway, Lucky &amp; DG Khan Cement Price</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/red-bricks-rate-lahore-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Awal Red Clay Bricks &amp; Sand Rates</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/solar-system-installation-cost-pakistan" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">10kW On-Grid Solar Net-Metering Cost</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/fbr-property-taxes-filer-vs-non-filer-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">FBR Advance Tax &amp; CVT Rates 2026</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/dha-lahore-building-bylaws-2026" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">DHA Lahore 2026 Building Bylaws</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/lda-map-approval-process-guide" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">LDA Online Map Approval &amp; NOC Guide</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/cda-building-regulations-islamabad" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">CDA Islamabad Building Regulations</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/blog/fuel-subsidy-pakistan-2026-policy" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Fuel Subsidy Policy 2026 Review</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/privacy-policy" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Privacy Policy &amp; Compliance</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/terms-of-service" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Terms of Service &amp; Copyrights</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-            <li><router-link to="/disclaimer" class="group flex items-center justify-between py-1.5 px-2.5 rounded-xl hover:bg-slate-200/50 dark:hover:bg-white/5 hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-all font-medium"><span class="truncate">Material Rates Estimation Disclaimer</span><i class="fa-solid fa-angle-right text-[10px] text-slate-400/60 group-hover:text-[#C5A880] group-hover:translate-x-0.5 transition-all shrink-0 ml-1"></i></router-link></li>
-          </ul>
-        </div>
-
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+            Architect-written guides on DHA/Bahria bylaws, kitchens, insulation, and BOQs.
+          </p>
+        </router-link>
       </div>
-
-      <!-- Verified National Authorities & Citations Footprint Banner -->
-      <div class="pt-6 border-t border-slate-200 dark:border-white/10 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
-          <div class="flex items-center gap-2">
-            <i class="fa-solid fa-stamp text-[#C5A880] text-sm"></i>
-            <span class="font-black uppercase text-slate-900 dark:text-white tracking-wider">Official Pakistani Regulatory Standards &amp; Verified Citations:</span>
-          </div>
-          <span class="text-[11px] text-[#8C6A38] dark:text-[#DFC8A5] font-extrabold">100% Compliant with Municipal &amp; Engineering Codes</span>
-        </div>
-
-        <div class="flex flex-wrap items-center gap-2 text-[11px]">
-          <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-            <strong class="text-slate-900 dark:text-white">PCATP:</strong> Pakistan Council of Architects &amp; Town Planners
-          </span>
-          <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-            <strong class="text-slate-900 dark:text-white">PEC:</strong> Pakistan Engineering Council Registered
-          </span>
-          <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-            <strong class="text-slate-900 dark:text-white">LDA:</strong> Lahore Development Authority Approved
-          </span>
-          <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-            <strong class="text-slate-900 dark:text-white">CDA:</strong> Capital Development Authority Islamabad
-          </span>
-          <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-            <strong class="text-slate-900 dark:text-white">RDA:</strong> Rawalpindi Development Authority
-          </span>
-          <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-            <strong class="text-slate-900 dark:text-white">SBCA:</strong> Sindh Building Control Authority
-          </span>
-          <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-            <strong class="text-slate-900 dark:text-white">SBP:</strong> State Bank of Pakistan Islamic Mortgage Rules
-          </span>
-          <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-            <strong class="text-slate-900 dark:text-white">FBR:</strong> Federal Board of Revenue Property Valuations
-          </span>
-          <span class="px-3 py-1 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300">
-            <strong class="text-slate-900 dark:text-white">ASTM / ACI:</strong> Structural Concrete &amp; Steel Grade 60 Codes
-          </span>
-        </div>
-      </div>
-
-      <!-- Quick Action Contact & Hotlines Strip -->
-      <div class="pt-6 border-t border-slate-200 dark:border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-        <div class="flex flex-wrap items-center gap-4 text-slate-500 dark:text-slate-400">
-          <span class="font-extrabold text-slate-900 dark:text-slate-200">Quick Navigation:</span>
-          <router-link to="/forum" class="hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-colors">Forum Q&amp;A</router-link>
-          <span>·</span>
-          <router-link to="/partners" class="hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-colors">Industry Partners</router-link>
-          <span>·</span>
-          <router-link to="/reviews" class="text-amber-500 dark:text-amber-400 hover:underline font-bold">Google Reviews</router-link>
-          <span>·</span>
-          <router-link to="/privacy-policy" class="hover:text-slate-900 dark:hover:text-slate-200 transition-colors">Privacy</router-link>
-          <span>·</span>
-          <router-link to="/terms-of-service" class="hover:text-slate-900 dark:hover:text-slate-200 transition-colors">Terms</router-link>
-          <span>·</span>
-          <router-link to="/disclaimer" class="hover:text-slate-900 dark:hover:text-slate-200 transition-colors">Disclaimer</router-link>
-        </div>
-
-        <div class="flex items-center gap-3">
-          <button 
-            type="button"
-            @click="openWhatsApp('923416887454', 'Assalam-o-Alaikum H&Q Design Services, I would like to consult with an architect.')" 
-            class="px-4 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold flex items-center gap-1.5 cursor-pointer shadow-md transition-all border-0 text-xs"
-          >
-            <i class="fa-brands fa-whatsapp text-sm"></i>
-            <span>WhatsApp Consultation</span>
-          </button>
-          <a 
-            href="tel:03416887454" 
-            class="px-4 py-2.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:border-[#C5A880] transition-all font-bold flex items-center gap-1.5 text-xs"
-          >
-            <i class="fa-solid fa-phone text-xs text-[#C5A880]"></i>
-            <span>0341-6887454</span>
-          </a>
-        </div>
-      </div>
-
     </div>
   </section>
 </template>
-
-<script setup>
-import { openWhatsApp } from '../utils/whatsapp.js'
-</script>

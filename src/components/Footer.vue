@@ -113,9 +113,8 @@
             <li><router-link to="/properties?purpose=Plots" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5"><i class="fa-solid fa-map-location-dot text-[10px] text-[#C5A880]"></i> Plots in DHA Lahore</router-link></li>
             <li><router-link to="/projects" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5"><i class="fa-solid fa-city text-[10px] text-[#C5A880]"></i> New Housing Projects 2026</router-link></li>
             <li><router-link to="/properties?purpose=Commercial" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5"><i class="fa-solid fa-store text-[10px] text-[#C5A880]"></i> Commercial Plazas Gulberg</router-link></li>
-            <li><router-link to="/agents" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5"><i class="fa-solid fa-users-gear text-[10px] text-[#C5A880]"></i> Certified Agents &amp; Architects</router-link></li>
-            <li><router-link to="/forum" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5"><i class="fa-solid fa-comments text-[10px] text-[#C5A880]"></i> Real Estate Forum Q&amp;A</router-link></li>
-            <li><router-link to="/blog" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5"><i class="fa-solid fa-newspaper text-[10px] text-[#C5A880]"></i> Architecture Guides (3,000+)</router-link></li>
+            <li><router-link to="/agents" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5"><i class="fa-solid fa-users-gear text-[10px] text-[#C5A880]"></i> Licensed Architects &amp; Engineers</router-link></li>
+            <li><router-link to="/blog" class="hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5"><i class="fa-solid fa-newspaper text-[10px] text-[#C5A880]"></i> Architecture &amp; Design Guides</router-link></li>
           </ul>
         </div>
 
@@ -187,77 +186,29 @@
 
       </div>
 
-      <!-- INDUSTRY PARTNERS & STRATEGIC COLLABORATIONS -->
-      <div class="p-6 rounded-3xl bg-[#121620] border border-white/10 text-xs space-y-4">
-        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-          <div class="space-y-1">
-            <span class="tecture-tag text-[#C5A880]">
-              STRATEGIC INDUSTRY COLLABORATIONS
-            </span>
-            <h4 class="text-sm font-extrabold text-white">
-              Official Material, Structural Engineering &amp; Technology Partners
-            </h4>
-            <p class="text-xs text-slate-400 max-w-2xl">
-              H&amp;Q Design Services collaborates with verified structural engineers, top building material manufacturers (Mughal &amp; Amreli Steel, DG Cement), premium sanitary brands (Grohe, Kohler), and smart-home automation providers across Pakistan.
-            </p>
-          </div>
-
-          <router-link 
-            to="/partners" 
-            class="px-5 py-3 rounded-full tecture-btn-outline text-xs flex items-center gap-2.5 shrink-0"
-          >
-            <i class="fa-solid fa-handshake text-[#C5A880]"></i>
-            <span>View Partner Network →</span>
-          </router-link>
-        </div>
-
-        <div class="flex flex-wrap items-center gap-x-4 gap-y-2 pt-2 border-t border-white/5 text-[11px] text-slate-400">
-          <span class="font-bold text-slate-300">Industry Directory:</span>
-          <router-link to="/partners" class="text-[#DFC8A5] hover:text-white hover:underline font-bold transition-colors">
-            Certified Structural Engineers
-          </router-link>
-          <span>·</span>
-          <router-link to="/partners" class="hover:text-white transition-colors">
-            Grade 60 Steel &amp; Ready-Mix Suppliers
-          </router-link>
-          <span>·</span>
-          <router-link to="/partners" class="hover:text-white transition-colors">
-            Imported Sanitary &amp; Architectural Glass
-          </router-link>
-          <span>·</span>
-          <router-link to="/keywords-directory" class="text-[#C5A880] hover:underline font-bold transition-colors">
-            Architecture Knowledge Glossary
-          </router-link>
-        </div>
-      </div>
-
-      <!-- Trending Keywords & Architecture Deep Links -->
+      <!-- Featured Editorial Guides -->
       <div class="pt-4 border-t border-white/10 space-y-3">
         <div class="flex items-center justify-between">
-          <h4 class="text-xs font-bold uppercase tracking-[0.16em] text-white">Trending Architectural Searches &amp; Bylaws</h4>
-          <router-link to="/keywords-directory" class="text-xs font-bold text-[#DFC8A5] hover:underline flex items-center gap-1">
-            <span>Browse Complete 10-Cluster Index</span>
+          <h4 class="text-xs font-bold uppercase tracking-[0.16em] text-white">Featured Architecture &amp; Cost Guides</h4>
+          <router-link to="/blog" class="text-xs font-bold text-[#DFC8A5] hover:underline flex items-center gap-1">
+            <span>View All Editorial Guides</span>
             <i class="fa-solid fa-arrow-right text-[10px]"></i>
           </router-link>
         </div>
         <div class="flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-400">
-          <router-link to="/keywords/5-marla-house-design" class="hover:text-[#DFC8A5] transition-colors">5 Marla House Design</router-link>
+          <router-link to="/blog/5-marla-house-construction-cost-lahore-2026" class="hover:text-[#DFC8A5] transition-colors">5 Marla Construction Cost 2026</router-link>
           <span>·</span>
-          <router-link to="/keywords/10-marla-spanish-villa" class="hover:text-[#DFC8A5] transition-colors">10 Marla Spanish Villa</router-link>
+          <router-link to="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="hover:text-[#DFC8A5] transition-colors">DHA Lahore Building Bylaws</router-link>
           <span>·</span>
-          <router-link to="/keywords/1-kanal-house-plan" class="hover:text-[#DFC8A5] transition-colors">1 Kanal Modern House Plan</router-link>
+          <router-link to="/blog/10-marla-modern-house-floor-plan-design-guide" class="hover:text-[#DFC8A5] transition-colors">10 Marla Floor Plan Guide</router-link>
           <span>·</span>
-          <router-link to="/keywords/house-construction-cost-in-pakistan" class="hover:text-[#DFC8A5] transition-colors">House Construction Cost Pakistan 2026</router-link>
+          <router-link to="/blog/1-kanal-luxury-villa-architecture-elevation-guide" class="hover:text-[#DFC8A5] transition-colors">1 Kanal Villa Architecture</router-link>
           <span>·</span>
-          <router-link to="/keywords/interior-designers-in-lahore" class="hover:text-[#DFC8A5] transition-colors">Interior Designers in Lahore</router-link>
+          <router-link to="/blog/luxury-kitchen-interior-design-materials-pakistan" class="hover:text-[#DFC8A5] transition-colors">Modern Kitchen Materials</router-link>
           <span>·</span>
-          <router-link to="/keywords/architects-in-dha-lahore" class="hover:text-[#DFC8A5] transition-colors">Architects in DHA Lahore</router-link>
+          <router-link to="/area-guides" class="hover:text-[#DFC8A5] transition-colors">Society Area Guides</router-link>
           <span>·</span>
-          <router-link to="/keywords/3d-house-elevation-design" class="hover:text-[#DFC8A5] transition-colors">3D House Elevation Design</router-link>
-          <span>·</span>
-          <router-link to="/area-guides" class="hover:text-[#DFC8A5] transition-colors">DHA &amp; Bahria Town Bylaws</router-link>
-          <span>·</span>
-          <router-link to="/tools?tab=cost-calc" class="hover:text-[#DFC8A5] transition-colors">Grey Structure Cost 2026</router-link>
+          <router-link to="/tools?tab=cost-calc" class="hover:text-[#DFC8A5] transition-colors">Construction Cost Calculator</router-link>
           <span>·</span>
           <router-link to="/case-studies" class="hover:text-[#DFC8A5] transition-colors">Completed Case Studies</router-link>
           <span>·</span>

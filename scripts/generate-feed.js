@@ -18,8 +18,8 @@ const getBaseUrl = () => {
 }
 
 const baseUrl = getBaseUrl()
-const feedBlogs = allBlogs.slice(0, 500)
-const feedKeywords = allFlatKeywords.slice(0, 200)
+const feedBlogs = allBlogs.slice(0, 50)
+const feedKeywords = []
 
 const escapeXml = (unsafe) => {
   if (!unsafe) return ''
@@ -52,7 +52,7 @@ let xml = `<?xml version="1.0" encoding="UTF-8" ?>
 <channel>
   <title>${escapeXml('H&Q Design Services | Architecture & Interior Design Studio Lahore')}</title>
   <link>${baseUrl}</link>
-  <description>${escapeXml("Pakistan's premier architecture & interior design studio in Lahore. 3,000+ architectural guides, 3D elevation renders, and floor plans in DHA, Gulberg, & Bahria Town.")}</description>
+  <description>${escapeXml("Pakistan's premier architecture & interior design studio in Lahore. Original architectural guides, 3D elevation renders, building bylaws, and floor plans in DHA, Gulberg, & Bahria Town.")}</description>
   <language>en</language>
   <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
   <atom:link href="${baseUrl}/feed.xml" rel="self" type="application/rss+xml" />
