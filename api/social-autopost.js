@@ -2,7 +2,7 @@ import SocialPostLog from './models/SocialPostLog.js';
 import { allBlogs } from '../src/data/blogData.js';
 
 const SITE_URL = (process.env.SITE_URL || 'https://www.hqdesignservices.com').replace(/\/$/, '');
-const FB_PAGE_ID = process.env.FB_PAGE_ID || '100063665456115';
+const FB_PAGE_ID = process.env.FB_PAGE_ID || '473657479322224';
 const FB_PAGE_ACCESS_TOKEN = process.env.FB_PAGE_ACCESS_TOKEN || '';
 const PINTEREST_ACCESS_TOKEN = process.env.PINTEREST_ACCESS_TOKEN || '';
 const PINTEREST_BOARD_ID = process.env.PINTEREST_BOARD_ID || '';

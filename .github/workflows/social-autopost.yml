@@ -42,7 +42,7 @@ jobs:
       - name: Publish next batch of blogs to Facebook & Pinterest
         env:
           SITE_URL: https://www.hqdesignservices.com
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || '100063665456115' }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || '473657479322224' }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
           PINTEREST_BOARD_ID: ${{ secrets.PINTEREST_BOARD_ID }}
