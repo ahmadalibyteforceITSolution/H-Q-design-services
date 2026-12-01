@@ -101,7 +101,7 @@
             </a>
             <!-- Pinterest -->
             <a 
-              :href="'https://pinterest.com/pin/create/button/?url=' + encodeURIComponent(currentUrl) + '&media=' + encodeURIComponent(activePost.image) + '&description=' + encodeURIComponent(activePost.title)" 
+              :href="buildPinterestShareUrl(activePost, currentUrl)" 
               target="_blank" 
               rel="noopener noreferrer"
               class="w-10 h-10 rounded-2xl flex items-center justify-center bg-red-600 hover:bg-red-500 hover:scale-105 active:scale-95 transition-all text-white text-base shadow-sm cursor-pointer"
@@ -329,6 +329,7 @@ import { allBlogs, generateArticleContent, getCategoryForKeyword, architectureIm
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import PropertyDetailModal from '../components/PropertyDetailModal.vue'
 import AdSenseUnit from '../components/AdSenseUnit.vue'
+import { buildPinterestShareUrl } from '../utils/pinterest.js'
 
 defineEmits(['open-start-project'])
 

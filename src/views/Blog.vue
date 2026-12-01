@@ -118,7 +118,7 @@
                 <i class="fa-brands fa-facebook-f"></i>
               </a>
               <a 
-                :href="'https://pinterest.com/pin/create/button/?url=' + encodeURIComponent('https://www.hqdesignservices.com/blog/' + post.slug) + '&media=' + encodeURIComponent(post.image) + '&description=' + encodeURIComponent(post.title + ' - ' + post.excerpt)"
+                :href="buildPinterestShareUrl(post, 'https://www.hqdesignservices.com/blog/' + post.slug)"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="w-7 h-7 rounded-lg flex items-center justify-center bg-red-600 hover:bg-red-500 text-white text-xs transition-colors"
@@ -214,6 +214,7 @@ import { allBlogs } from '../data/blogData.js'
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import AdSenseUnit from '../components/AdSenseUnit.vue'
 import { openWhatsApp } from '../utils/whatsapp.js'
+import { buildPinterestShareUrl } from '../utils/pinterest.js'
 
 const searchQuery = ref('')
 const selectedCat = ref('All')

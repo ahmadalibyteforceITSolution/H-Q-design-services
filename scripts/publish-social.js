@@ -3,6 +3,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { allBlogs } from '../src/data/blogData.js'
+import { toPinterestVerticalImage, getPinterestBoardForPost, buildPinterestPinDescription } from '../src/utils/pinterest.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -14,7 +15,7 @@ const FB_PAGE_ID = cleanEnv(process.env.FB_PAGE_ID) || '473657479322224'
 const FB_PAGE_ACCESS_TOKEN = cleanEnv(process.env.FB_PAGE_ACCESS_TOKEN)
 const PINTEREST_ACCESS_TOKEN = cleanEnv(process.env.PINTEREST_ACCESS_TOKEN)
 const PINTEREST_BOARD_ID = cleanEnv(process.env.PINTEREST_BOARD_ID)
-const PINTEREST_BOARD_NAME = process.env.PINTEREST_BOARD_NAME || 'H&Q Architecture & House Designs Lahore'
+const PINTEREST_BOARD_NAME = cleanEnv(process.env.PINTEREST_BOARD_NAME)
 
 const STATE_FILE = path.join(projectRoot, '.social-published.json')
 const EXPORT_DIR = path.join(projectRoot, 'social-exports')
@@ -87,9 +88,8 @@ const buildFacebookPayload = (post) => {
 
 const buildPinterestPayload = (post) => {
   const url = `${SITE_URL}/blog/${post.slug}`
-  const hashtags = buildHashtags(post)
   const title = post.title.slice(0, 100)
-  const description = `${post.excerpt} ${hashtags} | H&Q Design Services Lahore (0341-6887454)`.slice(0, 500)
+  const description = buildPinterestPinDescription(post)
   return {
     board_id: PINTEREST_BOARD_ID,
     title,
@@ -98,7 +98,7 @@ const buildPinterestPayload = (post) => {
     alt_text: `${post.title} by H&Q Design Services Lahore`,
     media_source: {
       source_type: 'image_url',
-      url: post.image
+      url: toPinterestVerticalImage(post.image)
     }
   }
 }
@@ -126,13 +126,15 @@ const runExportCsv = () => {
     const isoDate = scheduleDate.toISOString().slice(0, 16).replace('T', ' ')
 
     const pinTitle = post.title.slice(0, 100)
-    const pinDesc = `${post.excerpt} ${hashtags}`.slice(0, 500)
+    const pinDesc = buildPinterestPinDescription(post)
+    const pinBoard = getPinterestBoardForPost(post, PINTEREST_BOARD_NAME)
+    const pinImage = toPinterestVerticalImage(post.image)
     const pinKeywords = [post.keyword, post.category, 'Architect in Lahore', 'House Design Pakistan', '3D Front Elevation', 'H&Q Design Services'].filter(Boolean).join(', ')
 
     pinRows.push([
       csvEscape(pinTitle),
-      csvEscape(post.image),
-      csvEscape(PINTEREST_BOARD_NAME),
+      csvEscape(pinImage),
+      csvEscape(pinBoard),
       csvEscape(''),
       csvEscape(pinDesc),
       csvEscape(url),

@@ -1,5 +1,6 @@
 import SocialPostLog from './models/SocialPostLog.js';
 import { allBlogs } from '../src/data/blogData.js';
+import { toPinterestVerticalImage, buildPinterestPinDescription } from '../src/utils/pinterest.js';
 
 const cleanToken = (val) => String(val || '').trim().replace(/^["']|["']$/g, '');
 const SITE_URL = (process.env.SITE_URL || 'https://www.hqdesignservices.com').replace(/\/$/, '');
@@ -107,16 +108,15 @@ const publishFacebook = async (post) => {
 
 const publishPinterest = async (post) => {
   const url = `${SITE_URL}/blog/${post.slug}`;
-  const hashtags = buildHashtags(post);
   const payload = {
     board_id: PINTEREST_BOARD_ID,
     title: post.title.slice(0, 100),
-    description: `${post.excerpt} ${hashtags} | H&Q Design Services Lahore`.slice(0, 500),
+    description: buildPinterestPinDescription(post),
     link: url,
     alt_text: `${post.title} - H&Q Design Services Lahore`,
     media_source: {
       source_type: 'image_url',
-      url: post.image,
+      url: toPinterestVerticalImage(post.image),
     },
   };
 

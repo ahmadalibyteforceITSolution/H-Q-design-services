@@ -3,6 +3,7 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 import { allBlogs, architectureImages, getCategoryForKeyword } from '../src/data/blogData.js'
 import { allFlatKeywords, slugifyKeyword } from '../src/data/keywordsData.js'
+import { toPinterestVerticalImage, buildPinterestPinDescription, getPinterestBoardForPost } from '../src/utils/pinterest.js'
 
 // Setup path equivalents in ES Modules
 const __filename = fileURLToPath(import.meta.url)
@@ -113,3 +114,49 @@ if (fs.existsSync(distDir)) {
   fs.writeFileSync(path.join(distDir, 'feed.xml'), xml, 'utf8')
 }
 console.log(`Successfully generated RSS feed with ${addedFeedUrls.size} unique items in public/feed.xml.`)
+
+// Generate dedicated Pinterest RSS Auto-Publish feed (2:3 vertical 1000x1500 images + board categories)
+let pinXml = `<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>${escapeXml('H&Q Design Services | 3D Elevations, House Plans & Luxury Interiors')}</title>
+  <link>${baseUrl}/blog</link>
+  <description>${escapeXml('Daily 3D front elevations, 5 Marla, 10 Marla & 1 Kanal house plans, and luxury interior architecture by H&Q Design Services Lahore (0341-6887454).')}</description>
+  <language>en</language>
+  <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+  <atom:link href="${baseUrl}/pinterest-feed.xml" rel="self" type="application/rss+xml" />
+`
+
+const addedPinUrls = new Set()
+allBlogs.slice(0, 500).forEach(b => {
+  const itemLink = `${baseUrl}/blog/${b.slug}`
+  if (addedPinUrls.has(itemLink)) return
+  addedPinUrls.add(itemLink)
+
+  const pubDate = formatRfc822(b.date)
+  const pinImg = toPinterestVerticalImage(b.image || `${baseUrl}/logo.png`)
+  const pinDesc = buildPinterestPinDescription(b)
+  const boardCat = getPinterestBoardForPost(b)
+
+  pinXml += `  <item>
+    <title>${escapeXml(b.title.slice(0, 100))}</title>
+    <link>${itemLink}</link>
+    <guid isPermaLink="true">${itemLink}</guid>
+    <pubDate>${pubDate}</pubDate>
+    <category>${escapeXml(boardCat)}</category>
+    <description>${escapeXml(pinDesc)}</description>
+    <enclosure url="${escapeXml(pinImg)}" type="image/jpeg" length="0" />
+    <media:content url="${escapeXml(pinImg)}" medium="image" type="image/jpeg" width="1000" height="1500" />
+  </item>
+`
+})
+
+pinXml += `</channel>
+</rss>
+`
+
+fs.writeFileSync(path.join(projectRoot, 'public/pinterest-feed.xml'), pinXml, 'utf8')
+if (fs.existsSync(distDir)) {
+  fs.writeFileSync(path.join(distDir, 'pinterest-feed.xml'), pinXml, 'utf8')
+}
+console.log(`Successfully generated Pinterest RSS feed with ${addedPinUrls.size} vertical-image pins in public/pinterest-feed.xml.`)
