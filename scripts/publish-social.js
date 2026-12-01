@@ -28,6 +28,7 @@ const getArg = (prefix, fallback = null) => {
 const hasFlag = (flag) => args.includes(flag)
 
 const modeExport = hasFlag('--export')
+const modeStagger = hasFlag('--stagger')
 const modeCommentExisting = hasFlag('--comment-existing')
 const dryRun = hasFlag('--dry-run')
 const platform = (getArg('--platform', 'all') || 'all').toLowerCase()
@@ -123,7 +124,7 @@ const runExportCsv = () => {
     const url = `${SITE_URL}/blog/${post.slug}`
     const hashtags = buildHashtags(post)
     const scheduleDate = new Date(startDate.getTime() + idx * 4 * 60 * 60 * 1000) // staggered every 4 hours
-    const isoDate = scheduleDate.toISOString().slice(0, 16).replace('T', ' ')
+    const isoDate = modeStagger ? scheduleDate.toISOString().slice(0, 16).replace('T', ' ') : ''
 
     const pinTitle = post.title.slice(0, 100)
     const pinDesc = buildPinterestPinDescription(post)
