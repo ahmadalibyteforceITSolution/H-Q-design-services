@@ -462,6 +462,9 @@ watchEffect(() => {
     setMetaProp('og:image', pageImage)
     setMetaProp('og:url', canonicalUrl)
     setMetaProp('og:type', 'article')
+    setMetaProp('article:author', 'H&Q Design Services')
+    setMetaProp('article:section', post.category || 'Architecture')
+    setMetaProp('article:published_time', '2026-08-01T08:00:00+05:00')
 
     // Twitter Card Tags
     const setMetaName = (name, content) => {

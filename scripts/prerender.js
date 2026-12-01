@@ -660,6 +660,9 @@ const renderSingleBlog = (b, slugOverride = null) => {
   }
 
   const schemasHtml = `
+    <meta property="article:author" content="H&amp;Q Design Services" />
+    <meta property="article:section" content="${escapeXml(b.category)}" />
+    <meta property="article:published_time" content="2026-08-01T08:00:00+05:00" />
     <script type="application/ld+json">${JSON.stringify(blogPostingSchema)}</script>
     <script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>
   `
