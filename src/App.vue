@@ -47,36 +47,36 @@
       @open="showLeadModal = true" 
     />
 
-    <!-- Mobile High-Converting Sticky Bottom Lead Bar (Powers 50 Leads / Day on Mobile) -->
+    <!-- Mobile High-Converting Sticky Bottom Lead Bar -->
     <div 
       v-if="!route.meta?.hideHeaderFooter"
-      class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#0B0E14]/95 backdrop-blur-xl border-t border-[#C5A880]/30 px-3 py-2 flex items-center justify-between gap-2 shadow-2xl"
+      class="md:hidden fixed bottom-0 left-0 right-0 z-50 grid grid-cols-4 bg-white dark:bg-[#0B0E14] border-t border-slate-200 dark:border-white/10 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]"
     >
       <a 
         href="tel:03416887454"
-        class="flex-1 py-2.5 px-2 rounded-xl bg-slate-900 border border-white/10 text-white text-[11px] font-black flex items-center justify-center gap-1.5 shadow active:scale-95 transition-all text-center"
+        class="col-span-1 flex flex-col items-center justify-center gap-1 py-2.5 bg-white dark:bg-[#0B0E14] text-[#0F2426] dark:text-slate-100 active:bg-slate-100 dark:active:bg-white/5 transition-colors"
       >
-        <i class="fa-solid fa-phone text-[#C5A880] text-xs"></i>
-        <span>Call Architect</span>
+        <i class="fa-solid fa-phone text-lg"></i>
+        <span class="text-xs font-bold leading-tight">Call</span>
       </a>
 
       <a 
         href="https://api.whatsapp.com/send/?phone=923416887454&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0"
         target="_blank"
         rel="noopener noreferrer"
-        class="flex-1 py-2.5 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-black flex items-center justify-center gap-1.5 shadow-lg active:scale-95 transition-all text-center border border-emerald-400/40"
+        class="col-span-2 flex flex-col items-center justify-center gap-1 py-2.5 bg-[#107C38] hover:bg-[#0D682F] active:bg-[#0B5A28] text-white transition-colors"
       >
-        <i class="fa-brands fa-whatsapp text-sm"></i>
-        <span>WhatsApp</span>
+        <i class="fa-brands fa-whatsapp text-xl"></i>
+        <span class="text-xs font-bold leading-tight tracking-wide">WhatsApp us</span>
       </a>
 
       <button 
         type="button"
         @click="showLeadModal = true"
-        class="flex-1 py-2.5 px-2 rounded-xl tecture-btn-gold text-[11px] font-black flex items-center justify-center gap-1.5 shadow active:scale-95 transition-all text-center cursor-pointer"
+        class="col-span-1 flex flex-col items-center justify-center gap-1 py-2.5 bg-white dark:bg-[#0B0E14] text-[#0F2426] dark:text-slate-100 active:bg-slate-100 dark:active:bg-white/5 transition-colors cursor-pointer"
       >
-        <i class="fa-solid fa-calculator text-[10px]"></i>
-        <span>Get BOQ Quote</span>
+        <i class="fa-regular fa-calendar-check text-lg"></i>
+        <span class="text-xs font-bold leading-tight">Book</span>
       </button>
     </div>
 
