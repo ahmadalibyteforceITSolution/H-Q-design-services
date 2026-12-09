@@ -11,6 +11,9 @@
             <img 
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
+              width="35"
+              height="36"
+              decoding="async"
               class="h-9 w-auto object-contain drop-shadow-md shrink-0"
             />
             <div class="flex flex-col min-w-0">
@@ -183,6 +186,9 @@
             <img 
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
+              width="55"
+              height="56"
+              decoding="async"
               class="h-12 xl:h-14 w-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-300"
             />
           </router-link>
@@ -324,7 +330,7 @@
     >
       <div class="pb-3 border-b border-slate-200 dark:border-white/10 flex items-center justify-between">
         <div class="flex items-center gap-2">
-          <img :src="logoImg" alt="H&Q Logo" class="h-8 w-auto object-contain" />
+          <img :src="logoImg" alt="H&Q Logo" width="31" height="32" decoding="async" class="h-8 w-auto object-contain" />
           <span class="text-xs font-black tracking-wider text-slate-900 dark:text-white">H&amp;Q DESIGN SERVICES</span>
         </div>
         <span class="text-[10px] text-[#C5A880] font-bold">ARCHITECTURE STUDIO</span>

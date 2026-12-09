@@ -13,6 +13,13 @@ export default defineConfig({
     port: 3000
   },
   build: {
-    emptyOutDir: false
+    emptyOutDir: false,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          'vue-vendor': ['vue', 'vue-router', '@vueuse/head']
+        }
+      }
+    }
   }
 })

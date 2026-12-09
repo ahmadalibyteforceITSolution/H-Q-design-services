@@ -31,10 +31,10 @@
     <ChatBot v-if="!route.meta?.hideHeaderFooter" />
 
     <!-- Multi-step Lead Consultation Modal -->
-    <StartProjectModal v-if="!route.meta?.hideHeaderFooter" :isOpen="showModal" @close="showModal = false" />
+    <StartProjectModal v-if="!route.meta?.hideHeaderFooter && showModal" :isOpen="showModal" @close="showModal = false" />
 
     <!-- Add Property / Post Project Modal -->
-    <AddPropertyModal v-if="!route.meta?.hideHeaderFooter" :isOpen="showAddPropertyModal" @close="showAddPropertyModal = false" />
+    <AddPropertyModal v-if="!route.meta?.hideHeaderFooter && showAddPropertyModal" :isOpen="showAddPropertyModal" @close="showAddPropertyModal = false" />
 
     <!-- Floating Quick Contact & Social Sidebar (All Pages) -->
     <FloatingSideBar v-if="!route.meta?.hideHeaderFooter" @open-start-project="showLeadModal = true" />
@@ -98,15 +98,16 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { ref, defineAsyncComponent } from 'vue'
 import { useRoute } from 'vue-router'
 import Navbar from './components/Navbar.vue'
-import Footer from './components/Footer.vue'
-import ChatBot from './components/ChatBot.vue'
-import StartProjectModal from './components/StartProjectModal.vue'
-import AddPropertyModal from './components/AddPropertyModal.vue'
-import FloatingSideBar from './components/FloatingSideBar.vue'
-import LeadPopupModal from './components/LeadPopupModal.vue'
+
+const Footer = defineAsyncComponent(() => import('./components/Footer.vue'))
+const ChatBot = defineAsyncComponent(() => import('./components/ChatBot.vue'))
+const StartProjectModal = defineAsyncComponent(() => import('./components/StartProjectModal.vue'))
+const AddPropertyModal = defineAsyncComponent(() => import('./components/AddPropertyModal.vue'))
+const FloatingSideBar = defineAsyncComponent(() => import('./components/FloatingSideBar.vue'))
+const LeadPopupModal = defineAsyncComponent(() => import('./components/LeadPopupModal.vue'))
 
 const showModal = ref(false)
 const showAddPropertyModal = ref(false)

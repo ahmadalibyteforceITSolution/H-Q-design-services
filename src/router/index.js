@@ -1,29 +1,29 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Home from '../views/Home.vue'
-import About from '../views/About.vue'
-import Services from '../views/Services.vue'
-import Portfolio from '../views/Portfolio.vue'
-import CaseStudies from '../views/CaseStudies.vue'
-import Blog from '../views/Blog.vue'
-import BlogPostDetail from '../views/BlogPostDetail.vue'
-import Contact from '../views/Contact.vue'
-import Properties from '../views/Properties.vue'
-import Tools from '../views/Tools.vue'
-import NewProjects from '../views/NewProjects.vue'
-import AreaGuides from '../views/AreaGuides.vue'
-import MarketTrends from '../views/MarketTrends.vue'
-import Agents from '../views/Agents.vue'
-import Forum from '../views/Forum.vue'
-import BacklinksHub from '../views/BacklinksHub.vue'
-import KeywordsDirectory from '../views/KeywordsDirectory.vue'
-import PrivacyPolicy from '../views/PrivacyPolicy.vue'
-import TermsOfService from '../views/TermsOfService.vue'
-import Disclaimer from '../views/Disclaimer.vue'
-import KeywordDetail from '../views/KeywordDetail.vue'
-import EmbedCalculator from '../views/EmbedCalculator.vue'
-import Reviews from '../views/Reviews.vue'
-import NotFound from '../views/NotFound.vue'
-import { getKeywordBySlug, slugifyKeyword } from '../data/keywordsData.js'
+
+const About = () => import('../views/About.vue')
+const Services = () => import('../views/Services.vue')
+const Portfolio = () => import('../views/Portfolio.vue')
+const CaseStudies = () => import('../views/CaseStudies.vue')
+const Blog = () => import('../views/Blog.vue')
+const BlogPostDetail = () => import('../views/BlogPostDetail.vue')
+const Contact = () => import('../views/Contact.vue')
+const Properties = () => import('../views/Properties.vue')
+const Tools = () => import('../views/Tools.vue')
+const NewProjects = () => import('../views/NewProjects.vue')
+const AreaGuides = () => import('../views/AreaGuides.vue')
+const MarketTrends = () => import('../views/MarketTrends.vue')
+const Agents = () => import('../views/Agents.vue')
+const Forum = () => import('../views/Forum.vue')
+const BacklinksHub = () => import('../views/BacklinksHub.vue')
+const KeywordsDirectory = () => import('../views/KeywordsDirectory.vue')
+const PrivacyPolicy = () => import('../views/PrivacyPolicy.vue')
+const TermsOfService = () => import('../views/TermsOfService.vue')
+const Disclaimer = () => import('../views/Disclaimer.vue')
+const KeywordDetail = () => import('../views/KeywordDetail.vue')
+const EmbedCalculator = () => import('../views/EmbedCalculator.vue')
+const Reviews = () => import('../views/Reviews.vue')
+const NotFound = () => import('../views/NotFound.vue')
 
 const routes = [
   {
@@ -297,7 +297,7 @@ const router = createRouter({
 })
 
 // Dynamic Canonical Tag & Meta Management Guard for 100% SEO Indexing
-router.afterEach((to) => {
+router.afterEach(async (to) => {
   const envUrl = import.meta.env.VITE_SITE_URL
   const baseUrl = (envUrl && !envUrl.includes('vercel.app')) ? envUrl.replace(/\/$/, '') : 'https://www.hqdesignservices.com'
   const cleanPath = to.path === '/' ? '/' : to.path.replace(/\/+$/, '')
@@ -316,8 +316,9 @@ router.afterEach((to) => {
     robotsMeta.setAttribute('content', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')
   }
 
-  // Dynamic Keyword Detail metadata resolution
+  // Dynamic Keyword Detail metadata resolution (loaded on demand)
   if (to.name === 'KeywordDetail' && to.params.slug) {
+    const { getKeywordBySlug, slugifyKeyword } = await import('../data/keywordsData.js')
     const kw = getKeywordBySlug(to.params.slug)
     if (kw) {
       const slug = slugifyKeyword(kw)

@@ -19,10 +19,14 @@
         ]"
       >
         <img 
+          v-if="loadedSlides.has(idx)"
           :src="slide.image" 
           :alt="slide.titlePart1 + ' ' + slide.titlePart2" 
           width="1920"
           height="1080"
+          :fetchpriority="idx === 0 ? 'high' : 'auto'"
+          :loading="idx === 0 ? 'eager' : 'lazy'"
+          decoding="async"
           :class="[
             'w-full h-full object-cover object-center transition-transform duration-[7000ms] ease-out',
             currentSlide === idx ? 'scale-105' : 'scale-100'
@@ -463,8 +467,12 @@
         <div class="lg:col-span-6 relative">
           <div class="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl group">
             <img 
-              src="/images/portfolio/interior_render_01.jpg" 
+              src="/images/portfolio/interior_render_01.webp" 
               alt="H&Q Architectural Studio Lahore" 
+              width="1000"
+              height="647"
+              loading="lazy"
+              decoding="async"
               class="w-full h-[400px] sm:h-[480px] object-cover group-hover:scale-105 transition-transform duration-700"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-[#0B0E14] via-transparent to-transparent pointer-events-none"></div>
@@ -922,7 +930,7 @@
         
         <div class="rounded-3xl tecture-card overflow-hidden flex flex-col justify-between group">
           <div class="relative h-72 overflow-hidden bg-black">
-            <img src="/images/portfolio/ATTIBI.jpg" alt="Modern 10 Marla Luxury Villa Elevation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <img src="/images/portfolio/ATTIBI.webp" alt="Modern 10 Marla Luxury Villa Elevation" width="1400" height="998" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
             <div class="absolute top-4 left-4 px-3.5 py-1 rounded-full tecture-btn-gold text-[10px]">
               10 Marla (35x70)
             </div>
@@ -948,7 +956,7 @@
 
         <div class="rounded-3xl tecture-card overflow-hidden flex flex-col justify-between group">
           <div class="relative h-72 overflow-hidden bg-black">
-            <img src="/images/portfolio/interior_render_08.jpg" alt="Executive Club Lounge & Cigar Salon" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <img src="/images/portfolio/interior_render_08.webp" alt="Executive Club Lounge & Cigar Salon" width="1000" height="645" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
             <div class="absolute top-4 left-4 px-3.5 py-1 rounded-full tecture-btn-gold text-[10px]">
               Executive Lounge
             </div>
@@ -974,7 +982,7 @@
 
         <div class="rounded-3xl tecture-card overflow-hidden flex flex-col justify-between group">
           <div class="relative h-72 overflow-hidden bg-black">
-            <img src="/images/portfolio/interior_render_04.jpg" alt="Grand Master Bedroom Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <img src="/images/portfolio/interior_render_04.webp" alt="Grand Master Bedroom Suite" width="1400" height="881" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
             <div class="absolute top-4 left-4 px-3.5 py-1 rounded-full tecture-btn-gold text-[10px]">
               Master Suite
             </div>
@@ -1079,14 +1087,13 @@
 </template>
 
 <script setup>
-import { ref, reactive, computed, onMounted, onUnmounted, nextTick } from 'vue'
+import { ref, reactive, computed, onMounted, onUnmounted, defineAsyncComponent } from 'vue'
 import { useRouter } from 'vue-router'
 import { openWhatsApp } from '../utils/whatsapp.js'
-import GoogleReviews from '../components/GoogleReviews.vue'
-import InternalLinkingHub from '../components/InternalLinkingHub.vue'
-import AdSenseUnit from '../components/AdSenseUnit.vue'
-import { gsap } from 'gsap'
-import { ScrollTrigger } from 'gsap/ScrollTrigger'
+
+const GoogleReviews = defineAsyncComponent(() => import('../components/GoogleReviews.vue'))
+const InternalLinkingHub = defineAsyncComponent(() => import('../components/InternalLinkingHub.vue'))
+const AdSenseUnit = defineAsyncComponent(() => import('../components/AdSenseUnit.vue'))
 
 defineEmits(['open-start-project'])
 
@@ -1132,11 +1139,6 @@ const resetHeroQuery = () => {
   heroQuerySubmitted.value = false
 }
 
-// Register ScrollTrigger if in browser
-if (typeof window !== 'undefined') {
-  gsap.registerPlugin(ScrollTrigger)
-}
-
 // 1. Tecture Hero Slider Data - Service Business Focus
 const heroSlides = [
   {
@@ -1146,7 +1148,7 @@ const heroSlides = [
     titlePart1: 'Visionary Architectural',
     titlePart2: 'Design & Engineering Services',
     description: 'Licensed PCATP architects & PEC structural engineers in Lahore. Specializing in luxury 5 Marla, 10 Marla, 1 Kanal and 2 Kanal villas, guaranteed LDA/DHA approved submission drawings, and precision BIM modeling.',
-    image: '/images/portfolio/hero_landmark_building.jpg'
+    image: '/images/portfolio/hero_landmark_building.webp'
   },
   {
     id: 2,
@@ -1155,7 +1157,7 @@ const heroSlides = [
     titlePart1: 'Bespoke Interior',
     titlePart2: 'Architecture & Styling Services',
     description: 'Transforming luxury residences in DHA & Gulberg with curated Italian Calacatta marble, acoustic woodwork, architectural lighting plans, bespoke wardrobe joinery, and turnkey execution.',
-    image: '/images/portfolio/interior_render_04.jpg'
+    image: '/images/portfolio/interior_render_04.webp'
   },
   {
     id: 3,
@@ -1164,7 +1166,7 @@ const heroSlides = [
     titlePart1: 'Photorealistic 4K',
     titlePart2: '3D Elevations & Virtual Reality',
     description: 'Experience your dream villa in cinematic 4K Lumion and 3ds Max before laying a single brick. Spanish, Contemporary Modern, Classical, and Minimalist exterior facades with exact daylight and night illumination.',
-    image: '/images/portfolio/ATTIBI.jpg'
+    image: '/images/portfolio/ATTIBI.webp'
   },
   {
     id: 4,
@@ -1173,11 +1175,12 @@ const heroSlides = [
     titlePart1: 'Turnkey Construction',
     titlePart2: '& Complete Home Remodeling',
     description: 'End-to-end engineering execution in Lahore from grey structure to opulent turnkey handover with transparent bill of quantities (BOQ), Grade-60 steel, OPC cement, and rigorous site supervision.',
-    image: '/images/portfolio/NAHD.jpg'
+    image: '/images/portfolio/NAHD.webp'
   }
 ]
 
 const currentSlide = ref(0)
+const loadedSlides = reactive(new Set([0]))
 let autoplayInterval = null
 const heroSectionRef = ref(null)
 
@@ -1189,51 +1192,22 @@ const statNumbers = ref({
   approval: 100
 })
 
-const animateSlideWithGsap = () => {
-  if (typeof window === 'undefined') return
-  nextTick(() => {
-    const tl = gsap.timeline()
-    tl.fromTo('.gsap-hero-tag', 
-      { y: -15, opacity: 0 }, 
-      { y: 0, opacity: 1, duration: 0.5, ease: 'power2.out' }
-    )
-    .fromTo('.gsap-hero-title1', 
-      { y: 35, opacity: 0 }, 
-      { y: 0, opacity: 1, duration: 0.7, ease: 'power3.out' }, 
-      '-=0.3'
-    )
-    .fromTo('.gsap-hero-title2', 
-      { y: 35, opacity: 0 }, 
-      { y: 0, opacity: 1, duration: 0.7, ease: 'power3.out' }, 
-      '-=0.5'
-    )
-    .fromTo('.gsap-hero-desc', 
-      { y: 25, opacity: 0 }, 
-      { y: 0, opacity: 1, duration: 0.6, ease: 'power2.out' }, 
-      '-=0.4'
-    )
-    .fromTo('.gsap-hero-ctas', 
-      { y: 20, opacity: 0 }, 
-      { y: 0, opacity: 1, duration: 0.6, ease: 'power2.out' }, 
-      '-=0.3'
-    )
-  })
-}
-
 const nextSlide = () => {
-  currentSlide.value = (currentSlide.value + 1) % heroSlides.length
-  animateSlideWithGsap()
+  const next = (currentSlide.value + 1) % heroSlides.length
+  loadedSlides.add(next)
+  currentSlide.value = next
 }
 
 const prevSlide = () => {
-  currentSlide.value = (currentSlide.value - 1 + heroSlides.length) % heroSlides.length
-  animateSlideWithGsap()
+  const prev = (currentSlide.value - 1 + heroSlides.length) % heroSlides.length
+  loadedSlides.add(prev)
+  currentSlide.value = prev
 }
 
 const goToSlide = (idx) => {
   if (currentSlide.value === idx) return
+  loadedSlides.add(idx)
   currentSlide.value = idx
-  animateSlideWithGsap()
 }
 
 const startAutoplay = () => {
@@ -1300,88 +1274,30 @@ Estimated Budget: ${computedEstimate.value}`
 
 onMounted(() => {
   startAutoplay()
-  animateSlideWithGsap()
 
-  if (typeof window !== 'undefined') {
-    nextTick(() => {
-      // 1. GSAP Animation for Service Cards (ALWAYS visible, smooth entrance without black holes)
-      const serviceCards = document.querySelectorAll('.gsap-service-card')
-      if (serviceCards.length > 0) {
-        if ('IntersectionObserver' in window) {
-          const serviceObserver = new IntersectionObserver((entries, obs) => {
-            entries.forEach(entry => {
-              if (entry.isIntersecting) {
-                gsap.fromTo(serviceCards, 
-                  { opacity: 0.7, y: 18 },
-                  { opacity: 1, y: 0, duration: 0.5, stagger: 0.06, ease: 'power2.out', clearProps: 'all' }
-                )
-                obs.disconnect()
-              }
-            })
-          }, { threshold: 0.05, rootMargin: '80px 0px' })
-          const triggerEl = document.querySelector('#services-section') || serviceCards[0]
-          serviceObserver.observe(triggerEl)
-        } else {
-          gsap.to(serviceCards, { opacity: 1, y: 0, clearProps: 'all' })
+  if (typeof window !== 'undefined' && 'IntersectionObserver' in window) {
+    const statsSection = document.querySelector('#stats-section')
+    if (statsSection) {
+      const statsObserver = new IntersectionObserver((entries, obs) => {
+        if (entries.some(e => e.isIntersecting)) {
+          const targets = { projects: 500, years: 15, clients: 200, approval: 100 }
+          const duration = 900
+          const start = performance.now()
+          const step = (now) => {
+            const progress = Math.min((now - start) / duration, 1)
+            const eased = 1 - Math.pow(1 - progress, 3)
+            statNumbers.value.projects = Math.round(targets.projects * eased)
+            statNumbers.value.years = Math.round(targets.years * eased)
+            statNumbers.value.clients = Math.round(targets.clients * eased)
+            statNumbers.value.approval = Math.round(targets.approval * eased)
+            if (progress < 1) requestAnimationFrame(step)
+          }
+          requestAnimationFrame(step)
+          obs.disconnect()
         }
-      }
-
-      // 2. GSAP Animation for 4-Step Workflow
-      const workflowSteps = document.querySelectorAll('.gsap-workflow-step')
-      if (workflowSteps.length > 0) {
-        if ('IntersectionObserver' in window) {
-          const workflowObserver = new IntersectionObserver((entries, obs) => {
-            entries.forEach(entry => {
-              if (entry.isIntersecting) {
-                gsap.fromTo(workflowSteps, 
-                  { opacity: 0.7, y: 18 },
-                  { opacity: 1, y: 0, duration: 0.5, stagger: 0.08, ease: 'power2.out', clearProps: 'all' }
-                )
-                obs.disconnect()
-              }
-            })
-          }, { threshold: 0.05, rootMargin: '80px 0px' })
-          const triggerEl = document.querySelector('#workflow-section') || workflowSteps[0]
-          workflowObserver.observe(triggerEl)
-        } else {
-          gsap.to(workflowSteps, { opacity: 1, y: 0, clearProps: 'all' })
-        }
-      }
-
-      // 3. GSAP Animated Counter Numbers
-      const statsSection = document.querySelector('#stats-section')
-      if (statsSection && 'IntersectionObserver' in window) {
-        const statsObserver = new IntersectionObserver((entries, obs) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              gsap.to(statNumbers.value, {
-                projects: 500,
-                years: 15,
-                clients: 200,
-                approval: 100,
-                duration: 2,
-                ease: 'power2.out',
-                roundProps: 'projects,years,clients,approval'
-              })
-              obs.disconnect()
-            }
-          })
-        }, { threshold: 0.1 })
-        statsObserver.observe(statsSection)
-      }
-
-      // 4. GSAP Continuous Floating Motion for Experience Badge
-      const floatBadge = document.querySelector('.gsap-float-badge')
-      if (floatBadge) {
-        gsap.to(floatBadge, {
-          y: -10,
-          duration: 2.6,
-          repeat: -1,
-          yoyo: true,
-          ease: 'sine.inOut'
-        })
-      }
-    })
+      }, { threshold: 0.1 })
+      statsObserver.observe(statsSection)
+    }
   }
 })
 

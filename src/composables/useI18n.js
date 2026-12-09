@@ -141,6 +141,9 @@ export function useI18n() {
           selectEl.value = targetCode
           selectEl.dispatchEvent(new Event('change'))
         } else {
+          if (typeof window.loadGoogleTranslate === 'function' && (lang === 'UR' || lang === 'AR')) {
+            window.loadGoogleTranslate()
+          }
           window.location.reload()
         }
       } catch (e) {

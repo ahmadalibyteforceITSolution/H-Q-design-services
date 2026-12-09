@@ -48,6 +48,10 @@
             <img 
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
+              width="63"
+              height="64"
+              loading="lazy"
+              decoding="async"
               class="h-16 w-auto object-contain drop-shadow-xl hover:scale-105 transition-transform"
             />
             <div class="flex flex-col">
