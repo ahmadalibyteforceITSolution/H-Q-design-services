@@ -301,17 +301,17 @@
       </div>
 
       <!-- Hero Bottom Controls & Project Stats Footbar -->
-      <div class="relative z-10 bg-[#0B0E14]/95 py-4 border-t border-white/15">
-        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
+      <div class="relative z-10 bg-[#0B0E14]/95 py-3.5 border-t border-white/15">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-nowrap items-center justify-between gap-3">
           
           <!-- Slide Switcher Number Tabs with Progress Indicator -->
-          <div class="flex flex-wrap items-center gap-2">
+          <div class="flex items-center gap-1.5 shrink-0">
             <button 
               v-for="(slide, idx) in heroSlides" 
               :key="'tab-' + slide.id"
               @click="goToSlide(idx)"
               :class="[
-                'group flex items-center gap-2 px-3.5 py-2 rounded-full transition-all text-xs cursor-pointer border whitespace-nowrap shrink-0',
+                'group flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-full transition-all text-[11px] xl:text-xs cursor-pointer border whitespace-nowrap shrink-0',
                 currentSlide === idx 
                   ? 'bg-[#C5A880] text-[#0B0E14] border-[#C5A880] font-extrabold shadow-md shadow-[#C5A880]/20' 
                   : 'bg-white/10 text-slate-100 border-white/20 hover:bg-white/20 hover:text-white font-semibold'
@@ -319,13 +319,12 @@
             >
               <span :class="['font-mono font-bold', currentSlide === idx ? 'text-[#0B0E14]/80' : 'text-[#DFC8A5]']">0{{ idx + 1 }}</span>
               <span class="hidden sm:inline font-sans tracking-wide">{{ slide.shortName }}</span>
-              <span v-if="currentSlide === idx" class="w-1.5 h-1.5 rounded-full bg-[#0B0E14]"></span>
             </button>
           </div>
 
           <!-- Slide Controls & Verified Stats Snippet -->
-          <div class="flex items-center gap-4 justify-between w-full lg:w-auto">
-            <div class="hidden lg:flex items-center gap-4 text-xs font-semibold text-white whitespace-nowrap">
+          <div class="flex items-center gap-3 shrink-0">
+            <div class="hidden xl:flex items-center gap-2.5 2xl:gap-4 text-[11px] 2xl:text-xs font-semibold text-white whitespace-nowrap shrink-0">
               <span class="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 text-slate-100">
                 <i class="fa-solid fa-building-user text-[#DFC8A5]"></i> 500+ Villas Designed
               </span>
@@ -340,17 +339,17 @@
             </div>
 
             <!-- Arrow Navigation Buttons -->
-            <div class="flex items-center gap-2 shrink-0">
+            <div class="flex items-center gap-1.5 shrink-0">
               <button 
                 @click="prevSlide" 
-                class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#C5A880] text-white hover:text-[#0B0E14] border border-white/20 flex items-center justify-center transition-all cursor-pointer"
+                class="w-8 h-8 rounded-full bg-white/10 hover:bg-[#C5A880] text-white hover:text-[#0B0E14] border border-white/20 flex items-center justify-center transition-all cursor-pointer"
                 aria-label="Previous Slide"
               >
                 <i class="fa-solid fa-arrow-left text-xs"></i>
               </button>
               <button 
                 @click="nextSlide" 
-                class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#C5A880] text-white hover:text-[#0B0E14] border border-white/20 flex items-center justify-center transition-all cursor-pointer"
+                class="w-8 h-8 rounded-full bg-white/10 hover:bg-[#C5A880] text-white hover:text-[#0B0E14] border border-white/20 flex items-center justify-center transition-all cursor-pointer"
                 aria-label="Next Slide"
               >
                 <i class="fa-solid fa-arrow-right text-xs"></i>
