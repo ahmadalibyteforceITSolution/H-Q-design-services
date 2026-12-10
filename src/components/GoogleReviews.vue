@@ -1,16 +1,103 @@
 <template>
-  <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8 py-6">
-    
-    <!-- Top Trust & Google Rating Header Banner -->
-    <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-6 transition-colors duration-300">
-      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
-        
-        <!-- Left: Rating Overview & Google Brand -->
-        <div class="space-y-3">
-          <div class="flex items-center gap-3 flex-wrap">
-            <!-- Google Official Multi-Color "G" SVG Icon -->
-            <div class="w-10 h-10 rounded-2xl bg-white dark:bg-slate-800 border border-[#E2D8C5] dark:border-slate-700 flex items-center justify-center shadow-md shrink-0">
-              <svg class="w-6 h-6" viewBox="0 0 24 24">
+  <section class="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8 py-16 md:py-24 space-y-10 transition-colors duration-300">
+
+    <!-- Editorial Rating Header -->
+    <div class="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
+      <div class="space-y-4 max-w-2xl">
+        <span class="block text-[0.7rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#A49C8F]">
+          Client Testimonials
+        </span>
+        <h2 class="font-display text-3xl sm:text-5xl font-normal leading-tight text-[#20201D] dark:text-[#F6F2EA]">
+          What clients say about our studio
+        </h2>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <span class="font-display text-3xl font-normal text-[#20201D] dark:text-[#F6F2EA]">5.0</span>
+          <div class="flex items-center gap-1 text-sm text-[#9C7A4C] dark:text-[#F9E6B3]">
+            <i v-for="i in 5" :key="i" class="fa-solid fa-star"></i>
+          </div>
+          <span class="text-xs uppercase tracking-[0.18em] text-[#6B655C] dark:text-[#A49C8F]">
+            Verified Google Reviews · DHA Lahore &amp; Beyond
+          </span>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 shrink-0">
+        <a
+          :href="businessData.writeReviewUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="tecture-btn-gold inline-flex items-center gap-2 rounded-full px-6 py-3 text-xs shadow-sm"
+        >
+          <span>Write a review</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a
+          :href="businessData.mapsUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="tecture-btn-outline inline-flex items-center gap-2 rounded-full px-6 py-3 text-xs"
+        >
+          <span>Google Maps</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Hairline Category Filter Bar -->
+    <div class="flex flex-col items-start justify-between gap-4 border-y border-[#E2D8C5] dark:border-white/10 py-4 sm:flex-row sm:items-center">
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          v-for="cat in categories"
+          :key="cat"
+          type="button"
+          @click="activeCategory = cat"
+          :class="[
+            'cursor-pointer rounded-full border px-4 py-2 text-[0.7rem] font-medium uppercase tracking-[0.16em] transition-all duration-300 whitespace-nowrap',
+            activeCategory === cat
+              ? 'border-[#20201D] bg-[#20201D] text-[#F6F2EA] dark:border-[#F9E6B3] dark:bg-[#F9E6B3] dark:text-[#20201D]'
+              : 'border-[#E2D8C5] dark:border-white/15 bg-transparent text-[#6B655C] dark:text-[#A49C8F] hover:border-[#20201D] hover:text-[#20201D] dark:hover:border-[#F9E6B3] dark:hover:text-[#F6F2EA]'
+          ]"
+        >
+          {{ cat }}
+        </button>
+      </div>
+
+      <span class="hidden lg:inline-block text-[0.68rem] uppercase tracking-[0.2em] text-[#A49C8F] whitespace-nowrap">
+        Hover to pause
+      </span>
+    </div>
+
+    <!-- Continuous Right-to-Left Editorial Marquee Slider -->
+    <div class="relative w-full overflow-hidden py-2 select-none">
+      <!-- Edge Fade Masks -->
+      <div class="pointer-events-none absolute left-0 top-0 bottom-0 z-10 w-8 sm:w-20 bg-gradient-to-r from-[#F6F2EA] dark:from-[#20201D] to-transparent"></div>
+      <div class="pointer-events-none absolute right-0 top-0 bottom-0 z-10 w-8 sm:w-20 bg-gradient-to-l from-[#F6F2EA] dark:from-[#20201D] to-transparent"></div>
+
+      <div class="animate-reviews-slider flex items-stretch gap-6">
+        <article
+          v-for="(review, rIdx) in displayedReviews"
+          :key="'review-' + review.id + '-' + rIdx"
+          class="flex w-[320px] sm:w-[400px] shrink-0 flex-col justify-between space-y-5 border border-[#E2D8C5] dark:border-white/10 bg-white dark:bg-[#2A2723] p-7 transition-colors duration-300 hover:border-[#9C7A4C]/60"
+        >
+          <div class="space-y-4">
+            <!-- Author Header -->
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 bg-[#EFE7D9] dark:bg-[#20201D] font-display text-sm text-[#20201D] dark:text-[#F9E6B3]">
+                  {{ review.initials }}
+                </div>
+                <div class="min-w-0">
+                  <h3 class="truncate font-display text-lg font-normal text-[#20201D] dark:text-[#F6F2EA]">
+                    {{ review.author_name }}
+                  </h3>
+                  <span class="block truncate text-xs text-[#6B655C] dark:text-[#A49C8F]">
+                    {{ review.author_title || 'Verified Client' }}
+                  </span>
+                </div>
+              </div>
+
+              <svg viewBox="0 0 24 24" class="h-4 w-4 shrink-0 opacity-75" aria-hidden="true">
                 <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
                 <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24z"/>
                 <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/>
@@ -18,230 +105,71 @@
               </svg>
             </div>
 
-            <div class="flex items-center gap-2">
-              <span class="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white font-mono">5.0</span>
-              <div class="space-y-0.5">
-                <div class="flex text-amber-400 text-base">
-                  <i v-for="i in 5" :key="i" class="fa-solid fa-star"></i>
-                </div>
-                <div class="text-xs font-black uppercase tracking-wider text-[#5E584F] dark:text-[#F9E6B3] flex items-center gap-1">
-                  <i class="fa-solid fa-circle-check"></i>
-                  <span>EXCELLENT · Verified Google Reviews</span>
-                </div>
+            <!-- Stars + Time + Project Tag -->
+            <div class="flex items-center justify-between text-xs">
+              <div class="flex items-center gap-0.5 text-[#9C7A4C] dark:text-[#F9E6B3]">
+                <i v-for="i in review.rating" :key="i" class="fa-solid fa-star text-[11px]"></i>
               </div>
+              <span class="text-[11px] text-[#A49C8F]">{{ review.relative_time_description }}</span>
             </div>
 
-            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30 hidden sm:inline-block">
-              100% Recommended Studio
+            <span
+              v-if="review.project_tag"
+              class="block text-[0.68rem] font-medium uppercase tracking-[0.18em] text-[#9C7A4C] dark:text-[#F9E6B3]"
+            >
+              {{ review.project_tag }}
             </span>
-          </div>
 
-          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
-            What Clients Say About <span class="text-gradient-gold">H&amp;Q Design Services</span>
-          </h2>
-          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
-            Authentic, verified reviews from homeowners, real estate developers, and overseas Pakistanis across DHA Lahore, Bahria Town, and Gulberg who trusted H&amp;Q with their architectural dreams.
-          </p>
-        </div>
-
-        <!-- Right: Action Buttons -->
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full lg:w-auto shrink-0">
-          <!-- Write Review Button -->
-          <a 
-            :href="businessData.writeReviewUrl" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            class="px-6 py-3.5 rounded-full tecture-btn-gold text-xs sm:text-sm shadow-lg flex items-center justify-center gap-2 cursor-pointer font-bold tracking-wider uppercase"
-          >
-            <i class="fa-solid fa-pen-to-square"></i>
-            <span>Write a Google Review</span>
-          </a>
-
-          <!-- View on Google Maps Button -->
-          <a 
-            :href="businessData.mapsUrl" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            class="px-6 py-3.5 rounded-full tecture-btn-outline text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer font-bold tracking-wider uppercase"
-          >
-            <i class="fa-solid fa-map-location-dot text-[#F9E6B3]"></i>
-            <span>View on Google Maps</span>
-          </a>
-        </div>
-
-      </div>
-
-      <!-- Quick Trust Counters Row -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-[#E2D8C5] dark:border-white/10 text-xs font-bold">
-        <div class="flex items-center gap-2 text-slate-700 dark:text-slate-300">
-          <i class="fa-solid fa-award text-[#F9E6B3] text-base"></i>
-          <span>5.0 Star Average</span>
-        </div>
-        <div class="flex items-center gap-2 text-slate-700 dark:text-slate-300">
-          <i class="fa-solid fa-user-check text-[#F9E6B3] text-base"></i>
-          <span>100% Real Clients</span>
-        </div>
-        <div class="flex items-center gap-2 text-slate-700 dark:text-slate-300">
-          <i class="fa-solid fa-certificate text-amber-500 text-base"></i>
-          <span>PEC &amp; LDA Compliant</span>
-        </div>
-        <div class="flex items-center gap-2 text-slate-700 dark:text-slate-300">
-          <i class="fa-solid fa-globe text-cyan-500 text-base"></i>
-          <span>Overseas Friendly (KSA/UAE)</span>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Category Filter Tabs & Slider Controls Header -->
-    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-      
-      <!-- Category Tabs -->
-      <div class="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none text-xs font-extrabold max-w-full">
-        <button 
-          v-for="cat in categories" 
-          :key="cat"
-          @click="activeCategory = cat"
-          :class="[
-            'px-4 py-2 rounded-full transition-all whitespace-nowrap cursor-pointer text-xs font-bold border',
-            activeCategory === cat 
-              ? 'tecture-btn-gold border-[#F9E6B3] shadow-md' 
-              : 'bg-white dark:bg-[#2A2723] text-slate-700 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white border-[#E2D8C5] dark:border-white/10'
-          ]"
-        >
-          {{ cat }}
-        </button>
-      </div>
-
-      <!-- Live Slider Indicator Pill -->
-      <div class="flex items-center gap-2 text-xs font-bold text-slate-600 dark:text-slate-400 shrink-0">
-        <span class="w-2 h-2 rounded-full bg-[#20201D] animate-pulse"></span>
-        <span class="text-[11px] uppercase tracking-wider">Live Slider · Moving Right to Left</span>
-        <span class="text-[10px] text-slate-400 hidden lg:inline">(Hover to pause)</span>
-      </div>
-
-    </div>
-
-    <!-- CONTINUOUS RIGHT-TO-LEFT REVIEWS SLIDER -->
-    <div class="relative w-full overflow-hidden py-3 select-none">
-      
-      <!-- Left & Right Gradient Soft Fading Edges -->
-      <div class="pointer-events-none absolute left-0 top-0 bottom-0 w-8 sm:w-20 z-10 bg-gradient-to-r from-[#F6F2EA] dark:from-[#20201D] to-transparent"></div>
-      <div class="pointer-events-none absolute right-0 top-0 bottom-0 w-8 sm:w-20 z-10 bg-gradient-to-l from-[#F6F2EA] dark:from-[#20201D] to-transparent"></div>
-
-      <!-- Continuous Infinite Slider Track (Always Moves Right-to-Left) -->
-      <div class="animate-reviews-slider flex items-stretch gap-6">
-        
-        <div 
-          v-for="(review, rIdx) in displayedReviews" 
-          :key="'review-' + review.id + '-' + rIdx"
-          class="w-[320px] sm:w-[420px] shrink-0 p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 shadow-lg hover:shadow-2xl hover:border-[#F9E6B3]/60 transition-all flex flex-col justify-between space-y-4 group"
-        >
-          <!-- Reviewer Card Top -->
-          <div class="space-y-3">
-            
-            <div class="flex items-start justify-between gap-3">
-              <div class="flex items-center gap-3">
-                <!-- Avatar -->
-                <div :class="['w-11 h-11 rounded-2xl text-white font-black text-sm flex items-center justify-center shadow-md shrink-0', review.profile_photo_color || 'bg-[#20201D]']">
-                  {{ review.initials }}
-                </div>
-                <div>
-                  <h3 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors line-clamp-1">
-                    {{ review.author_name }}
-                  </h3>
-                  <div class="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400 font-semibold">
-                    <i class="fa-solid fa-circle-check text-[#20201D] text-xs"></i>
-                    <span class="truncate">{{ review.author_title || 'Verified Client' }}</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Google G logo on each card -->
-              <div class="w-6 h-6 shrink-0 opacity-80 group-hover:opacity-100 transition-opacity" title="Google Review">
-                <svg viewBox="0 0 24 24" class="w-full h-full">
-                  <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
-                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24z"/>
-                  <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/>
-                  <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/>
-                </svg>
-              </div>
-            </div>
-
-            <!-- Star Rating & Time -->
-            <div class="flex items-center justify-between text-xs pt-1">
-              <div class="flex text-amber-400 gap-1 text-sm">
-                <i v-for="i in review.rating" :key="i" class="fa-solid fa-star"></i>
-              </div>
-              <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">{{ review.relative_time_description }}</span>
-            </div>
-
-            <!-- Project Tag -->
-            <div v-if="review.project_tag" class="pt-0.5">
-              <span class="inline-block px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 dark:bg-white/5 text-[#5E584F] dark:text-[#F9E6B3] border border-[#E2D8C5] dark:border-white/10">
-                <i class="fa-solid fa-compass-drafting mr-1 text-[#F9E6B3]"></i>{{ review.project_tag }}
-              </span>
-            </div>
-
-            <!-- Review Content -->
-            <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed font-normal line-clamp-4">
-              "{{ review.text }}"
+            <!-- Quote -->
+            <p class="line-clamp-4 text-sm leading-relaxed text-[#20201D]/85 dark:text-[#F6F2EA]/85">
+              “{{ review.text }}”
             </p>
-
           </div>
 
-          <!-- Review Card Bottom Footbar -->
-          <div class="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between text-xs sm:text-sm font-bold">
-            <button 
-              @click="likeReview(review.id)" 
-              class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 hover:text-[#F9E6B3] transition-colors cursor-pointer"
-              title="Helpful Review"
+          <!-- Card Footbar -->
+          <div class="flex items-center justify-between border-t border-[#E2D8C5]/70 dark:border-white/10 pt-4 text-xs">
+            <button
+              type="button"
+              @click="likeReview(review.id)"
+              class="flex cursor-pointer items-center gap-1.5 text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
             >
               <i class="fa-regular fa-thumbs-up"></i>
               <span>Helpful ({{ review.likes }})</span>
             </button>
 
-            <a 
-              :href="businessData.mapsUrl" 
-              target="_blank" 
+            <a
+              :href="businessData.mapsUrl"
+              target="_blank"
               rel="noopener noreferrer"
-              class="text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1 text-xs font-semibold"
+              class="inline-flex items-center gap-1 text-[11px] font-medium uppercase tracking-[0.14em] text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]"
             >
               <span>Verified on Maps</span>
-              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              <span aria-hidden="true">↗</span>
             </a>
           </div>
-
-        </div>
-
+        </article>
       </div>
-
     </div>
 
-    <!-- Client Invitation Card -->
-    <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 transition-colors duration-300">
-      <div class="flex items-center gap-4">
-        <div class="w-12 h-12 rounded-2xl bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30 flex items-center justify-center text-xl shrink-0">
-          <i class="fa-solid fa-star-half-stroke"></i>
-        </div>
-        <div>
-          <h4 class="text-base font-black text-slate-900 dark:text-white">
-            Have you completed an architectural project with H&amp;Q?
-          </h4>
-          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-            Your review helps future homeowners make informed decisions. Share your experience with our floor plans, 3D elevations, and engineering supervision.
-          </p>
-        </div>
+    <!-- Bottom Editorial Invitation Strip -->
+    <div class="flex flex-col items-start justify-between gap-4 border-t border-[#E2D8C5] dark:border-white/10 pt-8 sm:flex-row sm:items-center">
+      <div>
+        <h3 class="font-display text-xl sm:text-2xl font-normal text-[#20201D] dark:text-[#F6F2EA]">
+          Have you completed a project with our studio?
+        </h3>
+        <p class="mt-1 text-sm text-[#6B655C] dark:text-[#A49C8F]">
+          Share your experience with our architectural plans, 3D elevations, or site execution.
+        </p>
       </div>
 
-      <a 
-        :href="businessData.writeReviewUrl" 
-        target="_blank" 
+      <a
+        :href="businessData.writeReviewUrl"
+        target="_blank"
         rel="noopener noreferrer"
-        class="px-6 py-3 rounded-full tecture-btn-gold text-xs shadow-lg flex items-center justify-center gap-2 cursor-pointer shrink-0 uppercase tracking-wider"
+        class="tecture-btn-gold inline-flex shrink-0 items-center gap-2 rounded-full px-6 py-3 text-xs"
       >
-        <i class="fa-solid fa-pen-to-square"></i>
-        <span>Share Your Review</span>
+        <span>Share your review</span>
+        <span aria-hidden="true">↗</span>
       </a>
     </div>
 
@@ -251,11 +179,11 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { useHead } from '@vueuse/head'
-import { 
-  GOOGLE_BUSINESS, 
-  initialGoogleReviews, 
-  fetchGoogleReviews, 
-  generateGoogleReviewSchema 
+import {
+  GOOGLE_BUSINESS,
+  initialGoogleReviews,
+  fetchGoogleReviews,
+  generateGoogleReviewSchema
 } from '../data/googleReviewsData.js'
 
 const businessData = ref(GOOGLE_BUSINESS)
@@ -278,11 +206,9 @@ const filteredReviews = computed(() => {
   return reviews.value.filter(r => r.category === activeCategory.value)
 })
 
-// Duplicate reviews to create a continuous gapless right-to-left marquee loop
 const displayedReviews = computed(() => {
   const list = filteredReviews.value
   if (!list || list.length === 0) return []
-  // Repeat to ensure smooth seamless right-to-left loop on all screen widths
   return [...list, ...list, ...list]
 })
 
@@ -293,7 +219,6 @@ const likeReview = (id) => {
   }
 }
 
-// Inject Google Rich Snippet JSON-LD structured data
 try {
   const schema = generateGoogleReviewSchema(reviews.value)
   useHead({

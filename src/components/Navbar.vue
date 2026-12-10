@@ -1,5 +1,8 @@
 <template>
-  <header class="sticky top-0 left-0 right-0 z-50 transition-colors duration-300 shadow-2xl">
+  <header
+    class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+    :class="isScrolled ? 'shadow-[0_8px_30px_rgba(32,32,29,0.08)] dark:shadow-[0_8px_30px_rgba(0,0,0,0.4)]' : 'shadow-none'"
+  >
     
     <!-- MOBILE HEADER BAR ONLY (Announcement bar removed on desktop) -->
     <div class="lg:hidden bg-white/95 dark:bg-[#20201D]/95 backdrop-blur-md text-[#20201D] dark:text-[#F6F2EA] py-2.5 px-3 sm:px-6 text-[11px] border-b border-[#E2D8C5] dark:border-white/10">
@@ -61,7 +64,12 @@
     </div>
 
     <!-- MAIN ARCHITECTURAL SERVICES NAVIGATION BAR -->
-    <div class="hidden lg:block bg-white/90 dark:bg-[#20201D]/90 backdrop-blur-md text-[#20201D] dark:text-[#F6F2EA] border-b border-[#E2D8C5] dark:border-white/10 transition-colors duration-300">
+    <div
+      class="hidden lg:block backdrop-blur-md text-[#20201D] dark:text-[#F6F2EA] transition-all duration-300"
+      :class="isScrolled
+        ? 'bg-white/95 dark:bg-[#20201D]/95 border-b border-[#E2D8C5] dark:border-white/10'
+        : 'bg-[#F6F2EA]/90 dark:bg-[#20201D]/90 border-b border-[#E2D8C5]/70 dark:border-white/10'"
+    >
       <div class="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-6 xl:px-8">
         <div class="flex items-center justify-between h-20 gap-3 xl:gap-6 flex-nowrap">
           
@@ -316,6 +324,11 @@ const { currentLang, setLanguage, initI18n } = useI18n()
 
 const mobileMenuOpen = ref(false)
 const isDark = ref(false)
+const isScrolled = ref(false)
+
+const handleScroll = () => {
+  isScrolled.value = typeof window !== 'undefined' && window.scrollY > 24
+}
 
 const langHovered = ref(false)
 const langDropdownRef = ref(null)
@@ -381,10 +394,13 @@ const openRequestServiceFromMobile = () => {
 onMounted(() => {
   initI18n()
   isDark.value = document.documentElement.classList.contains('dark')
+  handleScroll()
+  window.addEventListener('scroll', handleScroll, { passive: true })
   document.addEventListener('click', handleClickOutside)
 })
 
 onUnmounted(() => {
+  window.removeEventListener('scroll', handleScroll)
   document.removeEventListener('click', handleClickOutside)
 })
 </script>

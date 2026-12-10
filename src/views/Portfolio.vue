@@ -114,22 +114,6 @@
       </span>
     </div>
 
-    <!-- 4K Cinematic Commercial Showcase -->
-    <div class="space-y-4 pt-6 border-t border-[#E2D8C5] dark:border-white/10">
-      <div class="flex items-center justify-between pb-2">
-        <div>
-          <p class="text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#F6F2EA]/70">In Motion</p>
-          <h2 class="font-display text-2xl sm:text-3xl font-normal text-[#20201D] dark:text-[#F6F2EA] mt-1">
-            Official 4K Cinematic Showcase
-          </h2>
-        </div>
-        <span class="text-xs font-medium uppercase tracking-[0.16em] text-[#5E584F] dark:text-[#F9E6B3] bg-[#F9E6B3] dark:bg-[#2A2723] px-3.5 py-1.5 rounded-full border border-[#E5CD8E] dark:border-white/15">
-          60-Second Tour
-        </span>
-      </div>
-      <CinematicShowreel />
-    </div>
-
     <!-- Next Steps & Technical Planning Bar -->
     <div class="p-8 sm:p-10 rounded-2xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-4 shadow-xl">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
@@ -236,7 +220,6 @@
 
 <script setup>
 import { ref, computed, watch } from 'vue'
-import CinematicShowreel from '../components/CinematicShowreel.vue'
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import { openWhatsApp } from '../utils/whatsapp.js'
 

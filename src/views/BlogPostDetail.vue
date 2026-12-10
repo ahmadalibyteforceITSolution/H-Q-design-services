@@ -1,318 +1,249 @@
 <template>
-  <div class="py-10 space-y-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
-    
-    <!-- Breadcrumb -->
-    <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 font-bold">
-      <router-link to="/" class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] flex items-center gap-1 transition-colors">
-        <i class="fa-solid fa-house text-[10px]"></i> Home
-      </router-link>
-      <span>/</span>
-      <router-link to="/blog" class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors">Architectural Guides</router-link>
-      <span>/</span>
-      <span class="text-slate-900 dark:text-white font-extrabold truncate">{{ activePost.title }}</span>
-    </nav>
+  <div class="bg-transparent text-[#20201D] dark:text-[#F6F2EA] font-sans transition-colors duration-300">
 
-    <!-- Header -->
-    <div class="space-y-4">
-      <div class="flex flex-wrap items-center gap-2">
-        <span class="px-3.5 py-1 rounded-full text-xs font-black tecture-btn-gold uppercase tracking-wider">
-          {{ activePost.category }}
-        </span>
-        <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30">
-          <i class="fa-solid fa-circle-check mr-1 text-[10px]"></i> PCATP Verified
-        </span>
+    <!-- Centered Editorial Article Header (sadesigns.com.pk/blog/<slug> style) -->
+    <header class="mx-auto max-w-3xl px-4 sm:px-6 pt-16 md:pt-24 pb-10 text-center">
+      <router-link
+        to="/blog"
+        class="mb-8 inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
+      >
+        <i class="fa-solid fa-arrow-left text-[10px]"></i>
+        <span>Journal</span>
+      </router-link>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 text-[0.7rem] font-medium uppercase tracking-[0.2em]">
+        <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">{{ activePost.category }}</span>
+        <span class="text-[#A49C8F]">·</span>
+        <span class="text-[#6B655C] dark:text-[#A49C8F]">{{ activePost.date }}</span>
+        <span class="text-[#A49C8F]">·</span>
+        <span class="text-[#6B655C] dark:text-[#A49C8F]">{{ activePost.readTime }}</span>
       </div>
-      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white leading-tight">
+
+      <h1 class="mt-6 font-display text-3xl font-normal leading-[1.08] text-[#20201D] dark:text-[#F6F2EA] sm:text-5xl md:text-6xl">
         {{ activePost.title }}
       </h1>
-      <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 dark:text-slate-400 border-b border-[#E2D8C5] dark:border-white/10 pb-4 font-semibold">
-        <span><i class="fa-solid fa-user-tie text-[#F9E6B3] mr-1"></i> By H&amp;Q Chief Architect</span>
-        <span>•</span>
-        <span><i class="fa-solid fa-calendar text-[#F9E6B3] mr-1"></i> {{ activePost.date }}</span>
-        <span>•</span>
-        <span><i class="fa-solid fa-clock text-amber-500 mr-1"></i> {{ activePost.readTime }}</span>
-        <span>•</span>
-        <span><i class="fa-solid fa-location-dot text-[#F9E6B3] mr-1"></i> DHA Studio, Lahore</span>
+
+      <p
+        v-if="activePost.excerpt"
+        class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[#6B655C] dark:text-[#A49C8F] sm:text-lg"
+      >
+        {{ activePost.excerpt }}
+      </p>
+
+      <div class="mt-7 text-xs uppercase tracking-[0.2em] text-[#A49C8F]">
+        By H&amp;Q Design &amp; Studio · Lahore
+      </div>
+    </header>
+
+    <!-- Full-Width Sharp-Cornered Editorial Cover Image -->
+    <div class="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8 mb-14 md:mb-20">
+      <div class="aspect-[16/9] w-full overflow-hidden bg-[#EFE7D9] dark:bg-[#2A2723]">
+        <img
+          :src="activePost.image"
+          :alt="activePost.title"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+          @error="onImgError"
+          class="h-full w-full object-cover"
+        />
       </div>
     </div>
 
-    <!-- Cover Image: Expanded High-Resolution Aspect Ratio -->
-    <div class="rounded-3xl overflow-hidden border border-[#E2D8C5] dark:border-white/10 h-80 sm:h-[440px] lg:h-[540px] shadow-2xl relative group bg-black">
-      <img :src="activePost.image" :alt="activePost.title" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-      <div class="absolute bottom-4 left-4 bg-[#20201D]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-white text-xs font-bold border border-white/20 flex items-center gap-1.5 shadow-xl">
-        <i class="fa-solid fa-camera text-[#F9E6B3]"></i> H&amp;Q 4K Architectural Visualization
-      </div>
-    </div>
+    <!-- Centered Reading Column (max-w-[760px]) -->
+    <div class="mx-auto max-w-[760px] px-4 sm:px-6 pb-16">
 
-    <!-- 12-Column Responsive Editorial Grid (Main Body + Sticky Architectural Sidebar) -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-      
-      <!-- Main Content Column (8 cols) -->
-      <div class="lg:col-span-8 space-y-8">
-        
-        <!-- Social Sharing Bar (Off-Page SEO & Virality) -->
-        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 p-5 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-md">
-          <div class="space-y-1">
-            <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-800 dark:text-slate-200 flex items-center gap-2">
-              <i class="fa-solid fa-share-nodes text-[#F9E6B3]"></i> Share This Architectural Guide
-            </h4>
-            <p class="text-xs text-slate-600 dark:text-slate-400 font-medium">Help overseas Pakistanis and home builders calculate realistic construction costs.</p>
-          </div>
-          <div class="flex items-center gap-2 flex-wrap">
-            <!-- WhatsApp -->
-            <a 
-              :href="'https://api.whatsapp.com/send?text=' + encodeURIComponent(activePost.title + ' - ' + currentUrl)" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              class="w-10 h-10 rounded-2xl flex items-center justify-center bg-[#20201D] hover:bg-[#38291F] hover:scale-105 active:scale-95 transition-all text-white text-base shadow-sm cursor-pointer"
-              title="Share on WhatsApp"
-            >
-              <i class="fa-brands fa-whatsapp"></i>
-            </a>
-            <!-- Facebook -->
-            <a 
-              :href="'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(currentUrl)" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              class="w-10 h-10 rounded-2xl flex items-center justify-center bg-blue-600 hover:bg-blue-700 hover:scale-105 active:scale-95 transition-all text-white text-base shadow-sm cursor-pointer"
-              title="Share on Facebook"
-            >
-              <i class="fa-brands fa-facebook-f"></i>
-            </a>
-            <!-- Twitter / X -->
-            <a 
-              :href="'https://twitter.com/intent/tweet?text=' + encodeURIComponent(activePost.title) + '&url=' + encodeURIComponent(currentUrl)" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              class="w-10 h-10 rounded-2xl flex items-center justify-center bg-slate-900 dark:bg-slate-800 hover:bg-black hover:scale-105 active:scale-95 transition-all text-white text-base shadow-sm border border-slate-700 cursor-pointer"
-              title="Share on X"
-            >
-              <i class="fa-brands fa-x-twitter"></i>
-            </a>
-            <!-- LinkedIn -->
-            <a 
-              :href="'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(currentUrl)" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              class="w-10 h-10 rounded-2xl flex items-center justify-center bg-sky-700 hover:bg-sky-800 hover:scale-105 active:scale-95 transition-all text-white text-base shadow-sm cursor-pointer"
-              title="Share on LinkedIn"
-            >
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-            <!-- Pinterest -->
-            <a 
-              :href="buildPinterestShareUrl(activePost, currentUrl)" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              class="w-10 h-10 rounded-2xl flex items-center justify-center bg-red-600 hover:bg-red-500 hover:scale-105 active:scale-95 transition-all text-white text-base shadow-sm cursor-pointer"
-              title="Pin on Pinterest"
-            >
-              <i class="fa-brands fa-pinterest-p"></i>
-            </a>
-            <!-- Copy Link -->
-            <button 
-              @click="copyLink"
-              class="h-10 px-4 rounded-2xl flex items-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10 hover:scale-105 active:scale-95 transition-all text-slate-800 dark:text-slate-200 text-xs font-bold shadow-sm border border-[#E2D8C5] dark:border-white/10 cursor-pointer"
-              :title="copied ? 'Link Copied!' : 'Copy Link'"
-            >
-              <i class="fa-solid" :class="copied ? 'fa-circle-check text-[#5E584F] animate-bounce' : 'fa-link'"></i>
-              <span>{{ copied ? 'Link Copied!' : 'Copy Link' }}</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Google AdSense Policy-Compliant Leaderboard Slot -->
+      <!-- AdSense Horizontal Slot -->
+      <div class="mb-10">
         <AdSenseUnit format="horizontal" />
+      </div>
 
-        <!-- Content -->
-        <article class="prose dark:prose-invert max-w-none text-slate-800 dark:text-slate-200 space-y-6 leading-relaxed text-base sm:text-lg">
-          <div v-html="activePost.content || defaultContent"></div>
-        </article>
+      <!-- Article Prose Body -->
+      <article class="prose-lux max-w-none text-[1.06rem] sm:text-[1.12rem] leading-[1.85] text-[#2A2723] dark:text-[#E8E2D8]">
+        <div v-html="activePost.content || defaultContent"></div>
+      </article>
 
-        <!-- Google AdSense In-Article / Bottom Ad Slot -->
+      <!-- AdSense Auto Slot -->
+      <div class="my-10">
         <AdSenseUnit format="auto" />
-
-        <!-- Trending Architectural Topic Tags & Cross-Links -->
-        <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 space-y-4 shadow-sm">
-          <div class="flex items-center justify-between">
-            <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-1.5">
-              <i class="fa-solid fa-tags text-[#F9E6B3]"></i>
-              <span>Related Architectural Topics &amp; Cost Benchmarks</span>
-            </h4>
-            <router-link to="/keywords-directory" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1">
-              <span>All 1,000+ Topics</span>
-              <i class="fa-solid fa-arrow-right text-[10px]"></i>
-            </router-link>
-          </div>
-          <div class="flex flex-wrap gap-2 text-xs font-semibold">
-            <router-link to="/keywords/5-marla-house-design" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
-              5 Marla House Design
-            </router-link>
-            <router-link to="/keywords/10-marla-spanish-villa" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
-              10 Marla Spanish Villa
-            </router-link>
-            <router-link to="/keywords/1-kanal-house-plan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
-              1 Kanal Modern House Plan
-            </router-link>
-            <router-link to="/keywords/house-construction-cost-in-pakistan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
-              House Construction Cost 2026
-            </router-link>
-            <router-link to="/keywords/interior-designers-in-lahore" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
-              Interior Designers in Lahore
-            </router-link>
-            <router-link to="/tools?tab=cost-calc" class="px-3.5 py-1.5 rounded-full tecture-btn-gold text-[11px] font-bold flex items-center gap-1">
-              <i class="fa-solid fa-calculator text-xs"></i>
-              <span>Instant Cost Estimator</span>
-            </router-link>
-            <router-link to="/portfolio" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
-              3D House Elevations
-            </router-link>
-            <router-link to="/area-guides" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
-              Society Bylaws Guide
-            </router-link>
-          </div>
-        </div>
-
       </div>
 
-      <!-- Sticky Architectural Sidebar (4 cols) -->
-      <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
-        
-        <!-- Architect Consultation Card -->
-        <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-5 bg-gradient-to-br from-slate-900 to-[#2A2723] text-white">
-          <div class="flex items-center gap-3">
-            <div class="w-12 h-12 rounded-2xl bg-[#F9E6B3]/20 border border-[#F9E6B3]/40 flex items-center justify-center text-[#F9E6B3] text-lg font-black shrink-0">
-              <i class="fa-solid fa-compass-drafting"></i>
-            </div>
-            <div>
-              <span class="text-[10px] uppercase font-black text-[#F9E6B3] tracking-widest block">PCATP Registered</span>
-              <h3 class="text-base font-black text-white leading-tight">Consult Chief Architect</h3>
-            </div>
-          </div>
-          <p class="text-xs text-slate-300 leading-relaxed">
-            Need customized house plans, 3D photorealistic elevations, or DHA &amp; LDA municipal map approvals? Talk directly with our senior architectural team.
-          </p>
-          <div class="space-y-2.5">
-            <a 
-              href="https://wa.me/923416887454?text=Assalam-o-Alaikum%20H%26Q%20Design%20Services,%20I%20would%20like%20to%20consult%20with%20an%20architect." 
-              target="_blank" 
-              rel="noopener noreferrer"
-              class="w-full py-3 px-4 rounded-2xl bg-[#20201D] hover:bg-[#38291F] text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg hover:scale-[1.02] active:scale-98 transition-all"
-            >
-              <i class="fa-brands fa-whatsapp text-sm"></i>
-              <span>Direct WhatsApp Desk</span>
-            </a>
-            <a 
-              href="tel:03416887454" 
-              class="w-full py-3 px-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all"
-            >
-              <i class="fa-solid fa-phone text-xs text-[#F9E6B3]"></i>
-              <span>Call: 0341-6887454</span>
-            </a>
-          </div>
+      <!-- In-Article Editorial Studio Callout Box -->
+      <div class="my-14 border-y border-[#E2D8C5] dark:border-white/10 bg-[#EFE7D9]/50 dark:bg-[#1E1C19] px-6 sm:px-10 py-12 text-center">
+        <span class="block text-[0.7rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#A49C8F]">
+          Work with us
+        </span>
+        <h2 class="mt-4 font-display text-3xl font-normal leading-snug text-[#20201D] dark:text-[#F6F2EA] md:text-4xl">
+          Have a space you’d like to transform?
+        </h2>
+        <p class="mx-auto mt-4 max-w-md text-sm sm:text-base leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
+          Speak directly with our senior PCATP architects regarding 5 Marla to 2 Kanal floor plans, 3D elevations, or turnkey construction.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+          <router-link
+            to="/contact"
+            class="tecture-btn-gold inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-xs shadow-sm"
+          >
+            <span>Start a project</span>
+            <span aria-hidden="true">↗</span>
+          </router-link>
+          <button
+            type="button"
+            @click="openWhatsApp('923416887454', `Hello H&Q Design Services! I read: ${activePost.title} and would like a consultation.`)"
+            class="tecture-btn-outline inline-flex cursor-pointer items-center gap-2 rounded-full px-6 py-3.5 text-xs"
+          >
+            <i class="fa-brands fa-whatsapp text-sm text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
+            <span>WhatsApp Architect Desk</span>
+          </button>
         </div>
-
-        <!-- 2026 Turnkey Construction Cost Estimator Card -->
-        <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-lg space-y-4">
-          <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-500 text-sm">
-              <i class="fa-solid fa-calculator"></i>
-            </div>
-            <div>
-              <span class="text-[10px] font-black uppercase text-amber-500 tracking-wider block">Instant 2026 Estimator</span>
-              <h4 class="text-sm font-black text-slate-900 dark:text-white">Calculate Construction Cost</h4>
-            </div>
-          </div>
-          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-            Estimate grey structure and turnkey premium finishing costs for 3, 5, 10 Marla and 1 Kanal plots in Pakistan.
-          </p>
-          <div class="grid grid-cols-2 gap-2 text-xs font-bold">
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F9E6B3] transition-colors">
-              5 Marla Cost →
-            </router-link>
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F9E6B3] transition-colors">
-              10 Marla Cost →
-            </router-link>
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F9E6B3] transition-colors">
-              1 Kanal Cost →
-            </router-link>
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30 text-center font-extrabold hover:bg-[#F9E6B3]/25 transition-colors">
-              All Sizes Calculator →
-            </router-link>
-          </div>
-        </div>
-
-        <!-- Verified Standards & Regulatory Badges -->
-        <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm space-y-3">
-          <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-2">
-            <i class="fa-solid fa-stamp text-[#F9E6B3]"></i> Architectural Vetting
-          </h4>
-          <ul class="space-y-2 text-xs text-slate-600 dark:text-slate-400">
-            <li class="flex items-center gap-2">
-              <i class="fa-solid fa-circle-check text-[#5E584F] text-xs"></i>
-              <span><strong>PCATP &amp; PEC</strong> Registered Architects</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i class="fa-solid fa-circle-check text-[#5E584F] text-xs"></i>
-              <span><strong>DHA &amp; LDA</strong> Building Bylaw Compliant</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i class="fa-solid fa-circle-check text-[#5E584F] text-xs"></i>
-              <span><strong>ASTM Grade 60</strong> Structural Seismic Codes</span>
-            </li>
-            <li class="flex items-center gap-2">
-              <i class="fa-solid fa-circle-check text-[#5E584F] text-xs"></i>
-              <span><strong>4K V-Ray &amp; Lumion</strong> Photorealistic Renders</span>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Google AdSense Policy-Compliant Sidebar Display Slot -->
-        <AdSenseUnit format="rectangle" />
-
-      </aside>
-
-    </div>
-
-    <!-- Related Articles Section (Internal Link Juice Distribution - Spacious 3-Column Grid) -->
-    <div class="space-y-6 pt-10 border-t border-[#E2D8C5] dark:border-white/10">
-      <div class="flex items-center justify-between">
-        <h3 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white flex items-center gap-2">
-          <i class="fa-solid fa-newspaper text-[#F9E6B3]"></i> Related Architectural Guides
-        </h3>
-        <router-link to="/blog" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1">
-          View All 2,000+ Guides <i class="fa-solid fa-arrow-right text-[10px]"></i>
-        </router-link>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <router-link 
-          v-for="rel in relatedPosts" 
-          :key="rel.id" 
-          :to="'/blog/' + rel.slug"
-          class="group p-5 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3] hover:shadow-xl transition-all flex flex-col justify-between space-y-4"
+
+      <!-- Share & Back Row -->
+      <div class="flex flex-col items-start justify-between gap-6 border-t border-[#E2D8C5] dark:border-white/10 pt-8 sm:flex-row sm:items-center">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#A49C8F]">
+            Share
+          </span>
+
+          <button
+            type="button"
+            @click="openWhatsApp('923416887454', `${activePost.title} - ${currentUrl}`)"
+            aria-label="Share on WhatsApp"
+            title="Share on WhatsApp"
+            class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#9C7A4C] hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
+          >
+            <i class="fa-brands fa-whatsapp text-xs"></i>
+          </button>
+
+          <a
+            :href="'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(currentUrl)"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Share on Facebook"
+            title="Share on Facebook"
+            class="flex h-9 w-9 items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#9C7A4C] hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
+          >
+            <i class="fa-brands fa-facebook-f text-xs"></i>
+          </a>
+
+          <a
+            :href="'https://twitter.com/intent/tweet?text=' + encodeURIComponent(activePost.title) + '&url=' + encodeURIComponent(currentUrl)"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Share on X"
+            title="Share on X"
+            class="flex h-9 w-9 items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#9C7A4C] hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
+          >
+            <i class="fa-brands fa-x-twitter text-xs"></i>
+          </a>
+
+          <a
+            :href="'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(currentUrl)"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Share on LinkedIn"
+            title="Share on LinkedIn"
+            class="flex h-9 w-9 items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#9C7A4C] hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
+          >
+            <i class="fa-brands fa-linkedin-in text-xs"></i>
+          </a>
+
+          <a
+            :href="buildPinterestShareUrl(activePost, currentUrl)"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Pin on Pinterest"
+            title="Pin on Pinterest"
+            class="flex h-9 w-9 items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#9C7A4C] hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
+          >
+            <i class="fa-brands fa-pinterest-p text-xs"></i>
+          </a>
+
+          <button
+            type="button"
+            @click="copyLink"
+            :title="copied ? 'Link Copied' : 'Copy Link'"
+            class="inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-full border border-[#E2D8C5] dark:border-white/15 px-3.5 text-[11px] font-medium text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#9C7A4C] hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
+          >
+            <i class="fa-solid" :class="copied ? 'fa-check text-[#9C7A4C] dark:text-[#F9E6B3]' : 'fa-link'"></i>
+            <span>{{ copied ? 'Copied' : 'Copy link' }}</span>
+          </button>
+        </div>
+
+        <router-link
+          to="/blog"
+          class="inline-flex items-center gap-2 border-b border-transparent pb-0.5 text-xs font-medium uppercase tracking-[0.18em] text-[#20201D] dark:text-[#F6F2EA] transition-colors hover:border-[#20201D] dark:hover:border-[#F9E6B3]"
         >
-          <div class="space-y-3">
-            <div class="rounded-2xl overflow-hidden h-44 w-full bg-black shadow-inner">
-              <img :src="rel.image" :alt="rel.title" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
-            </div>
-            <span class="text-[10px] font-black text-[#5E584F] dark:text-[#F9E6B3] uppercase tracking-wider block">{{ rel.category }}</span>
-            <h4 class="text-sm font-black text-slate-900 dark:text-white line-clamp-2 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors leading-snug">
-              {{ rel.title }}
-            </h4>
-          </div>
-          <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 pt-3 border-t border-[#E2D8C5] dark:border-white/10">
-            <span>{{ rel.date }}</span>
-            <span class="text-[#5E584F] dark:text-[#F9E6B3] font-bold flex items-center gap-1">Read Guide <i class="fa-solid fa-chevron-right text-[9px]"></i></span>
-          </div>
+          <span>← All articles</span>
         </router-link>
       </div>
+
     </div>
+
+    <!-- Related Articles: Keep reading -->
+    <section class="border-t border-[#E2D8C5] dark:border-white/10 bg-[#EFE7D9]/40 dark:bg-[#1E1C19]/70 py-20 md:py-24">
+      <div class="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
+        <div class="mb-12 flex items-end justify-between gap-6">
+          <h2 class="font-display text-3xl font-normal text-[#20201D] dark:text-[#F6F2EA] md:text-4xl">
+            Keep reading
+          </h2>
+          <router-link
+            to="/blog"
+            class="border-b border-[#20201D] dark:border-[#F9E6B3] pb-1 text-xs font-medium uppercase tracking-[0.18em] text-[#20201D] dark:text-[#F6F2EA] transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]"
+          >
+            All articles →
+          </router-link>
+        </div>
+
+        <div class="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-3">
+          <router-link
+            v-for="rel in relatedPosts"
+            :key="rel.id"
+            :to="'/blog/' + rel.slug"
+            class="group block"
+          >
+            <div class="aspect-[16/11] w-full overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723]">
+              <img
+                :src="rel.image"
+                :alt="rel.title"
+                loading="lazy"
+                decoding="async"
+                @error="onImgError"
+                class="h-full w-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
+              />
+            </div>
+
+            <div class="mt-5">
+              <div class="flex items-center gap-3 text-[0.68rem] font-medium uppercase tracking-[0.2em]">
+                <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">{{ rel.category }}</span>
+                <span class="text-[#A49C8F]">·</span>
+                <span class="text-[#6B655C] dark:text-[#A49C8F]">{{ rel.readTime }}</span>
+              </div>
+
+              <h3 class="mt-3 font-display text-xl font-normal leading-snug text-[#20201D] dark:text-[#F6F2EA] md:text-2xl">
+                <span class="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat pb-0.5 transition-[background-size] duration-500 group-hover:bg-[length:100%_1px]">
+                  {{ rel.title }}
+                </span>
+              </h3>
+
+              <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
+                {{ rel.excerpt }}
+              </p>
+
+              <div class="mt-4 text-xs uppercase tracking-[0.18em] text-[#A49C8F]">
+                {{ rel.date }}
+              </div>
+            </div>
+          </router-link>
+        </div>
+      </div>
+    </section>
 
     <!-- Comprehensive Internal Linking Network -->
     <InternalLinkingHub />
 
     <!-- Property Details Interactive Modal -->
-    <PropertyDetailModal 
+    <PropertyDetailModal
       v-if="selectedProperty"
       :property="selectedProperty"
       @close="selectedProperty = null"
@@ -330,6 +261,7 @@ import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import PropertyDetailModal from '../components/PropertyDetailModal.vue'
 import AdSenseUnit from '../components/AdSenseUnit.vue'
 import { buildPinterestShareUrl } from '../utils/pinterest.js'
+import { openWhatsApp } from '../utils/whatsapp.js'
 
 defineEmits(['open-start-project'])
 
@@ -350,6 +282,13 @@ const copyLink = () => {
       copied.value = false
     }, 2000)
   }
+}
+
+const onImgError = (e) => {
+  const img = e?.target
+  if (!img || img.dataset.fallbackApplied) return
+  img.dataset.fallbackApplied = '1'
+  img.src = '/images/portfolio/hero_landmark_building.webp'
 }
 
 const activePost = computed(() => {
@@ -606,20 +545,92 @@ onUnmounted(() => {
 })
 
 const defaultContent = `
-  <p class="text-lg font-medium text-slate-900 dark:text-white">
+  <p>
     Building a dream villa or remodeling a commercial space in Lahore requires combining contemporary aesthetics with local municipal guidelines. In this guide, our senior architects walk you through essential design considerations.
   </p>
-  <h3>1. Floor Plan Optimization & Bylaw Compliance</h3>
+  <h3>Floor Plan Optimization &amp; Bylaw Compliance</h3>
   <p>
     In societies like DHA and Bahria Town Lahore, structural setbacks, height restrictions, and ventilation shafts must be strictly calculated. Our team creates precise 2D blueprints ensuring immediate municipal approval.
   </p>
-  <h3>2. 4K 3D Photorealistic Visualizations</h3>
+  <h3>4K 3D Photorealistic Visualizations</h3>
   <p>
     Before ground excavation begins, seeing 3D photorealistic renderings of your villa facade and interior rooms prevents costly material alterations.
   </p>
-  <h3>3. Luxury Interior Material Selection</h3>
+  <h3>Luxury Interior Material Selection</h3>
   <p>
     From Italian Statuario marble to custom rosewood cabinetry, selecting durable yet luxurious materials ensures your living space maintains timeless elegance for decades to come.
   </p>
 `
 </script>
+
+<style scoped>
+.prose-lux :deep(p) {
+  margin-bottom: 1.6rem;
+}
+
+.prose-lux :deep(h2) {
+  font-family: 'Libre Caslon Text', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  line-height: 1.18;
+  margin-top: 3.5rem;
+  margin-bottom: 1.25rem;
+  color: inherit;
+}
+
+.prose-lux :deep(h3) {
+  font-family: 'Libre Caslon Text', Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  line-height: 1.25;
+  margin-top: 2.5rem;
+  margin-bottom: 0.9rem;
+  color: inherit;
+}
+
+.prose-lux :deep(a) {
+  color: #9C7A4C;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease;
+}
+
+.dark .prose-lux :deep(a) {
+  color: #F9E6B3;
+}
+
+.prose-lux :deep(blockquote) {
+  margin: 2.5rem 0;
+  border-left: 2px solid #9C7A4C;
+  padding-left: 1.5rem;
+  font-family: 'Libre Caslon Text', Georgia, serif;
+  font-style: italic;
+  font-size: 1.35rem;
+  line-height: 1.45;
+}
+
+.prose-lux :deep(ul),
+.prose-lux :deep(ol) {
+  margin: 1.5rem 0;
+  padding-left: 1.25rem;
+}
+
+.prose-lux :deep(li) {
+  margin-bottom: 0.6rem;
+}
+
+.prose-lux :deep(table) {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  font-size: 0.92rem;
+}
+
+.prose-lux :deep(th),
+.prose-lux :deep(td) {
+  border-bottom: 1px solid #E2D8C5;
+  padding: 0.75rem 0.5rem;
+  text-align: left;
+}
+</style>

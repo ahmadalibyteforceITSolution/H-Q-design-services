@@ -8,7 +8,12 @@
     />
 
     <!-- Page Content Container with Smooth Router View Transitions -->
-    <main class="flex-1 w-full pb-16 md:pb-0" :class="{ 'p-4 sm:p-6 bg-[#0B0E14] min-h-screen flex items-center justify-center': route.meta?.hideHeaderFooter }">
+    <main
+      class="flex-1 w-full"
+      :class="route.meta?.hideHeaderFooter
+        ? 'p-4 sm:p-6 bg-[#0B0E14] min-h-screen flex items-center justify-center'
+        : 'pt-[57px] lg:pt-20 pb-16 md:pb-0'"
+    >
       <router-view v-slot="{ Component }">
         <transition name="page-fade" mode="out-in">
           <component 
