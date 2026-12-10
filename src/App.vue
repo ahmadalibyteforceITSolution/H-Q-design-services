@@ -94,6 +94,9 @@
         WhatsApp: 0341-6887454
       </span>
     </a>
+
+    <!-- Global Mouse Bubble Circle Cursor -->
+    <CustomCursor />
   </div>
 </template>
 
@@ -101,6 +104,7 @@
 import { ref, defineAsyncComponent, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useRoute } from 'vue-router'
 import Navbar from './components/Navbar.vue'
+import CustomCursor from './components/CustomCursor.vue'
 import { initSiteGsapAnimations } from './composables/useGsapAnimations.js'
 
 const Footer = defineAsyncComponent(() => import('./components/Footer.vue'))

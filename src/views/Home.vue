@@ -922,86 +922,65 @@
         </router-link>
       </div>
 
-      <!-- Portfolio Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Portfolio Grid (Borderless Editorial Gallery) -->
+      <div class="grid grid-cols-1 gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
         
-        <div class="rounded-xl tecture-card overflow-hidden flex flex-col justify-between group">
-          <div class="relative h-72 overflow-hidden bg-[#EFE7D9]">
-            <img src="/images/portfolio/ATTIBI.webp" alt="Modern 10 Marla Luxury Villa Elevation" width="1400" height="998" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-            <div class="absolute top-4 left-4 px-3.5 py-1 rounded-full tecture-btn-gold text-[10px]">
-              10 Marla (35x70)
-            </div>
-            <div class="absolute bottom-4 left-4 bg-[#20201D]/85 backdrop-blur-md px-4 py-2 rounded-full text-[#F6F2EA] font-semibold text-xs border border-white/15">
-              DHA Phase 7, Lahore
-            </div>
+        <router-link to="/portfolio" class="group block cursor-pointer sa-portfolio-card">
+          <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
+            <img src="/images/portfolio/ATTIBI.webp" alt="Modern 10 Marla Luxury Villa Elevation" width="1400" height="998" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
-          <div class="p-6 space-y-3">
-            <h3 class="text-xl text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">
-              Modern Luxury Villa Architectural Elevation
-            </h3>
-            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 line-clamp-2 leading-relaxed">
-              Modern vertical volume villa design featuring warm architectural LED wash lighting, textured travertine boundary wall, rooftop louvered parapet, and manicured entryway greenery in <router-link to="/properties?society=DHA+Lahore" class="underline hover:text-[#F9E6B3]">DHA Phase 7</router-link>. View our <router-link to="/keywords/10-marla-house-design" class="underline hover:text-[#F9E6B3]">10 Marla house designs</router-link>.
-            </p>
-            <div class="pt-2 flex items-center justify-between border-t border-[#E2D8C5] dark:border-white/10">
-              <router-link to="/portfolio" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] flex items-center gap-1 hover:underline">
-                View Project Details →
-              </router-link>
-              <span class="text-[11px] text-[#6B655C] dark:text-[#F6F2EA]/75 font-semibold">4 Beds · Double Story</span>
+          <div class="mt-4 flex items-baseline justify-between gap-4">
+            <div class="min-w-0">
+              <h3 class="font-display text-lg sm:text-xl font-normal text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#9C7A4C] dark:group-hover:text-[#F9E6B3] transition-colors truncate">
+                Modern Luxury Villa Elevation
+              </h3>
+              <p class="mt-1 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#F6F2EA]/65">
+                Residential Architecture
+              </p>
             </div>
+            <span class="shrink-0 text-right text-xs text-[#A49C8F] dark:text-[#F6F2EA]/55 whitespace-nowrap">
+              DHA Phase 7 · 10 Marla
+            </span>
           </div>
-        </div>
+        </router-link>
 
-        <div class="rounded-xl tecture-card overflow-hidden flex flex-col justify-between group">
-          <div class="relative h-72 overflow-hidden bg-[#EFE7D9]">
-            <img src="/images/portfolio/interior_render_08.webp" alt="Executive Club Lounge & Cigar Salon" width="1000" height="645" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-            <div class="absolute top-4 left-4 px-3.5 py-1 rounded-full tecture-btn-gold text-[10px]">
-              Executive Lounge
-            </div>
-            <div class="absolute bottom-4 left-4 bg-[#20201D]/85 backdrop-blur-md px-4 py-2 rounded-full text-[#F6F2EA] font-semibold text-xs border border-white/15">
-              DHA Phase 6, Lahore
-            </div>
+        <router-link to="/portfolio" class="group block cursor-pointer sa-portfolio-card">
+          <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
+            <img src="/images/portfolio/interior_render_08.webp" alt="Executive Club Lounge & Cigar Salon" width="1000" height="645" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
-          <div class="p-6 space-y-3">
-            <h3 class="text-xl text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">
-              Executive Club Lounge &amp; Cigar Salon
-            </h3>
-            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 line-clamp-2 leading-relaxed">
-              Sophisticated executive club lounge featuring tufted caramel Chesterfield leather banquettes, coffered grid ceiling with brass globe pendants, and dark navy wainscoting. Explore our <router-link to="/keywords/interior-designers-in-lahore" class="underline hover:text-[#F9E6B3]">interior design services</router-link> in <router-link to="/properties?society=DHA+Lahore" class="underline hover:text-[#F9E6B3]">DHA Phase 6</router-link>.
-            </p>
-            <div class="pt-2 flex items-center justify-between border-t border-[#E2D8C5] dark:border-white/10">
-              <router-link to="/portfolio" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] flex items-center gap-1 hover:underline">
-                View Project Details →
-              </router-link>
-              <span class="text-[11px] text-[#6B655C] dark:text-[#F6F2EA]/75 font-semibold">Executive Suite · Interior</span>
+          <div class="mt-4 flex items-baseline justify-between gap-4">
+            <div class="min-w-0">
+              <h3 class="font-display text-lg sm:text-xl font-normal text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#9C7A4C] dark:group-hover:text-[#F9E6B3] transition-colors truncate">
+                Executive Club Lounge &amp; Salon
+              </h3>
+              <p class="mt-1 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#F6F2EA]/65">
+                Executive Interior
+              </p>
             </div>
+            <span class="shrink-0 text-right text-xs text-[#A49C8F] dark:text-[#F6F2EA]/55 whitespace-nowrap">
+              DHA Phase 6 · Lahore
+            </span>
           </div>
-        </div>
+        </router-link>
 
-        <div class="rounded-xl tecture-card overflow-hidden flex flex-col justify-between group">
-          <div class="relative h-72 overflow-hidden bg-[#EFE7D9]">
-            <img src="/images/portfolio/interior_render_04.webp" alt="Grand Master Bedroom Suite" width="1400" height="881" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-            <div class="absolute top-4 left-4 px-3.5 py-1 rounded-full tecture-btn-gold text-[10px]">
-              Master Suite
-            </div>
-            <div class="absolute bottom-4 left-4 bg-[#20201D]/85 backdrop-blur-md px-4 py-2 rounded-full text-[#F6F2EA] font-semibold text-xs border border-white/15">
-              DHA Phase 6, Lahore
-            </div>
+        <router-link to="/portfolio" class="group block cursor-pointer sa-portfolio-card">
+          <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
+            <img src="/images/portfolio/interior_render_04.webp" alt="Grand Master Bedroom Suite" width="1400" height="881" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
-          <div class="p-6 space-y-3">
-            <h3 class="text-xl text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">
-              Grand Master Suite &amp; Timber Slat Partitions
-            </h3>
-            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 line-clamp-2 leading-relaxed">
-              Expansive luxury master bedroom featuring vertical oak acoustic slat partition walls, diamond-coffered ceiling with recessed perimeter cove lighting, and black marble columns. See related <router-link to="/keywords/1-kanal-house-plan" class="underline hover:text-[#F9E6B3]">1 Kanal luxury layouts</router-link>.
-            </p>
-            <div class="pt-2 flex items-center justify-between border-t border-[#E2D8C5] dark:border-white/10">
-              <router-link to="/portfolio" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] flex items-center gap-1 hover:underline">
-                View Project Details →
-              </router-link>
-              <span class="text-[11px] text-[#6B655C] dark:text-[#F6F2EA]/75 font-semibold">Master Suite · Luxury Interior</span>
+          <div class="mt-4 flex items-baseline justify-between gap-4">
+            <div class="min-w-0">
+              <h3 class="font-display text-lg sm:text-xl font-normal text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#9C7A4C] dark:group-hover:text-[#F9E6B3] transition-colors truncate">
+                Grand Master Suite &amp; Timber Slats
+              </h3>
+              <p class="mt-1 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#F6F2EA]/65">
+                Residential Interior
+              </p>
             </div>
+            <span class="shrink-0 text-right text-xs text-[#A49C8F] dark:text-[#F6F2EA]/55 whitespace-nowrap">
+              DHA Phase 6 · 1 Kanal
+            </span>
           </div>
-        </div>
+        </router-link>
 
       </div>
 

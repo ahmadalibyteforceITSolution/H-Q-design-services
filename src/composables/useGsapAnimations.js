@@ -80,6 +80,11 @@ export function initSiteGsapAnimations() {
       batchReveal(workflowSteps, { y: 38, duration: 0.85, stagger: 0.1, start: 'top 88%' })
     }
 
+    const portfolioCards = Array.from(document.querySelectorAll('.sa-portfolio-card'))
+    if (portfolioCards.length) {
+      batchReveal(portfolioCards, { y: 34, duration: 0.85, stagger: 0.08, start: 'top 90%' })
+    }
+
     const otherCards = Array.from(document.querySelectorAll('main .tecture-card')).filter(
       (el) => !el.classList.contains('gsap-service-card') && !el.classList.contains('gsap-workflow-step')
     )

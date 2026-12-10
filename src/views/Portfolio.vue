@@ -1,127 +1,131 @@
 <template>
-  <div class="py-14 space-y-16 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 bg-transparent text-[#20201D] dark:text-[#F6F2EA] font-sans transition-colors duration-300">
+  <div class="pt-14 md:pt-20 pb-16 space-y-16 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 bg-transparent text-[#20201D] dark:text-[#F6F2EA] font-sans transition-colors duration-300">
     
-    <!-- Editorial Portfolio Header -->
-    <div class="text-center max-w-3xl mx-auto space-y-4">
-      <span class="tecture-tag text-[#5E584F] dark:text-[#F9E6B3] inline-flex items-center gap-2.5 bg-white dark:bg-[#2A2723] px-4 py-1.5 rounded-full border border-[#E2D8C5] dark:border-white/15 shadow-sm">
-        <span class="w-4 h-px bg-[#F9E6B3]"></span>
-        <span>Official Architectural Portfolio</span>
-      </span>
-      <h1 class="font-display font-normal text-4xl sm:text-6xl text-[#20201D] dark:text-[#F6F2EA] tracking-tight leading-tight">
-        Featured <span class="text-gradient-gold">3D Elevations</span> &amp; Luxury Blueprints
+    <!-- Editorial Portfolio Header (sadesigns.com.pk style) -->
+    <div class="max-w-4xl space-y-5 pb-2">
+      <p class="text-[0.7rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#F6F2EA]/70">
+        Portfolio
+      </p>
+      <h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-normal leading-[1.05] text-[#20201D] dark:text-[#F6F2EA] tracking-tight">
+        Selected work
       </h1>
-      <p class="text-[#6B655C] dark:text-[#F6F2EA]/75 text-sm sm:text-base leading-relaxed">
-        Explore 500+ completed <router-link to="/keywords/5-marla-house-design" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold hover:text-[#20201D] dark:hover:text-white">5 Marla</router-link>, <router-link to="/keywords/10-marla-house-design" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold hover:text-[#20201D] dark:hover:text-white">10 Marla</router-link>, and <router-link to="/keywords/1-kanal-house-plan" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold hover:text-[#20201D] dark:hover:text-white">1 Kanal residential villas</router-link>, <router-link to="/keywords/commercial-plaza-design" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold hover:text-[#20201D] dark:hover:text-white">commercial plazas</router-link>, and <router-link to="/keywords/interior-designers-in-lahore" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold hover:text-[#20201D] dark:hover:text-white">luxury interiors</router-link> designed by <router-link to="/about" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold hover:text-[#20201D] dark:hover:text-white">H&amp;Q Studio</router-link> in <router-link to="/area-guides?society=dha-lahore" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold hover:text-[#20201D] dark:hover:text-white">DHA</router-link> &amp; <router-link to="/area-guides?society=bahria-town-lahore" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold hover:text-[#20201D] dark:hover:text-white">Bahria Town Lahore</router-link>.
+      <p class="max-w-xl text-base md:text-lg leading-relaxed text-[#6B655C] dark:text-[#F6F2EA]/75">
+        A curated showcase from 500+ projects completed across Lahore and Pakistan — <router-link to="/keywords/5-marla-house-design" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">5 Marla</router-link>, <router-link to="/keywords/10-marla-house-design" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">10 Marla</router-link> &amp; <router-link to="/keywords/1-kanal-house-plan" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">1 Kanal residences</router-link>, <router-link to="/keywords/commercial-plaza-design" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">commercial plazas</router-link>, and <router-link to="/keywords/interior-designers-in-lahore" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">bespoke interiors</router-link> shaped by site, brief, and material palette.
       </p>
     </div>
 
-    <!-- 4K Cinematic Commercial Showcase -->
-    <div class="space-y-4">
-      <div class="flex items-center justify-between border-b border-[#E2D8C5] dark:border-white/10 pb-4">
-        <h2 class="text-xl sm:text-2xl text-[#20201D] dark:text-[#F6F2EA] flex items-center gap-2.5">
-          <i class="fa-solid fa-play-circle text-[#F9E6B3]"></i>
-          <span>Official 4K Cinematic Showcase</span>
-        </h2>
-        <span class="text-xs font-semibold text-[#5E584F] dark:text-[#F9E6B3] bg-[#F9E6B3]/15 px-3.5 py-1.5 rounded-full border border-[#F9E6B3]/30">
-          60-Second Full Tour
-        </span>
+    <!-- Filter Bar + Search Input -->
+    <div class="mb-12 flex flex-col gap-5 border-b border-[#E2D8C5] dark:border-white/10 pb-6 lg:flex-row lg:items-center lg:justify-between">
+      <div class="flex flex-wrap items-center gap-2">
+        <button 
+          v-for="cat in categories" 
+          :key="cat"
+          @click="activeCategory = cat"
+          :class="[
+            'rounded-full border px-5 py-2 text-[0.72rem] font-medium uppercase tracking-[0.16em] transition-all duration-300 cursor-pointer',
+            activeCategory === cat 
+              ? 'border-[#20201D] bg-[#20201D] text-[#F6F2EA] dark:border-[#F9E6B3] dark:bg-[#F9E6B3] dark:text-[#20201D]' 
+              : 'border-[#E2D8C5] text-[#6B655C] hover:border-[#20201D] hover:text-[#20201D] dark:border-white/15 dark:text-[#F6F2EA]/70 dark:hover:border-[#F9E6B3] dark:hover:text-[#F9E6B3]'
+          ]"
+        >
+          <span>{{ cat }}</span>
+          <span class="ml-2 text-[0.65rem] opacity-60">{{ getCategoryCount(cat) }}</span>
+        </button>
       </div>
-      <CinematicShowreel />
+
+      <!-- Search Input -->
+      <div class="relative lg:w-72 shrink-0">
+        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-xs text-[#A49C8F]"></i>
+        <input 
+          v-model="searchQuery"
+          type="text" 
+          placeholder="Search projects, locations..." 
+          class="w-full rounded-full border border-[#E2D8C5] dark:border-white/15 bg-transparent py-2.5 pl-9 pr-9 text-sm text-[#20201D] dark:text-[#F6F2EA] placeholder:text-[#A49C8F] focus:border-[#20201D] dark:focus:border-[#F9E6B3] focus:outline-none transition-colors"
+        />
+        <button 
+          v-if="searchQuery"
+          type="button"
+          @click="searchQuery = ''"
+          aria-label="Clear search"
+          class="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-[#6B655C] hover:text-[#20201D] dark:hover:text-[#F9E6B3] cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
     </div>
 
-    <!-- Filter Category Pills -->
-    <div class="flex flex-wrap items-center justify-center gap-2.5 pt-4">
-      <button 
-        v-for="cat in categories" 
-        :key="cat"
-        @click="activeCategory = cat"
-        :class="[
-          'px-6 py-3 rounded-full text-xs font-semibold transition-all cursor-pointer border tracking-[0.14em] uppercase',
-          activeCategory === cat 
-            ? 'tecture-btn-gold shadow-xl border-[#F9E6B3]' 
-            : 'bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] border-[#E2D8C5] dark:border-white/15 hover:border-[#F9E6B3] shadow-sm'
-        ]"
+    <!-- 3-Column Borderless Editorial Portfolio Grid -->
+    <div v-if="visibleProjects.length" class="grid grid-cols-1 gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      <article 
+        v-for="project in visibleProjects" 
+        :key="project.id"
+        @click="selectedProject = project"
+        class="group block cursor-pointer sa-portfolio-card"
       >
-        {{ cat }}
+        <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
+          <img 
+            :src="project.image" 
+            :alt="project.title" 
+            loading="lazy"
+            decoding="async"
+            class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
+          />
+        </div>
+
+        <div class="mt-4 flex items-baseline justify-between gap-4">
+          <div class="min-w-0">
+            <h3 class="font-display text-lg sm:text-xl font-normal text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#9C7A4C] dark:group-hover:text-[#F9E6B3] transition-colors truncate">
+              {{ project.title }}
+            </h3>
+            <p class="mt-1 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#F6F2EA]/65">
+              {{ project.category || (project.isCommercial ? 'Commercial Architecture' : 'Residential Interior') }}
+            </p>
+          </div>
+          <span class="shrink-0 text-right text-xs text-[#A49C8F] dark:text-[#F6F2EA]/55 whitespace-nowrap">
+            {{ project.location }} · {{ project.plotSize }}
+          </span>
+        </div>
+      </article>
+    </div>
+
+    <!-- Empty Search State -->
+    <div v-else class="py-16 text-center space-y-3 border border-[#E2D8C5] dark:border-white/10 rounded-xl bg-white/60 dark:bg-[#2A2723]/50">
+      <p class="font-display text-2xl text-[#20201D] dark:text-[#F6F2EA]">No matching projects found</p>
+      <p class="text-sm text-[#6B655C] dark:text-[#F6F2EA]/70">Try clearing your search or selecting a different architectural category.</p>
+      <button type="button" @click="activeCategory = 'All Projects'; searchQuery = ''" class="tecture-btn-outline px-6 py-2.5 rounded-full text-xs cursor-pointer">
+        Reset Filters
       </button>
     </div>
 
-    <!-- Portfolio Listings Grid in Editorial Cards -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      <div 
-        v-for="project in filteredProjects" 
-        :key="project.id"
-        class="group rounded-xl overflow-hidden tecture-card flex flex-col justify-between"
+    <!-- Load More / Showing Counter -->
+    <div class="mt-12 flex flex-col items-center gap-4">
+      <button 
+        v-if="visibleProjects.length < filteredProjects.length"
+        type="button"
+        @click="visibleCount += 9"
+        class="tecture-btn-outline px-7 py-3.5 rounded-full text-xs cursor-pointer"
       >
+        View more +
+      </button>
+      <span class="text-xs uppercase tracking-[0.18em] text-[#A49C8F] dark:text-[#F6F2EA]/55">
+        Showing {{ visibleProjects.length }} of {{ filteredProjects.length }}
+      </span>
+    </div>
+
+    <!-- 4K Cinematic Commercial Showcase -->
+    <div class="space-y-4 pt-6 border-t border-[#E2D8C5] dark:border-white/10">
+      <div class="flex items-center justify-between pb-2">
         <div>
-          <!-- Image Container with Price Badge -->
-          <div class="relative h-72 overflow-hidden cursor-pointer bg-[#EFE7D9]" @click="selectedProject = project">
-            <img 
-              :src="project.image" 
-              :alt="project.title" 
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-            />
-            <div class="absolute top-4 left-4 px-3.5 py-1.5 rounded-full tecture-btn-gold text-[10px] shadow-lg">
-              {{ project.price }}
-            </div>
-            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#20201D]/85 backdrop-blur-md text-[#F9E6B3] text-xs font-semibold border border-white/15 flex items-center gap-1.5">
-              <i class="fa-solid fa-circle-check text-[#F9E6B3]"></i> Verified Project
-            </div>
-          </div>
-
-          <!-- Content Info -->
-          <div class="p-6 sm:p-8 space-y-3">
-            <div class="flex items-center justify-between text-xs text-[#6B655C] dark:text-[#F6F2EA]/75">
-              <span class="flex items-center gap-1.5 text-[#5E584F] dark:text-[#F9E6B3] font-semibold"><i class="fa-solid fa-location-dot text-[#F9E6B3]"></i> {{ project.location }}</span>
-              <span class="font-mono text-[#20201D] dark:text-[#F6F2EA] text-[11px] font-semibold">{{ project.plotSize }}</span>
-            </div>
-
-            <h3 
-              @click="selectedProject = project" 
-              class="text-xl text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors cursor-pointer line-clamp-1"
-            >
-              {{ project.title }}
-            </h3>
-
-            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 line-clamp-2 leading-relaxed">
-              {{ project.description }}
-            </p>
-
-            <!-- Specification Badges (Residential vs Commercial) -->
-            <div class="flex flex-wrap items-center gap-3 text-xs text-[#20201D] dark:text-[#F6F2EA]/85 pt-3 border-t border-[#E2D8C5] dark:border-white/10">
-              <template v-if="project.isCommercial">
-                <span class="flex items-center gap-1"><i class="fa-solid fa-building text-[#F9E6B3]"></i> {{ project.type }}</span>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-layer-group text-[#F9E6B3]"></i> {{ project.floors }}</span>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-square-parking text-[#F9E6B3]"></i> {{ project.parking }}</span>
-              </template>
-              <template v-else>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-bed text-[#F9E6B3]"></i> {{ project.beds }}</span>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-bath text-[#F9E6B3]"></i> {{ project.baths }}</span>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-layer-group text-[#F9E6B3]"></i> {{ project.floors }}</span>
-              </template>
-            </div>
-          </div>
+          <p class="text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#F6F2EA]/70">In Motion</p>
+          <h2 class="font-display text-2xl sm:text-3xl font-normal text-[#20201D] dark:text-[#F6F2EA] mt-1">
+            Official 4K Cinematic Showcase
+          </h2>
         </div>
-
-        <!-- Action Row -->
-        <div class="p-6 sm:p-8 pt-0 flex items-center gap-3">
-          <button 
-            @click="selectedProject = project"
-            class="flex-1 py-3.5 rounded-full tecture-btn-gold text-xs shadow cursor-pointer text-center flex items-center justify-center gap-2"
-          >
-            <i class="fa-solid fa-eye text-xs"></i>
-            <span>View 3D Plan &amp; Specs</span>
-          </button>
-          <button 
-            type="button"
-            @click="openWhatsApp('923416887454')" 
-            class="w-11 h-11 rounded-full bg-[#20201D] hover:bg-[#38291F] text-white transition-all text-sm cursor-pointer flex items-center justify-center shadow-lg shrink-0 border-0"
-            title="Chat on WhatsApp"
-          >
-            <i class="fa-brands fa-whatsapp text-lg"></i>
-          </button>
-        </div>
+        <span class="text-xs font-medium uppercase tracking-[0.16em] text-[#5E584F] dark:text-[#F9E6B3] bg-[#F9E6B3] dark:bg-[#2A2723] px-3.5 py-1.5 rounded-full border border-[#E5CD8E] dark:border-white/15">
+          60-Second Tour
+        </span>
       </div>
+      <CinematicShowreel />
     </div>
 
     <!-- Next Steps & Technical Planning Bar -->
@@ -229,7 +233,7 @@
 </template>
 
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, watch } from 'vue'
 import CinematicShowreel from '../components/CinematicShowreel.vue'
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import { openWhatsApp } from '../utils/whatsapp.js'
@@ -247,6 +251,8 @@ const categories = [
   'Kitchens & Dining'
 ]
 const activeCategory = ref('All Projects')
+const searchQuery = ref('')
+const visibleCount = ref(9)
 
 const selectedProject = ref(null)
 
@@ -603,9 +609,30 @@ const projects = ref([
   }
 ])
 
+const getCategoryCount = (cat) => {
+  if (cat === 'All Projects') return projects.value.length
+  return projects.value.filter(p => p.category === cat).length
+}
+
 const filteredProjects = computed(() => {
-  if (activeCategory.value === 'All Projects') return projects.value
-  return projects.value.filter(p => p.category === activeCategory.value)
+  const q = searchQuery.value.trim().toLowerCase()
+  return projects.value.filter(p => {
+    const matchesCat = activeCategory.value === 'All Projects' || p.category === activeCategory.value
+    if (!matchesCat) return false
+    if (!q) return true
+    return (
+      p.title.toLowerCase().includes(q) ||
+      p.location.toLowerCase().includes(q) ||
+      p.category.toLowerCase().includes(q) ||
+      p.plotSize.toLowerCase().includes(q)
+    )
+  })
+})
+
+const visibleProjects = computed(() => filteredProjects.value.slice(0, visibleCount.value))
+
+watch([activeCategory, searchQuery], () => {
+  visibleCount.value = 9
 })
 
 const requestThisProject = () => {
