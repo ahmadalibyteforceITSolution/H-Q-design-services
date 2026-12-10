@@ -11,7 +11,7 @@
     </nav>
 
     <!-- Header -->
-    <div class="space-y-3 border-b border-slate-200 dark:border-slate-800 pb-6">
+    <div class="space-y-3 border-b border-[#E2D8C5] dark:border-slate-800 pb-6">
       <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#088C7E]/10 text-[#088C7E] border border-[#088C7E]/20 uppercase tracking-wider">
         Legal & Compliance
       </span>
@@ -78,7 +78,7 @@
         </p>
       </section>
 
-      <section class="p-6 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+      <section class="p-6 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-[#E2D8C5] dark:border-slate-800 space-y-3">
         <h3 class="font-bold text-slate-900 dark:text-white">Inquiries & Contact</h3>
         <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
           For questions concerning these Terms of Service, reach out to our studio:
@@ -88,7 +88,7 @@
           Email: hqdesignservice@gmail.com | Phone: +92 341 6887454<br>
           DHA Lahore & Parkview City, Lahore, Punjab, Pakistan
         </p>
-        <div class="flex flex-wrap items-center gap-3 pt-2 text-xs font-bold border-t border-slate-200 dark:border-slate-800">
+        <div class="flex flex-wrap items-center gap-3 pt-2 text-xs font-bold border-t border-[#E2D8C5] dark:border-slate-800">
           <router-link to="/" class="text-[#088C7E] hover:underline">← Home</router-link>
           <span>·</span>
           <router-link to="/about" class="text-[#088C7E] hover:underline">About Studio</router-link>

@@ -2,7 +2,7 @@
   <div class="space-y-12 pb-20 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     
     <!-- Hero Banner (Tecture Architectural Style) -->
-    <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
@@ -34,7 +34,7 @@
         <div 
           v-for="agent in agentsData" 
           :key="agent.id"
-          class="tecture-card border border-slate-200 dark:border-white/10 rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between"
+          class="tecture-card border border-[#E2D8C5] dark:border-white/10 rounded-3xl p-6 sm:p-8 space-y-6 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between"
         >
           
           <div class="space-y-4">
@@ -67,7 +67,7 @@
                 <span 
                   v-for="(badge, idx) in agent.badges" 
                   :key="idx"
-                  class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300 text-[10px] font-bold"
+                  class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-700 dark:text-slate-300 text-[10px] font-bold"
                 >
                   {{ badge }}
                 </span>
@@ -75,7 +75,7 @@
             </div>
 
             <!-- Stats -->
-            <div class="grid grid-cols-3 gap-2 p-3.5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-center text-xs font-bold">
+            <div class="grid grid-cols-3 gap-2 p-3.5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 text-center text-xs font-bold">
               <div>
                 <span class="text-slate-500 dark:text-slate-400 text-[10px] block font-extrabold uppercase">Experience</span>
                 <span class="text-slate-900 dark:text-white">{{ agent.experience }}</span>

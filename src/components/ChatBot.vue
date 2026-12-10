@@ -4,7 +4,7 @@
     <Transition name="slide-up">
       <div 
         v-if="isOpen" 
-        class="w-80 sm:w-96 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl overflow-hidden mb-4 flex flex-col h-[480px]"
+        class="w-80 sm:w-96 bg-white dark:bg-slate-900 border border-[#E2D8C5] dark:border-slate-800 rounded-3xl shadow-2xl overflow-hidden mb-4 flex flex-col h-[480px]"
       >
         <!-- Header -->
         <div class="p-4 bg-gradient-to-r from-slate-900 to-slate-950 text-white flex items-center justify-between border-b border-slate-800">
@@ -47,7 +47,7 @@
                 'p-3 rounded-2xl text-xs leading-relaxed',
                 msg.sender === 'user' 
                   ? 'bg-emerald-600 text-white rounded-tr-none' 
-                  : 'bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700/60 rounded-tl-none shadow-sm'
+                  : 'bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-[#E2D8C5] dark:border-slate-700/60 rounded-tl-none shadow-sm'
               ]"
             >
               {{ msg.text }}
@@ -63,7 +63,7 @@
         </div>
 
         <!-- Quick Action Prompt Pills -->
-        <div class="p-2 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex gap-1.5 overflow-x-auto text-[11px]">
+        <div class="p-2 border-t border-[#E2D8C5] dark:border-slate-800 bg-white dark:bg-slate-900 flex gap-1.5 overflow-x-auto text-[11px]">
           <button 
             v-for="pill in promptPills" 
             :key="pill"
@@ -75,7 +75,7 @@
         </div>
 
         <!-- Input Box -->
-        <form @submit.prevent="sendMessage" class="p-3 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex gap-2">
+        <form @submit.prevent="sendMessage" class="p-3 border-t border-[#E2D8C5] dark:border-slate-800 bg-white dark:bg-slate-900 flex gap-2">
           <input 
             v-model="inputQuery" 
             type="text" 
@@ -84,7 +84,7 @@
           />
           <button 
             type="submit"
-            class="px-3.5 py-2 bg-[#F9BB4F] hover:bg-[#FCD07A] text-[#0B0E14] rounded-xl font-semibold text-xs transition-colors shrink-0 flex items-center gap-1"
+            class="px-3.5 py-2 bg-[#F9BB4F] hover:bg-[#FCD07A] text-[#20201D] rounded-xl font-semibold text-xs transition-colors shrink-0 flex items-center gap-1"
           >
             <i class="fa-solid fa-paper-plane text-xs"></i>
           </button>
@@ -97,7 +97,7 @@
     <button 
       @click="isOpen = !isOpen"
       aria-label="Open H&Q Studio Design Desk"
-      class="relative group w-14 h-14 rounded-full bg-gradient-to-tr from-[#0B0E14] to-[#F9BB4F] text-white shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer text-xl border border-[#F9BB4F]/50"
+      class="relative group w-14 h-14 rounded-full bg-gradient-to-tr from-[#20201D] to-[#F9BB4F] text-white shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer text-xl border border-[#F9BB4F]/50"
     >
       <i v-if="isOpen" class="fa-solid fa-xmark"></i>
       <i v-else class="fa-solid fa-comments"></i>

@@ -12,10 +12,10 @@
           aria-labelledby="modal-title"
         >
           <div 
-            class="relative w-full max-w-lg max-h-[92vh] flex flex-col bg-white dark:bg-[#0E131F] text-slate-900 dark:text-slate-100 rounded-3xl border border-slate-200 dark:border-white/10 shadow-2xl overflow-hidden transform transition-all my-auto animate-modal-scale"
+            class="relative w-full max-w-lg max-h-[92vh] flex flex-col bg-white dark:bg-[#20201D] text-slate-900 dark:text-slate-100 rounded-3xl border border-[#E2D8C5] dark:border-white/10 shadow-2xl overflow-hidden transform transition-all my-auto animate-modal-scale"
           >
             <!-- Top Obsidian & Gold Header Banner -->
-            <div class="shrink-0 relative bg-gradient-to-r from-[#0B0E14] via-[#161B26] to-[#0B0E14] px-5 sm:px-6 py-4 sm:py-5 text-white flex items-center justify-between border-b border-[#F9BB4F]/20 overflow-hidden">
+            <div class="shrink-0 relative bg-gradient-to-r from-[#20201D] via-[#161B26] to-[#20201D] px-5 sm:px-6 py-4 sm:py-5 text-white flex items-center justify-between border-b border-[#F9BB4F]/20 overflow-hidden">
               <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#F9BB4F]/15 rounded-full blur-2xl pointer-events-none"></div>
               
               <div class="flex items-center gap-3 relative z-10">
@@ -37,7 +37,7 @@
               </div>
               <button 
                 @click="handleClose"
-                class="relative z-10 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/10 hover:bg-[#F9BB4F] text-white/80 hover:text-[#0B0E14] flex items-center justify-center transition-all cursor-pointer text-sm font-bold border border-white/10"
+                class="relative z-10 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/10 hover:bg-[#F9BB4F] text-white/80 hover:text-[#20201D] flex items-center justify-center transition-all cursor-pointer text-sm font-bold border border-white/10"
                 aria-label="Close form"
               >
                 ✕
@@ -99,7 +99,7 @@
                       type="tel"
                       required
                       placeholder="e.g. 0341-6887454 (or Overseas with Country Code)"
-                      class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 text-xs sm:text-sm transition-all font-semibold shadow-sm"
+                      class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 text-xs sm:text-sm transition-all font-semibold shadow-sm"
                     />
                   </div>
 
@@ -117,8 +117,8 @@
                         :class="[
                           'py-2 px-1 rounded-xl border text-[11px] font-extrabold transition-all cursor-pointer text-center',
                           form.plotSize === size 
-                            ? 'bg-[#F9BB4F] text-[#0B0E14] border-[#F9BB4F] shadow-sm' 
-                            : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#F9BB4F]'
+                            ? 'bg-[#F9BB4F] text-[#20201D] border-[#F9BB4F] shadow-sm' 
+                            : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F]'
                         ]"
                       >
                         {{ size }}
@@ -141,7 +141,7 @@
                           'py-2 px-2 rounded-xl border text-[11px] font-bold transition-all cursor-pointer text-center truncate',
                           form.serviceType === srv 
                             ? 'bg-[#088C7E] text-white border-[#088C7E] shadow-sm' 
-                            : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#088C7E]'
+                            : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#088C7E]'
                         ]"
                       >
                         {{ srv }}
@@ -156,7 +156,7 @@
                     </label>
                     <select 
                       v-model="form.location"
-                      class="w-full px-4 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white text-xs font-semibold focus:outline-none focus:border-[#F9BB4F] cursor-pointer"
+                      class="w-full px-4 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white text-xs font-semibold focus:outline-none focus:border-[#F9BB4F] cursor-pointer"
                     >
                       <option value="DHA Lahore">DHA Lahore</option>
                       <option value="Bahria Town Lahore">Bahria Town Lahore</option>
@@ -174,12 +174,12 @@
                       v-model="form.message"
                       type="text"
                       placeholder="Optional notes: e.g. Spanish style, basement required..."
-                      class="w-full px-4 py-2 rounded-xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 text-xs focus:outline-none focus:border-[#F9BB4F]"
+                      class="w-full px-4 py-2 rounded-xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 text-xs focus:outline-none focus:border-[#F9BB4F]"
                     />
                   </div>
 
                   <!-- Privacy & Trust Badges -->
-                  <div class="py-2 px-3 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-between text-[11px] text-slate-700 dark:text-slate-300 font-bold">
+                  <div class="py-2 px-3 rounded-xl bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between text-[11px] text-slate-700 dark:text-slate-300 font-bold">
                     <span class="flex items-center gap-1.5">
                       <i class="fa-solid fa-shield-halved text-emerald-500"></i>
                       100% Privacy Guaranteed
@@ -215,7 +215,7 @@
             </div>
 
             <!-- Footer Strip -->
-            <div class="px-6 py-3 bg-slate-100 dark:bg-[#0B0E14] border-t border-slate-200 dark:border-white/10 flex items-center justify-between text-xs text-slate-700 dark:text-slate-300 font-bold">
+            <div class="px-6 py-3 bg-slate-100 dark:bg-[#20201D] border-t border-[#E2D8C5] dark:border-white/10 flex items-center justify-between text-xs text-slate-700 dark:text-slate-300 font-bold">
               <a href="tel:03416887454" class="flex items-center gap-1.5 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] transition-colors">
                 <i class="fa-solid fa-phone text-[#F9BB4F]"></i> 0341-6887454
               </a>
@@ -235,7 +235,7 @@
     >
       <button 
         @click="openModal"
-        class="group flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-[#121620]/95 text-white shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 transition-all duration-300 border border-[#F9BB4F]/40 cursor-pointer backdrop-blur-md"
+        class="group flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-[#2A2723]/95 text-white shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 transition-all duration-300 border border-[#F9BB4F]/40 cursor-pointer backdrop-blur-md"
         title="Get Free Architectural Consultation &amp; Quote"
       >
         <span class="relative flex h-2.5 w-2.5">

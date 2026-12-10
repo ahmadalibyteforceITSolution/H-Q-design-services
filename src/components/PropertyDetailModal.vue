@@ -1,11 +1,11 @@
 <template>
   <div v-if="property" class="fixed inset-0 z-50 overflow-y-auto bg-black/80 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 animate-fadeIn">
-    <div class="bg-white dark:bg-[#0E131F] border border-slate-200 dark:border-white/10 w-full max-w-4xl rounded-3xl overflow-hidden shadow-2xl relative my-8 text-slate-900 dark:text-white flex flex-col max-h-[90vh]">
+    <div class="bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 w-full max-w-4xl rounded-3xl overflow-hidden shadow-2xl relative my-8 text-slate-900 dark:text-white flex flex-col max-h-[90vh]">
       
       <!-- Close Button -->
       <button 
         @click="$emit('close')" 
-        class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-slate-900/80 hover:bg-[#F9BB4F] text-white hover:text-[#0B0E14] flex items-center justify-center text-lg transition-all shadow-lg cursor-pointer border border-white/10"
+        class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-slate-900/80 hover:bg-[#F9BB4F] text-white hover:text-[#20201D] flex items-center justify-center text-lg transition-all shadow-lg cursor-pointer border border-white/10"
         aria-label="Close Property Details"
       >
         <i class="fa-solid fa-xmark"></i>
@@ -18,13 +18,13 @@
         <div class="space-y-3">
           <div class="flex flex-wrap items-center gap-2">
             <span class="px-3 py-1 rounded-full tecture-btn-gold text-xs font-black uppercase tracking-wider flex items-center gap-1.5 shadow">
-              <i class="fa-solid fa-circle-check text-[#0B0E14]"></i>
+              <i class="fa-solid fa-circle-check text-[#20201D]"></i>
               <span>{{ property.tag || 'Verified Listing' }}</span>
             </span>
             <span class="px-3 py-1 rounded-full bg-[#F9BB4F]/15 text-[#B87D14] dark:text-[#F9BB4F] border border-[#F9BB4F]/30 text-xs font-bold uppercase">
               {{ property.purpose }}
             </span>
-            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300 text-xs font-bold">
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-700 dark:text-slate-300 text-xs font-bold">
               ID: {{ property.id }}
             </span>
             <span class="px-3 py-1 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/30 text-xs font-bold">
@@ -44,16 +44,16 @@
 
         <!-- Main Gallery Showcase -->
         <div class="space-y-3">
-          <div class="relative h-64 sm:h-96 rounded-2xl overflow-hidden shadow-lg border border-slate-200 dark:border-white/10 bg-slate-950">
+          <div class="relative h-64 sm:h-96 rounded-2xl overflow-hidden shadow-lg border border-[#E2D8C5] dark:border-white/10 bg-slate-950">
             <img 
               :src="selectedImage || property.image" 
               :alt="property.title" 
               class="w-full h-full object-cover object-center transition-all duration-300"
             />
-            <div class="absolute bottom-4 left-4 bg-[#0B0E14]/90 backdrop-blur-md px-4 py-2 rounded-xl text-white font-black text-lg sm:text-2xl shadow-xl border border-white/10">
+            <div class="absolute bottom-4 left-4 bg-[#20201D]/90 backdrop-blur-md px-4 py-2 rounded-xl text-white font-black text-lg sm:text-2xl shadow-xl border border-white/10">
               {{ property.priceFormatted }}
             </div>
-            <div v-if="property.installmentAvailable" class="absolute bottom-4 right-4 bg-[#F9BB4F]/95 backdrop-blur-md px-3 py-1.5 rounded-lg text-[#0B0E14] font-black text-xs shadow-lg flex items-center gap-1.5 uppercase tracking-wider">
+            <div v-if="property.installmentAvailable" class="absolute bottom-4 right-4 bg-[#F9BB4F]/95 backdrop-blur-md px-3 py-1.5 rounded-lg text-[#20201D] font-black text-xs shadow-lg flex items-center gap-1.5 uppercase tracking-wider">
               <i class="fa-solid fa-calculator"></i>
               <span>Installment Plan</span>
             </div>
@@ -76,8 +76,8 @@
         </div>
 
         <!-- Comprehensive Property Issue & Verification Inspection Box -->
-        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-4 shadow-sm">
-          <div class="flex items-center justify-between border-b border-slate-200 dark:border-white/10 pb-3">
+        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-4 shadow-sm">
+          <div class="flex items-center justify-between border-b border-[#E2D8C5] dark:border-white/10 pb-3">
             <div class="flex items-center gap-2">
               <i class="fa-solid fa-clipboard-check text-[#F9BB4F] text-base"></i>
               <span class="text-sm font-black uppercase text-slate-900 dark:text-white">Property Verification &amp; Due Diligence Inspection</span>
@@ -88,7 +88,7 @@
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-            <div class="p-3 rounded-xl bg-white dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
+            <div class="p-3 rounded-xl bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 space-y-1">
               <span class="text-[10px] font-black uppercase text-slate-500 dark:text-slate-400 block">Municipal / Bylaw Clearance</span>
               <span class="font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5 text-xs">
                 <i class="fa-solid fa-circle-check text-emerald-500"></i>
@@ -96,7 +96,7 @@
               </span>
             </div>
 
-            <div class="p-3 rounded-xl bg-white dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
+            <div class="p-3 rounded-xl bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 space-y-1">
               <span class="text-[10px] font-black uppercase text-slate-500 dark:text-slate-400 block">Possession Status</span>
               <span class="font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5 text-xs">
                 <i class="fa-solid fa-key text-amber-500"></i>
@@ -104,7 +104,7 @@
               </span>
             </div>
 
-            <div class="p-3 rounded-xl bg-white dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
+            <div class="p-3 rounded-xl bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 space-y-1">
               <span class="text-[10px] font-black uppercase text-slate-500 dark:text-slate-400 block">Structural Engineering</span>
               <span class="font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5 text-xs">
                 <i class="fa-solid fa-shield-halved text-blue-500"></i>
@@ -112,7 +112,7 @@
               </span>
             </div>
 
-            <div class="p-3 rounded-xl bg-white dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
+            <div class="p-3 rounded-xl bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 space-y-1">
               <span class="text-[10px] font-black uppercase text-slate-500 dark:text-slate-400 block">Installment / Payment Terms</span>
               <span class="font-extrabold text-slate-900 dark:text-white flex items-center gap-1.5 text-xs">
                 <i class="fa-solid fa-money-bill-wave text-emerald-500"></i>
@@ -123,7 +123,7 @@
         </div>
 
         <!-- Key Metrics Strip -->
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-center font-bold">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 text-center font-bold">
           <div class="space-y-1">
             <span class="text-[11px] text-slate-500 dark:text-slate-400 uppercase block font-extrabold">Area Size</span>
             <span class="text-base font-extrabold text-slate-900 dark:text-white flex items-center justify-center gap-1">
@@ -193,7 +193,7 @@
             <div 
               v-for="(amenity, idx) in property.amenities" 
               :key="idx"
-              class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-xs font-bold text-slate-700 dark:text-slate-200"
+              class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 text-xs font-bold text-slate-700 dark:text-slate-200"
             >
               <i :class="amenity.icon + ' text-[#F9BB4F] text-sm'"></i>
               <span>{{ amenity.name }}</span>
@@ -212,18 +212,18 @@
               H&amp;Q Certified Layout
             </span>
           </div>
-          <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-950/40 max-h-72 flex items-center justify-center p-2">
+          <div class="rounded-2xl overflow-hidden border border-[#E2D8C5] dark:border-white/10 bg-slate-950/40 max-h-72 flex items-center justify-center p-2">
             <img :src="property.floorPlanImage" alt="Floor Plan Blueprint" class="max-h-64 object-contain rounded-xl" />
           </div>
         </div>
 
         <!-- Official Citations Reference Note -->
-        <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
+        <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
           <p><strong class="text-slate-900 dark:text-white">Regulatory Citations:</strong> Architectural elevations and municipal layout designs comply with Pakistan Council of Architects &amp; Town Planners (PCATP) and Pakistan Engineering Council (PEC) structural guidelines. All properties undergo verification against LDA / CDA / RDA / DHA building bylaws.</p>
         </div>
 
         <!-- Contact & Agent Box -->
-        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-[#F9BB4F]/30 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
+        <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#F9BB4F]/30 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
           <div class="space-y-1 text-center sm:text-left">
             <span class="text-[10px] font-black uppercase tracking-wider text-[#B87D14] dark:text-[#F9BB4F]">Verified Desk Architect</span>
             <h4 class="text-base font-extrabold text-slate-900 dark:text-white">{{ property.agent?.name || 'Engr. Asad Ali' }}</h4>

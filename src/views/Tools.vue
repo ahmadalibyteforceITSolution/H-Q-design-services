@@ -2,7 +2,7 @@
   <div class="space-y-16 pb-20 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     
     <!-- Top Hero Banner in Tecture Architectural Style -->
-    <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
       
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
@@ -33,7 +33,7 @@
               'px-5 py-3 rounded-full text-xs font-bold transition-all cursor-pointer flex items-center gap-2.5 shadow-md border tracking-wider uppercase',
               activeTool === tool.id 
                 ? 'tecture-btn-gold shadow-xl border-[#F9BB4F]' 
-                : 'bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] hover:text-slate-900 dark:hover:text-white shadow-sm'
+                : 'bg-white dark:bg-[#20201D] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] hover:text-slate-900 dark:hover:text-white shadow-sm'
             ]"
           >
             <i :class="tool.icon"></i>
@@ -69,7 +69,7 @@
             <!-- Plot Size -->
             <div class="space-y-1.5">
               <label class="tecture-tag text-slate-700 dark:text-slate-300 block font-black">House Size</label>
-              <select v-model="calcSize" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
+              <select v-model="calcSize" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="3 Marla">3 Marla (Covered Area: 1,150 sq.ft.)</option>
                 <option value="5 Marla">5 Marla (Covered Area: 1,950 sq.ft.)</option>
                 <option value="10 Marla">10 Marla (Covered Area: 3,300 sq.ft.)</option>
@@ -81,7 +81,7 @@
             <!-- Finish Quality -->
             <div class="space-y-1.5">
               <label class="tecture-tag text-slate-700 dark:text-slate-300 block font-black">Construction Scope</label>
-              <select v-model="calcScope" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
+              <select v-model="calcScope" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="turnkey_premium">Complete Turnkey (A+ Luxury Standard)</option>
                 <option value="turnkey_standard">Complete Turnkey (A-Grade Standard)</option>
                 <option value="grey_structure">Grey Structure Only (Bricks + Concrete)</option>
@@ -91,7 +91,7 @@
             <!-- City Location -->
             <div class="space-y-1.5">
               <label class="tecture-tag text-slate-700 dark:text-slate-300 block font-black">City</label>
-              <select v-model="calcCity" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
+              <select v-model="calcCity" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="Lahore">Lahore (Park View / DHA / Bahria)</option>
                 <option value="Islamabad">Islamabad &amp; Rawalpindi</option>
                 <option value="Karachi">Karachi</option>
@@ -101,7 +101,7 @@
           </div>
 
           <!-- Total Cost Output Card -->
-          <div class="p-8 sm:p-10 rounded-3xl bg-slate-50 dark:bg-gradient-to-br dark:from-[#121620] dark:via-[#0E121B] dark:to-[#121620] border-2 border-[#F9BB4F]/50 text-slate-900 dark:text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl">
+          <div class="p-8 sm:p-10 rounded-3xl bg-slate-50 dark:bg-gradient-to-br dark:from-[#2A2723] dark:via-[#20201D] dark:to-[#2A2723] border-2 border-[#F9BB4F]/50 text-slate-900 dark:text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl">
             <div class="space-y-1 text-center sm:text-left">
               <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] block font-black">Estimated Total Construction Budget</span>
               <div class="text-3xl sm:text-5xl font-black text-[#9E7D4E] dark:text-gradient-gold font-mono">
@@ -130,7 +130,7 @@
             </h3>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
-              <div v-for="item in calculatedCost.breakdown" :key="item.name" class="p-5 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 flex items-center justify-between">
+              <div v-for="item in calculatedCost.breakdown" :key="item.name" class="p-5 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between">
                 <div class="space-y-0.5">
                   <span class="font-extrabold text-slate-900 dark:text-white">{{ item.name }}</span>
                   <span class="text-[11px] text-slate-500 dark:text-slate-400 block">{{ item.quantity }}</span>
@@ -172,7 +172,7 @@
                 'px-5 py-2.5 rounded-full text-xs font-bold transition-all cursor-pointer border',
                 selectedMapSociety === soc 
                   ? 'tecture-btn-gold shadow border-[#F9BB4F]' 
-                  : 'bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] shadow-sm'
+                  : 'bg-white dark:bg-[#20201D] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] shadow-sm'
               ]"
             >
               {{ soc }}
@@ -180,8 +180,8 @@
           </div>
 
           <!-- Map Mock Viewer & Sectors -->
-          <div class="rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-[#0B0E14] p-6 sm:p-10 text-slate-900 dark:text-white space-y-6 relative">
-            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-200 dark:border-white/10 pb-4">
+          <div class="rounded-3xl overflow-hidden border border-[#E2D8C5] dark:border-white/10 bg-slate-50 dark:bg-[#20201D] p-6 sm:p-10 text-slate-900 dark:text-white space-y-6 relative">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-[#E2D8C5] dark:border-white/10 pb-4">
               <div>
                 <h3 class="text-xl font-bold text-slate-900 dark:text-white">{{ selectedMapSociety }} - Official Layout</h3>
                 <p class="text-xs text-slate-500 dark:text-slate-400">Status: 100% Possession, Ready for Construction</p>
@@ -205,7 +205,7 @@
                     'p-4 rounded-2xl border text-center transition-all cursor-pointer space-y-1',
                     selectedBlock === blk 
                       ? 'tecture-btn-gold border-[#F9BB4F] shadow-lg' 
-                      : 'bg-white dark:bg-white/5 border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-300 hover:border-[#F9BB4F]'
+                      : 'bg-white dark:bg-white/5 border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-300 hover:border-[#F9BB4F]'
                   ]"
                 >
                   <i class="fa-solid fa-map-location-dot text-lg block"></i>
@@ -215,21 +215,21 @@
             </div>
 
             <!-- Block Specs Summary Box -->
-            <div class="p-6 rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-4 shadow-sm">
+            <div class="p-6 rounded-2xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-4 shadow-sm">
               <div class="flex items-center justify-between">
                 <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] font-black">{{ selectedBlock }} Overview</span>
                 <span class="text-xs text-[#B87D14] dark:text-[#F9BB4F] font-bold">5M, 10M &amp; 1 Kanal Plots</span>
               </div>
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
-                <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/5">
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/5">
                   <span class="text-slate-500 dark:text-slate-400 block text-[11px]">Average 5 Marla Price</span>
                   <strong class="text-slate-900 dark:text-white text-sm">PKR 85 Lacs - 1.25 Crore</strong>
                 </div>
-                <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/5">
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/5">
                   <span class="text-slate-500 dark:text-slate-400 block text-[11px]">Boulevard Width</span>
                   <strong class="text-slate-900 dark:text-white text-sm">80 ft &amp; 150 ft Main Blvd</strong>
                 </div>
-                <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/5">
+                <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/5">
                   <span class="text-slate-500 dark:text-slate-400 block text-[11px]">H&amp;Q Villa Elevation Package</span>
                   <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-sm">Free Map Consultation</strong>
                 </div>
@@ -258,7 +258,7 @@
           </div>
 
           <!-- Converter Inputs Grid -->
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 items-center p-6 rounded-3xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 items-center p-6 rounded-3xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10">
             
             <div class="space-y-2">
               <label class="tecture-tag text-slate-700 dark:text-slate-400 block font-bold">From Value &amp; Unit</label>
@@ -266,9 +266,9 @@
                 <input 
                   type="number" 
                   v-model.number="unitInput" 
-                  class="w-1/2 px-4 py-3 rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-black text-base focus:outline-none focus:border-[#F9BB4F]"
+                  class="w-1/2 px-4 py-3 rounded-2xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white font-black text-base focus:outline-none focus:border-[#F9BB4F]"
                 />
-                <select v-model="fromUnit" class="w-1/2 px-3 py-3 rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-xs font-bold focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
+                <select v-model="fromUnit" class="w-1/2 px-3 py-3 rounded-2xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white text-xs font-bold focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                   <option value="marla">Marla (225 sqft)</option>
                   <option value="kanal">Kanal (20 Marla)</option>
                   <option value="sqft">Sq. Ft.</option>
@@ -287,7 +287,7 @@
 
             <div class="space-y-2">
               <label class="tecture-tag text-slate-700 dark:text-slate-400 block font-bold">Converted Result</label>
-              <div class="p-3.5 rounded-2xl bg-white dark:bg-[#121620] border-2 border-[#F9BB4F]/50 text-slate-900 dark:text-white font-black text-lg flex items-center justify-between">
+              <div class="p-3.5 rounded-2xl bg-white dark:bg-[#2A2723] border-2 border-[#F9BB4F]/50 text-slate-900 dark:text-white font-black text-lg flex items-center justify-between">
                 <span>{{ convertedValues.sqft }} Sq. Ft.</span>
                 <span class="text-xs text-[#B87D14] dark:text-[#F9BB4F] font-bold">Standard</span>
               </div>
@@ -302,19 +302,19 @@
             </h3>
 
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs font-bold">
-              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 block">Marla</span>
                 <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-base">{{ convertedValues.marla }} Marla</strong>
               </div>
-              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 block">Kanal</span>
                 <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-base">{{ convertedValues.kanal }} Kanal</strong>
               </div>
-              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 block">Sq. Yards (Ghaz)</span>
                 <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-base">{{ convertedValues.sqyd }} Sq. Yd.</strong>
               </div>
-              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 block">Sq. Meters</span>
                 <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-base">{{ convertedValues.sqm }} Sq. M</strong>
               </div>
@@ -384,7 +384,7 @@
             </div>
 
             <!-- Output Box -->
-            <div class="p-8 rounded-3xl bg-slate-50 dark:bg-[#0B0E14] border-2 border-[#F9BB4F]/50 text-slate-900 dark:text-white space-y-6 text-center shadow-2xl">
+            <div class="p-8 rounded-3xl bg-slate-50 dark:bg-[#20201D] border-2 border-[#F9BB4F]/50 text-slate-900 dark:text-white space-y-6 text-center shadow-2xl">
               <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] block font-black">Estimated Monthly EMI</span>
               <div class="text-3xl sm:text-4xl font-black text-[#9E7D4E] dark:text-gradient-gold font-mono">
                 PKR {{ emiCalculation.monthlyFormatted }}

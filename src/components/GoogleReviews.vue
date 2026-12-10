@@ -2,14 +2,14 @@
   <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8 py-6">
     
     <!-- Top Trust & Google Rating Header Banner -->
-    <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 shadow-xl space-y-6 transition-colors duration-300">
+    <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-6 transition-colors duration-300">
       <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
         
         <!-- Left: Rating Overview & Google Brand -->
         <div class="space-y-3">
           <div class="flex items-center gap-3 flex-wrap">
             <!-- Google Official Multi-Color "G" SVG Icon -->
-            <div class="w-10 h-10 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center shadow-md shrink-0">
+            <div class="w-10 h-10 rounded-2xl bg-white dark:bg-slate-800 border border-[#E2D8C5] dark:border-slate-700 flex items-center justify-center shadow-md shrink-0">
               <svg class="w-6 h-6" viewBox="0 0 24 24">
                 <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
                 <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24z"/>
@@ -72,7 +72,7 @@
       </div>
 
       <!-- Quick Trust Counters Row -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-slate-200 dark:border-white/10 text-xs font-bold">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-[#E2D8C5] dark:border-white/10 text-xs font-bold">
         <div class="flex items-center gap-2 text-slate-700 dark:text-slate-300">
           <i class="fa-solid fa-award text-[#F9BB4F] text-base"></i>
           <span>5.0 Star Average</span>
@@ -106,7 +106,7 @@
             'px-4 py-2 rounded-full transition-all whitespace-nowrap cursor-pointer text-xs font-bold border',
             activeCategory === cat 
               ? 'tecture-btn-gold border-[#F9BB4F] shadow-md' 
-              : 'bg-white dark:bg-[#121620] text-slate-700 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white border-slate-200 dark:border-white/10'
+              : 'bg-white dark:bg-[#2A2723] text-slate-700 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white border-[#E2D8C5] dark:border-white/10'
           ]"
         >
           {{ cat }}
@@ -126,8 +126,8 @@
     <div class="relative w-full overflow-hidden py-3 select-none">
       
       <!-- Left & Right Gradient Soft Fading Edges -->
-      <div class="pointer-events-none absolute left-0 top-0 bottom-0 w-8 sm:w-20 z-10 bg-gradient-to-r from-[#F8F9FA] dark:from-[#0B0E14] to-transparent"></div>
-      <div class="pointer-events-none absolute right-0 top-0 bottom-0 w-8 sm:w-20 z-10 bg-gradient-to-l from-[#F8F9FA] dark:from-[#0B0E14] to-transparent"></div>
+      <div class="pointer-events-none absolute left-0 top-0 bottom-0 w-8 sm:w-20 z-10 bg-gradient-to-r from-[#F6F2EA] dark:from-[#20201D] to-transparent"></div>
+      <div class="pointer-events-none absolute right-0 top-0 bottom-0 w-8 sm:w-20 z-10 bg-gradient-to-l from-[#F6F2EA] dark:from-[#20201D] to-transparent"></div>
 
       <!-- Continuous Infinite Slider Track (Always Moves Right-to-Left) -->
       <div class="animate-reviews-slider flex items-stretch gap-6">
@@ -135,7 +135,7 @@
         <div 
           v-for="(review, rIdx) in displayedReviews" 
           :key="'review-' + review.id + '-' + rIdx"
-          class="w-[320px] sm:w-[420px] shrink-0 p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 shadow-lg hover:shadow-2xl hover:border-[#F9BB4F]/60 transition-all flex flex-col justify-between space-y-4 group"
+          class="w-[320px] sm:w-[420px] shrink-0 p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 shadow-lg hover:shadow-2xl hover:border-[#F9BB4F]/60 transition-all flex flex-col justify-between space-y-4 group"
         >
           <!-- Reviewer Card Top -->
           <div class="space-y-3">
@@ -178,7 +178,7 @@
 
             <!-- Project Tag -->
             <div v-if="review.project_tag" class="pt-0.5">
-              <span class="inline-block px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 dark:bg-white/5 text-[#B87D14] dark:text-[#F9BB4F] border border-slate-200 dark:border-white/10">
+              <span class="inline-block px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 dark:bg-white/5 text-[#B87D14] dark:text-[#F9BB4F] border border-[#E2D8C5] dark:border-white/10">
                 <i class="fa-solid fa-compass-drafting mr-1 text-[#F9BB4F]"></i>{{ review.project_tag }}
               </span>
             </div>
@@ -219,7 +219,7 @@
     </div>
 
     <!-- Client Invitation Card -->
-    <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 transition-colors duration-300">
+    <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 transition-colors duration-300">
       <div class="flex items-center gap-4">
         <div class="w-12 h-12 rounded-2xl bg-[#F9BB4F]/15 text-[#B87D14] dark:text-[#F9BB4F] border border-[#F9BB4F]/30 flex items-center justify-center text-xl shrink-0">
           <i class="fa-solid fa-star-half-stroke"></i>

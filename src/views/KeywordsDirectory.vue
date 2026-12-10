@@ -1,7 +1,7 @@
 <template>
   <div class="space-y-12 pb-20 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     <!-- Hero Banner for Knowledge Index (Tecture Architectural Style) -->
-    <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
       
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
@@ -28,21 +28,21 @@
       
       <!-- Architectural Reference Guide Cards -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-2">
+        <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-2">
           <span class="text-xs font-black uppercase text-[#B87D14] dark:text-[#F9BB4F]">Plot Sizes &amp; Covered Areas</span>
           <h3 class="font-extrabold text-slate-900 dark:text-white text-base">Standard Plot Dimensions in Pakistan</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
             5 Marla (25'x45' = 1,125 sq.ft with ~2,000-2,200 sq.ft covered area), 10 Marla (35'x65' or 35'x70' = 2,250 sq.ft with ~3,500 sq.ft covered area), 1 Kanal (50'x90' = 4,500 sq.ft with ~5,500-6,500 sq.ft covered area).
           </p>
         </div>
-        <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-2">
+        <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-2">
           <span class="text-xs font-black uppercase text-amber-500">Structural Terminology</span>
           <h3 class="font-extrabold text-slate-900 dark:text-white text-base">Engineering Standards (BCP &amp; UBC)</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
             Grade 60 Steel (60,000 PSI yield strength), 3000 PSI cylinder-tested concrete, DPC (Damp Proof Course) bitumen application, and seismic Zone 2B compliance preventing structural shearing.
           </p>
         </div>
-        <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-2">
+        <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-2">
           <span class="text-xs font-black uppercase text-emerald-600 dark:text-emerald-400">Municipal Bylaw Clearances</span>
           <h3 class="font-extrabold text-slate-900 dark:text-white text-base">DHA, LDA &amp; CDA Submission Maps</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
@@ -72,14 +72,14 @@
           <div 
             v-for="cluster in keywordClusterMap" 
             :key="cluster.id"
-            class="p-6 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-[#F9BB4F] transition-all flex flex-col justify-between space-y-4 group"
+            class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm hover:shadow-xl hover:border-[#F9BB4F] transition-all flex flex-col justify-between space-y-4 group"
           >
             <div class="space-y-3">
               <div class="flex items-center justify-between">
                 <div class="w-10 h-10 rounded-2xl bg-[#F9BB4F]/15 text-[#F9BB4F] flex items-center justify-center text-lg border border-[#F9BB4F]/30">
                   <i :class="cluster.icon"></i>
                 </div>
-                <span class="text-[10px] font-extrabold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-white/10 uppercase tracking-wider">
+                <span class="text-[10px] font-extrabold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border border-[#E2D8C5] dark:border-white/10 uppercase tracking-wider">
                   {{ cluster.intent }}
                 </span>
               </div>
@@ -101,7 +101,7 @@
                     v-for="kw in cluster.keywords.slice(0, 5)" 
                     :key="kw"
                     :to="'/keywords/' + slugifyKeyword(kw)"
-                    class="px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-[#F9BB4F] text-slate-800 dark:text-slate-300 hover:text-[#0B0E14] text-[11px] font-bold border border-slate-200 dark:border-white/10 transition-all"
+                    class="px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-[#F9BB4F] text-slate-800 dark:text-slate-300 hover:text-[#20201D] text-[11px] font-bold border border-[#E2D8C5] dark:border-white/10 transition-all"
                   >
                     {{ kw }}
                   </router-link>
@@ -113,7 +113,7 @@
             </div>
 
             <!-- Target Core Page CTA -->
-            <div class="pt-3 border-t border-slate-200 dark:border-white/10 flex items-center justify-between">
+            <div class="pt-3 border-t border-[#E2D8C5] dark:border-white/10 flex items-center justify-between">
               <router-link 
                 :to="cluster.targetPage"
                 class="text-xs font-bold text-[#B87D14] dark:text-[#F9BB4F] hover:underline flex items-center gap-1 group/btn"
@@ -133,9 +133,9 @@
       </section>
 
       <!-- Keyword Knowledge Filter Container -->
-      <div id="glossary-filter" class="p-6 sm:p-8 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-6 text-slate-900 dark:text-white">
+      <div id="glossary-filter" class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-6 text-slate-900 dark:text-white">
         
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 dark:border-white/10 pb-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#E2D8C5] dark:border-white/10 pb-6">
           <div class="space-y-2">
             <div class="flex items-center gap-2">
               <span class="px-3 py-1 rounded-full text-[10px] font-black uppercase tecture-btn-gold tracking-wider flex items-center gap-1.5 shadow-sm">
@@ -159,7 +159,7 @@
                 v-model="keywordSearchQuery" 
                 type="text" 
                 placeholder="Search topics (e.g. 5 Marla, DHA, Spanish)..." 
-                class="w-full pl-9 pr-4 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 transition-colors font-medium"
+                class="w-full pl-9 pr-4 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 transition-colors font-medium"
               />
               <button 
                 v-if="keywordSearchQuery" 
@@ -180,7 +180,7 @@
               'px-4 py-2 rounded-full text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 border tracking-wider',
               selectedCategoryIndex === -1 
                 ? 'tecture-btn-gold shadow-md border-[#F9BB4F]' 
-                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#F9BB4F]'
+                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F]'
             ]"
           >
             <i class="fa-solid fa-layer-group"></i>
@@ -195,7 +195,7 @@
               'px-4 py-2 rounded-full text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 border tracking-wider',
               selectedCategoryIndex === idx 
                 ? 'tecture-btn-gold shadow-md border-[#F9BB4F]' 
-                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#F9BB4F]'
+                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F]'
             ]"
           >
             <i :class="cat.icon"></i>
@@ -208,10 +208,10 @@
           <div 
             v-for="(cat, idx) in filteredCategories" 
             :key="idx" 
-            class="space-y-3 p-5 sm:p-6 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 shadow-sm"
+            class="space-y-3 p-5 sm:p-6 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 shadow-sm"
           >
             <!-- Category Title & Description -->
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 dark:border-white/10 pb-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#E2D8C5] dark:border-white/10 pb-3">
               <div class="flex items-center gap-2.5">
                 <div class="w-8 h-8 rounded-xl bg-[#F9BB4F]/15 text-[#F9BB4F] flex items-center justify-center text-sm font-black border border-[#F9BB4F]/30">
                   <i :class="cat.icon"></i>
@@ -232,7 +232,7 @@
                 v-for="kw in cat.displayedKeywords" 
                 :key="kw"
                 :to="getKeywordTargetLink(kw)"
-                class="px-3 py-1.5 rounded-full bg-white dark:bg-[#0B0E14] hover:bg-[#F9BB4F] text-slate-800 dark:text-slate-200 hover:text-[#0B0E14] text-xs font-bold border border-slate-200 dark:border-white/10 hover:border-[#F9BB4F] transition-all hover:scale-105 shadow-sm inline-flex items-center gap-1.5"
+                class="px-3 py-1.5 rounded-full bg-white dark:bg-[#20201D] hover:bg-[#F9BB4F] text-slate-800 dark:text-slate-200 hover:text-[#20201D] text-xs font-bold border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F] transition-all hover:scale-105 shadow-sm inline-flex items-center gap-1.5"
                 :title="'Explore ' + kw"
               >
                 <i class="fa-solid fa-compass-drafting text-[9px] text-[#F9BB4F]"></i>

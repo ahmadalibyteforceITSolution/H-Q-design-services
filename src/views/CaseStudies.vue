@@ -3,17 +3,17 @@
     
     <!-- Hero Header in Signature Tecture Architectural Style -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl space-y-6">
+      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl space-y-6">
         <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute bottom-0 left-1/3 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-3xl space-y-4 relative z-10">
           <div class="flex items-center gap-2 flex-wrap">
-            <span class="px-3.5 py-1 rounded-full text-xs font-black bg-[#F9BB4F] text-[#0B0E14] uppercase tracking-wider flex items-center gap-1.5 shadow-md">
-              <i class="fa-solid fa-file-signature text-[#0B0E14]"></i>
+            <span class="px-3.5 py-1 rounded-full text-xs font-black bg-[#F9BB4F] text-[#20201D] uppercase tracking-wider flex items-center gap-1.5 shadow-md">
+              <i class="fa-solid fa-file-signature text-[#20201D]"></i>
               <span>Architectural Case Studies &amp; Client Proof</span>
             </span>
-            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#0B0E14]/80 text-[#F9BB4F] border border-white/10 flex items-center gap-1.5">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#20201D]/80 text-[#F9BB4F] border border-white/10 flex items-center gap-1.5">
               <i class="fa-solid fa-circle-check text-emerald-400"></i>
               <span>100% DHA &amp; LDA Sanctioned</span>
             </span>
@@ -53,7 +53,7 @@
 
     <!-- Category Filter Tabs -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between flex-wrap gap-4 border-b border-slate-200 dark:border-white/10 pb-4">
+      <div class="flex items-center justify-between flex-wrap gap-4 border-b border-[#E2D8C5] dark:border-white/10 pb-4">
         
         <div class="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none text-xs font-bold">
           <button 
@@ -64,7 +64,7 @@
               'px-5 py-2.5 rounded-full transition-all whitespace-nowrap cursor-pointer uppercase tracking-wider text-[11px] border',
               activeCategory === cat 
                 ? 'tecture-btn-gold border-[#F9BB4F] shadow-lg' 
-                : 'bg-white dark:bg-[#121620] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] hover:text-slate-900 dark:hover:text-white'
+                : 'bg-white dark:bg-[#2A2723] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] hover:text-slate-900 dark:hover:text-white'
             ]"
           >
             {{ cat }}
@@ -84,7 +84,7 @@
       <div 
         v-for="(cs, idx) in filteredCaseStudies" 
         :key="cs.id"
-        class="tecture-card rounded-3xl p-6 sm:p-10 border border-slate-200 dark:border-white/10 shadow-xl overflow-hidden relative group transition-all duration-300"
+        class="tecture-card rounded-3xl p-6 sm:p-10 border border-[#E2D8C5] dark:border-white/10 shadow-xl overflow-hidden relative group transition-all duration-300"
       >
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           
@@ -114,7 +114,7 @@
             </h2>
 
             <!-- Key Architectural Specifications Row -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-xs">
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-xs">
               <div>
                 <span class="text-slate-500 dark:text-slate-400 block text-[10px] font-bold uppercase tracking-wider">PLOT SCALE</span>
                 <strong class="text-slate-900 dark:text-white font-extrabold">{{ cs.scale }}</strong>
@@ -134,7 +134,7 @@
             </div>
 
             <!-- The Architectural Challenge (Dossier Callout) -->
-            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 space-y-1.5">
+            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 space-y-1.5">
               <div class="text-[11px] font-black uppercase tracking-wider text-amber-600 dark:text-amber-400 flex items-center gap-2">
                 <i class="fa-solid fa-triangle-exclamation"></i>
                 <span>The Architectural &amp; Structural Challenge</span>
@@ -145,7 +145,7 @@
             </div>
 
             <!-- The H&Q Engineered Solution (Dossier Callout) -->
-            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border-2 border-[#F9BB4F]/40 space-y-1.5 shadow-sm">
+            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#20201D] border-2 border-[#F9BB4F]/40 space-y-1.5 shadow-sm">
               <div class="text-[11px] font-black uppercase tracking-wider text-[#B87D14] dark:text-[#F9BB4F] flex items-center gap-2">
                 <i class="fa-solid fa-compass-drafting text-[#F9BB4F]"></i>
                 <span>H&amp;Q Technical &amp; Interior Solution</span>
@@ -161,7 +161,7 @@
               <span 
                 v-for="deliv in cs.deliverables" 
                 :key="deliv"
-                class="px-3 py-1 rounded-full bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border border-slate-200 dark:border-white/10 font-bold text-[11px] flex items-center gap-1.5"
+                class="px-3 py-1 rounded-full bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border border-[#E2D8C5] dark:border-white/10 font-bold text-[11px] flex items-center gap-1.5"
               >
                 <i class="fa-solid fa-circle-check text-[#F9BB4F] text-[10px]"></i>
                 <span>{{ deliv }}</span>
@@ -173,7 +173,7 @@
               <div 
                 v-for="m in cs.metrics" 
                 :key="m.label" 
-                class="p-3.5 rounded-2xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center space-y-0.5"
+                class="p-3.5 rounded-2xl bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center space-y-0.5"
               >
                 <div class="text-lg sm:text-2xl font-black text-[#9E7D4E] dark:text-gradient-gold font-mono">
                   {{ m.val }}
@@ -217,7 +217,7 @@
           <!-- Architectural Visual Showcase (Right on Even, Left on Odd) -->
           <div :class="[idx % 2 === 0 ? 'lg:col-span-5' : 'lg:col-span-5 lg:order-1', 'space-y-4']">
             <div 
-              class="relative rounded-3xl overflow-hidden border border-slate-200 dark:border-white/15 shadow-2xl group/img cursor-pointer bg-black aspect-[4/3] sm:aspect-[16/11]"
+              class="relative rounded-3xl overflow-hidden border border-[#E2D8C5] dark:border-white/15 shadow-2xl group/img cursor-pointer bg-black aspect-[4/3] sm:aspect-[16/11]"
               @click="openModal(cs)"
             >
               <img 
@@ -227,21 +227,21 @@
               />
               
               <!-- Dark Vignette Overlay -->
-              <div class="absolute inset-0 bg-gradient-to-t from-[#0B0E14]/90 via-transparent to-transparent pointer-events-none"></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-[#20201D]/90 via-transparent to-transparent pointer-events-none"></div>
 
               <!-- Top Location Badge -->
-              <div class="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-[#0B0E14]/85 backdrop-blur-md text-white font-black text-xs border border-white/10 flex items-center gap-2">
+              <div class="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-[#20201D]/85 backdrop-blur-md text-white font-black text-xs border border-white/10 flex items-center gap-2">
                 <i class="fa-solid fa-compass-drafting text-[#F9BB4F]"></i>
                 <span>{{ cs.location }}</span>
               </div>
 
               <!-- Top Right Zoom Icon -->
-              <div class="absolute top-4 right-4 w-10 h-10 rounded-full bg-[#0B0E14]/80 backdrop-blur-md text-white flex items-center justify-center opacity-0 group-hover/img:opacity-100 transition-opacity border border-white/10">
+              <div class="absolute top-4 right-4 w-10 h-10 rounded-full bg-[#20201D]/80 backdrop-blur-md text-white flex items-center justify-center opacity-0 group-hover/img:opacity-100 transition-opacity border border-white/10">
                 <i class="fa-solid fa-expand text-xs text-[#F9BB4F]"></i>
               </div>
 
               <!-- Bottom Project Highlight Strip -->
-              <div class="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-[#0B0E14]/90 backdrop-blur-md border border-white/10 text-white flex items-center justify-between">
+              <div class="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-[#20201D]/90 backdrop-blur-md border border-white/10 text-white flex items-center justify-between">
                 <div>
                   <div class="text-[10px] text-[#F9BB4F] font-bold uppercase tracking-wider">COMPLETED LANDMARK</div>
                   <div class="text-xs font-bold text-slate-200 truncate">{{ cs.scale }} · {{ cs.style }}</div>
@@ -258,7 +258,7 @@
                 v-for="(subImg, sIdx) in cs.gallery" 
                 :key="sIdx"
                 @click="openModal(cs, subImg)"
-                class="relative h-20 rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 cursor-pointer group/thumb"
+                class="relative h-20 rounded-2xl overflow-hidden border border-[#E2D8C5] dark:border-white/10 cursor-pointer group/thumb"
               >
                 <img :src="subImg" :alt="cs.title + ' Gallery View ' + (sIdx + 1)" class="w-full h-full object-cover group-hover/thumb:scale-110 transition-transform duration-500" />
                 <div class="absolute inset-0 bg-black/20 group-hover/thumb:bg-transparent transition-colors"></div>
@@ -274,7 +274,7 @@
 
     <!-- Bottom Consultation CTA in Tecture Frame -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="p-8 sm:p-14 rounded-3xl bg-[#0B0E14] dark:bg-[#121620] border border-[#F9BB4F]/30 text-center space-y-6 shadow-2xl relative overflow-hidden">
+      <div class="p-8 sm:p-14 rounded-3xl bg-[#20201D] dark:bg-[#2A2723] border border-[#F9BB4F]/30 text-center space-y-6 shadow-2xl relative overflow-hidden">
         <div class="absolute -top-24 -left-24 w-80 h-80 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
         <span class="tecture-tag text-[#F9BB4F] block">YOUR ARCHITECTURAL VISION</span>
         <h3 class="text-3xl sm:text-5xl font-black text-white">
@@ -310,10 +310,10 @@
     <!-- Fullscreen Image / Blueprint Lightbox Modal -->
     <div 
       v-if="modalActive" 
-      class="fixed inset-0 z-50 flex items-center justify-center bg-[#0B0E14]/90 backdrop-blur-md p-4"
+      class="fixed inset-0 z-50 flex items-center justify-center bg-[#20201D]/90 backdrop-blur-md p-4"
       @click.self="modalActive = false"
     >
-      <div class="bg-[#121620] text-slate-100 max-w-4xl w-full rounded-3xl overflow-hidden border border-white/15 shadow-2xl space-y-4 p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
+      <div class="bg-[#2A2723] text-slate-100 max-w-4xl w-full rounded-3xl overflow-hidden border border-white/15 shadow-2xl space-y-4 p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
         <button 
           @click="modalActive = false" 
           class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white flex items-center justify-center font-bold text-base cursor-pointer border border-white/10"

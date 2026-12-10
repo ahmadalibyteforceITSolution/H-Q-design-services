@@ -2,7 +2,7 @@
   <div class="space-y-12 pb-20 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     
     <!-- Hero Banner (Tecture Architectural Style) -->
-    <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
@@ -34,17 +34,17 @@
         <div 
           v-for="guide in areaGuidesData" 
           :key="guide.id"
-          class="tecture-card border border-slate-200 dark:border-white/10 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all space-y-6 flex flex-col justify-between"
+          class="tecture-card border border-[#E2D8C5] dark:border-white/10 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all space-y-6 flex flex-col justify-between"
         >
           
           <!-- Image Banner -->
           <div class="relative h-64 overflow-hidden bg-slate-950">
             <img :src="guide.image" :alt="guide.name" class="w-full h-full object-cover" />
-            <div class="absolute top-4 left-4 bg-[#0B0E14]/85 backdrop-blur-md px-3 py-1.5 rounded-xl text-white font-bold text-xs flex items-center gap-2 border border-white/10">
+            <div class="absolute top-4 left-4 bg-[#20201D]/85 backdrop-blur-md px-3 py-1.5 rounded-xl text-white font-bold text-xs flex items-center gap-2 border border-white/10">
               <i class="fa-solid fa-location-dot text-[#F9BB4F]"></i>
               <span>{{ guide.city }}</span>
             </div>
-            <div class="absolute bottom-4 right-4 tecture-btn-gold text-[#0B0E14] font-black text-xs px-3.5 py-1.5 rounded-xl shadow-lg flex items-center gap-1.5">
+            <div class="absolute bottom-4 right-4 tecture-btn-gold text-[#20201D] font-black text-xs px-3.5 py-1.5 rounded-xl shadow-lg flex items-center gap-1.5">
               <i class="fa-solid fa-star"></i>
               <span>Lifestyle Score: {{ guide.lifestyleScore }} / 10</span>
             </div>
@@ -66,18 +66,18 @@
             </div>
 
             <!-- Price Averages Strip -->
-            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-2 text-xs">
+            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-2 text-xs">
               <span class="text-[10px] font-black uppercase text-slate-500 dark:text-slate-400 block tracking-wider font-extrabold">Average Property Price Benchmarks</span>
               <div class="grid grid-cols-3 gap-2 text-center font-bold">
-                <div class="p-2.5 rounded-xl bg-white dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10">
+                <div class="p-2.5 rounded-xl bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10">
                   <span class="text-slate-500 dark:text-slate-400 text-[10px] block font-bold">5 Marla</span>
                   <strong class="text-slate-900 dark:text-white text-xs font-black">{{ guide.avgPrice5Marla.split('-')[0] }}</strong>
                 </div>
-                <div class="p-2.5 rounded-xl bg-white dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10">
+                <div class="p-2.5 rounded-xl bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10">
                   <span class="text-slate-500 dark:text-slate-400 text-[10px] block font-bold">10 Marla</span>
                   <strong class="text-slate-900 dark:text-white text-xs font-black">{{ guide.avgPrice10Marla.split('-')[0] }}</strong>
                 </div>
-                <div class="p-2.5 rounded-xl bg-white dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10">
+                <div class="p-2.5 rounded-xl bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10">
                   <span class="text-slate-500 dark:text-slate-400 text-[10px] block font-bold">1 Kanal</span>
                   <strong class="text-slate-900 dark:text-white text-xs font-black">{{ guide.avgPrice1Kanal.split('-')[0] }}</strong>
                 </div>
@@ -94,7 +94,7 @@
                 <div 
                   v-for="(amenity, idx) in guide.amenities" 
                   :key="idx"
-                  class="p-2.5 rounded-xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 flex items-center justify-between font-bold"
+                  class="p-2.5 rounded-xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between font-bold"
                 >
                   <span class="text-slate-700 dark:text-slate-300 flex items-center gap-2 truncate">
                     <i :class="amenity.icon + ' text-[#F9BB4F] text-xs shrink-0'"></i>

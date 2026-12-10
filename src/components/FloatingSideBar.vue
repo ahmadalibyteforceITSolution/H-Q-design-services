@@ -11,7 +11,7 @@
         @click="isOpen = !isOpen"
         :title="isOpen ? 'Collapse Quick Bar' : 'Expand Quick Bar'"
         aria-label="Toggle Quick Contact Bar"
-        class="w-7 h-11 bg-[#0B0E14] text-white flex items-center justify-center rounded-l-xl shadow-2xl border-l border-t border-b border-white/15 hover:bg-[#F9BB4F] hover:text-[#0B0E14] transition-colors cursor-pointer text-xs focus:outline-none"
+        class="w-7 h-11 bg-[#20201D] text-white flex items-center justify-center rounded-l-xl shadow-2xl border-l border-t border-b border-white/15 hover:bg-[#F9BB4F] hover:text-[#20201D] transition-colors cursor-pointer text-xs focus:outline-none"
       >
         <i 
           class="fa-solid transition-transform duration-300 text-xs" 
@@ -25,7 +25,7 @@
         <!-- 1. Contact Us Button -->
         <button 
           @click="$emit('open-start-project')"
-          class="group relative w-full bg-[#F9BB4F] hover:bg-[#FCD07A] text-[#0B0E14] py-5 flex flex-col items-center justify-center transition-colors cursor-pointer focus:outline-none font-bold"
+          class="group relative w-full bg-[#F9BB4F] hover:bg-[#FCD07A] text-[#20201D] py-5 flex flex-col items-center justify-center transition-colors cursor-pointer focus:outline-none font-bold"
           title="Contact Us / Book Consultation"
         >
           <i class="fa-regular fa-envelope text-base sm:text-lg mb-2 group-hover:scale-110 transition-transform"></i>
@@ -34,7 +34,7 @@
           </span>
 
           <!-- Tooltip -->
-          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15 flex items-center gap-1.5">
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15 flex items-center gap-1.5">
             <i class="fa-solid fa-calendar-check text-[#F9BB4F]"></i>
             <span>Schedule Architectural Consultation</span>
           </div>
@@ -49,7 +49,7 @@
           class="group relative w-full h-11 sm:h-12 bg-[#1877F2] hover:bg-[#1565C0] text-white flex items-center justify-center transition-colors text-base sm:text-lg cursor-pointer"
         >
           <i class="fa-brands fa-facebook-f group-hover:scale-110 transition-transform"></i>
-          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
             Facebook Page
           </div>
         </a>
@@ -63,7 +63,7 @@
           class="group relative w-full h-11 sm:h-12 bg-[#FF0000] hover:bg-[#CC0000] text-white flex items-center justify-center transition-colors text-base sm:text-lg cursor-pointer"
         >
           <i class="fa-brands fa-youtube group-hover:scale-110 transition-transform"></i>
-          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
             YouTube Channel &amp; 3D Tours
           </div>
         </a>
@@ -77,7 +77,7 @@
           class="group relative w-full h-11 sm:h-12 bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] hover:opacity-90 text-white flex items-center justify-center transition-all text-base sm:text-lg cursor-pointer"
         >
           <i class="fa-brands fa-instagram group-hover:scale-110 transition-transform"></i>
-          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
             Instagram Portfolio
           </div>
         </a>
@@ -91,7 +91,7 @@
           class="group relative w-full h-11 sm:h-12 bg-[#0A66C2] hover:bg-[#084E96] text-white flex items-center justify-center transition-colors text-base sm:text-lg cursor-pointer"
         >
           <i class="fa-brands fa-linkedin-in group-hover:scale-110 transition-transform"></i>
-          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
             LinkedIn Company Page
           </div>
         </a>
@@ -105,7 +105,7 @@
           class="group relative w-full h-11 sm:h-12 bg-[#25D366] hover:bg-[#1EBE5D] text-white flex items-center justify-center transition-colors text-base sm:text-lg cursor-pointer"
         >
           <i class="fa-brands fa-whatsapp group-hover:scale-110 transition-transform"></i>
-          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15 flex items-center gap-1.5">
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15 flex items-center gap-1.5">
             <i class="fa-brands fa-whatsapp text-emerald-400"></i>
             <span>WhatsApp 0341-6887454</span>
           </div>
@@ -120,7 +120,7 @@
           class="group relative w-full h-11 sm:h-12 bg-black hover:bg-slate-900 text-white flex items-center justify-center transition-colors text-base sm:text-lg cursor-pointer"
         >
           <i class="fa-brands fa-tiktok group-hover:scale-110 transition-transform"></i>
-          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
             TikTok Project Renders
           </div>
         </a>
@@ -134,7 +134,7 @@
           class="group relative w-full h-11 sm:h-12 bg-[#E60023] hover:bg-[#AD081B] text-white flex items-center justify-center transition-colors text-base sm:text-lg cursor-pointer"
         >
           <i class="fa-brands fa-pinterest-p group-hover:scale-110 transition-transform"></i>
-          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
             Pinterest 3D Elevations
           </div>
         </a>
@@ -148,7 +148,7 @@
           class="group relative w-full h-11 sm:h-12 bg-[#EA4335] hover:bg-[#D93025] text-white flex items-center justify-center transition-colors text-base sm:text-lg cursor-pointer"
         >
           <i class="fa-solid fa-location-dot group-hover:scale-110 transition-transform"></i>
-          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
+          <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15">
             Studio Location: DHA Phase 6 Lahore
           </div>
         </a>
@@ -159,7 +159,7 @@
     <!-- Mobile: Fixed Bottom Quick Action Bar (Never blocks content!) -->
     <nav 
       aria-label="Mobile Bottom Actions" 
-      class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0B0E14]/95 backdrop-blur-xl border-t border-white/10 px-3 py-2 flex items-center justify-around shadow-2xl text-slate-300"
+      class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#20201D]/95 backdrop-blur-xl border-t border-white/10 px-3 py-2 flex items-center justify-around shadow-2xl text-slate-300"
     >
       <!-- Call -->
       <a 

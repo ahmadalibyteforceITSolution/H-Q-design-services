@@ -1,7 +1,7 @@
 <template>
   <section class="w-full py-6" aria-label="Studio Resources">
-    <div class="rounded-3xl bg-white dark:bg-[#0E131F] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white p-6 sm:p-8 shadow-lg space-y-6 transition-colors duration-300">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 dark:border-white/10 pb-5">
+    <div class="rounded-3xl bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white p-6 sm:p-8 shadow-lg space-y-6 transition-colors duration-300">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#E2D8C5] dark:border-white/10 pb-5">
         <div class="space-y-1.5">
           <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F]">H&amp;Q Studio Resources</span>
           <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white tracking-tight">
@@ -20,7 +20,7 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
         <router-link
           to="/services"
-          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 hover:border-[#F9BB4F] transition-all space-y-2 group"
+          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5]/80 dark:border-white/10 hover:border-[#F9BB4F] transition-all space-y-2 group"
         >
           <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]">
             <i class="fa-solid fa-compass-drafting text-[#F9BB4F]"></i>
@@ -33,7 +33,7 @@
 
         <router-link
           to="/portfolio"
-          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 hover:border-[#F9BB4F] transition-all space-y-2 group"
+          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5]/80 dark:border-white/10 hover:border-[#F9BB4F] transition-all space-y-2 group"
         >
           <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]">
             <i class="fa-solid fa-cubes text-[#F9BB4F]"></i>
@@ -46,7 +46,7 @@
 
         <router-link
           to="/tools?tab=cost-calc"
-          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 hover:border-[#F9BB4F] transition-all space-y-2 group"
+          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5]/80 dark:border-white/10 hover:border-[#F9BB4F] transition-all space-y-2 group"
         >
           <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]">
             <i class="fa-solid fa-calculator text-[#F9BB4F]"></i>
@@ -59,7 +59,7 @@
 
         <router-link
           to="/blog"
-          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200/80 dark:border-white/10 hover:border-[#F9BB4F] transition-all space-y-2 group"
+          class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5]/80 dark:border-white/10 hover:border-[#F9BB4F] transition-all space-y-2 group"
         >
           <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]">
             <i class="fa-solid fa-book-open text-[#F9BB4F]"></i>

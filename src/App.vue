@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen flex flex-col bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-100 transition-colors duration-300 font-sans selection:bg-[#F9BB4F] selection:text-[#0B0E14]">
+  <div class="min-h-screen flex flex-col bg-[#F6F2EA] dark:bg-[#20201D] text-[#20201D] dark:text-[#F6F2EA] transition-colors duration-300 font-sans selection:bg-[#F9BB4F] selection:text-[#20201D]">
     <!-- Main Top Navigation (Tecture Style) -->
     <Navbar 
       v-if="!route.meta?.hideHeaderFooter"
@@ -50,11 +50,11 @@
     <!-- Mobile High-Converting Sticky Bottom Lead Bar -->
     <div 
       v-if="!route.meta?.hideHeaderFooter"
-      class="md:hidden fixed bottom-0 left-0 right-0 z-50 grid grid-cols-4 bg-white dark:bg-[#0B0E14] border-t border-slate-200 dark:border-white/10 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]"
+      class="md:hidden fixed bottom-0 left-0 right-0 z-50 grid grid-cols-4 bg-white dark:bg-[#20201D] border-t border-[#E2D8C5] dark:border-white/10 shadow-[0_-4px_20px_rgba(32,32,29,0.08)]"
     >
       <a 
         href="tel:03416887454"
-        class="col-span-1 flex flex-col items-center justify-center gap-1 py-2.5 bg-white dark:bg-[#0B0E14] text-[#0F2426] dark:text-slate-100 active:bg-slate-100 dark:active:bg-white/5 transition-colors"
+        class="col-span-1 flex flex-col items-center justify-center gap-1 py-2.5 bg-white dark:bg-[#20201D] text-[#20201D] dark:text-[#F6F2EA] active:bg-[#EFE7D9] dark:active:bg-white/5 transition-colors"
       >
         <i class="fa-solid fa-phone text-lg"></i>
         <span class="text-xs font-bold leading-tight">Call</span>
@@ -64,7 +64,7 @@
         href="https://api.whatsapp.com/send/?phone=923416887454&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0"
         target="_blank"
         rel="noopener noreferrer"
-        class="col-span-2 flex flex-col items-center justify-center gap-1 py-2.5 bg-[#107C38] hover:bg-[#0D682F] active:bg-[#0B5A28] text-white transition-colors"
+        class="col-span-2 flex flex-col items-center justify-center gap-1 py-2.5 bg-[#F9BB4F] hover:bg-[#FCD07A] active:bg-[#D99B26] text-[#20201D] transition-colors"
       >
         <i class="fa-brands fa-whatsapp text-xl"></i>
         <span class="text-xs font-bold leading-tight tracking-wide">WhatsApp us</span>
@@ -73,7 +73,7 @@
       <button 
         type="button"
         @click="showLeadModal = true"
-        class="col-span-1 flex flex-col items-center justify-center gap-1 py-2.5 bg-white dark:bg-[#0B0E14] text-[#0F2426] dark:text-slate-100 active:bg-slate-100 dark:active:bg-white/5 transition-colors cursor-pointer"
+        class="col-span-1 flex flex-col items-center justify-center gap-1 py-2.5 bg-white dark:bg-[#20201D] text-[#20201D] dark:text-[#F6F2EA] active:bg-[#EFE7D9] dark:active:bg-white/5 transition-colors cursor-pointer"
       >
         <i class="fa-regular fa-calendar-check text-lg"></i>
         <span class="text-xs font-bold leading-tight">Book</span>
@@ -87,10 +87,10 @@
       target="_blank" 
       rel="noopener noreferrer"
       aria-label="Direct WhatsApp Chat with Chief Architect"
-      class="hidden md:flex fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-emerald-600 text-white shadow-2xl flex items-center justify-center hover:bg-emerald-500 hover:scale-110 active:scale-95 transition-all duration-300 group cursor-pointer border border-emerald-400/40"
+      class="hidden md:flex fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-[#F9BB4F] text-[#20201D] shadow-2xl flex items-center justify-center hover:bg-[#FCD07A] hover:scale-110 active:scale-95 transition-all duration-300 group cursor-pointer border border-[#20201D]/15"
     >
       <i class="fa-brands fa-whatsapp text-2xl group-hover:rotate-12 transition-transform"></i>
-      <span class="absolute left-full ml-3 px-3 py-1.5 rounded-xl bg-[#121620] text-slate-200 text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl pointer-events-none border border-white/10">
+      <span class="absolute left-full ml-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-[#F6F2EA] text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl pointer-events-none border border-white/10">
         WhatsApp: 0341-6887454
       </span>
     </a>

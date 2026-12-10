@@ -21,27 +21,47 @@
   }
   
   body {
-    font-family: 'Inter', 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Archivo', 'Inter', system-ui, sans-serif;
     font-size: 1rem;
-    line-height: 1.6;
+    line-height: 1.65;
+    background-color: #F6F2EA;
+    color: #20201D;
   }
 
-  h1, h2, h3, h4, h5, h6 {
-    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  .dark body {
+    background-color: #20201D;
+    color: #F6F2EA;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Libre Caslon Text', Georgia, serif;
+    font-weight: 400 !important;
+    letter-spacing: -0.015em;
+  }
+
+  h4, h5, h6 {
+    font-family: 'Archivo', 'Inter', sans-serif;
   }
 }
 
-/* Custom Aesthetics & Design Tokens - Tecture Architectural Theme */
+/* Custom Aesthetics & Design Tokens - Warm Editorial Architectural Theme */
 :root {
+  --sa-canvas: #F6F2EA;
+  --sa-paper: #FFFFFF;
+  --sa-cream: #EFE7D9;
+  --sa-line: #E2D8C5;
+  --sa-ink: #20201D;
+  --sa-umber: #38291F;
+  --sa-stone: #6B655C;
   --hq-emerald: #088C7E;
   --hq-emerald-dark: #066D62;
   --hq-emerald-light: #E6F4F2;
   --hq-gold: #F9BB4F;
   --hq-gold-light: #FCD07A;
   --hq-gold-dark: #D99B26;
-  --tecture-dark: #0B0E14;
-  --tecture-dark-card: #121620;
-  --tecture-dark-border: rgba(255, 255, 255, 0.08);
+  --tecture-dark: #20201D;
+  --tecture-dark-card: #2A2723;
+  --tecture-dark-border: rgba(226, 216, 197, 0.14);
 }
 
 .text-hq-gold {
@@ -104,77 +124,77 @@
   background: linear-gradient(135deg, #088C7E 0%, #066D62 100%);
 }
 
-/* Tecture Architectural Styling */
+/* Editorial Architectural Styling */
 .tecture-tag {
-  letter-spacing: 0.18em;
-  font-size: 0.8rem;
-  font-weight: 800;
+  letter-spacing: 0.22em;
+  font-size: 0.72rem;
+  font-weight: 600;
   text-transform: uppercase;
 }
 
-/* Dual Light & Dark Mode Tecture Cards */
+/* Dual Light & Dark Mode Editorial Cards */
 .tecture-card {
-  background: #ffffff;
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
-  color: #1e293b;
-  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  background: #FFFFFF;
+  border: 1px solid #E2D8C5;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 20px 45px -32px rgba(32, 32, 29, 0.22);
+  color: #20201D;
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .dark .tecture-card {
-  background: rgba(18, 22, 32, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #2A2723;
+  border: 1px solid rgba(226, 216, 197, 0.14);
   box-shadow: none;
-  color: #f1f5f9;
+  color: #F6F2EA;
 }
 
 .tecture-card:hover {
-  border-color: rgba(217, 155, 38, 0.5);
-  box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.08), 0 0 20px -5px rgba(249, 187, 79, 0.25);
+  border-color: #F9BB4F;
+  box-shadow: 0 26px 55px -30px rgba(32, 32, 29, 0.32);
 }
 
 .dark .tecture-card:hover {
-  border-color: rgba(249, 187, 79, 0.45);
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 25px -5px rgba(249, 187, 79, 0.2);
+  border-color: rgba(249, 187, 79, 0.55);
+  box-shadow: 0 24px 50px -28px rgba(0, 0, 0, 0.65);
 }
 
 .tecture-btn-gold {
   background: #F9BB4F;
-  color: #0B0E14;
-  font-weight: 800;
+  color: #20201D;
+  font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  transition: all 0.3s ease;
+  border-radius: 9999px;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .tecture-btn-gold:hover {
   background: #FCD07A;
-  box-shadow: 0 10px 25px -5px rgba(249, 187, 79, 0.45);
-  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -8px rgba(249, 187, 79, 0.45);
+  transform: translateY(-1px);
 }
 
 .tecture-btn-outline {
   background: transparent;
-  border: 1.5px solid #D99B26;
-  color: #B87D14;
-  font-weight: 800;
+  border: 1px solid rgba(32, 32, 29, 0.28);
+  color: #20201D;
+  font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  transition: all 0.3s ease;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .dark .tecture-btn-outline {
-  border: 1px solid rgba(249, 187, 79, 0.6);
-  color: #F9BB4F;
+  border: 1px solid rgba(246, 242, 234, 0.35);
+  color: #F6F2EA;
 }
 
 .tecture-btn-outline:hover {
   background: #F9BB4F;
   border-color: #F9BB4F;
-  color: #0B0E14 !important;
-  transform: translateY(-2px);
+  color: #20201D !important;
+  transform: translateY(-1px);
 }
 
 /* Reviews Continuous Right-to-Left Auto-Slider */
@@ -206,29 +226,29 @@
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(226, 232, 240, 0.9);
+  border: 1px solid #E2D8C5;
 }
 
 .dark .glass-card {
-  background: rgba(17, 24, 39, 0.75);
+  background: rgba(42, 39, 35, 0.88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(226, 216, 197, 0.14);
 }
 
 .glass-nav {
-  background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
 }
 
 .dark .glass-nav {
-  background: rgba(9, 13, 22, 0.92);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: rgba(32, 32, 29, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
 }
 
 /* Scrollbar Customization */
@@ -238,16 +258,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #090D16;
+  background: #20201D;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #088C7E;
+  background: #F9BB4F;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #10B981;
+  background: #FCD07A;
 }
 
 /* Hide Google Translate top bar, widget, banner, and popups */

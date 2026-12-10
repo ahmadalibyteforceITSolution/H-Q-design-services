@@ -2,7 +2,7 @@
   <div class="space-y-12 pb-20 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     
     <!-- Hero Banner (Tecture Architectural Style) -->
-    <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
@@ -50,7 +50,7 @@
     <main class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
       
       <!-- Price Index Growth Visual Chart -->
-      <section class="tecture-card border border-slate-200 dark:border-white/10 rounded-3xl p-6 sm:p-10 space-y-6 shadow-xl">
+      <section class="tecture-card border border-[#E2D8C5] dark:border-white/10 rounded-3xl p-6 sm:p-10 space-y-6 shadow-xl">
         
         <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
@@ -67,7 +67,7 @@
         </div>
 
         <!-- Responsive Bar / Chart Grid -->
-        <div class="grid grid-cols-6 gap-2 sm:gap-4 pt-6 pb-2 border-b border-slate-200 dark:border-white/10 items-end h-64">
+        <div class="grid grid-cols-6 gap-2 sm:gap-4 pt-6 pb-2 border-b border-[#E2D8C5] dark:border-white/10 items-end h-64">
           <div v-for="point in marketTrendsData.priceIndexHistory" :key="point.year" class="flex flex-col items-center h-full justify-end space-y-2">
             
             <div class="w-full flex items-end justify-center gap-1 h-44">
@@ -98,7 +98,7 @@
       </section>
 
       <!-- Top Trending Localities Table -->
-      <section class="tecture-card border border-slate-200 dark:border-white/10 rounded-3xl p-6 sm:p-10 space-y-6 shadow-xl">
+      <section class="tecture-card border border-[#E2D8C5] dark:border-white/10 rounded-3xl p-6 sm:p-10 space-y-6 shadow-xl">
         
         <div class="space-y-1">
           <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">
@@ -110,7 +110,7 @@
         <div class="overflow-x-auto">
           <table class="w-full text-left text-xs font-bold">
             <thead>
-              <tr class="border-b border-slate-200 dark:border-white/10 text-[10px] uppercase text-slate-500 dark:text-slate-400">
+              <tr class="border-b border-[#E2D8C5] dark:border-white/10 text-[10px] uppercase text-slate-500 dark:text-slate-400">
                 <th class="py-3 px-4">Housing Society</th>
                 <th class="py-3 px-4">City</th>
                 <th class="py-3 px-4">Approval Status</th>

@@ -7,10 +7,10 @@
         @click.self="close"
       >
         <div 
-          class="relative w-full max-w-2xl bg-white dark:bg-[#111827] text-slate-900 dark:text-slate-100 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden transform transition-all my-8"
+          class="relative w-full max-w-2xl bg-white dark:bg-[#111827] text-slate-900 dark:text-slate-100 rounded-3xl border border-[#E2D8C5] dark:border-slate-800 shadow-2xl overflow-hidden transform transition-all my-8"
         >
           <!-- Top Bar -->
-          <div class="px-6 py-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-slate-50/50 dark:bg-slate-900/50">
+          <div class="px-6 py-5 border-b border-[#E2D8C5] dark:border-slate-800 flex items-center justify-between bg-slate-50/50 dark:bg-slate-900/50">
             <div class="flex items-center gap-3">
               <img :src="logoImg" alt="H&Q Logo" class="h-12 w-auto object-contain" />
               <div>
@@ -66,7 +66,7 @@
                     'p-4 rounded-2xl border cursor-pointer transition-all flex items-center gap-3.5',
                     form.service === service.title 
                       ? 'border-emerald-500 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 ring-2 ring-emerald-500/30' 
-                      : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40'
+                      : 'border-[#E2D8C5] dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40'
                   ]"
                 >
                   <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
@@ -107,7 +107,7 @@
                     'py-3 px-2 rounded-xl text-xs font-semibold border transition-all text-center',
                     form.plotSize === p 
                       ? 'border-emerald-500 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400' 
-                      : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
+                      : 'border-[#E2D8C5] dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
                   ]"
                 >
                   {{ p }}
@@ -126,7 +126,7 @@
                     'py-3 px-2 rounded-xl text-xs font-semibold border transition-all text-center',
                     form.location === loc 
                       ? 'border-emerald-500 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400' 
-                      : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
+                      : 'border-[#E2D8C5] dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
                   ]"
                 >
                   {{ loc }}
@@ -136,7 +136,7 @@
               <div class="flex justify-between items-center">
                 <button 
                   @click="currentStep = 1"
-                  class="px-5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 font-medium text-sm transition-colors"
+                  class="px-5 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 font-medium text-sm transition-colors"
                 >
                   ← Back
                 </button>
@@ -164,7 +164,7 @@
                       required 
                       type="text" 
                       placeholder="e.g. Asad Ali"
-                      class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
                     />
                   </div>
                   <div>
@@ -174,7 +174,7 @@
                       required 
                       type="tel" 
                       placeholder="0341-6887454"
-                      class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
                     />
                   </div>
                 </div>
@@ -186,14 +186,14 @@
                       v-model="form.email" 
                       type="email" 
                       placeholder="hqdesignservice@gmail.com"
-                      class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
                     />
                   </div>
                   <div>
                     <label class="block text-xs font-medium mb-1 text-slate-600 dark:text-slate-400">Preferred Contact Time</label>
                     <select 
                       v-model="form.time" 
-                      class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
                     >
                       <option>Morning (9 AM - 12 PM)</option>
                       <option>Afternoon (12 PM - 5 PM)</option>
@@ -208,7 +208,7 @@
                     v-model="form.description" 
                     rows="3" 
                     placeholder="Tell us about your plot orientation, preferred architectural style (Modern Spanish, Minimalist, Classic), or interior budget..."
-                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                    class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
                   ></textarea>
                 </div>
 
@@ -216,7 +216,7 @@
                   <button 
                     type="button"
                     @click="currentStep = 2"
-                    class="px-5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 font-medium text-sm transition-colors"
+                    class="px-5 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 font-medium text-sm transition-colors"
                   >
                     ← Back
                   </button>

@@ -11,11 +11,11 @@
     </nav>
 
     <!-- Hero Header Section in Tecture Luxury Architectural Style -->
-    <section class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
+    <section class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
       <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-3xl space-y-5 relative z-10">
-        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#0B0E14]/80 px-4 py-1.5 rounded-full border border-white/10 w-fit">
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#20201D]/80 px-4 py-1.5 rounded-full border border-white/10 w-fit">
           <i class="fa-solid fa-award text-[#F9BB4F]"></i>
           <span>PROFESSIONAL NETWORK &amp; STATUTORY STANDARDS</span>
         </span>
@@ -49,7 +49,7 @@
     </section>
 
     <!-- Featured Strategic Partner: Ahmad Cloths -->
-    <section class="rounded-3xl bg-[#121620] border border-white/10 text-white p-8 sm:p-10 shadow-xl relative overflow-hidden">
+    <section class="rounded-3xl bg-[#2A2723] border border-white/10 text-white p-8 sm:p-10 shadow-xl relative overflow-hidden">
       <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-[#F9BB4F]/10 rounded-full blur-2xl pointer-events-none"></div>
       <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 relative z-10">
         <div class="space-y-3 max-w-2xl">
@@ -99,7 +99,7 @@
           class="p-6 rounded-2xl tecture-card flex flex-col justify-between space-y-4 group hover:border-[#F9BB4F]/50 transition-all duration-300"
         >
           <div class="flex items-center justify-between">
-            <span class="w-12 h-12 rounded-xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#0B0E14] flex items-center justify-center text-xl transition-all duration-300">
+            <span class="w-12 h-12 rounded-xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all duration-300">
               <i :class="aff.icon"></i>
             </span>
             <span class="text-[10px] font-black text-[#B87D14] dark:text-[#F9BB4F] bg-[#F9BB4F]/15 border border-[#F9BB4F]/30 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
@@ -422,14 +422,14 @@
           class="px-4 py-2 rounded-full text-xs font-extrabold uppercase tracking-wider transition-all cursor-pointer border"
           :class="selectedCluster === cluster 
             ? 'tecture-btn-gold border-[#F9BB4F] shadow-md' 
-            : 'bg-white dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#F9BB4F]/50'"
+            : 'bg-white dark:bg-white/5 text-slate-700 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F]/50'"
         >
           {{ cluster }}
         </button>
       </div>
 
       <!-- Contextual Editorial Authority Content Paragraph -->
-      <div class="p-6 sm:p-8 rounded-3xl tecture-card space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed border border-slate-200 dark:border-white/10">
+      <div class="p-6 sm:p-8 rounded-3xl tecture-card space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed border border-[#E2D8C5] dark:border-white/10">
         <p>
           As a premier <router-link to="/keywords/best-architects-in-lahore" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">architecture studio in Lahore</router-link>, H&amp;Q Design Services anchors its design methodology in internationally audited standards. All 2D municipal drawings satisfy <a href="https://www.pcatp.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">PCATP architectural registration</a>, <a href="https://lda.gop.pk" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">LDA Lahore building bylaws</a>, <a href="https://dhalahore.org" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">DHA Lahore Phase 1–9 COS guidelines</a>, <a href="https://www.cda.gov.pk" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">CDA Islamabad FAR regulations</a>, and <a href="https://sbca.gos.pk" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">SBCA Karachi structural norms</a>.
         </p>
@@ -490,9 +490,9 @@
     </section>
 
     <!-- Tier 7: Reciprocal Backlink & Guest Posting Exchange Hub -->
-    <section class="p-8 sm:p-14 rounded-3xl bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border border-slate-800 dark:border-white/10 text-white shadow-2xl space-y-8">
+    <section class="p-8 sm:p-14 rounded-3xl bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border border-slate-800 dark:border-white/10 text-white shadow-2xl space-y-8">
       <div class="max-w-3xl space-y-3">
-        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#0B0E14]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
           <i class="fa-solid fa-link text-[#F9BB4F]"></i>
           <span>RECIPROCAL ARCHITECTURAL COLLABORATIONS</span>
         </span>
@@ -507,7 +507,7 @@
       <!-- Embed Widget Code for Partners -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <!-- Option A: Text Anchor Link Badge -->
-        <div class="space-y-3 p-6 rounded-2xl bg-[#0B0E14]/90 border border-white/10">
+        <div class="space-y-3 p-6 rounded-2xl bg-[#20201D]/90 border border-white/10">
           <div class="flex items-center justify-between text-xs text-slate-300 font-bold">
             <span class="text-[#F9BB4F] flex items-center gap-1.5 font-black uppercase tracking-wider">
               <i class="fa-solid fa-badge-check text-[#F9BB4F]"></i> Option 1: Backlink &amp; Authority Badge
@@ -533,7 +533,7 @@
         </div>
 
         <!-- Option B: Full Interactive 2026 Construction Calculator Widget -->
-        <div class="space-y-3 p-6 rounded-2xl bg-[#0B0E14]/90 border border-white/10">
+        <div class="space-y-3 p-6 rounded-2xl bg-[#20201D]/90 border border-white/10">
           <div class="flex items-center justify-between text-xs text-slate-300 font-bold">
             <span class="text-[#F9BB4F] flex items-center gap-1.5 font-black uppercase tracking-wider">
               <i class="fa-solid fa-calculator text-[#F9BB4F]"></i> Option 2: Live Calculator iFrame (Traffic Magnet)
@@ -565,7 +565,7 @@
           <i class="fa-solid fa-display text-[#F9BB4F]"></i>
           <span>Live Embed Preview on Partner Sites:</span>
         </h4>
-        <div class="w-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl bg-[#0B0E14]">
+        <div class="w-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl bg-[#20201D]">
           <iframe 
             src="/embed/calculator" 
             class="w-full h-[520px] border-0" 

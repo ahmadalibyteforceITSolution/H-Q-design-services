@@ -6,7 +6,7 @@
     </span>
 
     <div
-      class="w-full flex items-center justify-center rounded-2xl bg-slate-50 dark:bg-white/[0.02] border border-slate-200/60 dark:border-white/5 p-2 sm:p-4 text-center transition-all min-h-[100px] overflow-hidden"
+      class="w-full flex items-center justify-center rounded-2xl bg-slate-50 dark:bg-white/[0.02] border border-[#E2D8C5]/60 dark:border-white/5 p-2 sm:p-4 text-center transition-all min-h-[100px] overflow-hidden"
       :class="containerClass"
     >
       <ins

@@ -25,7 +25,7 @@
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white leading-tight">
         {{ activePost.title }}
       </h1>
-      <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 dark:text-slate-400 border-b border-slate-200 dark:border-white/10 pb-4 font-semibold">
+      <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 dark:text-slate-400 border-b border-[#E2D8C5] dark:border-white/10 pb-4 font-semibold">
         <span><i class="fa-solid fa-user-tie text-[#F9BB4F] mr-1"></i> By H&amp;Q Chief Architect</span>
         <span>•</span>
         <span><i class="fa-solid fa-calendar text-[#F9BB4F] mr-1"></i> {{ activePost.date }}</span>
@@ -37,9 +37,9 @@
     </div>
 
     <!-- Cover Image: Expanded High-Resolution Aspect Ratio -->
-    <div class="rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 h-80 sm:h-[440px] lg:h-[540px] shadow-2xl relative group bg-black">
+    <div class="rounded-3xl overflow-hidden border border-[#E2D8C5] dark:border-white/10 h-80 sm:h-[440px] lg:h-[540px] shadow-2xl relative group bg-black">
       <img :src="activePost.image" :alt="activePost.title" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-      <div class="absolute bottom-4 left-4 bg-[#0B0E14]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-white text-xs font-bold border border-white/20 flex items-center gap-1.5 shadow-xl">
+      <div class="absolute bottom-4 left-4 bg-[#20201D]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-white text-xs font-bold border border-white/20 flex items-center gap-1.5 shadow-xl">
         <i class="fa-solid fa-camera text-[#F9BB4F]"></i> H&amp;Q 4K Architectural Visualization
       </div>
     </div>
@@ -51,7 +51,7 @@
       <div class="lg:col-span-8 space-y-8">
         
         <!-- Social Sharing Bar (Off-Page SEO & Virality) -->
-        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 p-5 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-md">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 p-5 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-md">
           <div class="space-y-1">
             <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-800 dark:text-slate-200 flex items-center gap-2">
               <i class="fa-solid fa-share-nodes text-[#F9BB4F]"></i> Share This Architectural Guide
@@ -112,7 +112,7 @@
             <!-- Copy Link -->
             <button 
               @click="copyLink"
-              class="h-10 px-4 rounded-2xl flex items-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10 hover:scale-105 active:scale-95 transition-all text-slate-800 dark:text-slate-200 text-xs font-bold shadow-sm border border-slate-200 dark:border-white/10 cursor-pointer"
+              class="h-10 px-4 rounded-2xl flex items-center gap-2 bg-slate-100 hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10 hover:scale-105 active:scale-95 transition-all text-slate-800 dark:text-slate-200 text-xs font-bold shadow-sm border border-[#E2D8C5] dark:border-white/10 cursor-pointer"
               :title="copied ? 'Link Copied!' : 'Copy Link'"
             >
               <i class="fa-solid" :class="copied ? 'fa-circle-check text-emerald-500 animate-bounce' : 'fa-link'"></i>
@@ -133,7 +133,7 @@
         <AdSenseUnit format="auto" />
 
         <!-- Trending Architectural Topic Tags & Cross-Links -->
-        <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 space-y-4 shadow-sm">
+        <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 space-y-4 shadow-sm">
           <div class="flex items-center justify-between">
             <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-1.5">
               <i class="fa-solid fa-tags text-[#F9BB4F]"></i>
@@ -145,29 +145,29 @@
             </router-link>
           </div>
           <div class="flex flex-wrap gap-2 text-xs font-semibold">
-            <router-link to="/keywords/5-marla-house-design" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
+            <router-link to="/keywords/5-marla-house-design" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
               5 Marla House Design
             </router-link>
-            <router-link to="/keywords/10-marla-spanish-villa" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
+            <router-link to="/keywords/10-marla-spanish-villa" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
               10 Marla Spanish Villa
             </router-link>
-            <router-link to="/keywords/1-kanal-house-plan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
+            <router-link to="/keywords/1-kanal-house-plan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
               1 Kanal Modern House Plan
             </router-link>
-            <router-link to="/keywords/house-construction-cost-in-pakistan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
+            <router-link to="/keywords/house-construction-cost-in-pakistan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
               House Construction Cost 2026
             </router-link>
-            <router-link to="/keywords/interior-designers-in-lahore" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
+            <router-link to="/keywords/interior-designers-in-lahore" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
               Interior Designers in Lahore
             </router-link>
             <router-link to="/tools?tab=cost-calc" class="px-3.5 py-1.5 rounded-full tecture-btn-gold text-[11px] font-bold flex items-center gap-1">
               <i class="fa-solid fa-calculator text-xs"></i>
               <span>Instant Cost Estimator</span>
             </router-link>
-            <router-link to="/portfolio" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
+            <router-link to="/portfolio" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
               3D House Elevations
             </router-link>
-            <router-link to="/area-guides" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
+            <router-link to="/area-guides" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] hover:border-[#F9BB4F] transition-all">
               Society Bylaws Guide
             </router-link>
           </div>
@@ -179,7 +179,7 @@
       <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
         
         <!-- Architect Consultation Card -->
-        <div class="p-6 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-5 bg-gradient-to-br from-slate-900 to-[#121620] text-white">
+        <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-5 bg-gradient-to-br from-slate-900 to-[#2A2723] text-white">
           <div class="flex items-center gap-3">
             <div class="w-12 h-12 rounded-2xl bg-[#F9BB4F]/20 border border-[#F9BB4F]/40 flex items-center justify-center text-[#F9BB4F] text-lg font-black shrink-0">
               <i class="fa-solid fa-compass-drafting"></i>
@@ -213,7 +213,7 @@
         </div>
 
         <!-- 2026 Turnkey Construction Cost Estimator Card -->
-        <div class="p-6 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-lg space-y-4">
+        <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-lg space-y-4">
           <div class="flex items-center gap-2.5">
             <div class="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-500 text-sm">
               <i class="fa-solid fa-calculator"></i>
@@ -227,13 +227,13 @@
             Estimate grey structure and turnkey premium finishing costs for 3, 5, 10 Marla and 1 Kanal plots in Pakistan.
           </p>
           <div class="grid grid-cols-2 gap-2 text-xs font-bold">
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center hover:border-[#F9BB4F] transition-colors">
+            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F9BB4F] transition-colors">
               5 Marla Cost →
             </router-link>
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center hover:border-[#F9BB4F] transition-colors">
+            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F9BB4F] transition-colors">
               10 Marla Cost →
             </router-link>
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center hover:border-[#F9BB4F] transition-colors">
+            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F9BB4F] transition-colors">
               1 Kanal Cost →
             </router-link>
             <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-[#F9BB4F]/15 text-[#B87D14] dark:text-[#F9BB4F] border border-[#F9BB4F]/30 text-center font-extrabold hover:bg-[#F9BB4F]/25 transition-colors">
@@ -243,7 +243,7 @@
         </div>
 
         <!-- Verified Standards & Regulatory Badges -->
-        <div class="p-6 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-sm space-y-3">
+        <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm space-y-3">
           <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-2">
             <i class="fa-solid fa-stamp text-[#F9BB4F]"></i> Architectural Vetting
           </h4>
@@ -275,7 +275,7 @@
     </div>
 
     <!-- Related Articles Section (Internal Link Juice Distribution - Spacious 3-Column Grid) -->
-    <div class="space-y-6 pt-10 border-t border-slate-200 dark:border-white/10">
+    <div class="space-y-6 pt-10 border-t border-[#E2D8C5] dark:border-white/10">
       <div class="flex items-center justify-between">
         <h3 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white flex items-center gap-2">
           <i class="fa-solid fa-newspaper text-[#F9BB4F]"></i> Related Architectural Guides
@@ -289,7 +289,7 @@
           v-for="rel in relatedPosts" 
           :key="rel.id" 
           :to="'/blog/' + rel.slug"
-          class="group p-5 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 hover:border-[#F9BB4F] hover:shadow-xl transition-all flex flex-col justify-between space-y-4"
+          class="group p-5 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F] hover:shadow-xl transition-all flex flex-col justify-between space-y-4"
         >
           <div class="space-y-3">
             <div class="rounded-2xl overflow-hidden h-44 w-full bg-black shadow-inner">
@@ -300,7 +300,7 @@
               {{ rel.title }}
             </h4>
           </div>
-          <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 pt-3 border-t border-slate-200 dark:border-white/10">
+          <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 pt-3 border-t border-[#E2D8C5] dark:border-white/10">
             <span>{{ rel.date }}</span>
             <span class="text-[#B87D14] dark:text-[#F9BB4F] font-bold flex items-center gap-1">Read Guide <i class="fa-solid fa-chevron-right text-[9px]"></i></span>
           </div>

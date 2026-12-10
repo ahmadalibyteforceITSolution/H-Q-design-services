@@ -1,5 +1,5 @@
 <template>
-  <div class="p-8 sm:p-12 rounded-3xl bg-white dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 shadow-xl space-y-8">
+  <div class="p-8 sm:p-12 rounded-3xl bg-white dark:bg-slate-900/80 border border-[#E2D8C5] dark:border-slate-800 shadow-xl space-y-8">
     
     <!-- Title Header -->
     <div class="text-center max-w-2xl mx-auto space-y-2">
@@ -57,17 +57,17 @@
 
     <!-- Rate Breakdown Reference Cards -->
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
-      <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs space-y-1">
+      <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-[#E2D8C5] dark:border-slate-800 text-xs space-y-1">
         <span class="text-slate-400 font-bold block">UP TO 7 MARLAS</span>
         <span class="text-slate-900 dark:text-white font-extrabold text-sm">PKR 150,000 – 250,000</span>
         <span class="text-[10px] text-slate-500 block">Complete 2D/3D design package</span>
       </div>
-      <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs space-y-1">
+      <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-[#E2D8C5] dark:border-slate-800 text-xs space-y-1">
         <span class="text-slate-400 font-bold block">8 TO 12 MARLAS</span>
         <span class="text-slate-900 dark:text-white font-extrabold text-sm">PKR 200,000 – 350,000</span>
         <span class="text-[10px] text-slate-500 block">Structural + MEP + 4K 3D elevation</span>
       </div>
-      <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs space-y-1">
+      <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-[#E2D8C5] dark:border-slate-800 text-xs space-y-1">
         <span class="text-slate-400 font-bold block">1 KANAL ESTATES</span>
         <span class="text-slate-900 dark:text-white font-extrabold text-sm">PKR 350,000 – 700,000+</span>
         <span class="text-[10px] text-slate-500 block">Turnkey blueprints + supervision option</span>

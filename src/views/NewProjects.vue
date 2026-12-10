@@ -2,7 +2,7 @@
   <div class="space-y-12 pb-20 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     
     <!-- Hero Banner (Tecture Architectural Style) -->
-    <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
@@ -30,7 +30,7 @@
     <main class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       
       <!-- Filter Bar -->
-      <div class="flex flex-wrap items-center justify-between gap-4 p-5 rounded-2xl tecture-card border border-slate-200 dark:border-white/10 text-xs font-bold text-slate-700 dark:text-slate-300 shadow-xl">
+      <div class="flex flex-wrap items-center justify-between gap-4 p-5 rounded-2xl tecture-card border border-[#E2D8C5] dark:border-white/10 text-xs font-bold text-slate-700 dark:text-slate-300 shadow-xl">
         <div class="flex items-center gap-2">
           <span class="text-sm font-black text-slate-900 dark:text-white">{{ projectsData.length }} Mega Projects</span>
           <span class="px-2.5 py-0.5 rounded-full bg-[#F9BB4F]/20 text-[#B87D14] dark:text-[#F9BB4F] text-[11px] font-extrabold border border-[#F9BB4F]/30">All Approved</span>
@@ -45,7 +45,7 @@
               'px-4 py-1.5 rounded-full text-xs font-extrabold transition-all cursor-pointer border tracking-wider',
               filterCity === city 
                 ? 'tecture-btn-gold shadow-md border-[#F9BB4F]' 
-                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#F9BB4F]'
+                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F]'
             ]"
           >
             {{ city }}
@@ -58,7 +58,7 @@
         <div 
           v-for="project in filteredProjects" 
           :key="project.id"
-          class="tecture-card border border-slate-200 dark:border-white/10 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all grid grid-cols-1 lg:grid-cols-12 gap-0 group"
+          class="tecture-card border border-[#E2D8C5] dark:border-white/10 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all grid grid-cols-1 lg:grid-cols-12 gap-0 group"
         >
           <!-- Left Visual Banner -->
           <div class="lg:col-span-5 relative h-72 lg:h-auto min-h-[280px] bg-slate-950 overflow-hidden">
@@ -71,11 +71,11 @@
               <span class="px-3 py-1 rounded-full tecture-btn-gold text-[10px] shadow">
                 {{ project.nocStatus.split(' ')[0] }} Approved
               </span>
-              <span class="px-3 py-1 rounded-full bg-[#0B0E14]/90 text-amber-300 text-[10px] font-black uppercase tracking-wider backdrop-blur-md border border-white/10">
+              <span class="px-3 py-1 rounded-full bg-[#20201D]/90 text-amber-300 text-[10px] font-black uppercase tracking-wider backdrop-blur-md border border-white/10">
                 {{ project.status }}
               </span>
             </div>
-            <div class="absolute bottom-4 left-4 bg-[#0B0E14]/90 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-white font-black text-sm border border-white/10 shadow-xl">
+            <div class="absolute bottom-4 left-4 bg-[#20201D]/90 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-white font-black text-sm border border-white/10 shadow-xl">
               Starts: {{ project.priceStarting }}
             </div>
           </div>
@@ -108,7 +108,7 @@
                 <div 
                   v-for="(offering, idx) in project.offerings" 
                   :key="idx"
-                  class="p-3.5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 flex items-center justify-between font-bold"
+                  class="p-3.5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between font-bold"
                 >
                   <div>
                     <span class="text-slate-900 dark:text-white block font-extrabold">{{ offering.size }}</span>

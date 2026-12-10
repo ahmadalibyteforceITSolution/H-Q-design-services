@@ -3,17 +3,17 @@
     
     <!-- Hero Banner -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl space-y-6">
+      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl space-y-6">
         <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute bottom-0 left-1/3 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-3xl space-y-4 relative z-10">
           <div class="flex items-center gap-2 flex-wrap">
-            <span class="px-3.5 py-1 rounded-full text-xs font-black bg-[#F9BB4F] text-[#0B0E14] uppercase tracking-wider flex items-center gap-1.5 shadow-md">
-              <i class="fa-solid fa-star text-[#0B0E14]"></i>
+            <span class="px-3.5 py-1 rounded-full text-xs font-black bg-[#F9BB4F] text-[#20201D] uppercase tracking-wider flex items-center gap-1.5 shadow-md">
+              <i class="fa-solid fa-star text-[#20201D]"></i>
               <span>Official Google Business Reviews</span>
             </span>
-            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#0B0E14]/80 text-[#F9BB4F] border border-white/10 flex items-center gap-1.5">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#20201D]/80 text-[#F9BB4F] border border-white/10 flex items-center gap-1.5">
               <i class="fa-solid fa-circle-check text-emerald-400"></i>
               <span>5.0 / 5.0 Rating</span>
             </span>
@@ -93,7 +93,7 @@
       </div>
 
       <!-- Cross Navigation Action Strip -->
-      <div class="p-6 sm:p-8 rounded-3xl bg-[#0B0E14] dark:bg-[#121620] text-white border border-[#F9BB4F]/30 shadow-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="p-6 sm:p-8 rounded-3xl bg-[#20201D] dark:bg-[#2A2723] text-white border border-[#F9BB4F]/30 shadow-xl flex flex-col sm:flex-row items-center justify-between gap-4">
         <div class="space-y-1 text-center sm:text-left">
           <h4 class="font-extrabold text-base sm:text-lg text-white">Experience 5-Star Architectural Services</h4>
           <p class="text-xs text-slate-400">Discover completed floor plans, calculate construction costs, or meet our architects.</p>

@@ -1,7 +1,7 @@
 <template>
   <div class="space-y-12 pb-24 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     <!-- Top Hero Banner with Dynamic Keyword Info (Tecture Architectural Style) -->
-    <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
       
       <div class="max-w-[1440px] mx-auto space-y-6 relative z-10">
@@ -93,7 +93,7 @@
         <div class="lg:col-span-8 space-y-8">
           
           <!-- Visual Architectural Render Card -->
-          <div class="rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-950 shadow-xl relative group">
+          <div class="rounded-3xl overflow-hidden border border-[#E2D8C5] dark:border-white/10 bg-slate-950 shadow-xl relative group">
             <div class="h-80 sm:h-[450px] w-full overflow-hidden relative">
               <img 
                 :src="keywordImage" 
@@ -104,11 +104,11 @@
               
               <!-- Image Caption Overlays -->
               <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 text-white">
-                <div class="bg-[#0B0E14]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-white/20 flex items-center gap-1.5 shadow-xl">
+                <div class="bg-[#20201D]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-white/20 flex items-center gap-1.5 shadow-xl">
                   <i class="fa-solid fa-camera text-[#F9BB4F]"></i>
                   <span>H&amp;Q 4K Photorealistic Facade Visualization</span>
                 </div>
-                <div class="bg-[#0B0E14]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-white/20 flex items-center gap-1.5 text-emerald-400 shadow-xl">
+                <div class="bg-[#20201D]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-white/20 flex items-center gap-1.5 text-emerald-400 shadow-xl">
                   <i class="fa-solid fa-building-circle-check"></i>
                   <span>DHA &amp; LDA Bylaw Compliant</span>
                 </div>
@@ -117,39 +117,39 @@
           </div>
 
           <!-- Technical Parameters & Key Architectural Highlights Table -->
-          <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-6">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 dark:border-white/10 pb-4">
+          <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#E2D8C5] dark:border-white/10 pb-4">
               <div>
                 <span class="text-xs font-extrabold uppercase text-[#B87D14] dark:text-[#F9BB4F] tracking-wider">Spatial &amp; Engineering Benchmark</span>
                 <h3 class="text-xl font-black text-slate-900 dark:text-white">Technical Specifications &amp; Cost Matrix</h3>
               </div>
-              <span class="text-xs font-mono font-bold px-3 py-1 rounded-lg bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200">
+              <span class="text-xs font-mono font-bold px-3 py-1 rounded-lg bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200">
                 Pakistan Building Code 2026
               </span>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 text-xs font-bold">
-              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">Topic / Classification</span>
                 <div class="font-black text-slate-900 dark:text-white text-sm truncate">{{ activeKeyword }}</div>
               </div>
-              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">Steel Specification</span>
                 <div class="font-black text-slate-900 dark:text-white text-sm">Grade 60 Deformed Rebar</div>
               </div>
-              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">Concrete Strength</span>
                 <div class="font-black text-slate-900 dark:text-white text-sm">3,000 - 4,000 PSI Cylinder</div>
               </div>
-              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">Grey Structure Rate (2026)</span>
                 <div class="font-black text-[#B87D14] dark:text-[#F9BB4F] text-sm">PKR 3,000 - 3,400 / Sq.Ft</div>
               </div>
-              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">A+ Turnkey Finishing Rate</span>
                 <div class="font-black text-amber-500 text-sm">PKR 6,500 - 7,800 / Sq.Ft</div>
               </div>
-              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-1">
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">Seismic Safety Standard</span>
                 <div class="font-black text-slate-900 dark:text-white text-sm">Zone 2B UBC-97 / BCP</div>
               </div>
@@ -168,13 +168,13 @@
           </div>
 
           <!-- In-Depth Architectural Guide Content -->
-          <div class="p-6 sm:p-10 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-8">
+          <div class="p-6 sm:p-10 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-8">
             <article class="prose dark:prose-invert max-w-none text-slate-800 dark:text-slate-200 space-y-6 leading-relaxed text-sm sm:text-base">
               <div v-html="articleHtml"></div>
             </article>
 
             <!-- Social Sharing -->
-            <div class="pt-6 border-t border-slate-200 dark:border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div class="pt-6 border-t border-[#E2D8C5] dark:border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 flex items-center gap-2">
                 <i class="fa-solid fa-share-nodes text-[#F9BB4F]"></i>
                 <span>Share This Topic</span>
@@ -221,14 +221,14 @@
           </div>
 
           <!-- Frequently Asked Questions for this Keyword -->
-          <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-6">
+          <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-6">
             <div class="space-y-1">
               <span class="text-xs font-extrabold uppercase text-[#B87D14] dark:text-[#F9BB4F] tracking-wider">Client Inquiries &amp; Clarifications</span>
               <h3 class="text-xl font-black text-slate-900 dark:text-white">Frequently Asked Questions: {{ activeKeyword }}</h3>
             </div>
 
             <div class="space-y-4 text-xs sm:text-sm">
-              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-2">
+              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-2">
                 <h4 class="font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
                   <i class="fa-solid fa-circle-question text-[#F9BB4F]"></i>
                   <span>How long does it take to prepare 2D floor plans and 3D elevations for {{ activeKeyword }}?</span>
@@ -238,7 +238,7 @@
                 </p>
               </div>
 
-              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-2">
+              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-2">
                 <h4 class="font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
                   <i class="fa-solid fa-circle-question text-[#F9BB4F]"></i>
                   <span>Does H&amp;Q Design Services provide on-site supervision in Lahore and DHA?</span>
@@ -248,7 +248,7 @@
                 </p>
               </div>
 
-              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-2">
+              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-2">
                 <h4 class="font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
                   <i class="fa-solid fa-circle-question text-[#F9BB4F]"></i>
                   <span>Can I request turnkey construction cost estimates with material brand specifications?</span>
@@ -266,7 +266,7 @@
         <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
           
           <!-- Core Strategy Pillar Card -->
-          <div v-if="activeCluster" class="p-6 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-4">
+          <div v-if="activeCluster" class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-4">
             <div class="flex items-center justify-between">
               <span class="text-xs font-black uppercase tracking-wider text-[#B87D14] dark:text-[#F9BB4F] flex items-center gap-1.5">
                 <i :class="activeCluster.icon"></i>
@@ -292,7 +292,7 @@
           </div>
 
           <!-- Consultation Card -->
-          <div class="p-6 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-5 text-slate-900 dark:text-white">
+          <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-5 text-slate-900 dark:text-white">
             <div class="space-y-2">
               <span class="px-3 py-1 rounded-full text-[10px] font-black uppercase tecture-btn-gold tracking-wider flex items-center gap-1.5 w-fit">
                 <i class="fa-solid fa-headset"></i>
@@ -324,7 +324,7 @@
               </a>
             </div>
 
-            <div class="pt-3 border-t border-slate-200 dark:border-white/10 space-y-2 text-[11px] text-slate-600 dark:text-slate-400 font-semibold">
+            <div class="pt-3 border-t border-[#E2D8C5] dark:border-white/10 space-y-2 text-[11px] text-slate-600 dark:text-slate-400 font-semibold">
               <div class="flex items-center gap-2">
                 <i class="fa-solid fa-location-dot text-[#F9BB4F]"></i>
                 <span>Studio: Parkview City &amp; DHA Lahore</span>
@@ -337,7 +337,7 @@
           </div>
 
           <!-- Quick Navigation Tools Widget -->
-          <div class="p-6 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-sm space-y-4">
+          <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm space-y-4">
             <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-2">
               <i class="fa-solid fa-toolbox text-[#F9BB4F]"></i>
               <span>Architectural Tools</span>
@@ -346,7 +346,7 @@
             <div class="space-y-2 text-xs font-semibold">
               <router-link 
                 to="/tools" 
-                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#121620] hover:border-[#F9BB4F] border border-slate-200 dark:border-white/10 flex items-center justify-between group transition-colors"
+                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F9BB4F] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
               >
                 <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]">2026 Cost Calculator</span>
                 <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]"></i>
@@ -354,7 +354,7 @@
 
               <router-link 
                 to="/portfolio" 
-                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#121620] hover:border-[#F9BB4F] border border-slate-200 dark:border-white/10 flex items-center justify-between group transition-colors"
+                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F9BB4F] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
               >
                 <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]">3D Elevation Portfolio</span>
                 <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]"></i>
@@ -362,7 +362,7 @@
 
               <router-link 
                 to="/area-guides" 
-                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#121620] hover:border-[#F9BB4F] border border-slate-200 dark:border-white/10 flex items-center justify-between group transition-colors"
+                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F9BB4F] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
               >
                 <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]">DHA &amp; Bahria Town Guides</span>
                 <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]"></i>
@@ -370,7 +370,7 @@
 
               <router-link 
                 to="/keywords-directory" 
-                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#121620] hover:border-[#F9BB4F] border border-slate-200 dark:border-white/10 flex items-center justify-between group transition-colors"
+                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F9BB4F] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
               >
                 <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]">Complete 3,000+ Keyword Directory</span>
                 <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F]"></i>
@@ -379,7 +379,7 @@
           </div>
 
           <!-- Related Respective Keyword Pages Tag Cloud -->
-          <div class="p-6 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-sm space-y-4">
+          <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm space-y-4">
             <div class="flex items-center justify-between">
               <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-2">
                 <i class="fa-solid fa-tags text-[#F9BB4F]"></i>
@@ -399,10 +399,10 @@
                 v-for="relKw in relatedKeywords" 
                 :key="relKw"
                 :to="'/keywords/' + slugifyKeyword(relKw)"
-                class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-[#F9BB4F] text-slate-800 dark:text-slate-200 hover:text-[#0B0E14] text-[11px] font-bold transition-all border border-slate-200 dark:border-white/10 hover:border-[#F9BB4F] truncate max-w-full"
+                class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-[#F9BB4F] text-slate-800 dark:text-slate-200 hover:text-[#20201D] text-[11px] font-bold transition-all border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F] truncate max-w-full"
                 :title="'Explore ' + relKw"
               >
-                <i class="fa-solid fa-arrow-right text-[8px] mr-1 text-[#F9BB4F] group-hover:text-[#0B0E14]"></i>
+                <i class="fa-solid fa-arrow-right text-[8px] mr-1 text-[#F9BB4F] group-hover:text-[#20201D]"></i>
                 <span>{{ relKw }}</span>
               </router-link>
             </div>

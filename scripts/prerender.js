@@ -107,9 +107,9 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
   // and place full semantic SEO HTML inside <noscript> so users never see unstyled default content onload.
   const isHome = !routePath || routePath === '/'
   const homeHeroShell = `
-    <div class="min-h-screen flex flex-col bg-[#0B0E14] text-slate-100 font-sans">
-      <header class="sticky top-0 left-0 right-0 z-50 bg-[#0B0E14]/95 border-b border-white/10 shadow-2xl">
-        <div class="bg-[#080B10] text-slate-300 py-2 px-3 sm:px-6 text-[11px] border-b border-white/5">
+    <div class="min-h-screen flex flex-col bg-[#20201D] text-slate-100 font-sans">
+      <header class="sticky top-0 left-0 right-0 z-50 bg-[#20201D]/95 border-b border-white/10 shadow-2xl">
+        <div class="bg-[#20201D] text-slate-300 py-2 px-3 sm:px-6 text-[11px] border-b border-white/5">
           <div class="max-w-[1440px] mx-auto flex items-center justify-between gap-2">
             <span class="font-extrabold text-white text-xs tracking-wider">H&amp;Q DESIGN SERVICES <span class="text-[#F9BB4F] ml-1.5 font-semibold">ARCHITECTURE</span></span>
             <span class="hidden sm:inline-flex text-emerald-400 font-bold">Direct WhatsApp Desk: 0341-6887454</span>
@@ -127,15 +127,15 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
           </nav>
         </div>
       </header>
-      <main class="flex-1 w-full bg-[#0B0E14]">
-        <section class="w-full relative min-h-[560px] sm:min-h-[620px] lg:min-h-[700px] flex flex-col justify-between border-b border-white/10 overflow-hidden bg-[#0B0E14]">
+      <main class="flex-1 w-full bg-[#20201D]">
+        <section class="w-full relative min-h-[560px] sm:min-h-[620px] lg:min-h-[700px] flex flex-col justify-between border-b border-white/10 overflow-hidden bg-[#20201D]">
           <div class="absolute inset-0 z-0">
             <img src="/images/portfolio/hero_landmark_building.webp" alt="Visionary Architectural Design &amp; Engineering Services" width="1920" height="1080" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center" />
-            <div class="absolute inset-0 bg-gradient-to-r from-[#0B0E14]/95 via-[#0B0E14]/80 to-[#0B0E14]/50 pointer-events-none"></div>
-            <div class="absolute inset-0 bg-gradient-to-t from-[#0B0E14] via-transparent to-[#0B0E14]/70 pointer-events-none"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-[#20201D]/95 via-[#20201D]/80 to-[#20201D]/50 pointer-events-none"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#20201D] via-transparent to-[#20201D]/70 pointer-events-none"></div>
           </div>
           <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 sm:pt-8 relative z-10">
-            <span class="tecture-tag text-[#F9BB4F] inline-flex items-center gap-2 bg-[#0B0E14]/80 px-3.5 py-1.5 rounded-full border border-white/10">
+            <span class="tecture-tag text-[#F9BB4F] inline-flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10">
               <span>ARCHITECTURAL DESIGN &amp; BLUEPRINTS</span>
             </span>
           </div>
@@ -149,7 +149,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
                 Licensed PCATP architects &amp; PEC structural engineers in Lahore. Specializing in luxury 5 Marla, 10 Marla, 1 Kanal and 2 Kanal villas, guaranteed LDA/DHA approved submission drawings, and precision BIM modeling.
               </p>
               <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
-                <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#F9BB4F] text-[#0B0E14] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
+                <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#F9BB4F] text-[#20201D] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
                 <a href="/services" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full border border-[#F9BB4F]/60 text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-black/30">Explore All Services</a>
               </div>
             </div>

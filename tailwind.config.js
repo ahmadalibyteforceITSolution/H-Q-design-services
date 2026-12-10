@@ -44,18 +44,24 @@ export default {
           amber: '#F59E0B'
         },
         tecture: {
-          gold: '#C5A880',
-          'gold-light': '#DFC8A5',
-          'gold-dark': '#9E7D4E',
-          dark: '#0B0E14',
-          card: '#121620',
-          surface: '#1A202C',
-          border: 'rgba(255, 255, 255, 0.08)'
+          gold: '#F9BB4F',
+          'gold-light': '#FCD07A',
+          'gold-dark': '#D99B26',
+          dark: '#20201D',
+          card: '#2A2723',
+          surface: '#38291F',
+          canvas: '#F6F2EA',
+          paper: '#FFFFFF',
+          cream: '#EFE7D9',
+          line: '#E2D8C5',
+          stone: '#6B655C',
+          border: 'rgba(226, 216, 197, 0.2)'
         }
       },
       fontFamily: {
-        sans: ['Inter', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-        heading: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+        sans: ['Archivo', 'Inter', 'system-ui', 'sans-serif'],
+        heading: ['"Libre Caslon Text"', 'Georgia', 'serif'],
+        display: ['"Libre Caslon Text"', 'Georgia', 'serif'],
         mono: ['JetBrains Mono', 'monospace'],
       },
       animation: {

@@ -3,11 +3,11 @@
     
     <!-- About Hero in Tecture Architectural Style -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
+      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
         <div class="absolute -top-20 -right-20 w-80 h-80 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-3xl space-y-4">
-          <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#0B0E14]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
+          <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
             <i class="fa-solid fa-building-user text-[#F9BB4F]"></i>
             <span>About HANDQ · H&amp;Q Design Services</span>
           </span>
@@ -59,14 +59,14 @@
               alt="H&Q Architectural Studio" 
               class="w-full h-[420px] object-cover rounded-2xl group-hover:scale-105 transition-transform duration-700"
             />
-            <div class="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-[#0B0E14]/90 backdrop-blur-md border border-white/10 text-white flex items-center justify-between">
+            <div class="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-[#20201D]/90 backdrop-blur-md border border-white/10 text-white flex items-center justify-between">
               <div>
                 <div class="text-xs font-bold text-[#F9BB4F] uppercase tracking-wider flex items-center gap-1.5">
                   <i class="fa-solid fa-location-dot text-[#F9BB4F]"></i> DHA Lahore Studio
                 </div>
                 <div class="text-sm font-semibold text-slate-200">Lahore, Punjab, Pakistan</div>
               </div>
-              <span class="px-3 py-1 rounded-full text-[10px] font-black bg-[#F9BB4F] text-[#0B0E14] uppercase">
+              <span class="px-3 py-1 rounded-full text-[10px] font-black bg-[#F9BB4F] text-[#20201D] uppercase">
                 PEC Verified
               </span>
             </div>
@@ -78,7 +78,7 @@
 
     <!-- Official Corporate & Lifestyle Partner Showcase (Preserving Exact Partner Link) -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="p-8 sm:p-10 rounded-3xl bg-[#121620] border border-white/10 text-white space-y-6 shadow-xl">
+      <div class="p-8 sm:p-10 rounded-3xl bg-[#2A2723] border border-white/10 text-white space-y-6 shadow-xl">
         <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div class="space-y-2 max-w-2xl">
             <span class="tecture-tag text-[#F9BB4F]">
@@ -116,7 +116,7 @@
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="p-8 rounded-3xl tecture-card space-y-4 group">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#0B0E14] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-ruler-combined"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">Precision Planning</h3>
@@ -124,7 +124,7 @@
         </div>
 
         <div class="p-8 rounded-3xl tecture-card space-y-4 group">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#0B0E14] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-cube"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">4K 3D Renderings</h3>
@@ -132,7 +132,7 @@
         </div>
 
         <div class="p-8 rounded-3xl tecture-card space-y-4 group">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#0B0E14] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-gem"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">Luxury Finishings</h3>
@@ -140,7 +140,7 @@
         </div>
 
         <div class="p-8 rounded-3xl tecture-card space-y-4 group">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#0B0E14] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-award"></i>
           </div>
           <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">Guaranteed Trust</h3>
@@ -165,7 +165,7 @@
         <div 
           v-for="(faq, idx) in faqs" 
           :key="idx"
-          class="rounded-2xl tecture-card transition-all duration-300 overflow-hidden border border-slate-200/80 dark:border-white/10"
+          class="rounded-2xl tecture-card transition-all duration-300 overflow-hidden border border-[#E2D8C5]/80 dark:border-white/10"
           :class="openFaq === idx ? 'ring-1 ring-[#F9BB4F]/50 shadow-lg' : 'hover:border-[#F9BB4F]/30'"
         >
           <button 
@@ -184,7 +184,7 @@
             </div>
             <span 
               class="w-7 h-7 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-xs text-[#B87D14] dark:text-[#F9BB4F] shrink-0 transition-transform duration-300"
-              :class="{ 'rotate-180 bg-[#F9BB4F] !text-[#0B0E14]': openFaq === idx }"
+              :class="{ 'rotate-180 bg-[#F9BB4F] !text-[#20201D]': openFaq === idx }"
             >
               <i class="fa-solid fa-chevron-down"></i>
             </span>
@@ -205,7 +205,7 @@
 
     <!-- Studio Contact & Cross-Navigation CTA -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="p-8 sm:p-12 rounded-3xl bg-[#121620] text-white text-center space-y-6 border border-white/10 shadow-2xl">
+      <div class="p-8 sm:p-12 rounded-3xl bg-[#2A2723] text-white text-center space-y-6 border border-white/10 shadow-2xl">
         <span class="tecture-tag text-[#F9BB4F] block">SCHEDULE A MEETING</span>
         <h3 class="text-2xl sm:text-4xl font-black">Visit Our Studio in Lahore</h3>
         <p class="text-slate-400 max-w-xl mx-auto text-sm">

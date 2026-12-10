@@ -3,7 +3,7 @@
     
     <!-- Hero Header (Tecture Architectural Style) -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
+      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
         <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-3xl space-y-4 relative z-10">
@@ -22,7 +22,7 @@
 
     <!-- Search & Filter Bar -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-      <div class="p-6 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 shadow-xl space-y-4">
+      <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-4">
         
         <div class="flex flex-col md:flex-row justify-between items-center gap-4">
           <!-- Real-Time Search Bar -->
@@ -31,7 +31,7 @@
               v-model="searchQuery" 
               type="text" 
               placeholder="Search topics (e.g., 5 Marla, DHA Phase 6, Travertine, Cost)..."
-              class="w-full pl-10 pr-4 py-3 rounded-2xl border border-slate-300 dark:border-white/10 bg-slate-50 dark:bg-[#121620] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 text-xs focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium"
+              class="w-full pl-10 pr-4 py-3 rounded-2xl border border-slate-300 dark:border-white/10 bg-slate-50 dark:bg-[#2A2723] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 text-xs focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium"
             />
             <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-slate-400 text-xs"></i>
           </div>
@@ -43,7 +43,7 @@
         </div>
 
         <!-- Category Pills -->
-        <div class="flex flex-wrap gap-2 pt-2 border-t border-slate-200 dark:border-white/10">
+        <div class="flex flex-wrap gap-2 pt-2 border-t border-[#E2D8C5] dark:border-white/10">
           <button 
             v-for="cat in categories" 
             :key="cat"
@@ -52,7 +52,7 @@
               'px-4 py-2 rounded-full text-xs font-bold transition-all uppercase cursor-pointer border tracking-wider',
               selectedCat === cat 
                 ? 'tecture-btn-gold shadow-md border-[#F9BB4F]' 
-                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#F9BB4F]'
+                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F]'
             ]"
           >
             {{ cat }}
@@ -71,7 +71,7 @@
         <article 
           v-for="post in paginatedPosts" 
           :key="post.id"
-          class="group rounded-3xl overflow-hidden tecture-card text-slate-900 dark:text-white border border-slate-200 dark:border-white/10 hover:border-[#F9BB4F] hover:shadow-2xl transition-all duration-300 flex flex-col justify-between"
+          class="group rounded-3xl overflow-hidden tecture-card text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F] hover:shadow-2xl transition-all duration-300 flex flex-col justify-between"
         >
           <div>
             <div class="relative h-56 overflow-hidden bg-black">
@@ -90,7 +90,7 @@
             </div>
           </div>
 
-          <div class="px-6 pb-6 pt-3 border-t border-slate-200 dark:border-white/10 flex items-center justify-between gap-2">
+          <div class="px-6 pb-6 pt-3 border-t border-[#E2D8C5] dark:border-white/10 flex items-center justify-between gap-2">
             <router-link 
               :to="`/blog/${post.slug}`" 
               class="text-xs font-extrabold text-[#B87D14] dark:text-[#F9BB4F] hover:underline flex items-center gap-1.5"
@@ -132,7 +132,7 @@
       </div>
 
       <!-- No Results State -->
-      <div v-else class="text-center py-16 tecture-card rounded-3xl border border-slate-200 dark:border-white/10 p-8 shadow-sm">
+      <div v-else class="text-center py-16 tecture-card rounded-3xl border border-[#E2D8C5] dark:border-white/10 p-8 shadow-sm">
         <i class="fa-solid fa-magnifying-glass text-4xl text-[#F9BB4F] mb-3"></i>
         <h3 class="text-lg font-bold text-slate-900 dark:text-white">No architecture guides found matching "{{ searchQuery }}"</h3>
         <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Try searching for keywords like "5 Marla", "10 Marla Spanish", "DHA", "Interior", "Bylaws", or reset filter.</p>
@@ -148,7 +148,7 @@
       <button 
         @click="goToPage(1)" 
         :disabled="currentPage === 1"
-        class="px-3.5 py-2.5 rounded-full border border-slate-200 dark:border-white/10 bg-white dark:bg-[#121620] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9BB4F] hover:text-[#0B0E14] transition-colors cursor-pointer"
+        class="px-3.5 py-2.5 rounded-full border border-[#E2D8C5] dark:border-white/10 bg-white dark:bg-[#2A2723] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9BB4F] hover:text-[#20201D] transition-colors cursor-pointer"
         title="First Page"
       >
         <i class="fa-solid fa-angles-left"></i>
@@ -158,7 +158,7 @@
       <button 
         @click="goToPage(currentPage - 1)" 
         :disabled="currentPage === 1"
-        class="px-4 py-2.5 rounded-full border border-slate-200 dark:border-white/10 bg-white dark:bg-[#121620] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9BB4F] hover:text-[#0B0E14] transition-colors cursor-pointer"
+        class="px-4 py-2.5 rounded-full border border-[#E2D8C5] dark:border-white/10 bg-white dark:bg-[#2A2723] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9BB4F] hover:text-[#20201D] transition-colors cursor-pointer"
       >
         ← Prev
       </button>
@@ -174,7 +174,7 @@
               'w-9 h-9 rounded-full text-xs font-extrabold transition-all cursor-pointer shrink-0 border',
               currentPage === page 
                 ? 'tecture-btn-gold shadow-md border-[#F9BB4F] scale-105' 
-                : 'bg-white dark:bg-[#121620] border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-300 hover:border-[#F9BB4F]'
+                : 'bg-white dark:bg-[#2A2723] border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-300 hover:border-[#F9BB4F]'
             ]"
           >
             {{ page }}
@@ -186,7 +186,7 @@
       <button 
         @click="goToPage(currentPage + 1)" 
         :disabled="currentPage === totalPages"
-        class="px-4 py-2.5 rounded-full border border-slate-200 dark:border-white/10 bg-white dark:bg-[#121620] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9BB4F] hover:text-[#0B0E14] transition-colors cursor-pointer"
+        class="px-4 py-2.5 rounded-full border border-[#E2D8C5] dark:border-white/10 bg-white dark:bg-[#2A2723] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9BB4F] hover:text-[#20201D] transition-colors cursor-pointer"
       >
         Next →
       </button>
@@ -195,7 +195,7 @@
       <button 
         @click="goToPage(totalPages)" 
         :disabled="currentPage === totalPages"
-        class="px-3.5 py-2.5 rounded-full border border-slate-200 dark:border-white/10 bg-white dark:bg-[#121620] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9BB4F] hover:text-[#0B0E14] transition-colors cursor-pointer"
+        class="px-3.5 py-2.5 rounded-full border border-[#E2D8C5] dark:border-white/10 bg-white dark:bg-[#2A2723] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9BB4F] hover:text-[#20201D] transition-colors cursor-pointer"
         title="Last Page"
       >
         <i class="fa-solid fa-angles-right"></i>

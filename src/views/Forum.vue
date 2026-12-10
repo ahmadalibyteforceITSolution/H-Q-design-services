@@ -2,7 +2,7 @@
   <div class="space-y-12 pb-20 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     
     <!-- Hero Banner (Tecture Architectural Style) -->
-    <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
@@ -30,7 +30,7 @@
     <main class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       
       <!-- Ask Question Card & Filters -->
-      <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl">
+      <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl">
         <div class="space-y-1 text-center sm:text-left">
           <h2 class="text-lg font-black text-slate-900 dark:text-white">Have a question about plot construction or bylaws?</h2>
           <p class="text-xs text-slate-600 dark:text-slate-400 font-medium">Get direct verified answers from H&amp;Q Senior Architects within minutes.</p>
@@ -54,7 +54,7 @@
             'px-4 py-2 rounded-full text-xs font-bold transition-all cursor-pointer border',
             activeCategory === cat 
               ? 'tecture-btn-gold shadow-md border-[#F9BB4F]' 
-              : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#F9BB4F]'
+              : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9BB4F]'
           ]"
         >
           {{ cat }}
@@ -66,7 +66,7 @@
         <div 
           v-for="thread in filteredThreads" 
           :key="thread.id"
-          class="p-6 sm:p-8 rounded-3xl tecture-card border border-slate-200 dark:border-white/10 space-y-4 shadow-sm hover:border-[#F9BB4F] transition-all"
+          class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 space-y-4 shadow-sm hover:border-[#F9BB4F] transition-all"
         >
           
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
@@ -101,7 +101,7 @@
           </div>
 
           <!-- Thread Stats Footbar -->
-          <div class="flex items-center justify-between pt-2 border-t border-slate-200 dark:border-white/10 text-xs font-bold text-slate-500 dark:text-slate-400">
+          <div class="flex items-center justify-between pt-2 border-t border-[#E2D8C5] dark:border-white/10 text-xs font-bold text-slate-500 dark:text-slate-400">
             <div class="flex items-center gap-4">
               <span class="flex items-center gap-1.5"><i class="fa-solid fa-thumbs-up text-[#F9BB4F]"></i> {{ thread.upvotes }} Upvotes</span>
               <span class="flex items-center gap-1.5"><i class="fa-solid fa-comments text-amber-500"></i> {{ thread.repliesCount }} Replies</span>
@@ -125,8 +125,8 @@
 
     <!-- Ask Question Modal -->
     <div v-if="showAskModal" class="fixed inset-0 z-50 overflow-y-auto bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
-      <div class="bg-white dark:bg-[#0E131F] border border-slate-200 dark:border-white/10 w-full max-w-lg rounded-3xl p-6 sm:p-8 space-y-6 text-slate-900 dark:text-white shadow-2xl relative animate-modal-scale">
-        <button @click="showAskModal = false" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-100 dark:bg-white/10 hover:bg-[#F9BB4F] text-slate-500 dark:text-slate-400 hover:text-[#0B0E14] flex items-center justify-center font-bold text-sm cursor-pointer transition-colors">
+      <div class="bg-white dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 w-full max-w-lg rounded-3xl p-6 sm:p-8 space-y-6 text-slate-900 dark:text-white shadow-2xl relative animate-modal-scale">
+        <button @click="showAskModal = false" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-100 dark:bg-white/10 hover:bg-[#F9BB4F] text-slate-500 dark:text-slate-400 hover:text-[#20201D] flex items-center justify-center font-bold text-sm cursor-pointer transition-colors">
           ✕
         </button>
 
@@ -139,11 +139,11 @@
         <form @submit.prevent="showAskModal = false" class="space-y-4 text-xs font-bold">
           <div class="space-y-1.5">
             <label class="text-[11px] uppercase tracking-wider text-slate-600 dark:text-slate-400 block font-extrabold">Question Title</label>
-            <input type="text" required placeholder="e.g. What is the height limit for a 10 Marla house in DHA Phase 6?" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium" />
+            <input type="text" required placeholder="e.g. What is the height limit for a 10 Marla house in DHA Phase 6?" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium" />
           </div>
           <div class="space-y-1.5">
             <label class="text-[11px] uppercase tracking-wider text-slate-600 dark:text-slate-400 block font-extrabold">Category</label>
-            <select class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium">
+            <select class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium">
               <option>Construction &amp; Architecture</option>
               <option>Investment Advice</option>
               <option>Bylaws &amp; Legal</option>
@@ -152,7 +152,7 @@
           </div>
           <div class="space-y-1.5">
             <label class="text-[11px] uppercase tracking-wider text-slate-600 dark:text-slate-400 block font-extrabold">Your Question Details</label>
-            <textarea rows="4" required placeholder="Provide more context regarding your plot, location, or construction requirement..." class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium resize-none"></textarea>
+            <textarea rows="4" required placeholder="Provide more context regarding your plot, location, or construction requirement..." class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium resize-none"></textarea>
           </div>
           <button type="submit" class="w-full py-3.5 rounded-full tecture-btn-gold text-xs font-black uppercase tracking-wider transition-all shadow-md">
             Post Question to Community

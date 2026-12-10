@@ -2,7 +2,7 @@
   <header class="sticky top-0 left-0 right-0 z-50 transition-colors duration-300 shadow-2xl">
     
     <!-- TOP ARCHITECTURAL UTILITY STRIP -->
-    <div class="bg-[#080B10] text-slate-300 py-2 px-3 sm:px-6 text-[11px] border-b border-white/5">
+    <div class="bg-[#20201D] text-[#F6F2EA]/80 py-2 px-3 sm:px-6 text-[11px] border-b border-white/10">
       <div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
         
         <!-- Mobile Header Bar: Logo on Left, Controls on Right -->
@@ -45,7 +45,7 @@
             <!-- Mobile Hamburger Toggle (Always Visible & Prominent) -->
             <button 
               @click="mobileMenuOpen = !mobileMenuOpen"
-              class="bg-[#F9BB4F] hover:bg-[#FCD07A] text-[#0B0E14] w-9 h-9 rounded-lg text-base focus:outline-none cursor-pointer flex items-center justify-center font-bold shadow-lg shrink-0 ml-1"
+              class="bg-[#F9BB4F] hover:bg-[#FCD07A] text-[#20201D] w-9 h-9 rounded-lg text-base focus:outline-none cursor-pointer flex items-center justify-center font-bold shadow-lg shrink-0 ml-1"
               aria-label="Toggle Navigation Menu"
             >
               <i v-if="!mobileMenuOpen" class="fa-solid fa-bars text-sm"></i>
@@ -147,7 +147,7 @@
 
             <div 
               v-if="langHovered" 
-              class="absolute right-0 top-full mt-1.5 w-40 bg-[#121620] text-slate-200 rounded-xl shadow-2xl py-2 border border-white/10 z-50 text-xs font-bold"
+              class="absolute right-0 top-full mt-1.5 w-40 bg-[#2A2723] text-slate-200 rounded-xl shadow-2xl py-2 border border-white/10 z-50 text-xs font-bold"
             >
               <button @click="selectLang('EN')" class="w-full px-3.5 py-2 text-left flex items-center gap-2 hover:bg-white/5 hover:text-[#B87D14] dark:hover:text-[#F9BB4F]">
                 <span>GB English</span>
@@ -177,7 +177,7 @@
     </div>
 
     <!-- MAIN ARCHITECTURAL SERVICES NAVIGATION BAR -->
-    <div class="hidden lg:block bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-white border-b border-slate-200 dark:border-white/10 transition-colors duration-300">
+    <div class="hidden lg:block bg-white/90 dark:bg-[#20201D]/90 backdrop-blur-md text-[#20201D] dark:text-[#F6F2EA] border-b border-[#E2D8C5] dark:border-white/10 transition-colors duration-300">
       <div class="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-6 xl:px-8">
         <div class="flex items-center justify-between h-20 gap-3 xl:gap-6 flex-nowrap">
           
@@ -194,7 +194,7 @@
           </router-link>
 
           <!-- Core Service Business Navigation Links -->
-          <nav class="hidden lg:flex items-center gap-3 xl:gap-6 2xl:gap-8 text-xs xl:text-[13px] 2xl:text-sm font-extrabold text-slate-800 dark:text-slate-200 uppercase tracking-wider shrink-0 whitespace-nowrap">
+          <nav class="hidden lg:flex items-center gap-3 xl:gap-6 2xl:gap-8 text-[11px] xl:text-xs font-semibold text-[#20201D] dark:text-[#F6F2EA] uppercase tracking-[0.14em] shrink-0 whitespace-nowrap">
             
             <router-link 
               to="/" 
@@ -246,7 +246,7 @@
                 <i class="fa-solid fa-angle-down text-[10px] text-slate-400 transition-transform group-hover:rotate-180"></i>
               </router-link>
 
-              <div class="absolute left-0 top-full hidden group-hover:block w-72 bg-white dark:bg-[#121620] text-slate-800 dark:text-slate-200 rounded-2xl shadow-2xl py-3 border border-slate-200 dark:border-white/10 z-50 text-xs normal-case tracking-normal">
+              <div class="absolute left-0 top-full hidden group-hover:block w-72 bg-white dark:bg-[#2A2723] text-slate-800 dark:text-slate-200 rounded-2xl shadow-2xl py-3 border border-[#E2D8C5] dark:border-white/10 z-50 text-xs normal-case tracking-normal">
                 <router-link to="/services#arch" class="block px-4 py-2.5 hover:bg-white/5 hover:text-[#B87D14] dark:hover:text-[#F9BB4F] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-compass-drafting text-[#F9BB4F] w-4 text-center"></i>
                   <div>
@@ -326,9 +326,9 @@
     <!-- Mobile Navigation Drawer -->
     <div 
       v-if="mobileMenuOpen"
-      class="lg:hidden border-t border-white/10 bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-200 px-4 pt-4 pb-6 space-y-2 shadow-2xl border-t border-slate-200 dark:border-white/10 max-h-[85vh] overflow-y-auto"
+      class="lg:hidden border-t border-white/10 bg-white dark:bg-[#20201D] text-slate-800 dark:text-slate-200 px-4 pt-4 pb-6 space-y-2 shadow-2xl border-t border-[#E2D8C5] dark:border-white/10 max-h-[85vh] overflow-y-auto"
     >
-      <div class="pb-3 border-b border-slate-200 dark:border-white/10 flex items-center justify-between">
+      <div class="pb-3 border-b border-[#E2D8C5] dark:border-white/10 flex items-center justify-between">
         <div class="flex items-center gap-2">
           <img :src="logoImg" alt="H&Q Logo" width="31" height="32" decoding="async" class="h-8 w-auto object-contain" />
           <span class="text-xs font-black tracking-wider text-slate-900 dark:text-white">H&amp;Q DESIGN SERVICES</span>

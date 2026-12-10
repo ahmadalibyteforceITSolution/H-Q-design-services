@@ -3,11 +3,11 @@
     
     <!-- Services Hero in Tecture Architectural Style -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
+      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
         <div class="absolute -top-20 -right-20 w-80 h-80 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-3xl space-y-4">
-          <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#0B0E14]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
+          <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
             <i class="fa-solid fa-compass-drafting text-[#F9BB4F]"></i>
             <span>Architecture &amp; Interior Catalog</span>
           </span>
@@ -32,7 +32,7 @@
         >
           <div class="space-y-4">
             <div class="flex items-center justify-end">
-              <div class="w-14 h-14 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#0B0E14] flex items-center justify-center text-2xl transition-all">
+              <div class="w-14 h-14 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#20201D] flex items-center justify-center text-2xl transition-all">
                 <i :class="service.icon"></i>
               </div>
             </div>
@@ -44,7 +44,7 @@
             <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed" v-html="service.desc"></p>
 
             <!-- Deliverables Pills -->
-            <div class="space-y-2 pt-2 border-t border-slate-200 dark:border-white/10">
+            <div class="space-y-2 pt-2 border-t border-[#E2D8C5] dark:border-white/10">
               <span class="tecture-tag text-slate-700 dark:text-slate-400 block font-bold">Included Deliverables:</span>
               <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700 dark:text-slate-300 font-medium">
                 <li v-for="item in service.deliverables" :key="item" class="flex items-center gap-2">
@@ -70,7 +70,7 @@
             </div>
           </div>
 
-          <div class="pt-6 border-t border-slate-200 dark:border-white/10 flex flex-wrap items-center justify-between gap-4">
+          <div class="pt-6 border-t border-[#E2D8C5] dark:border-white/10 flex flex-wrap items-center justify-between gap-4">
             <span class="text-xs font-bold text-[#B87D14] dark:text-[#F9BB4F] flex items-center gap-1.5">
               <i class="fa-solid fa-clock text-[#F9BB4F]"></i> Est. Delivery: {{ service.timeframe }}
             </span>
@@ -96,7 +96,7 @@
 
     <!-- Strategic Keywords & Technical Standards Link Section -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="p-8 sm:p-10 rounded-3xl bg-[#121620] border border-white/10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+      <div class="p-8 sm:p-10 rounded-3xl bg-[#2A2723] border border-white/10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
         <div class="space-y-2 max-w-2xl">
           <span class="tecture-tag text-[#F9BB4F] inline-flex items-center gap-1.5">
             <i class="fa-solid fa-book-bookmark text-[#F9BB4F]"></i>

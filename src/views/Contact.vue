@@ -3,7 +3,7 @@
     
     <!-- Hero Header in Tecture Style -->
     <div class="text-center max-w-3xl mx-auto space-y-4">
-      <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] inline-flex items-center gap-2 bg-white dark:bg-[#121620] px-4 py-1.5 rounded-full border border-slate-200 dark:border-white/10 shadow-sm">
+      <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] inline-flex items-center gap-2 bg-white dark:bg-[#2A2723] px-4 py-1.5 rounded-full border border-[#E2D8C5] dark:border-white/10 shadow-sm">
         <i class="fa-solid fa-headset text-[#F9BB4F]"></i>
         <span>Lahore Studio Consultation Desk</span>
       </span>
@@ -21,7 +21,7 @@
       <!-- Call Direct -->
       <div class="p-8 rounded-3xl tecture-card space-y-4 flex flex-col justify-between group">
         <div class="space-y-4">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#0B0E14] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-phone"></i>
           </div>
           <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">Call Chief Architect</h3>
@@ -119,7 +119,7 @@
                 type="text" 
                 required
                 placeholder="e.g. Asad Ali" 
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors"
               />
             </div>
 
@@ -130,7 +130,7 @@
                 type="tel" 
                 required
                 placeholder="0341-6887454" 
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors"
               />
             </div>
           </div>
@@ -140,7 +140,7 @@
               <label class="block font-bold text-slate-700 dark:text-slate-300 mb-1">City / Society Location</label>
               <select 
                 v-model="form.location"
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors cursor-pointer"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors cursor-pointer"
               >
                 <option value="DHA Lahore">DHA Lahore</option>
                 <option value="Gulberg Lahore">Gulberg 3, Lahore</option>
@@ -153,7 +153,7 @@
               <label class="block font-bold text-slate-700 dark:text-slate-300 mb-1">Plot Size &amp; Scale</label>
               <select 
                 v-model="form.plotSize"
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors cursor-pointer"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors cursor-pointer"
               >
                 <option value="5 Marla">5 Marla</option>
                 <option value="10 Marla">10 Marla</option>
@@ -169,7 +169,7 @@
               v-model="form.message"
               rows="4" 
               placeholder="Tell us about floor requirements, 3D render style preferences, or budget..." 
-              class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors"
+              class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] transition-colors"
             ></textarea>
           </div>
 
@@ -188,7 +188,7 @@
       </div>
 
       <!-- Studio Google Maps in Tecture Frame -->
-      <div class="rounded-3xl overflow-hidden border border-white/10 bg-[#121620] h-full min-h-[400px] relative shadow-2xl">
+      <div class="rounded-3xl overflow-hidden border border-white/10 bg-[#2A2723] h-full min-h-[400px] relative shadow-2xl">
         <iframe 
           title="DHA Lahore Studio Location"
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d54455.0645607317!2d74.32688849999999!3d31.4807455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190603c7c61725%3A0xf3db69fecf1450a2!2sDHA%20Phase%206%20Lahore!5e0!3m2!1sen!2spk!4v1700000000000!5m2!1sen!2spk" 
