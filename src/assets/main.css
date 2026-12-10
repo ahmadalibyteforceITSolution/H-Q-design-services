@@ -36,24 +36,24 @@
   --hq-emerald: #088C7E;
   --hq-emerald-dark: #066D62;
   --hq-emerald-light: #E6F4F2;
-  --hq-gold: #C5A880;
-  --hq-gold-light: #DFC8A5;
-  --hq-gold-dark: #A58455;
+  --hq-gold: #F9BB4F;
+  --hq-gold-light: #FCD07A;
+  --hq-gold-dark: #D99B26;
   --tecture-dark: #0B0E14;
   --tecture-dark-card: #121620;
   --tecture-dark-border: rgba(255, 255, 255, 0.08);
 }
 
 .text-hq-gold {
-  color: #C5A880;
+  color: #F9BB4F;
 }
 
 .bg-hq-gold {
-  background-color: #C5A880;
+  background-color: #F9BB4F;
 }
 
 .border-hq-gold {
-  border-color: #C5A880;
+  border-color: #F9BB4F;
 }
 
 .text-hq-emerald {
@@ -73,19 +73,19 @@
 }
 
 .text-gradient-gold {
-  background: linear-gradient(135deg, #DFC8A5 0%, #C5A880 50%, #9E7D4E 100%);
+  background: linear-gradient(135deg, #FCD07A 0%, #F9BB4F 50%, #D99B26 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-hq {
-  background: linear-gradient(135deg, #DFC8A5 0%, #C5A880 40%, #10B981 100%);
+  background: linear-gradient(135deg, #FCD07A 0%, #F9BB4F 40%, #10B981 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, #C5A880 0%, #3B82F6 60%, #10B981 100%);
+  background: linear-gradient(135deg, #F9BB4F 0%, #3B82F6 60%, #10B981 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -97,7 +97,7 @@
 }
 
 .bg-gradient-gold {
-  background: linear-gradient(135deg, #C5A880 0%, #9E7D4E 100%);
+  background: linear-gradient(135deg, #F9BB4F 0%, #D99B26 100%);
 }
 
 .bg-gradient-brand {
@@ -131,17 +131,17 @@
 }
 
 .tecture-card:hover {
-  border-color: rgba(165, 132, 85, 0.5);
-  box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.08), 0 0 20px -5px rgba(197, 168, 128, 0.2);
+  border-color: rgba(217, 155, 38, 0.5);
+  box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.08), 0 0 20px -5px rgba(249, 187, 79, 0.25);
 }
 
 .dark .tecture-card:hover {
-  border-color: rgba(197, 168, 128, 0.4);
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 25px -5px rgba(197, 168, 128, 0.15);
+  border-color: rgba(249, 187, 79, 0.45);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 25px -5px rgba(249, 187, 79, 0.2);
 }
 
 .tecture-btn-gold {
-  background: #C5A880;
+  background: #F9BB4F;
   color: #0B0E14;
   font-weight: 800;
   letter-spacing: 0.14em;
@@ -150,15 +150,15 @@
 }
 
 .tecture-btn-gold:hover {
-  background: #DFC8A5;
-  box-shadow: 0 10px 25px -5px rgba(197, 168, 128, 0.4);
+  background: #FCD07A;
+  box-shadow: 0 10px 25px -5px rgba(249, 187, 79, 0.45);
   transform: translateY(-2px);
 }
 
 .tecture-btn-outline {
   background: transparent;
-  border: 1.5px solid #A58455;
-  color: #8C6A38;
+  border: 1.5px solid #D99B26;
+  color: #B87D14;
   font-weight: 800;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -166,13 +166,13 @@
 }
 
 .dark .tecture-btn-outline {
-  border: 1px solid rgba(197, 168, 128, 0.5);
-  color: #DFC8A5;
+  border: 1px solid rgba(249, 187, 79, 0.6);
+  color: #F9BB4F;
 }
 
 .tecture-btn-outline:hover {
-  background: #C5A880;
-  border-color: #C5A880;
+  background: #F9BB4F;
+  border-color: #F9BB4F;
   color: #0B0E14 !important;
   transform: translateY(-2px);
 }

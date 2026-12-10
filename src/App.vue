@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen flex flex-col bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-100 transition-colors duration-300 font-sans selection:bg-[#C5A880] selection:text-[#0B0E14]">
+  <div class="min-h-screen flex flex-col bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-100 transition-colors duration-300 font-sans selection:bg-[#F9BB4F] selection:text-[#0B0E14]">
     <!-- Main Top Navigation (Tecture Style) -->
     <Navbar 
       v-if="!route.meta?.hideHeaderFooter"

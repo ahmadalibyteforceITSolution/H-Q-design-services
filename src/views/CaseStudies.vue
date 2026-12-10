@@ -4,16 +4,16 @@
     <!-- Hero Header in Signature Tecture Architectural Style -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl space-y-6">
-        <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#C5A880]/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute bottom-0 left-1/3 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-3xl space-y-4 relative z-10">
           <div class="flex items-center gap-2 flex-wrap">
-            <span class="px-3.5 py-1 rounded-full text-xs font-black bg-[#C5A880] text-[#0B0E14] uppercase tracking-wider flex items-center gap-1.5 shadow-md">
+            <span class="px-3.5 py-1 rounded-full text-xs font-black bg-[#F9BB4F] text-[#0B0E14] uppercase tracking-wider flex items-center gap-1.5 shadow-md">
               <i class="fa-solid fa-file-signature text-[#0B0E14]"></i>
               <span>Architectural Case Studies &amp; Client Proof</span>
             </span>
-            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#0B0E14]/80 text-[#DFC8A5] border border-white/10 flex items-center gap-1.5">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#0B0E14]/80 text-[#F9BB4F] border border-white/10 flex items-center gap-1.5">
               <i class="fa-solid fa-circle-check text-emerald-400"></i>
               <span>100% DHA &amp; LDA Sanctioned</span>
             </span>
@@ -24,7 +24,7 @@
           </h1>
 
           <p class="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-2xl">
-            Detailed technical breakdowns of how <router-link to="/about" class="text-[#DFC8A5] underline hover:text-amber-300 font-semibold transition-colors">H&amp;Q Design Services</router-link> solves complex spatial challenges, secures <router-link to="/area-guides" class="text-[#DFC8A5] underline hover:text-amber-300 font-semibold transition-colors">municipal NOC approvals</router-link>, and executes <router-link to="/services" class="text-[#DFC8A5] underline hover:text-amber-300 font-semibold transition-colors">turnkey luxury residences</router-link> across <router-link to="/properties?city=Lahore" class="text-[#DFC8A5] underline hover:text-amber-300 font-semibold transition-colors">Lahore</router-link>, <router-link to="/properties?city=Islamabad" class="text-[#DFC8A5] underline hover:text-amber-300 font-semibold transition-colors">Islamabad</router-link>, and nationwide.
+            Detailed technical breakdowns of how <router-link to="/about" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">H&amp;Q Design Services</router-link> solves complex spatial challenges, secures <router-link to="/area-guides" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">municipal NOC approvals</router-link>, and executes <router-link to="/services" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">turnkey luxury residences</router-link> across <router-link to="/properties?city=Lahore" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">Lahore</router-link>, <router-link to="/properties?city=Islamabad" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">Islamabad</router-link>, and nationwide.
           </p>
 
           <!-- Quick Proof Counters -->
@@ -63,8 +63,8 @@
             :class="[
               'px-5 py-2.5 rounded-full transition-all whitespace-nowrap cursor-pointer uppercase tracking-wider text-[11px] border',
               activeCategory === cat 
-                ? 'tecture-btn-gold border-[#C5A880] shadow-lg' 
-                : 'bg-white dark:bg-[#121620] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#C5A880] hover:text-slate-900 dark:hover:text-white'
+                ? 'tecture-btn-gold border-[#F9BB4F] shadow-lg' 
+                : 'bg-white dark:bg-[#121620] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] hover:text-slate-900 dark:hover:text-white'
             ]"
           >
             {{ cat }}
@@ -94,22 +94,22 @@
             <!-- Category & Landmark Tag Strip -->
             <div class="flex items-center justify-between gap-4 flex-wrap">
               <div class="flex items-center gap-2 flex-wrap">
-                <span class="px-3 py-1 rounded-full bg-[#C5A880]/15 text-[#8C6A38] dark:text-[#DFC8A5] border border-[#C5A880]/30 text-xs font-black uppercase tracking-wider">
+                <span class="px-3 py-1 rounded-full bg-[#F9BB4F]/15 text-[#B87D14] dark:text-[#F9BB4F] border border-[#F9BB4F]/30 text-xs font-black uppercase tracking-wider">
                   {{ cs.category }}
                 </span>
                 <span class="flex items-center gap-1.5 text-xs font-bold text-slate-600 dark:text-slate-400">
-                  <i class="fa-solid fa-location-dot text-[#C5A880]"></i>
+                  <i class="fa-solid fa-location-dot text-[#F9BB4F]"></i>
                   <span>{{ cs.location }}</span>
                 </span>
               </div>
               
-              <span class="font-mono text-xl sm:text-2xl font-black text-[#C5A880]">
-                0{{ idx + 1 }} // CASE STUDY
+              <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#F9BB4F]">
+                <i class="fa-solid fa-building-columns"></i> Case Study
               </span>
             </div>
 
             <!-- Case Study Title -->
-            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white group-hover:text-[#946E3A] dark:group-hover:text-[#DFC8A5] transition-colors leading-tight">
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors leading-tight">
               {{ cs.title }}
             </h2>
 
@@ -145,9 +145,9 @@
             </div>
 
             <!-- The H&Q Engineered Solution (Dossier Callout) -->
-            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border-2 border-[#C5A880]/40 space-y-1.5 shadow-sm">
-              <div class="text-[11px] font-black uppercase tracking-wider text-[#8C6A38] dark:text-[#DFC8A5] flex items-center gap-2">
-                <i class="fa-solid fa-compass-drafting text-[#C5A880]"></i>
+            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border-2 border-[#F9BB4F]/40 space-y-1.5 shadow-sm">
+              <div class="text-[11px] font-black uppercase tracking-wider text-[#B87D14] dark:text-[#F9BB4F] flex items-center gap-2">
+                <i class="fa-solid fa-compass-drafting text-[#F9BB4F]"></i>
                 <span>H&amp;Q Technical &amp; Interior Solution</span>
               </div>
               <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed font-medium">
@@ -163,7 +163,7 @@
                 :key="deliv"
                 class="px-3 py-1 rounded-full bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border border-slate-200 dark:border-white/10 font-bold text-[11px] flex items-center gap-1.5"
               >
-                <i class="fa-solid fa-circle-check text-[#C5A880] text-[10px]"></i>
+                <i class="fa-solid fa-circle-check text-[#F9BB4F] text-[10px]"></i>
                 <span>{{ deliv }}</span>
               </span>
             </div>
@@ -207,7 +207,7 @@
                 to="/tools?tab=cost-calc"
                 class="px-5 py-3 rounded-full tecture-btn-outline text-xs flex items-center gap-2"
               >
-                <i class="fa-solid fa-calculator text-[#C5A880]"></i>
+                <i class="fa-solid fa-calculator text-[#F9BB4F]"></i>
                 <span>Estimate 2026 BOQ</span>
               </router-link>
             </div>
@@ -231,19 +231,19 @@
 
               <!-- Top Location Badge -->
               <div class="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-[#0B0E14]/85 backdrop-blur-md text-white font-black text-xs border border-white/10 flex items-center gap-2">
-                <i class="fa-solid fa-compass-drafting text-[#C5A880]"></i>
+                <i class="fa-solid fa-compass-drafting text-[#F9BB4F]"></i>
                 <span>{{ cs.location }}</span>
               </div>
 
               <!-- Top Right Zoom Icon -->
               <div class="absolute top-4 right-4 w-10 h-10 rounded-full bg-[#0B0E14]/80 backdrop-blur-md text-white flex items-center justify-center opacity-0 group-hover/img:opacity-100 transition-opacity border border-white/10">
-                <i class="fa-solid fa-expand text-xs text-[#DFC8A5]"></i>
+                <i class="fa-solid fa-expand text-xs text-[#F9BB4F]"></i>
               </div>
 
               <!-- Bottom Project Highlight Strip -->
               <div class="absolute bottom-4 left-4 right-4 p-3.5 rounded-2xl bg-[#0B0E14]/90 backdrop-blur-md border border-white/10 text-white flex items-center justify-between">
                 <div>
-                  <div class="text-[10px] text-[#DFC8A5] font-bold uppercase tracking-wider">COMPLETED LANDMARK</div>
+                  <div class="text-[10px] text-[#F9BB4F] font-bold uppercase tracking-wider">COMPLETED LANDMARK</div>
                   <div class="text-xs font-bold text-slate-200 truncate">{{ cs.scale }} · {{ cs.style }}</div>
                 </div>
                 <span class="px-3 py-1 rounded-full text-[10px] font-black tecture-btn-gold uppercase">
@@ -274,9 +274,9 @@
 
     <!-- Bottom Consultation CTA in Tecture Frame -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="p-8 sm:p-14 rounded-3xl bg-[#0B0E14] dark:bg-[#121620] border border-[#C5A880]/30 text-center space-y-6 shadow-2xl relative overflow-hidden">
-        <div class="absolute -top-24 -left-24 w-80 h-80 bg-[#C5A880]/15 rounded-full blur-3xl pointer-events-none"></div>
-        <span class="tecture-tag text-[#C5A880] block">YOUR ARCHITECTURAL VISION</span>
+      <div class="p-8 sm:p-14 rounded-3xl bg-[#0B0E14] dark:bg-[#121620] border border-[#F9BB4F]/30 text-center space-y-6 shadow-2xl relative overflow-hidden">
+        <div class="absolute -top-24 -left-24 w-80 h-80 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
+        <span class="tecture-tag text-[#F9BB4F] block">YOUR ARCHITECTURAL VISION</span>
         <h3 class="text-3xl sm:text-5xl font-black text-white">
           Ready to Craft Your Next Architectural Landmark?
         </h3>
@@ -322,7 +322,7 @@
         </button>
 
         <div class="space-y-1">
-          <span class="tecture-tag text-[#DFC8A5] block">{{ activeModalItem?.location }}</span>
+          <span class="tecture-tag text-[#F9BB4F] block">{{ activeModalItem?.location }}</span>
           <h3 class="text-xl sm:text-2xl font-black text-white">{{ activeModalItem?.title }}</h3>
         </div>
 

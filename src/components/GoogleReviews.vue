@@ -31,7 +31,7 @@
               </div>
             </div>
 
-            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-[#C5A880]/15 text-[#8C6A38] dark:text-[#DFC8A5] border border-[#C5A880]/30 hidden sm:inline-block">
+            <span class="px-3 py-1 rounded-full text-xs sm:text-sm font-bold bg-[#F9BB4F]/15 text-[#B87D14] dark:text-[#F9BB4F] border border-[#F9BB4F]/30 hidden sm:inline-block">
               100% Recommended Studio
             </span>
           </div>
@@ -64,7 +64,7 @@
             rel="noopener noreferrer"
             class="px-6 py-3.5 rounded-full tecture-btn-outline text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer font-bold tracking-wider uppercase"
           >
-            <i class="fa-solid fa-map-location-dot text-[#C5A880]"></i>
+            <i class="fa-solid fa-map-location-dot text-[#F9BB4F]"></i>
             <span>View on Google Maps</span>
           </a>
         </div>
@@ -74,11 +74,11 @@
       <!-- Quick Trust Counters Row -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-slate-200 dark:border-white/10 text-xs font-bold">
         <div class="flex items-center gap-2 text-slate-700 dark:text-slate-300">
-          <i class="fa-solid fa-award text-[#C5A880] text-base"></i>
+          <i class="fa-solid fa-award text-[#F9BB4F] text-base"></i>
           <span>5.0 Star Average</span>
         </div>
         <div class="flex items-center gap-2 text-slate-700 dark:text-slate-300">
-          <i class="fa-solid fa-user-check text-[#C5A880] text-base"></i>
+          <i class="fa-solid fa-user-check text-[#F9BB4F] text-base"></i>
           <span>100% Real Clients</span>
         </div>
         <div class="flex items-center gap-2 text-slate-700 dark:text-slate-300">
@@ -105,7 +105,7 @@
           :class="[
             'px-4 py-2 rounded-full transition-all whitespace-nowrap cursor-pointer text-xs font-bold border',
             activeCategory === cat 
-              ? 'tecture-btn-gold border-[#C5A880] shadow-md' 
+              ? 'tecture-btn-gold border-[#F9BB4F] shadow-md' 
               : 'bg-white dark:bg-[#121620] text-slate-700 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white border-slate-200 dark:border-white/10'
           ]"
         >
@@ -135,7 +135,7 @@
         <div 
           v-for="(review, rIdx) in displayedReviews" 
           :key="'review-' + review.id + '-' + rIdx"
-          class="w-[320px] sm:w-[420px] shrink-0 p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 shadow-lg hover:shadow-2xl hover:border-[#C5A880]/60 transition-all flex flex-col justify-between space-y-4 group"
+          class="w-[320px] sm:w-[420px] shrink-0 p-6 sm:p-7 rounded-3xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 shadow-lg hover:shadow-2xl hover:border-[#F9BB4F]/60 transition-all flex flex-col justify-between space-y-4 group"
         >
           <!-- Reviewer Card Top -->
           <div class="space-y-3">
@@ -147,7 +147,7 @@
                   {{ review.initials }}
                 </div>
                 <div>
-                  <h3 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#946E3A] dark:group-hover:text-[#DFC8A5] transition-colors line-clamp-1">
+                  <h3 class="text-base font-black text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors line-clamp-1">
                     {{ review.author_name }}
                   </h3>
                   <div class="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400 font-semibold">
@@ -178,8 +178,8 @@
 
             <!-- Project Tag -->
             <div v-if="review.project_tag" class="pt-0.5">
-              <span class="inline-block px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 dark:bg-white/5 text-[#8C6A38] dark:text-[#DFC8A5] border border-slate-200 dark:border-white/10">
-                <i class="fa-solid fa-compass-drafting mr-1 text-[#C5A880]"></i>{{ review.project_tag }}
+              <span class="inline-block px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 dark:bg-white/5 text-[#B87D14] dark:text-[#F9BB4F] border border-slate-200 dark:border-white/10">
+                <i class="fa-solid fa-compass-drafting mr-1 text-[#F9BB4F]"></i>{{ review.project_tag }}
               </span>
             </div>
 
@@ -194,7 +194,7 @@
           <div class="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between text-xs sm:text-sm font-bold">
             <button 
               @click="likeReview(review.id)" 
-              class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 hover:text-[#C5A880] transition-colors cursor-pointer"
+              class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 hover:text-[#F9BB4F] transition-colors cursor-pointer"
               title="Helpful Review"
             >
               <i class="fa-regular fa-thumbs-up"></i>
@@ -205,7 +205,7 @@
               :href="businessData.mapsUrl" 
               target="_blank" 
               rel="noopener noreferrer"
-              class="text-[#8C6A38] dark:text-[#DFC8A5] hover:underline flex items-center gap-1 text-xs font-semibold"
+              class="text-[#B87D14] dark:text-[#F9BB4F] hover:underline flex items-center gap-1 text-xs font-semibold"
             >
               <span>Verified on Maps</span>
               <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
@@ -221,7 +221,7 @@
     <!-- Client Invitation Card -->
     <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 transition-colors duration-300">
       <div class="flex items-center gap-4">
-        <div class="w-12 h-12 rounded-2xl bg-[#C5A880]/15 text-[#8C6A38] dark:text-[#DFC8A5] border border-[#C5A880]/30 flex items-center justify-center text-xl shrink-0">
+        <div class="w-12 h-12 rounded-2xl bg-[#F9BB4F]/15 text-[#B87D14] dark:text-[#F9BB4F] border border-[#F9BB4F]/30 flex items-center justify-center text-xl shrink-0">
           <i class="fa-solid fa-star-half-stroke"></i>
         </div>
         <div>

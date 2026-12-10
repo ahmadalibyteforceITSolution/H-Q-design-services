@@ -11,7 +11,7 @@
         @click="isOpen = !isOpen"
         :title="isOpen ? 'Collapse Quick Bar' : 'Expand Quick Bar'"
         aria-label="Toggle Quick Contact Bar"
-        class="w-7 h-11 bg-[#0B0E14] text-white flex items-center justify-center rounded-l-xl shadow-2xl border-l border-t border-b border-white/15 hover:bg-[#C5A880] hover:text-[#0B0E14] transition-colors cursor-pointer text-xs focus:outline-none"
+        class="w-7 h-11 bg-[#0B0E14] text-white flex items-center justify-center rounded-l-xl shadow-2xl border-l border-t border-b border-white/15 hover:bg-[#F9BB4F] hover:text-[#0B0E14] transition-colors cursor-pointer text-xs focus:outline-none"
       >
         <i 
           class="fa-solid transition-transform duration-300 text-xs" 
@@ -25,7 +25,7 @@
         <!-- 1. Contact Us Button -->
         <button 
           @click="$emit('open-start-project')"
-          class="group relative w-full bg-[#C5A880] hover:bg-[#DFC8A5] text-[#0B0E14] py-5 flex flex-col items-center justify-center transition-colors cursor-pointer focus:outline-none font-bold"
+          class="group relative w-full bg-[#F9BB4F] hover:bg-[#FCD07A] text-[#0B0E14] py-5 flex flex-col items-center justify-center transition-colors cursor-pointer focus:outline-none font-bold"
           title="Contact Us / Book Consultation"
         >
           <i class="fa-regular fa-envelope text-base sm:text-lg mb-2 group-hover:scale-110 transition-transform"></i>
@@ -35,7 +35,7 @@
 
           <!-- Tooltip -->
           <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#0B0E14] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15 flex items-center gap-1.5">
-            <i class="fa-solid fa-calendar-check text-[#C5A880]"></i>
+            <i class="fa-solid fa-calendar-check text-[#F9BB4F]"></i>
             <span>Schedule Architectural Consultation</span>
           </div>
         </button>
@@ -168,7 +168,7 @@
         aria-label="Call H&Q Studio"
       >
         <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-xs">
-          <i class="fa-solid fa-phone text-[#C5A880]"></i>
+          <i class="fa-solid fa-phone text-[#F9BB4F]"></i>
         </div>
         <span>Call</span>
       </a>
@@ -190,7 +190,7 @@
       <!-- Center Action: Consultation CTA -->
       <button 
         @click="$emit('open-start-project')"
-        class="px-4 py-2 rounded-full tecture-btn-gold text-[11px] font-black shadow-lg flex items-center gap-1.5 cursor-pointer -mt-4 border border-[#DFC8A5]/40"
+        class="px-4 py-2 rounded-full tecture-btn-gold text-[11px] font-black shadow-lg flex items-center gap-1.5 cursor-pointer -mt-4 border border-[#F9BB4F]/40"
       >
         <i class="fa-solid fa-pen-ruler text-xs"></i>
         <span>Book Design</span>

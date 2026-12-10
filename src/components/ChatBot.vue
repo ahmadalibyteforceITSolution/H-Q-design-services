@@ -15,8 +15,8 @@
             </div>
             <div>
               <h4 class="font-bold text-sm leading-tight flex items-center gap-1.5">
-                <i class="fa-solid fa-robot text-emerald-400 text-xs"></i>
-                H&Q AI Design Advisor
+                <i class="fa-solid fa-headset text-[#F9BB4F] text-xs"></i>
+                H&Q Studio Design Desk
               </h4>
               <p class="text-[10px] text-slate-400">Lahore Studio · Certified Architects</p>
             </div>
@@ -84,7 +84,7 @@
           />
           <button 
             type="submit"
-            class="px-3.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-semibold text-xs transition-colors shrink-0 flex items-center gap-1"
+            class="px-3.5 py-2 bg-[#F9BB4F] hover:bg-[#FCD07A] text-[#0B0E14] rounded-xl font-semibold text-xs transition-colors shrink-0 flex items-center gap-1"
           >
             <i class="fa-solid fa-paper-plane text-xs"></i>
           </button>
@@ -96,14 +96,14 @@
     <!-- Floating Toggle Button -->
     <button 
       @click="isOpen = !isOpen"
-      aria-label="Open H&Q AI Design Advisor"
-      class="relative group w-14 h-14 rounded-full bg-gradient-to-tr from-emerald-600 to-amber-500 text-white shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer text-xl"
+      aria-label="Open H&Q Studio Design Desk"
+      class="relative group w-14 h-14 rounded-full bg-gradient-to-tr from-[#0B0E14] to-[#F9BB4F] text-white shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer text-xl border border-[#F9BB4F]/50"
     >
       <i v-if="isOpen" class="fa-solid fa-xmark"></i>
       <i v-else class="fa-solid fa-comments"></i>
       <span class="absolute -top-1 -right-1 flex h-3.5 w-3.5">
-        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-        <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-amber-500 border-2 border-white dark:border-slate-900"></span>
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F9BB4F] opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#F9BB4F] border-2 border-white dark:border-slate-900"></span>
       </span>
     </button>
   </div>
@@ -119,7 +119,7 @@ const isTyping = ref(false)
 const messageBox = ref(null)
 
 const messages = ref([
-  { sender: 'bot', text: 'Welcome to H&Q Design Services! I am your AI Design Advisor. How can we help transform your home or office space in DHA, Bahria Town, or Lahore?' }
+  { sender: 'bot', text: 'Welcome to H&Q Design Services! Speak with our Lahore architectural design desk. How can we help with your home or office project in DHA, Bahria Town, or Lahore?' }
 ])
 
 const promptPills = [

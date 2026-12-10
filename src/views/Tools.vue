@@ -3,18 +3,18 @@
     
     <!-- Top Hero Banner in Tecture Architectural Style -->
     <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#C5A880]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
       
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
         
         <div class="flex items-center gap-2 text-xs font-bold text-slate-400">
-          <router-link to="/" class="hover:text-[#DFC8A5] transition-colors">Home</router-link>
+          <router-link to="/" class="hover:text-[#F9BB4F] transition-colors">Home</router-link>
           <span>/</span>
-          <span class="text-[#DFC8A5]">Architectural &amp; Real Estate Tools Hub</span>
+          <span class="text-[#F9BB4F]">Architectural &amp; Real Estate Tools Hub</span>
         </div>
 
         <div class="max-w-3xl space-y-2">
-          <span class="tecture-tag text-[#C5A880]">PRECISION COMPUTATION SUITE</span>
+          <span class="tecture-tag text-[#F9BB4F]">PRECISION COMPUTATION SUITE</span>
           <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             Smart <span class="text-gradient-gold">Construction &amp; Real Estate</span> Tools
           </h1>
@@ -32,8 +32,8 @@
             :class="[
               'px-5 py-3 rounded-full text-xs font-bold transition-all cursor-pointer flex items-center gap-2.5 shadow-md border tracking-wider uppercase',
               activeTool === tool.id 
-                ? 'tecture-btn-gold shadow-xl border-[#C5A880]' 
-                : 'bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#C5A880] hover:text-slate-900 dark:hover:text-white shadow-sm'
+                ? 'tecture-btn-gold shadow-xl border-[#F9BB4F]' 
+                : 'bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] hover:text-slate-900 dark:hover:text-white shadow-sm'
             ]"
           >
             <i :class="tool.icon"></i>
@@ -52,7 +52,7 @@
         <div class="tecture-card rounded-3xl p-6 sm:p-10 space-y-8 shadow-2xl">
           
           <div class="space-y-2">
-            <span class="tecture-tag text-[#C5A880]">
+            <span class="tecture-tag text-[#F9BB4F]">
               UPDATED FOR PAKISTAN 2026 RATES
             </span>
             <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
@@ -69,7 +69,7 @@
             <!-- Plot Size -->
             <div class="space-y-1.5">
               <label class="tecture-tag text-slate-700 dark:text-slate-300 block font-black">House Size</label>
-              <select v-model="calcSize" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#C5A880] cursor-pointer">
+              <select v-model="calcSize" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="3 Marla">3 Marla (Covered Area: 1,150 sq.ft.)</option>
                 <option value="5 Marla">5 Marla (Covered Area: 1,950 sq.ft.)</option>
                 <option value="10 Marla">10 Marla (Covered Area: 3,300 sq.ft.)</option>
@@ -81,7 +81,7 @@
             <!-- Finish Quality -->
             <div class="space-y-1.5">
               <label class="tecture-tag text-slate-700 dark:text-slate-300 block font-black">Construction Scope</label>
-              <select v-model="calcScope" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#C5A880] cursor-pointer">
+              <select v-model="calcScope" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="turnkey_premium">Complete Turnkey (A+ Luxury Standard)</option>
                 <option value="turnkey_standard">Complete Turnkey (A-Grade Standard)</option>
                 <option value="grey_structure">Grey Structure Only (Bricks + Concrete)</option>
@@ -91,7 +91,7 @@
             <!-- City Location -->
             <div class="space-y-1.5">
               <label class="tecture-tag text-slate-700 dark:text-slate-300 block font-black">City</label>
-              <select v-model="calcCity" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#C5A880] cursor-pointer">
+              <select v-model="calcCity" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="Lahore">Lahore (Park View / DHA / Bahria)</option>
                 <option value="Islamabad">Islamabad &amp; Rawalpindi</option>
                 <option value="Karachi">Karachi</option>
@@ -101,9 +101,9 @@
           </div>
 
           <!-- Total Cost Output Card -->
-          <div class="p-8 sm:p-10 rounded-3xl bg-slate-50 dark:bg-gradient-to-br dark:from-[#121620] dark:via-[#0E121B] dark:to-[#121620] border-2 border-[#C5A880]/50 text-slate-900 dark:text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl">
+          <div class="p-8 sm:p-10 rounded-3xl bg-slate-50 dark:bg-gradient-to-br dark:from-[#121620] dark:via-[#0E121B] dark:to-[#121620] border-2 border-[#F9BB4F]/50 text-slate-900 dark:text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl">
             <div class="space-y-1 text-center sm:text-left">
-              <span class="tecture-tag text-[#8C6A38] dark:text-[#DFC8A5] block font-black">Estimated Total Construction Budget</span>
+              <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] block font-black">Estimated Total Construction Budget</span>
               <div class="text-3xl sm:text-5xl font-black text-[#9E7D4E] dark:text-gradient-gold font-mono">
                 {{ calculatedCost.totalFormatted }}
               </div>
@@ -125,7 +125,7 @@
           <!-- Itemized Breakdown Grid -->
           <div class="space-y-4">
             <h3 class="text-base font-black text-slate-900 dark:text-white uppercase tracking-wider flex items-center gap-2">
-              <span class="w-1.5 h-1.5 rounded-full bg-[#C5A880]"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-[#F9BB4F]"></span>
               <span>Itemized Material &amp; Labor Bill of Quantities</span>
             </h3>
 
@@ -136,7 +136,7 @@
                   <span class="text-[11px] text-slate-500 dark:text-slate-400 block">{{ item.quantity }}</span>
                 </div>
                 <div class="text-right">
-                  <span class="font-black text-[#8C6A38] dark:text-[#DFC8A5] text-sm font-mono">{{ item.cost }}</span>
+                  <span class="font-black text-[#B87D14] dark:text-[#F9BB4F] text-sm font-mono">{{ item.cost }}</span>
                   <span class="text-[10px] text-slate-500 dark:text-slate-400 block">{{ item.share }}</span>
                 </div>
               </div>
@@ -151,7 +151,7 @@
         <div class="tecture-card rounded-3xl p-6 sm:p-10 space-y-8 shadow-2xl">
           
           <div class="space-y-2">
-            <span class="tecture-tag text-[#C5A880]">
+            <span class="tecture-tag text-[#F9BB4F]">
               HIGH DEFINITION MASTER SOCIETY MAPS
             </span>
             <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
@@ -171,8 +171,8 @@
               :class="[
                 'px-5 py-2.5 rounded-full text-xs font-bold transition-all cursor-pointer border',
                 selectedMapSociety === soc 
-                  ? 'tecture-btn-gold shadow border-[#C5A880]' 
-                  : 'bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#C5A880] shadow-sm'
+                  ? 'tecture-btn-gold shadow border-[#F9BB4F]' 
+                  : 'bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] shadow-sm'
               ]"
             >
               {{ soc }}
@@ -187,7 +187,7 @@
                 <p class="text-xs text-slate-500 dark:text-slate-400">Status: 100% Possession, Ready for Construction</p>
               </div>
               <div class="flex items-center gap-2">
-                <span class="px-3.5 py-1.5 rounded-full bg-[#C5A880]/20 text-[#8C6A38] dark:text-[#DFC8A5] text-xs font-bold border border-[#C5A880]/30">
+                <span class="px-3.5 py-1.5 rounded-full bg-[#F9BB4F]/20 text-[#B87D14] dark:text-[#F9BB4F] text-xs font-bold border border-[#F9BB4F]/30">
                   LDA / DHA Sanctioned
                 </span>
               </div>
@@ -204,8 +204,8 @@
                   :class="[
                     'p-4 rounded-2xl border text-center transition-all cursor-pointer space-y-1',
                     selectedBlock === blk 
-                      ? 'tecture-btn-gold border-[#C5A880] shadow-lg' 
-                      : 'bg-white dark:bg-white/5 border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-300 hover:border-[#C5A880]'
+                      ? 'tecture-btn-gold border-[#F9BB4F] shadow-lg' 
+                      : 'bg-white dark:bg-white/5 border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-300 hover:border-[#F9BB4F]'
                   ]"
                 >
                   <i class="fa-solid fa-map-location-dot text-lg block"></i>
@@ -217,8 +217,8 @@
             <!-- Block Specs Summary Box -->
             <div class="p-6 rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 space-y-4 shadow-sm">
               <div class="flex items-center justify-between">
-                <span class="tecture-tag text-[#8C6A38] dark:text-[#DFC8A5] font-black">{{ selectedBlock }} Overview</span>
-                <span class="text-xs text-[#8C6A38] dark:text-[#C5A880] font-bold">5M, 10M &amp; 1 Kanal Plots</span>
+                <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] font-black">{{ selectedBlock }} Overview</span>
+                <span class="text-xs text-[#B87D14] dark:text-[#F9BB4F] font-bold">5M, 10M &amp; 1 Kanal Plots</span>
               </div>
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
                 <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/5">
@@ -231,7 +231,7 @@
                 </div>
                 <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/5">
                   <span class="text-slate-500 dark:text-slate-400 block text-[11px]">H&amp;Q Villa Elevation Package</span>
-                  <strong class="text-[#8C6A38] dark:text-[#DFC8A5] text-sm">Free Map Consultation</strong>
+                  <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-sm">Free Map Consultation</strong>
                 </div>
               </div>
             </div>
@@ -246,7 +246,7 @@
         <div class="tecture-card rounded-3xl p-6 sm:p-10 space-y-8 shadow-2xl">
           
           <div class="space-y-2">
-            <span class="tecture-tag text-[#C5A880]">
+            <span class="tecture-tag text-[#F9BB4F]">
               PAKISTANI LAND MEASUREMENT SYSTEM
             </span>
             <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
@@ -266,9 +266,9 @@
                 <input 
                   type="number" 
                   v-model.number="unitInput" 
-                  class="w-1/2 px-4 py-3 rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-black text-base focus:outline-none focus:border-[#C5A880]"
+                  class="w-1/2 px-4 py-3 rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white font-black text-base focus:outline-none focus:border-[#F9BB4F]"
                 />
-                <select v-model="fromUnit" class="w-1/2 px-3 py-3 rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-xs font-bold focus:outline-none focus:border-[#C5A880] cursor-pointer">
+                <select v-model="fromUnit" class="w-1/2 px-3 py-3 rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white text-xs font-bold focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                   <option value="marla">Marla (225 sqft)</option>
                   <option value="kanal">Kanal (20 Marla)</option>
                   <option value="sqft">Sq. Ft.</option>
@@ -287,9 +287,9 @@
 
             <div class="space-y-2">
               <label class="tecture-tag text-slate-700 dark:text-slate-400 block font-bold">Converted Result</label>
-              <div class="p-3.5 rounded-2xl bg-white dark:bg-[#121620] border-2 border-[#C5A880]/50 text-slate-900 dark:text-white font-black text-lg flex items-center justify-between">
+              <div class="p-3.5 rounded-2xl bg-white dark:bg-[#121620] border-2 border-[#F9BB4F]/50 text-slate-900 dark:text-white font-black text-lg flex items-center justify-between">
                 <span>{{ convertedValues.sqft }} Sq. Ft.</span>
-                <span class="text-xs text-[#8C6A38] dark:text-[#DFC8A5] font-bold">Standard</span>
+                <span class="text-xs text-[#B87D14] dark:text-[#F9BB4F] font-bold">Standard</span>
               </div>
             </div>
 
@@ -304,19 +304,19 @@
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs font-bold">
               <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 block">Marla</span>
-                <strong class="text-[#8C6A38] dark:text-[#DFC8A5] text-base">{{ convertedValues.marla }} Marla</strong>
+                <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-base">{{ convertedValues.marla }} Marla</strong>
               </div>
               <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 block">Kanal</span>
-                <strong class="text-[#8C6A38] dark:text-[#DFC8A5] text-base">{{ convertedValues.kanal }} Kanal</strong>
+                <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-base">{{ convertedValues.kanal }} Kanal</strong>
               </div>
               <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 block">Sq. Yards (Ghaz)</span>
-                <strong class="text-[#8C6A38] dark:text-[#DFC8A5] text-base">{{ convertedValues.sqyd }} Sq. Yd.</strong>
+                <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-base">{{ convertedValues.sqyd }} Sq. Yd.</strong>
               </div>
               <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-200 dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 block">Sq. Meters</span>
-                <strong class="text-[#8C6A38] dark:text-[#DFC8A5] text-base">{{ convertedValues.sqm }} Sq. M</strong>
+                <strong class="text-[#B87D14] dark:text-[#F9BB4F] text-base">{{ convertedValues.sqm }} Sq. M</strong>
               </div>
             </div>
           </div>
@@ -329,7 +329,7 @@
         <div class="tecture-card rounded-3xl p-6 sm:p-10 space-y-8 shadow-2xl">
           
           <div class="space-y-2">
-            <span class="tecture-tag text-[#C5A880]">
+            <span class="tecture-tag text-[#F9BB4F]">
               BANK HOUSING FINANCE CALCULATOR
             </span>
             <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
@@ -349,43 +349,43 @@
               <div class="space-y-2">
                 <div class="flex justify-between">
                   <label class="uppercase text-slate-600 dark:text-slate-400">Property Price (PKR)</label>
-                  <span class="text-[#8C6A38] dark:text-[#DFC8A5] font-black text-sm">PKR {{ (mortgagePrice / 10000000).toFixed(2) }} Crore</span>
+                  <span class="text-[#B87D14] dark:text-[#F9BB4F] font-black text-sm">PKR {{ (mortgagePrice / 10000000).toFixed(2) }} Crore</span>
                 </div>
-                <input type="range" min="3000000" max="150000000" step="500000" v-model.number="mortgagePrice" class="w-full accent-[#C5A880]" />
+                <input type="range" min="3000000" max="150000000" step="500000" v-model.number="mortgagePrice" class="w-full accent-[#F9BB4F]" />
               </div>
 
               <!-- Down Payment -->
               <div class="space-y-2">
                 <div class="flex justify-between">
                   <label class="uppercase text-slate-600 dark:text-slate-400">Down Payment ({{ mortgageDownPct }}%)</label>
-                  <span class="text-[#8C6A38] dark:text-[#DFC8A5] font-black text-sm">PKR {{ ((mortgagePrice * mortgageDownPct / 100) / 100000).toFixed(1) }} Lacs</span>
+                  <span class="text-[#B87D14] dark:text-[#F9BB4F] font-black text-sm">PKR {{ ((mortgagePrice * mortgageDownPct / 100) / 100000).toFixed(1) }} Lacs</span>
                 </div>
-                <input type="range" min="15" max="80" step="5" v-model.number="mortgageDownPct" class="w-full accent-[#C5A880]" />
+                <input type="range" min="15" max="80" step="5" v-model.number="mortgageDownPct" class="w-full accent-[#F9BB4F]" />
               </div>
 
               <!-- Loan Tenure -->
               <div class="space-y-2">
                 <div class="flex justify-between">
                   <label class="uppercase text-slate-600 dark:text-slate-400">Loan Tenure</label>
-                  <span class="text-[#8C6A38] dark:text-[#DFC8A5] font-black text-sm">{{ mortgageTenure }} Years ({{ mortgageTenure * 12 }} Months)</span>
+                  <span class="text-[#B87D14] dark:text-[#F9BB4F] font-black text-sm">{{ mortgageTenure }} Years ({{ mortgageTenure * 12 }} Months)</span>
                 </div>
-                <input type="range" min="3" max="25" step="1" v-model.number="mortgageTenure" class="w-full accent-[#C5A880]" />
+                <input type="range" min="3" max="25" step="1" v-model.number="mortgageTenure" class="w-full accent-[#F9BB4F]" />
               </div>
 
               <!-- Interest Rate -->
               <div class="space-y-2">
                 <div class="flex justify-between">
                   <label class="uppercase text-slate-600 dark:text-slate-400">KIBOR + Spread Rate (%)</label>
-                  <span class="text-[#8C6A38] dark:text-[#DFC8A5] font-black text-sm">{{ mortgageRate }}% p.a.</span>
+                  <span class="text-[#B87D14] dark:text-[#F9BB4F] font-black text-sm">{{ mortgageRate }}% p.a.</span>
                 </div>
-                <input type="range" min="8" max="24" step="0.25" v-model.number="mortgageRate" class="w-full accent-[#C5A880]" />
+                <input type="range" min="8" max="24" step="0.25" v-model.number="mortgageRate" class="w-full accent-[#F9BB4F]" />
               </div>
 
             </div>
 
             <!-- Output Box -->
-            <div class="p-8 rounded-3xl bg-slate-50 dark:bg-[#0B0E14] border-2 border-[#C5A880]/50 text-slate-900 dark:text-white space-y-6 text-center shadow-2xl">
-              <span class="tecture-tag text-[#8C6A38] dark:text-[#DFC8A5] block font-black">Estimated Monthly EMI</span>
+            <div class="p-8 rounded-3xl bg-slate-50 dark:bg-[#0B0E14] border-2 border-[#F9BB4F]/50 text-slate-900 dark:text-white space-y-6 text-center shadow-2xl">
+              <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] block font-black">Estimated Monthly EMI</span>
               <div class="text-3xl sm:text-4xl font-black text-[#9E7D4E] dark:text-gradient-gold font-mono">
                 PKR {{ emiCalculation.monthlyFormatted }}
               </div>
@@ -396,7 +396,7 @@
                 </div>
                 <div class="flex justify-between">
                   <span class="text-slate-400">Total Interest:</span>
-                  <span class="font-bold text-[#DFC8A5]">PKR {{ (emiCalculation.totalInterest / 100000).toFixed(1) }} Lacs</span>
+                  <span class="font-bold text-[#F9BB4F]">PKR {{ (emiCalculation.totalInterest / 100000).toFixed(1) }} Lacs</span>
                 </div>
                 <div class="flex justify-between">
                   <span class="text-slate-400">Total Payable:</span>

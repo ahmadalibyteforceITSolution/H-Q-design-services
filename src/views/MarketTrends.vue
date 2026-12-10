@@ -3,18 +3,18 @@
     
     <!-- Hero Banner (Tecture Architectural Style) -->
     <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#C5A880]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
         
         <div class="flex items-center gap-2 text-xs font-bold text-slate-400">
-          <router-link to="/" class="hover:text-[#DFC8A5] transition-colors">Home</router-link>
+          <router-link to="/" class="hover:text-[#F9BB4F] transition-colors">Home</router-link>
           <span>/</span>
-          <span class="text-[#DFC8A5]">Pakistan Real Estate Trends &amp; Price Index</span>
+          <span class="text-[#F9BB4F]">Pakistan Real Estate Trends &amp; Price Index</span>
         </div>
 
         <div class="max-w-3xl space-y-2">
-          <span class="tecture-tag text-[#C5A880]">2021-2026 VALUATION ANALYTICS</span>
+          <span class="tecture-tag text-[#F9BB4F]">2021-2026 VALUATION ANALYTICS</span>
           <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             Real Estate <span class="text-gradient-gold">Price Index &amp; Market</span> Trends
           </h1>
@@ -35,7 +35,7 @@
           </div>
           <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md space-y-1">
             <span class="text-[10px] uppercase font-bold text-slate-400">Average Construction Cost</span>
-            <div class="text-base font-extrabold text-[#DFC8A5]">PKR 4,850 / sq.ft.</div>
+            <div class="text-base font-extrabold text-[#F9BB4F]">PKR 4,850 / sq.ft.</div>
           </div>
           <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md space-y-1">
             <span class="text-[10px] uppercase font-bold text-slate-400">Monthly Searches</span>
@@ -60,7 +60,7 @@
             <p class="text-xs text-slate-600 dark:text-slate-400 font-medium">Compound capital appreciation over 5 years across major metros.</p>
           </div>
           <div class="flex items-center gap-3 text-xs font-bold text-slate-700 dark:text-slate-300">
-            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-[#C5A880]"></span> Lahore</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-[#F9BB4F]"></span> Lahore</span>
             <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-emerald-500"></span> Islamabad</span>
             <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-cyan-500"></span> Karachi</span>
           </div>
@@ -74,7 +74,7 @@
               <!-- Lahore Bar -->
               <div 
                 :style="{ height: (point.lahore / 262 * 100) + '%' }" 
-                class="w-3 sm:w-5 bg-[#C5A880] rounded-t-md transition-all hover:opacity-80 shadow"
+                class="w-3 sm:w-5 bg-[#F9BB4F] rounded-t-md transition-all hover:opacity-80 shadow"
                 :title="'Lahore: ' + point.lahore"
               ></div>
               <!-- Islamabad Bar -->

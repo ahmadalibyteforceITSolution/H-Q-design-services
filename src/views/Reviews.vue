@@ -4,16 +4,16 @@
     <!-- Hero Banner -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl space-y-6">
-        <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#C5A880]/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute bottom-0 left-1/3 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-3xl space-y-4 relative z-10">
           <div class="flex items-center gap-2 flex-wrap">
-            <span class="px-3.5 py-1 rounded-full text-xs font-black bg-[#C5A880] text-[#0B0E14] uppercase tracking-wider flex items-center gap-1.5 shadow-md">
+            <span class="px-3.5 py-1 rounded-full text-xs font-black bg-[#F9BB4F] text-[#0B0E14] uppercase tracking-wider flex items-center gap-1.5 shadow-md">
               <i class="fa-solid fa-star text-[#0B0E14]"></i>
               <span>Official Google Business Reviews</span>
             </span>
-            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#0B0E14]/80 text-[#DFC8A5] border border-white/10 flex items-center gap-1.5">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#0B0E14]/80 text-[#F9BB4F] border border-white/10 flex items-center gap-1.5">
               <i class="fa-solid fa-circle-check text-emerald-400"></i>
               <span>5.0 / 5.0 Rating</span>
             </span>
@@ -56,13 +56,13 @@
     <!-- Why Homeowners & Investors Trust H&Q -->
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       <div class="space-y-2">
-        <span class="tecture-tag text-[#C5A880] block">THE H&amp;Q GUARANTEE</span>
+        <span class="tecture-tag text-[#F9BB4F] block">THE H&amp;Q GUARANTEE</span>
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">Why Clients Give Us 5 Stars</h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="p-6 rounded-3xl tecture-card space-y-3">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 text-[#8C6A38] dark:text-[#DFC8A5] flex items-center justify-center text-xl">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 text-[#B87D14] dark:text-[#F9BB4F] flex items-center justify-center text-xl">
             <i class="fa-solid fa-file-signature"></i>
           </div>
           <h3 class="text-base font-extrabold text-slate-900 dark:text-white">100% Submission Approval</h3>
@@ -72,7 +72,7 @@
         </div>
 
         <div class="p-6 rounded-3xl tecture-card space-y-3">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 text-[#8C6A38] dark:text-[#DFC8A5] flex items-center justify-center text-xl">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 text-[#B87D14] dark:text-[#F9BB4F] flex items-center justify-center text-xl">
             <i class="fa-solid fa-video"></i>
           </div>
           <h3 class="text-base font-extrabold text-slate-900 dark:text-white">4K Lumion Walkthroughs</h3>
@@ -82,7 +82,7 @@
         </div>
 
         <div class="p-6 rounded-3xl tecture-card space-y-3">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 text-[#8C6A38] dark:text-[#DFC8A5] flex items-center justify-center text-xl">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 text-[#B87D14] dark:text-[#F9BB4F] flex items-center justify-center text-xl">
             <i class="fa-solid fa-headset"></i>
           </div>
           <h3 class="text-base font-extrabold text-slate-900 dark:text-white">Overseas Client Desk</h3>
@@ -93,7 +93,7 @@
       </div>
 
       <!-- Cross Navigation Action Strip -->
-      <div class="p-6 sm:p-8 rounded-3xl bg-[#0B0E14] dark:bg-[#121620] text-white border border-[#C5A880]/30 shadow-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="p-6 sm:p-8 rounded-3xl bg-[#0B0E14] dark:bg-[#121620] text-white border border-[#F9BB4F]/30 shadow-xl flex flex-col sm:flex-row items-center justify-between gap-4">
         <div class="space-y-1 text-center sm:text-left">
           <h4 class="font-extrabold text-base sm:text-lg text-white">Experience 5-Star Architectural Services</h4>
           <p class="text-xs text-slate-400">Discover completed floor plans, calculate construction costs, or meet our architects.</p>
@@ -104,7 +104,7 @@
             <span>3D Portfolio</span>
           </router-link>
           <router-link to="/tools?tab=cost-calc" class="px-5 py-2.5 rounded-full tecture-btn-outline text-xs flex items-center gap-1.5">
-            <i class="fa-solid fa-calculator text-[#C5A880]"></i>
+            <i class="fa-solid fa-calculator text-[#F9BB4F]"></i>
             <span>Cost Calculator</span>
           </router-link>
           <router-link to="/contact" class="px-5 py-2.5 rounded-full tecture-btn-gold text-xs shadow-md flex items-center gap-1.5">

@@ -3,8 +3,8 @@
     
     <!-- Breadcrumb in Architectural Style -->
     <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-      <router-link to="/" class="hover:text-[#8C6A38] dark:hover:text-[#DFC8A5] transition-colors flex items-center gap-1.5 font-semibold">
-        <i class="fa-solid fa-house text-[10px] text-[#C5A880]"></i> Home
+      <router-link to="/" class="hover:text-[#B87D14] dark:hover:text-[#F9BB4F] transition-colors flex items-center gap-1.5 font-semibold">
+        <i class="fa-solid fa-house text-[10px] text-[#F9BB4F]"></i> Home
       </router-link>
       <span>/</span>
       <span class="text-slate-900 dark:text-white font-bold">Industry Partners &amp; Collaborations</span>
@@ -12,11 +12,11 @@
 
     <!-- Hero Header Section in Tecture Luxury Architectural Style -->
     <section class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#C5A880]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-3xl space-y-5 relative z-10">
-        <span class="tecture-tag text-[#DFC8A5] flex items-center gap-2 bg-[#0B0E14]/80 px-4 py-1.5 rounded-full border border-white/10 w-fit">
-          <i class="fa-solid fa-award text-[#C5A880]"></i>
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#0B0E14]/80 px-4 py-1.5 rounded-full border border-white/10 w-fit">
+          <i class="fa-solid fa-award text-[#F9BB4F]"></i>
           <span>PROFESSIONAL NETWORK &amp; STATUTORY STANDARDS</span>
         </span>
         <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
@@ -50,18 +50,18 @@
 
     <!-- Featured Strategic Partner: Ahmad Cloths -->
     <section class="rounded-3xl bg-[#121620] border border-white/10 text-white p-8 sm:p-10 shadow-xl relative overflow-hidden">
-      <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-[#C5A880]/10 rounded-full blur-2xl pointer-events-none"></div>
+      <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-[#F9BB4F]/10 rounded-full blur-2xl pointer-events-none"></div>
       <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 relative z-10">
         <div class="space-y-3 max-w-2xl">
-          <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
-            <span class="w-6 h-px bg-[#C5A880]"></span>
+          <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2">
+            <span class="w-6 h-px bg-[#F9BB4F]"></span>
             <span>STRATEGIC LIFESTYLE &amp; FABRICS PARTNER</span>
           </span>
           <h2 class="text-2xl sm:text-3xl font-black text-white">
             Ahmad Cloths &mdash; Premium Men's Unstitched Fabrics
           </h2>
           <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            H&amp;Q Design Services collaborates with leading Pakistani textile leaders for high-grade interior upholstery, drapery, and festive collections. For the finest men's designer cotton, wash &amp; wear, latha, and winter karandi suits, visit our premier brand partner <a href="https://ahmad-cloths.vercel.app/" target="_blank" rel="noopener" class="text-[#DFC8A5] underline font-bold hover:text-amber-300 transition-colors">Ahmad Cloths</a>.
+            H&amp;Q Design Services collaborates with leading Pakistani textile leaders for high-grade interior upholstery, drapery, and festive collections. For the finest men's designer cotton, wash &amp; wear, latha, and winter karandi suits, visit our premier brand partner <a href="https://ahmad-cloths.vercel.app/" target="_blank" rel="noopener" class="text-[#F9BB4F] underline font-bold hover:text-amber-300 transition-colors">Ahmad Cloths</a>.
           </p>
         </div>
         <a 
@@ -80,9 +80,9 @@
     <!-- Tier 1: Regulatory & Engineering Accreditations -->
     <section class="space-y-6">
       <div class="space-y-1">
-        <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
-          <span class="w-6 h-px bg-[#C5A880]"></span>
-          <span>TIER 01 // STATUTORY ACCREDITATIONS</span>
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2">
+          <span class="w-6 h-px bg-[#F9BB4F]"></span>
+          <span>STATUTORY ACCREDITATIONS</span>
         </span>
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
           Professional Council &amp; Regulatory Affiliations
@@ -96,18 +96,18 @@
         <div 
           v-for="aff in regulatoryAffiliations" 
           :key="aff.name"
-          class="p-6 rounded-2xl tecture-card flex flex-col justify-between space-y-4 group hover:border-[#C5A880]/50 transition-all duration-300"
+          class="p-6 rounded-2xl tecture-card flex flex-col justify-between space-y-4 group hover:border-[#F9BB4F]/50 transition-all duration-300"
         >
           <div class="flex items-center justify-between">
-            <span class="w-12 h-12 rounded-xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#C5A880] text-[#8C6A38] dark:text-[#DFC8A5] group-hover:text-[#0B0E14] flex items-center justify-center text-xl transition-all duration-300">
+            <span class="w-12 h-12 rounded-xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9BB4F] text-[#B87D14] dark:text-[#F9BB4F] group-hover:text-[#0B0E14] flex items-center justify-center text-xl transition-all duration-300">
               <i :class="aff.icon"></i>
             </span>
-            <span class="text-[10px] font-black text-[#8C6A38] dark:text-[#DFC8A5] bg-[#C5A880]/15 border border-[#C5A880]/30 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+            <span class="text-[10px] font-black text-[#B87D14] dark:text-[#F9BB4F] bg-[#F9BB4F]/15 border border-[#F9BB4F]/30 px-2.5 py-0.5 rounded-full uppercase tracking-wider">
               {{ aff.badge }}
             </span>
           </div>
           <div>
-            <h3 class="font-extrabold text-slate-900 dark:text-white text-base group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5] transition-colors">
+            <h3 class="font-extrabold text-slate-900 dark:text-white text-base group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">
               {{ aff.name }}
             </h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mt-1.5">
@@ -118,10 +118,10 @@
             :href="aff.url" 
             target="_blank" 
             rel="noopener noreferrer"
-            class="text-xs font-semibold text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] pt-3 border-t border-slate-100 dark:border-white/5 flex items-center justify-between transition-colors"
+            class="text-xs font-semibold text-[#B87D14] dark:text-[#F9BB4F] hover:text-[#F9BB4F] pt-3 border-t border-slate-100 dark:border-white/5 flex items-center justify-between transition-colors"
           >
             <span class="flex items-center gap-1.5">
-              <i class="fa-solid fa-circle-check text-xs text-[#C5A880]"></i> Verified Credential
+              <i class="fa-solid fa-circle-check text-xs text-[#F9BB4F]"></i> Verified Credential
             </span>
             <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
           </a>
@@ -132,9 +132,9 @@
     <!-- Tier 2: Certified Construction Materials & Structural Partners -->
     <section class="space-y-6">
       <div class="space-y-1">
-        <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
-          <span class="w-6 h-px bg-[#C5A880]"></span>
-          <span>TIER 02 // STRUCTURAL INTEGRITY</span>
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2">
+          <span class="w-6 h-px bg-[#F9BB4F]"></span>
+          <span>STRUCTURAL INTEGRITY</span>
         </span>
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
           Certified Structural &amp; Building Material Manufacturers
@@ -148,18 +148,18 @@
         <div 
           v-for="mat in materialPartners" 
           :key="mat.name"
-          class="p-7 rounded-3xl tecture-card flex flex-col justify-between space-y-4 group hover:border-[#C5A880]/50 transition-all duration-300"
+          class="p-7 rounded-3xl tecture-card flex flex-col justify-between space-y-4 group hover:border-[#F9BB4F]/50 transition-all duration-300"
         >
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full bg-[#C5A880]/15 border border-[#C5A880]/30 text-[#8C6A38] dark:text-[#DFC8A5] text-[10px] font-black uppercase tracking-wider">
+              <span class="px-3 py-1 rounded-full bg-[#F9BB4F]/15 border border-[#F9BB4F]/30 text-[#B87D14] dark:text-[#F9BB4F] text-[10px] font-black uppercase tracking-wider">
                 {{ mat.category }}
               </span>
               <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">
                 ISO 9001 Standard
               </span>
             </div>
-            <h3 class="font-extrabold text-slate-900 dark:text-white text-lg group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5] transition-colors">
+            <h3 class="font-extrabold text-slate-900 dark:text-white text-lg group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">
               {{ mat.name }}
             </h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
@@ -168,10 +168,10 @@
           </div>
           <div class="pt-4 border-t border-slate-100 dark:border-white/5 text-xs text-slate-700 dark:text-slate-300 flex items-center justify-between gap-2 font-mono">
             <span class="flex items-center gap-2">
-              <i class="fa-solid fa-shield-halved text-[#C5A880]"></i>
+              <i class="fa-solid fa-shield-halved text-[#F9BB4F]"></i>
               <span>{{ mat.spec }}</span>
             </span>
-            <a :href="mat.url" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] font-sans font-bold text-[11px] flex items-center gap-1">
+            <a :href="mat.url" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] hover:text-[#F9BB4F] font-sans font-bold text-[11px] flex items-center gap-1">
               <span>Specs</span>
               <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
             </a>
@@ -183,9 +183,9 @@
     <!-- Tier 3: National Real Estate & Construction Portals -->
     <section class="space-y-6">
       <div class="space-y-1">
-        <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
-          <span class="w-6 h-px bg-[#C5A880]"></span>
-          <span>TIER 03 // PROPERTY INTELLIGENCE</span>
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2">
+          <span class="w-6 h-px bg-[#F9BB4F]"></span>
+          <span>PROPERTY INTELLIGENCE</span>
         </span>
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
           Real Estate Portals &amp; Property Valuation Networks
@@ -199,19 +199,19 @@
         <div 
           v-for="portal in realEstatePortals" 
           :key="portal.name"
-          class="p-7 rounded-3xl tecture-card flex flex-col justify-between space-y-4 hover:border-[#C5A880]/50 transition-all duration-300 group hover:-translate-y-1"
+          class="p-7 rounded-3xl tecture-card flex flex-col justify-between space-y-4 hover:border-[#F9BB4F]/50 transition-all duration-300 group hover:-translate-y-1"
         >
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full bg-[#C5A880]/15 border border-[#C5A880]/30 text-[#8C6A38] dark:text-[#DFC8A5] text-[10px] font-black uppercase tracking-wider">
+              <span class="px-3 py-1 rounded-full bg-[#F9BB4F]/15 border border-[#F9BB4F]/30 text-[#B87D14] dark:text-[#F9BB4F] text-[10px] font-black uppercase tracking-wider">
                 {{ portal.badge }}
               </span>
               <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 font-mono">
                 DA {{ portal.da }}
               </span>
             </div>
-            <h3 class="font-extrabold text-slate-900 dark:text-white text-lg flex items-center gap-2.5 group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5] transition-colors">
-              <i :class="portal.icon + ' text-[#C5A880]'"></i>
+            <h3 class="font-extrabold text-slate-900 dark:text-white text-lg flex items-center gap-2.5 group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">
+              <i :class="portal.icon + ' text-[#F9BB4F]'"></i>
               <span>{{ portal.name }}</span>
             </h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
@@ -222,7 +222,7 @@
             :href="portal.url" 
             target="_blank" 
             rel="noopener noreferrer"
-            class="pt-3 border-t border-slate-100 dark:border-white/5 text-xs font-bold text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] transition-colors flex items-center justify-between"
+            class="pt-3 border-t border-slate-100 dark:border-white/5 text-xs font-bold text-[#B87D14] dark:text-[#F9BB4F] hover:text-[#F9BB4F] transition-colors flex items-center justify-between"
           >
             <span>Explore Integration</span>
             <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
@@ -234,9 +234,9 @@
     <!-- Tier 4: Luxury Sanitary, Architectural Glass & Interior Partners -->
     <section class="space-y-6">
       <div class="space-y-1">
-        <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
-          <span class="w-6 h-px bg-[#C5A880]"></span>
-          <span>TIER 04 // LUXURY FINISHINGS</span>
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2">
+          <span class="w-6 h-px bg-[#F9BB4F]"></span>
+          <span>LUXURY FINISHINGS</span>
         </span>
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
           Sanitary Ware, Glazing &amp; Smart Home Solutions
@@ -250,7 +250,7 @@
         <div 
           v-for="brand in luxuryBrands" 
           :key="brand.name"
-          class="p-7 rounded-3xl tecture-card flex flex-col justify-between space-y-4 group hover:border-[#C5A880]/50 transition-all duration-300"
+          class="p-7 rounded-3xl tecture-card flex flex-col justify-between space-y-4 group hover:border-[#F9BB4F]/50 transition-all duration-300"
         >
           <div class="space-y-3">
             <div class="flex items-center justify-between">
@@ -261,7 +261,7 @@
                 Approved Supplier
               </span>
             </div>
-            <h3 class="font-extrabold text-slate-900 dark:text-white text-lg group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5] transition-colors">
+            <h3 class="font-extrabold text-slate-900 dark:text-white text-lg group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">
               {{ brand.name }}
             </h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
@@ -270,10 +270,10 @@
           </div>
           <div class="pt-4 border-t border-slate-100 dark:border-white/5 text-xs text-slate-700 dark:text-slate-300 flex items-center justify-between gap-2 font-mono">
             <span class="flex items-center gap-2">
-              <i class="fa-solid fa-award text-[#C5A880]"></i>
+              <i class="fa-solid fa-award text-[#F9BB4F]"></i>
               <span>{{ brand.feature }}</span>
             </span>
-            <a :href="brand.url" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] font-sans font-bold text-[11px] flex items-center gap-1">
+            <a :href="brand.url" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] hover:text-[#F9BB4F] font-sans font-bold text-[11px] flex items-center gap-1">
               <span>Brand</span>
               <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
             </a>
@@ -285,9 +285,9 @@
     <!-- Tier 5: Global Architectural Design Networks & Portfolios -->
     <section class="space-y-6">
       <div class="space-y-1">
-        <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
-          <span class="w-6 h-px bg-[#C5A880]"></span>
-          <span>TIER 05 // INTERNATIONAL REACH</span>
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2">
+          <span class="w-6 h-px bg-[#F9BB4F]"></span>
+          <span>INTERNATIONAL REACH</span>
         </span>
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
           International Architecture Portals &amp; Citation Networks
@@ -301,16 +301,16 @@
         <div 
           v-for="network in globalNetworks" 
           :key="network.name"
-          class="p-6 rounded-2xl tecture-card flex flex-col justify-between space-y-3 group hover:border-[#C5A880]/50 transition-all duration-300"
+          class="p-6 rounded-2xl tecture-card flex flex-col justify-between space-y-3 group hover:border-[#F9BB4F]/50 transition-all duration-300"
         >
           <div class="space-y-2.5">
             <div class="flex items-center justify-between">
-              <i :class="network.icon + ' text-2xl text-[#C5A880]'"></i>
+              <i :class="network.icon + ' text-2xl text-[#F9BB4F]'"></i>
               <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 font-mono">
                 DA {{ network.da }}
               </span>
             </div>
-            <h4 class="font-extrabold text-slate-900 dark:text-white text-base group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5] transition-colors">
+            <h4 class="font-extrabold text-slate-900 dark:text-white text-base group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">
               {{ network.name }}
             </h4>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
@@ -321,7 +321,7 @@
             :href="network.url" 
             target="_blank" 
             rel="noopener noreferrer"
-            class="text-xs font-bold text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] transition-colors flex items-center gap-1.5 pt-3 border-t border-slate-100 dark:border-white/5"
+            class="text-xs font-bold text-[#B87D14] dark:text-[#F9BB4F] hover:text-[#F9BB4F] transition-colors flex items-center gap-1.5 pt-3 border-t border-slate-100 dark:border-white/5"
           >
             <span>View Network</span>
             <i class="fa-solid fa-arrow-right text-[10px]"></i>
@@ -333,9 +333,9 @@
     <!-- Tier 6: Featured Media Publications & Policy Research Backlinks -->
     <section class="space-y-6">
       <div class="space-y-1">
-        <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
-          <span class="w-6 h-px bg-[#C5A880]"></span>
-          <span>TIER 06 // MEDIA &amp; EDITORIAL CITATIONS</span>
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2">
+          <span class="w-6 h-px bg-[#F9BB4F]"></span>
+          <span>MEDIA &amp; EDITORIAL CITATIONS</span>
         </span>
         <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
           National Media Publications &amp; Economic Research
@@ -349,11 +349,11 @@
         <div 
           v-for="media in mediaCitations" 
           :key="media.url"
-          class="p-7 rounded-3xl tecture-card flex flex-col justify-between space-y-4 hover:border-[#C5A880]/50 transition-all duration-300"
+          class="p-7 rounded-3xl tecture-card flex flex-col justify-between space-y-4 hover:border-[#F9BB4F]/50 transition-all duration-300"
         >
           <div class="space-y-3">
             <div class="flex items-center justify-between flex-wrap gap-2">
-              <span class="px-3 py-1 rounded-full bg-[#C5A880]/15 border border-[#C5A880]/30 text-[#8C6A38] dark:text-[#DFC8A5] text-[10px] font-black uppercase tracking-wider">
+              <span class="px-3 py-1 rounded-full bg-[#F9BB4F]/15 border border-[#F9BB4F]/30 text-[#B87D14] dark:text-[#F9BB4F] text-[10px] font-black uppercase tracking-wider">
                 {{ media.category }}
               </span>
               <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">
@@ -372,7 +372,7 @@
               :href="media.url" 
               target="_blank" 
               rel="noopener"
-              class="font-black text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] transition-colors inline-flex items-center gap-1.5"
+              class="font-black text-[#B87D14] dark:text-[#F9BB4F] hover:text-[#F9BB4F] transition-colors inline-flex items-center gap-1.5"
             >
               <span>The Opinion Pakistan (Original Publication)</span>
               <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
@@ -393,15 +393,15 @@
     <section class="space-y-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
         <div class="space-y-1 max-w-3xl">
-          <span class="tecture-tag text-[#C5A880] flex items-center gap-2">
-            <span class="w-6 h-px bg-[#C5A880]"></span>
-            <span>TIER 06.5 // EDITORIAL HIGH-DA &amp; HIGH-VOLUME KEYWORD INDEX</span>
+          <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2">
+            <span class="w-6 h-px bg-[#F9BB4F]"></span>
+            <span>EDITORIAL HIGH-DA &amp; HIGH-VOLUME KEYWORD INDEX</span>
           </span>
           <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
             Verified High-DA Authority Backlinks &amp; Architectural Standards (0% Spam Score)
           </h2>
           <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Every external reference in H&amp;Q Design Services' editorial network connects directly to verified statutory bodies, ASTM/ACI building codes, global BIM platforms, and tier-one material brands — paired with high-volume Pakistan architecture guides like <router-link to="/keywords/best-architects-in-lahore" class="text-[#8C6A38] dark:text-[#DFC8A5] underline font-bold">Best Architects in Lahore</router-link>, <router-link to="/keywords/5-marla-house-design" class="text-[#8C6A38] dark:text-[#DFC8A5] underline font-bold">5 Marla House Design</router-link>, <router-link to="/keywords/10-marla-spanish-villa" class="text-[#8C6A38] dark:text-[#DFC8A5] underline font-bold">10 Marla Spanish Villa</router-link>, and <router-link to="/keywords/1-kanal-house-plan" class="text-[#8C6A38] dark:text-[#DFC8A5] underline font-bold">1 Kanal House Plan</router-link>.
+            Every external reference in H&amp;Q Design Services' editorial network connects directly to verified statutory bodies, ASTM/ACI building codes, global BIM platforms, and tier-one material brands — paired with high-volume Pakistan architecture guides like <router-link to="/keywords/best-architects-in-lahore" class="text-[#B87D14] dark:text-[#F9BB4F] underline font-bold">Best Architects in Lahore</router-link>, <router-link to="/keywords/5-marla-house-design" class="text-[#B87D14] dark:text-[#F9BB4F] underline font-bold">5 Marla House Design</router-link>, <router-link to="/keywords/10-marla-spanish-villa" class="text-[#B87D14] dark:text-[#F9BB4F] underline font-bold">10 Marla Spanish Villa</router-link>, and <router-link to="/keywords/1-kanal-house-plan" class="text-[#B87D14] dark:text-[#F9BB4F] underline font-bold">1 Kanal House Plan</router-link>.
           </p>
         </div>
 
@@ -421,8 +421,8 @@
           @click="selectedCluster = cluster"
           class="px-4 py-2 rounded-full text-xs font-extrabold uppercase tracking-wider transition-all cursor-pointer border"
           :class="selectedCluster === cluster 
-            ? 'tecture-btn-gold border-[#C5A880] shadow-md' 
-            : 'bg-white dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#C5A880]/50'"
+            ? 'tecture-btn-gold border-[#F9BB4F] shadow-md' 
+            : 'bg-white dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:border-[#F9BB4F]/50'"
         >
           {{ cluster }}
         </button>
@@ -431,10 +431,10 @@
       <!-- Contextual Editorial Authority Content Paragraph -->
       <div class="p-6 sm:p-8 rounded-3xl tecture-card space-y-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed border border-slate-200 dark:border-white/10">
         <p>
-          As a premier <router-link to="/keywords/best-architects-in-lahore" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">architecture studio in Lahore</router-link>, H&amp;Q Design Services anchors its design methodology in internationally audited standards. All 2D municipal drawings satisfy <a href="https://www.pcatp.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">PCATP architectural registration</a>, <a href="https://lda.gop.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">LDA Lahore building bylaws</a>, <a href="https://dhalahore.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">DHA Lahore Phase 1–9 COS guidelines</a>, <a href="https://www.cda.gov.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">CDA Islamabad FAR regulations</a>, and <a href="https://sbca.gos.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">SBCA Karachi structural norms</a>.
+          As a premier <router-link to="/keywords/best-architects-in-lahore" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">architecture studio in Lahore</router-link>, H&amp;Q Design Services anchors its design methodology in internationally audited standards. All 2D municipal drawings satisfy <a href="https://www.pcatp.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">PCATP architectural registration</a>, <a href="https://lda.gop.pk" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">LDA Lahore building bylaws</a>, <a href="https://dhalahore.org" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">DHA Lahore Phase 1–9 COS guidelines</a>, <a href="https://www.cda.gov.pk" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">CDA Islamabad FAR regulations</a>, and <a href="https://sbca.gos.pk" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">SBCA Karachi structural norms</a>.
         </p>
         <p>
-          Our structural engineering wing validates Grade 60 steel reinforcement and concrete durability against <a href="https://www.pec.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">PEC engineering standards</a>, <a href="https://www.astm.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">ASTM International testing specifications</a>, <a href="https://www.concrete.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">ACI 318 concrete codes</a>, and <a href="https://www.iccsafe.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">International Building Code (IBC)</a> commercial fire safety criteria, while integrating <a href="https://www.usgbc.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">LEED green building efficiency</a> and <a href="https://www.aedb.org" target="_blank" rel="noopener noreferrer" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">AEDB solar net-metering</a> into our <router-link to="/tools?tab=cost-calc" class="text-[#8C6A38] dark:text-[#DFC8A5] font-bold underline">2026 House Construction Cost Calculator</router-link>.
+          Our structural engineering wing validates Grade 60 steel reinforcement and concrete durability against <a href="https://www.pec.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">PEC engineering standards</a>, <a href="https://www.astm.org" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">ASTM International testing specifications</a>, <a href="https://www.concrete.org" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">ACI 318 concrete codes</a>, and <a href="https://www.iccsafe.org" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">International Building Code (IBC)</a> commercial fire safety criteria, while integrating <a href="https://www.usgbc.org" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">LEED green building efficiency</a> and <a href="https://www.aedb.org" target="_blank" rel="noopener noreferrer" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">AEDB solar net-metering</a> into our <router-link to="/tools?tab=cost-calc" class="text-[#B87D14] dark:text-[#F9BB4F] font-bold underline">2026 House Construction Cost Calculator</router-link>.
         </p>
       </div>
 
@@ -443,11 +443,11 @@
         <article 
           v-for="(item, idx) in filteredContentBacklinks" 
           :key="item.url + '-' + idx"
-          class="p-6 rounded-2xl tecture-card flex flex-col justify-between space-y-4 hover:border-[#C5A880]/50 transition-all duration-300 group"
+          class="p-6 rounded-2xl tecture-card flex flex-col justify-between space-y-4 hover:border-[#F9BB4F]/50 transition-all duration-300 group"
         >
           <div class="space-y-2.5">
             <div class="flex items-center justify-between gap-2 flex-wrap">
-              <span class="px-2.5 py-0.5 rounded-full bg-[#C5A880]/15 border border-[#C5A880]/30 text-[#8C6A38] dark:text-[#DFC8A5] text-[10px] font-black uppercase tracking-wider">
+              <span class="px-2.5 py-0.5 rounded-full bg-[#F9BB4F]/15 border border-[#F9BB4F]/30 text-[#B87D14] dark:text-[#F9BB4F] text-[10px] font-black uppercase tracking-wider">
                 {{ item.keyword }}
               </span>
               <div class="flex items-center gap-1.5 text-[10px] font-mono font-bold">
@@ -456,7 +456,7 @@
               </div>
             </div>
 
-            <h3 class="font-extrabold text-slate-900 dark:text-white text-sm sm:text-base leading-snug group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5] transition-colors">
+            <h3 class="font-extrabold text-slate-900 dark:text-white text-sm sm:text-base leading-snug group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors">
               {{ item.title }}
             </h3>
 
@@ -470,7 +470,7 @@
               :href="item.url" 
               target="_blank" 
               rel="noopener noreferrer"
-              class="font-bold text-[#8C6A38] dark:text-[#DFC8A5] hover:text-[#C5A880] transition-colors inline-flex items-center gap-1.5 truncate max-w-[65%]"
+              class="font-bold text-[#B87D14] dark:text-[#F9BB4F] hover:text-[#F9BB4F] transition-colors inline-flex items-center gap-1.5 truncate max-w-[65%]"
               :title="item.anchorText"
             >
               <span class="truncate">{{ item.anchorText }}</span>
@@ -492,8 +492,8 @@
     <!-- Tier 7: Reciprocal Backlink & Guest Posting Exchange Hub -->
     <section class="p-8 sm:p-14 rounded-3xl bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border border-slate-800 dark:border-white/10 text-white shadow-2xl space-y-8">
       <div class="max-w-3xl space-y-3">
-        <span class="tecture-tag text-[#DFC8A5] flex items-center gap-2 bg-[#0B0E14]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
-          <i class="fa-solid fa-link text-[#C5A880]"></i>
+        <span class="tecture-tag text-[#F9BB4F] flex items-center gap-2 bg-[#0B0E14]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
+          <i class="fa-solid fa-link text-[#F9BB4F]"></i>
           <span>RECIPROCAL ARCHITECTURAL COLLABORATIONS</span>
         </span>
         <h3 class="text-2xl sm:text-4xl font-black text-white">
@@ -509,8 +509,8 @@
         <!-- Option A: Text Anchor Link Badge -->
         <div class="space-y-3 p-6 rounded-2xl bg-[#0B0E14]/90 border border-white/10">
           <div class="flex items-center justify-between text-xs text-slate-300 font-bold">
-            <span class="text-[#DFC8A5] flex items-center gap-1.5 font-black uppercase tracking-wider">
-              <i class="fa-solid fa-badge-check text-[#C5A880]"></i> Option 1: Backlink &amp; Authority Badge
+            <span class="text-[#F9BB4F] flex items-center gap-1.5 font-black uppercase tracking-wider">
+              <i class="fa-solid fa-badge-check text-[#F9BB4F]"></i> Option 1: Backlink &amp; Authority Badge
             </span>
             <span v-if="copiedSnippet" class="text-emerald-400 font-black animate-pulse">Copied!</span>
           </div>
@@ -519,7 +519,7 @@
             <textarea 
               readonly 
               rows="3"
-              class="w-full font-mono text-[11px] p-3 rounded-xl bg-black/60 border border-white/10 text-[#DFC8A5] focus:outline-none select-all"
+              class="w-full font-mono text-[11px] p-3 rounded-xl bg-black/60 border border-white/10 text-[#F9BB4F] focus:outline-none select-all"
               :value="embedSnippet"
             ></textarea>
             <button 
@@ -535,8 +535,8 @@
         <!-- Option B: Full Interactive 2026 Construction Calculator Widget -->
         <div class="space-y-3 p-6 rounded-2xl bg-[#0B0E14]/90 border border-white/10">
           <div class="flex items-center justify-between text-xs text-slate-300 font-bold">
-            <span class="text-[#DFC8A5] flex items-center gap-1.5 font-black uppercase tracking-wider">
-              <i class="fa-solid fa-calculator text-[#C5A880]"></i> Option 2: Live Calculator iFrame (Traffic Magnet)
+            <span class="text-[#F9BB4F] flex items-center gap-1.5 font-black uppercase tracking-wider">
+              <i class="fa-solid fa-calculator text-[#F9BB4F]"></i> Option 2: Live Calculator iFrame (Traffic Magnet)
             </span>
             <span v-if="copiedWidget" class="text-emerald-400 font-black animate-pulse">Copied!</span>
           </div>
@@ -545,7 +545,7 @@
             <textarea 
               readonly 
               rows="3"
-              class="w-full font-mono text-[11px] p-3 rounded-xl bg-black/60 border border-white/10 text-[#DFC8A5] focus:outline-none select-all"
+              class="w-full font-mono text-[11px] p-3 rounded-xl bg-black/60 border border-white/10 text-[#F9BB4F] focus:outline-none select-all"
               :value="embedWidgetSnippet"
             ></textarea>
             <button 
@@ -561,8 +561,8 @@
 
       <!-- Live Widget Preview -->
       <div class="space-y-3 pt-6 border-t border-white/10">
-        <h4 class="text-xs uppercase font-extrabold text-[#DFC8A5] tracking-widest flex items-center gap-2">
-          <i class="fa-solid fa-display text-[#C5A880]"></i>
+        <h4 class="text-xs uppercase font-extrabold text-[#F9BB4F] tracking-widest flex items-center gap-2">
+          <i class="fa-solid fa-display text-[#F9BB4F]"></i>
           <span>Live Embed Preview on Partner Sites:</span>
         </h4>
         <div class="w-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl bg-[#0B0E14]">
@@ -587,7 +587,7 @@
           href="mailto:hqdesignservice@gmail.com?subject=Backlink%20and%20Guest%20Post%20Collaboration%20-%20H%26Q%20Design%20Services"
           class="px-7 py-3.5 rounded-full tecture-btn-outline text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2"
         >
-          <i class="fa-solid fa-envelope text-sm text-[#C5A880]"></i>
+          <i class="fa-solid fa-envelope text-sm text-[#F9BB4F]"></i>
           <span>Email Partnership Proposal</span>
         </a>
       </div>

@@ -111,7 +111,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
       <header class="sticky top-0 left-0 right-0 z-50 bg-[#0B0E14]/95 border-b border-white/10 shadow-2xl">
         <div class="bg-[#080B10] text-slate-300 py-2 px-3 sm:px-6 text-[11px] border-b border-white/5">
           <div class="max-w-[1440px] mx-auto flex items-center justify-between gap-2">
-            <span class="font-extrabold text-white text-xs tracking-wider">H&amp;Q DESIGN SERVICES <span class="text-[#C5A880] ml-1.5 font-semibold">ARCHITECTURE</span></span>
+            <span class="font-extrabold text-white text-xs tracking-wider">H&amp;Q DESIGN SERVICES <span class="text-[#F9BB4F] ml-1.5 font-semibold">ARCHITECTURE</span></span>
             <span class="hidden sm:inline-flex text-emerald-400 font-bold">Direct WhatsApp Desk: 0341-6887454</span>
           </div>
         </div>
@@ -135,7 +135,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
             <div class="absolute inset-0 bg-gradient-to-t from-[#0B0E14] via-transparent to-[#0B0E14]/70 pointer-events-none"></div>
           </div>
           <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 sm:pt-8 relative z-10">
-            <span class="tecture-tag text-[#DFC8A5] inline-flex items-center gap-2 bg-[#0B0E14]/80 px-3.5 py-1.5 rounded-full border border-white/10">
+            <span class="tecture-tag text-[#F9BB4F] inline-flex items-center gap-2 bg-[#0B0E14]/80 px-3.5 py-1.5 rounded-full border border-white/10">
               <span>ARCHITECTURAL DESIGN &amp; BLUEPRINTS</span>
             </span>
           </div>
@@ -143,14 +143,14 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
             <div class="max-w-3xl space-y-4 sm:space-y-6">
               <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-black tracking-tight text-white leading-[1.1]">
                 <span class="block">Visionary Architectural</span>
-                <span class="block text-[#C5A880]">Design &amp; Engineering Services</span>
+                <span class="block text-[#F9BB4F]">Design &amp; Engineering Services</span>
               </h1>
               <p class="text-slate-200 text-base sm:text-lg lg:text-xl font-medium leading-relaxed max-w-2xl">
                 Licensed PCATP architects &amp; PEC structural engineers in Lahore. Specializing in luxury 5 Marla, 10 Marla, 1 Kanal and 2 Kanal villas, guaranteed LDA/DHA approved submission drawings, and precision BIM modeling.
               </p>
               <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
-                <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#C5A880] text-[#0B0E14] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
-                <a href="/services" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full border border-[#C5A880]/60 text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-black/30">Explore All Services</a>
+                <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#F9BB4F] text-[#0B0E14] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
+                <a href="/services" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full border border-[#F9BB4F]/60 text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-black/30">Explore All Services</a>
               </div>
             </div>
           </div>
@@ -191,10 +191,10 @@ const sharedInternalLinkingHtml = `
         <p style="font-size:12px;color:#94a3b8;margin:0;">PCATP &amp; PEC Licensed Architects · DHA Lahore &amp; Park View City · Call 0341-6887454</p>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:10px;font-size:12px;font-weight:700;">
-        <a href="/services" style="color:#DFC8A5;text-decoration:none;">Services</a> ·
-        <a href="/portfolio" style="color:#DFC8A5;text-decoration:none;">3D Portfolio</a> ·
-        <a href="/tools" style="color:#DFC8A5;text-decoration:none;">Cost Calculator</a> ·
-        <a href="/blog" style="color:#DFC8A5;text-decoration:none;">Editorial Guides</a> ·
+        <a href="/services" style="color:#F9BB4F;text-decoration:none;">Services</a> ·
+        <a href="/portfolio" style="color:#F9BB4F;text-decoration:none;">3D Portfolio</a> ·
+        <a href="/tools" style="color:#F9BB4F;text-decoration:none;">Cost Calculator</a> ·
+        <a href="/blog" style="color:#F9BB4F;text-decoration:none;">Editorial Guides</a> ·
         <a href="/contact" style="color:#10b981;text-decoration:none;">Book Consultation</a>
       </div>
     </div>

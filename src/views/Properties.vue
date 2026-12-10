@@ -3,19 +3,19 @@
     
     <!-- Top Hero Banner with Search Engine (Tecture Architectural Style) -->
     <section class="bg-gradient-to-br from-slate-900 via-[#121620] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#C5A880]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
       
       <div class="max-w-[1440px] mx-auto space-y-6 relative z-10">
         
         <!-- Breadcrumb & Tag -->
         <div class="flex items-center gap-2 text-xs font-bold text-slate-400">
-          <router-link to="/" class="hover:text-[#DFC8A5] transition-colors">Home</router-link>
+          <router-link to="/" class="hover:text-[#F9BB4F] transition-colors">Home</router-link>
           <span>/</span>
-          <span class="text-[#DFC8A5]">Properties for Sale &amp; Rent in Pakistan</span>
+          <span class="text-[#F9BB4F]">Properties for Sale &amp; Rent in Pakistan</span>
         </div>
 
         <div class="max-w-3xl space-y-2">
-          <span class="tecture-tag text-[#C5A880]">VERIFIED ARCHITECTURAL INVENTORY</span>
+          <span class="tecture-tag text-[#F9BB4F]">VERIFIED ARCHITECTURAL INVENTORY</span>
           <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             Find Your Dream <span class="text-gradient-gold">House, Plot &amp; Commercial</span> Property
           </h1>
@@ -34,12 +34,12 @@
             :class="[
               'px-4 py-1.5 rounded-full text-xs font-extrabold transition-all cursor-pointer flex items-center gap-1.5 border tracking-wider',
               selectedCity === c.name 
-                ? 'tecture-btn-gold shadow-md border-[#C5A880]' 
-                : 'bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#C5A880] hover:text-slate-900 dark:hover:text-white shadow-sm'
+                ? 'tecture-btn-gold shadow-md border-[#F9BB4F]' 
+                : 'bg-white dark:bg-[#0B0E14] text-slate-800 dark:text-slate-300 border-slate-300 dark:border-white/10 hover:border-[#F9BB4F] hover:text-slate-900 dark:hover:text-white shadow-sm'
             ]"
           >
             <span>{{ c.name }}</span>
-            <span class="px-1.5 py-0.2 rounded-full text-[10px] bg-slate-200 dark:bg-white/10 text-slate-800 dark:text-[#DFC8A5]">{{ c.count }}</span>
+            <span class="px-1.5 py-0.2 rounded-full text-[10px] bg-slate-200 dark:bg-white/10 text-slate-800 dark:text-[#F9BB4F]">{{ c.count }}</span>
           </button>
         </div>
 
@@ -55,7 +55,7 @@
               :class="[
                 'px-4 py-2 rounded-full transition-all cursor-pointer uppercase tracking-wider text-[11px] font-bold border',
                 selectedPurpose === p 
-                  ? 'tecture-btn-gold shadow-lg border-[#C5A880]' 
+                  ? 'tecture-btn-gold shadow-lg border-[#F9BB4F]' 
                   : 'bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-400 border-slate-200 dark:border-white/10 hover:text-slate-900 dark:hover:text-white'
               ]"
             >
@@ -69,7 +69,7 @@
             <!-- City -->
             <div class="space-y-1">
               <label class="tecture-tag text-slate-700 dark:text-slate-400 block font-bold">City</label>
-              <select v-model="selectedCity" class="w-full px-3.5 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] text-slate-900 dark:text-white border border-slate-200 dark:border-white/10 focus:outline-none focus:border-[#C5A880] cursor-pointer">
+              <select v-model="selectedCity" class="w-full px-3.5 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] text-slate-900 dark:text-white border border-slate-200 dark:border-white/10 focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="All">All Cities</option>
                 <option value="Lahore">Lahore</option>
                 <option value="Islamabad">Islamabad</option>
@@ -81,7 +81,7 @@
             <!-- Society / Locality -->
             <div class="space-y-1">
               <label class="tecture-tag text-slate-700 dark:text-slate-400 block font-bold">Housing Society</label>
-              <select v-model="selectedSociety" class="w-full px-3.5 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] text-slate-900 dark:text-white border border-slate-200 dark:border-white/10 focus:outline-none focus:border-[#C5A880] cursor-pointer">
+              <select v-model="selectedSociety" class="w-full px-3.5 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] text-slate-900 dark:text-white border border-slate-200 dark:border-white/10 focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="All">All Societies</option>
                 <option value="DHA Lahore">DHA Lahore (Phase 1-9)</option>
                 <option value="Bahria Town">Bahria Town Lahore</option>
@@ -108,7 +108,7 @@
             <!-- Property Type -->
             <div class="space-y-1">
               <label class="tecture-tag text-slate-700 dark:text-slate-400 block font-bold">Property Type</label>
-              <select v-model="selectedType" class="w-full px-3.5 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] text-slate-900 dark:text-white border border-slate-200 dark:border-white/10 focus:outline-none focus:border-[#C5A880] cursor-pointer">
+              <select v-model="selectedType" class="w-full px-3.5 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] text-slate-900 dark:text-white border border-slate-200 dark:border-white/10 focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="All">All Types</option>
                 <option value="House">House / Villa</option>
                 <option value="Plot">Residential / Commercial Plot</option>
@@ -120,7 +120,7 @@
             <!-- Size / Marla -->
             <div class="space-y-1">
               <label class="tecture-tag text-slate-700 dark:text-slate-400 block font-bold">Size</label>
-              <select v-model="selectedSize" class="w-full px-3.5 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] text-slate-900 dark:text-white border border-slate-200 dark:border-white/10 focus:outline-none focus:border-[#C5A880] cursor-pointer">
+              <select v-model="selectedSize" class="w-full px-3.5 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#121620] text-slate-900 dark:text-white border border-slate-200 dark:border-white/10 focus:outline-none focus:border-[#F9BB4F] cursor-pointer">
                 <option value="All">All Sizes</option>
                 <option value="3 Marla">3 Marla</option>
                 <option value="5 Marla">5 Marla</option>
@@ -149,7 +149,7 @@
 
         <!-- Popular Real Estate Searches Strip in Tecture Style -->
         <div class="flex flex-wrap items-center gap-2 text-xs">
-          <span class="tecture-tag text-[#8C6A38] dark:text-[#DFC8A5] flex items-center gap-1 font-bold">
+          <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] flex items-center gap-1 font-bold">
             <i class="fa-solid fa-fire text-amber-500"></i>
             <span>Popular Searches:</span>
           </span>
@@ -157,7 +157,7 @@
             v-for="s in popularSearches" 
             :key="s.label"
             @click="applyQuickSearch(s)"
-            class="px-3 py-1 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-[#C5A880] text-slate-700 dark:text-slate-300 hover:text-[#0B0E14] border border-slate-200 dark:border-white/10 transition-all text-[11px] font-bold cursor-pointer"
+            class="px-3 py-1 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-[#F9BB4F] text-slate-700 dark:text-slate-300 hover:text-[#0B0E14] border border-slate-200 dark:border-white/10 transition-all text-[11px] font-bold cursor-pointer"
           >
             {{ s.label }}
           </button>
@@ -173,16 +173,16 @@
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 p-5 rounded-2xl tecture-card text-xs font-bold text-slate-700 dark:text-slate-300 shadow-xl border border-slate-200 dark:border-white/10">
         <div class="flex items-center gap-3">
           <span class="text-sm font-black text-slate-900 dark:text-white">{{ filteredProperties.length }} Verified Properties Found</span>
-          <span class="px-2.5 py-0.5 rounded-full bg-[#C5A880]/20 text-[#8C6A38] dark:text-[#DFC8A5] text-[11px] font-extrabold border border-[#C5A880]/30">Live Inventory</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-[#F9BB4F]/20 text-[#B87D14] dark:text-[#F9BB4F] text-[11px] font-extrabold border border-[#F9BB4F]/30">Live Inventory</span>
         </div>
 
         <div class="flex items-center gap-4 w-full sm:w-auto justify-between sm:justify-end">
           
           <!-- Only Verified Toggle -->
           <label class="flex items-center gap-2 cursor-pointer select-none">
-            <input type="checkbox" v-model="onlyVerified" class="rounded accent-[#C5A880] w-4 h-4 cursor-pointer" />
+            <input type="checkbox" v-model="onlyVerified" class="rounded accent-[#F9BB4F] w-4 h-4 cursor-pointer" />
             <span class="flex items-center gap-1 text-slate-800 dark:text-slate-200 font-bold">
-              <i class="fa-solid fa-shield-check text-[#C5A880]"></i>
+              <i class="fa-solid fa-shield-check text-[#F9BB4F]"></i>
               <span>Verified Only</span>
             </span>
           </label>
@@ -190,7 +190,7 @@
           <!-- Sort Dropdown -->
           <div class="flex items-center gap-1.5">
             <span class="text-slate-600 dark:text-slate-400 font-medium">Sort:</span>
-            <select v-model="sortBy" class="px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#C5A880] cursor-pointer font-bold">
+            <select v-model="sortBy" class="px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-[#0B0E14] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] cursor-pointer font-bold">
               <option value="featured">Featured First</option>
               <option value="price-low">Price: Low to High</option>
               <option value="price-high">Price: High to Low</option>
@@ -230,8 +230,8 @@
             </div>
 
             <!-- Video Tour Badge -->
-            <div v-if="item.hasVideoTour" class="absolute top-4 right-4 bg-[#0B0E14]/80 backdrop-blur-md px-2.5 py-1 rounded-full text-[#DFC8A5] text-[10px] font-bold border border-white/10 flex items-center gap-1">
-              <i class="fa-solid fa-video text-[#C5A880]"></i>
+            <div v-if="item.hasVideoTour" class="absolute top-4 right-4 bg-[#0B0E14]/80 backdrop-blur-md px-2.5 py-1 rounded-full text-[#F9BB4F] text-[10px] font-bold border border-white/10 flex items-center gap-1">
+              <i class="fa-solid fa-video text-[#F9BB4F]"></i>
               <span>3D Tour</span>
             </div>
 
@@ -240,7 +240,7 @@
               {{ item.priceFormatted }}
             </div>
             
-            <div class="absolute bottom-4 right-4 bg-[#C5A880]/90 px-3 py-1 rounded-xl text-[#0B0E14] font-black text-[10px] uppercase tracking-wider">
+            <div class="absolute bottom-4 right-4 bg-[#F9BB4F]/90 px-3 py-1 rounded-xl text-[#0B0E14] font-black text-[10px] uppercase tracking-wider">
               {{ item.purpose }}
             </div>
           </div>
@@ -249,9 +249,9 @@
           <div class="p-6 space-y-4 flex-1 flex flex-col justify-between">
             
             <div class="space-y-2">
-              <div class="flex items-center justify-between text-xs font-bold text-[#8C6A38] dark:text-[#DFC8A5]">
+              <div class="flex items-center justify-between text-xs font-bold text-[#B87D14] dark:text-[#F9BB4F]">
                 <div class="flex items-center gap-1.5 truncate">
-                  <i class="fa-solid fa-location-dot text-[#C5A880]"></i>
+                  <i class="fa-solid fa-location-dot text-[#F9BB4F]"></i>
                   <span class="truncate">{{ item.location }}</span>
                 </div>
                 <span class="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300 text-[10px] font-extrabold uppercase shrink-0">
@@ -261,7 +261,7 @@
 
               <h3 
                 @click="openDetail(item)"
-                class="text-base font-extrabold text-slate-900 dark:text-white group-hover:text-[#8C6A38] dark:group-hover:text-[#DFC8A5] transition-colors line-clamp-2 cursor-pointer leading-snug"
+                class="text-base font-extrabold text-slate-900 dark:text-white group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors line-clamp-2 cursor-pointer leading-snug"
               >
                 {{ item.title }}
               </h3>
@@ -271,8 +271,8 @@
               </p>
 
               <!-- Municipal Compliance Badge -->
-              <div class="flex items-center gap-1.5 text-[11px] font-bold text-[#8C6A38] dark:text-[#DFC8A5] bg-[#C5A880]/10 px-3 py-1 rounded-full border border-[#C5A880]/20">
-                <i class="fa-solid fa-stamp text-[#C5A880] text-[10px]"></i>
+              <div class="flex items-center gap-1.5 text-[11px] font-bold text-[#B87D14] dark:text-[#F9BB4F] bg-[#F9BB4F]/10 px-3 py-1 rounded-full border border-[#F9BB4F]/20">
+                <i class="fa-solid fa-stamp text-[#F9BB4F] text-[10px]"></i>
                 <span class="truncate">{{ item.bylawCompliance || '100% Municipal Approved' }}</span>
               </div>
             </div>
@@ -280,19 +280,19 @@
             <!-- Specs Grid (Size, Beds, Baths, Type) -->
             <div class="pt-3 border-t border-slate-200 dark:border-white/10 grid grid-cols-3 gap-2 text-center text-xs font-bold text-slate-700 dark:text-slate-300">
               <div class="flex items-center justify-center gap-1 bg-slate-50 dark:bg-[#0B0E14] py-1.5 rounded-xl border border-slate-200 dark:border-white/5">
-                <i class="fa-solid fa-ruler-combined text-[#C5A880] text-[10px]"></i>
+                <i class="fa-solid fa-ruler-combined text-[#F9BB4F] text-[10px]"></i>
                 <span>{{ item.size }}</span>
               </div>
               <div v-if="item.bedrooms > 0" class="flex items-center justify-center gap-1 bg-slate-50 dark:bg-[#0B0E14] py-1.5 rounded-xl border border-slate-200 dark:border-white/5">
-                <i class="fa-solid fa-bed text-[#C5A880] text-[10px]"></i>
+                <i class="fa-solid fa-bed text-[#F9BB4F] text-[10px]"></i>
                 <span>{{ item.bedrooms }} Beds</span>
               </div>
               <div v-else class="flex items-center justify-center gap-1 bg-slate-50 dark:bg-[#0B0E14] py-1.5 rounded-xl border border-slate-200 dark:border-white/5">
-                <i class="fa-solid fa-map text-[#C5A880] text-[10px]"></i>
+                <i class="fa-solid fa-map text-[#F9BB4F] text-[10px]"></i>
                 <span>{{ item.type }}</span>
               </div>
               <div v-if="item.bathrooms > 0" class="flex items-center justify-center gap-1 bg-slate-50 dark:bg-[#0B0E14] py-1.5 rounded-xl border border-slate-200 dark:border-white/5">
-                <i class="fa-solid fa-bath text-[#C5A880] text-[10px]"></i>
+                <i class="fa-solid fa-bath text-[#F9BB4F] text-[10px]"></i>
                 <span>{{ item.bathrooms }} Baths</span>
               </div>
               <div v-else class="flex items-center justify-center gap-1 bg-slate-50 dark:bg-[#0B0E14] py-1.5 rounded-xl border border-slate-200 dark:border-white/5">
@@ -329,7 +329,7 @@
 
       <!-- No Results State -->
       <div v-else class="p-12 text-center rounded-3xl tecture-card space-y-4 border border-slate-200 dark:border-white/10">
-        <i class="fa-solid fa-house-circle-xmark text-4xl text-[#C5A880]"></i>
+        <i class="fa-solid fa-house-circle-xmark text-4xl text-[#F9BB4F]"></i>
         <h3 class="text-lg font-bold text-slate-900 dark:text-white">No properties matched your exact filter criteria.</h3>
         <p class="text-xs text-slate-600 dark:text-slate-400 max-w-sm mx-auto">Try resetting filters to view all verified villas, plots, and commercial listings across Pakistan.</p>
         <button @click="resetFilters" class="px-6 py-2.5 rounded-full tecture-btn-gold text-xs cursor-pointer">

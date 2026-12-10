@@ -3,19 +3,19 @@
     <div class="bg-white dark:bg-[#0E131F] border border-slate-200 dark:border-white/10 w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl relative my-8 text-slate-900 dark:text-white flex flex-col">
       
       <!-- Modal Header (Obsidian & Gold) -->
-      <div class="bg-gradient-to-r from-[#0B0E14] via-[#161B26] to-[#0B0E14] text-white p-6 relative flex items-center justify-between border-b border-[#C5A880]/20 overflow-hidden">
-        <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#C5A880]/15 rounded-full blur-2xl pointer-events-none"></div>
+      <div class="bg-gradient-to-r from-[#0B0E14] via-[#161B26] to-[#0B0E14] text-white p-6 relative flex items-center justify-between border-b border-[#F9BB4F]/20 overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#F9BB4F]/15 rounded-full blur-2xl pointer-events-none"></div>
 
         <div class="space-y-1 relative z-10">
-          <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#DFC8A5]">
-            <i class="fa-solid fa-cloud-arrow-up text-[#C5A880]"></i>
+          <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#F9BB4F]">
+            <i class="fa-solid fa-cloud-arrow-up text-[#F9BB4F]"></i>
             <span>Property &amp; Architectural Registry</span>
           </div>
           <h2 class="text-xl sm:text-2xl font-black text-white">Add Property / List Architectural Project</h2>
         </div>
         <button 
           @click="$emit('close')" 
-          class="relative z-10 w-9 h-9 rounded-full bg-white/10 hover:bg-[#C5A880] text-white hover:text-[#0B0E14] flex items-center justify-center text-base transition-colors cursor-pointer border border-white/10"
+          class="relative z-10 w-9 h-9 rounded-full bg-white/10 hover:bg-[#F9BB4F] text-white hover:text-[#0B0E14] flex items-center justify-center text-base transition-colors cursor-pointer border border-white/10"
         >
           <i class="fa-solid fa-xmark"></i>
         </button>
@@ -24,7 +24,7 @@
       <!-- Form Body -->
       <div class="p-6 sm:p-8 space-y-6">
         <div v-if="submitted" class="p-8 text-center space-y-4">
-          <div class="w-16 h-16 rounded-full bg-[#C5A880]/20 text-[#C5A880] flex items-center justify-center text-3xl mx-auto ring-8 ring-[#C5A880]/10">
+          <div class="w-16 h-16 rounded-full bg-[#F9BB4F]/20 text-[#F9BB4F] flex items-center justify-center text-3xl mx-auto ring-8 ring-[#F9BB4F]/10">
             <i class="fa-solid fa-check"></i>
           </div>
           <h3 class="text-xl font-bold text-slate-900 dark:text-white">Submission Received Successfully!</h3>
@@ -53,7 +53,7 @@
                 :class="[
                   'py-2.5 px-3 rounded-2xl border text-center transition-all cursor-pointer text-xs font-extrabold uppercase tracking-wider',
                   form.purpose === purp 
-                    ? 'tecture-btn-gold shadow-sm border-[#C5A880]' 
+                    ? 'tecture-btn-gold shadow-sm border-[#F9BB4F]' 
                     : 'bg-slate-50 dark:bg-[#121620] border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300'
                 ]"
               >
@@ -66,7 +66,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div class="space-y-1.5">
               <label class="text-[11px] uppercase tracking-wider text-slate-600 dark:text-slate-400 block font-extrabold">Property Type</label>
-              <select v-model="form.type" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#C5A880] focus:ring-2 focus:ring-[#C5A880]/20 font-medium">
+              <select v-model="form.type" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium">
                 <option value="Residential House / Villa">Residential House / Villa</option>
                 <option value="Residential Plot">Residential Plot</option>
                 <option value="Commercial Plaza / Shop">Commercial Plaza / Shop</option>
@@ -76,7 +76,7 @@
 
             <div class="space-y-1.5">
               <label class="text-[11px] uppercase tracking-wider text-slate-600 dark:text-slate-400 block font-extrabold">Plot / Unit Size</label>
-              <select v-model="form.size" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#C5A880] focus:ring-2 focus:ring-[#C5A880]/20 font-medium">
+              <select v-model="form.size" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium">
                 <option value="3.5 Marla">3.5 Marla</option>
                 <option value="5 Marla (25x45)">5 Marla (25x45)</option>
                 <option value="10 Marla (35x70)">10 Marla (35x70)</option>
@@ -90,7 +90,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div class="space-y-1.5">
               <label class="text-[11px] uppercase tracking-wider text-slate-600 dark:text-slate-400 block font-extrabold">City</label>
-              <select v-model="form.city" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#C5A880] focus:ring-2 focus:ring-[#C5A880]/20 font-medium">
+              <select v-model="form.city" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium">
                 <option value="Lahore">Lahore</option>
                 <option value="Islamabad">Islamabad</option>
                 <option value="Karachi">Karachi</option>
@@ -105,7 +105,7 @@
                 type="text" 
                 required 
                 placeholder="e.g. DHA Phase 6, Overseas Block" 
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#C5A880] focus:ring-2 focus:ring-[#C5A880]/20 font-medium"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium"
               />
             </div>
           </div>
@@ -117,7 +117,7 @@
               v-model="form.price" 
               type="text" 
               placeholder="e.g. 1.85 Crore or 50,000 for 3D layout" 
-              class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#C5A880] focus:ring-2 focus:ring-[#C5A880]/20 font-medium"
+              class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium"
             />
           </div>
 
@@ -130,7 +130,7 @@
                 type="text" 
                 required 
                 placeholder="Full Name" 
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#C5A880] focus:ring-2 focus:ring-[#C5A880]/20 font-medium"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium"
               />
             </div>
 
@@ -141,7 +141,7 @@
                 type="tel" 
                 required 
                 placeholder="0341-6887454" 
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#C5A880] focus:ring-2 focus:ring-[#C5A880]/20 font-medium"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#121620] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9BB4F] focus:ring-2 focus:ring-[#F9BB4F]/20 font-medium"
               />
             </div>
           </div>
