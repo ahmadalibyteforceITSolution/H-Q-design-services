@@ -394,7 +394,7 @@ const relatedPosts = computed(() => {
 watchEffect(() => {
   if (activePost.value && typeof document !== 'undefined') {
     const post = activePost.value
-    const pageTitle = `${post.title} | H&Q Design Services Studio Lahore`
+    const pageTitle = String(post.title || '').replace(/\s*\|\s*/g, ' - ').trim()
     const pageDesc = post.excerpt || `Comprehensive architectural design, floor plans, and 2026 construction cost analysis for ${post.title}.`
     const pageImage = post.image
     const canonicalUrl = post.isMissingSlug

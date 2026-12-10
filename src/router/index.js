@@ -32,7 +32,7 @@ const routes = [
     name: 'Home',
     component: Home,
     meta: {
-      title: 'H&Q Design Services | Premier Architects Lahore',
+      title: 'Best Architects in Lahore - Interior & 3D House Design',
       description: 'H&Q Design services offers the best interior designers in Lahore, providing home, office, commercial interior design, architecture and construction solutions.',
       keywords: 'H&Q Design Services, Best Architect in Lahore, Interior Designer in Lahore, Architecture Company Lahore, Interior Design Services, Luxury Interior Design, Modern House Design Lahore, 3D Architectural Visualization, Architects in DHA Lahore'
     }
@@ -42,7 +42,7 @@ const routes = [
     name: 'Properties',
     component: Properties,
     meta: {
-      title: 'Properties for Sale in Pakistan | H&Q Design Services',
+      title: 'Properties & Houses for Sale in Pakistan (2026)',
       description: 'Search 100% verified houses, residential plots, commercial plazas, and luxury apartments for sale in Lahore, Islamabad & Karachi with 3D plans.',
       keywords: 'Properties for sale Lahore, Plots in DHA Lahore, DHA Lahore houses for sale, Commercial plazas Gulberg, Bahria Town Karachi plots, verified properties, Luxury villa for sale Pakistan'
     }
@@ -52,7 +52,7 @@ const routes = [
     name: 'Tools',
     component: Tools,
     meta: {
-      title: 'House Construction Cost Calculator 2026 | H&Q Studio',
+      title: 'House Construction Cost Calculator 2026 - Pakistan',
       description: 'Instant 2026 House Construction Cost Calculator, Society Master Maps, Plot Finder, Area Unit Converter and Home Loan Mortgage EMI Calculator.',
       keywords: 'House design cost Lahore, Construction cost calculator Pakistan 2026, House building cost 5 Marla, Plot finder map DHA Lahore, Area unit converter Marla to Sqft, Mortgage EMI calculator Pakistan, Grey structure cost per sqft'
     }
@@ -62,7 +62,7 @@ const routes = [
     name: 'NewProjects',
     component: NewProjects,
     meta: {
-      title: 'New Housing Projects in Pakistan | H&Q Design Studio',
+      title: 'New Housing Projects & Installment Plans 2026 Pakistan',
       description: 'Explore LDA, CDA & SBCA approved residential master communities, corporate high-rises, and luxury off-plan apartments with installment plans.',
       keywords: 'New housing societies Lahore, DHA Lahore installments, DHA luxury apartments, Opal Residency flats, Islamabad new projects 2026, Off plan property booking Pakistan'
     }
@@ -72,7 +72,7 @@ const routes = [
     name: 'AreaGuides',
     component: AreaGuides,
     meta: {
-      title: 'Pakistan Real Estate Area Guides | H&Q Design Studio',
+      title: 'DHA Lahore & Parkview City Area Guides - Building Bylaws',
       description: 'In-depth neighborhood reviews, average plot prices, lifestyle scores, and building bylaws for DHA Lahore and Bahria Town.',
       keywords: 'Architect DHA Lahore, Interior designer DHA Lahore, DHA Lahore area guide, Bahria Town Lahore lifestyle score, Gulberg commercial rates, society price benchmarks, Lahore residential guides'
     }
@@ -82,7 +82,7 @@ const routes = [
     name: 'MarketTrends',
     component: MarketTrends,
     meta: {
-      title: 'Real Estate Price Index & Trends 2026 | H&Q Studio',
+      title: 'Pakistan Property Price Index & Market Trends 2026',
       description: 'Historical price index growth charts, demand rankings, and average rental yields across Lahore, Islamabad, and Karachi real estate markets.',
       keywords: 'Pakistan property price index, Lahore real estate trends 2026, DHA price growth, housing market forecast Pakistan, commercial rental yield, property ROI Pakistan'
     }
@@ -92,7 +92,7 @@ const routes = [
     name: 'Agents',
     component: Agents,
     meta: {
-      title: 'Find Top Architects & Real Estate Agents | H&Q Studio',
+      title: 'Top Architects & Real Estate Consultants in Lahore',
       description: 'Connect directly with licensed architectural engineers, luxury interior designers, and DHA/Bahria Town verified real estate advisors.',
       keywords: 'Architects in Lahore, Professional Architect Lahore, Registered PEC engineers, Real estate agents DHA Lahore, Luxury interior designers Lahore, DHA authorized consultants, Verified property dealers'
     }
@@ -102,7 +102,7 @@ const routes = [
     name: 'Forum',
     component: Forum,
     meta: {
-      title: 'Real Estate & Construction Forum | H&Q Q&A Desk',
+      title: 'Real Estate & Construction Q&A Forum - Pakistan',
       description: 'Ask questions regarding plot prices, current construction material rates, LDA/DHA bylaws, and architectural layouts answered by architects.',
       keywords: 'Real estate forum Pakistan, Construction Q&A Lahore, LDA building map approval questions, 5 Marla cost discussion, DHA bylaws forum, Property investment questions'
     }
@@ -112,7 +112,7 @@ const routes = [
     name: 'About',
     component: About,
     meta: {
-      title: 'Best Architecture Firm & Interior Design Studio | About H&Q',
+      title: 'About Our Architecture & Interior Design Studio Lahore',
       description: 'H&Q Design Services is Pakistan premier architecture company and luxury interior design studio based in Lahore. Licensed PCATP architects and PEC registered structural engineers.',
       keywords: 'Best Architecture Firm in Lahore, Best Interior Design Company in Lahore, Professional Architect Lahore, Architecture Company Pakistan, Architectural Planning, Registered PCATP Architects Lahore, Architecture Firm Lahore'
     }
@@ -122,7 +122,7 @@ const routes = [
     name: 'Services',
     component: Services,
     meta: {
-      title: 'Architectural & Interior Design Services | H&Q Studio',
+      title: 'Architectural, 3D Elevation & Interior Design Services',
       description: 'Full-scope architectural design services, luxury interior design, 3D rendering, commercial office fitouts, and complete home renovation in Lahore.',
       keywords: 'Architectural Design Services, Interior Design Services, Best Interior Designer in Lahore, Commercial Interior Design Lahore, Renovation Services Lahore, 3D Rendering Services, Office Interior Design Lahore, Retail Interior Design, Villa Interior Design'
     }
@@ -132,7 +132,7 @@ const routes = [
     name: 'Portfolio',
     component: Portfolio,
     meta: {
-      title: '3D House Design & Elevation Portfolio | H&Q Studio Lahore',
+      title: '3D House Design & Front Elevation Portfolio - Lahore',
       description: 'Browse completed 5 Marla, 10 Marla, 1 Kanal villas, modern front elevations, 3D interior renderings, and commercial plazas in DHA, Gulberg, and Bahria Town Lahore.',
       keywords: '3D House Design, Front Elevation Design, 3D Architectural Visualization, 5 Marla House Design, 10 Marla House Design, 1 Kanal House Design, Luxury Villa Design, Realistic Architectural Rendering, House Elevation Design'
     }
@@ -142,7 +142,7 @@ const routes = [
     name: 'CaseStudies',
     component: CaseStudies,
     meta: {
-      title: 'Architectural Case Studies & Metrics | HANDQ Studio',
+      title: 'Architectural Case Studies & Villa Blueprints - Lahore',
       description: 'In-depth architectural case studies showing design solutions, structural compliance, cost optimizations, and client satisfaction metrics by HANDQ.',
       keywords: 'HANDQ Case Studies, Architectural Case Studies Pakistan, Structural Calculations Lahore, Material cost savings design, Municipal Map approval rate'
     }
@@ -152,7 +152,7 @@ const routes = [
     name: 'Blog',
     component: Blog,
     meta: {
-      title: 'Architecture & Real Estate Blogs | H&Q Studio',
+      title: 'Architecture, Floor Plans & Interior Design Guides',
       description: 'Read 100+ articles on DHA Lahore bylaws, 3D visualization trends, and luxury interior design styling tips.',
       keywords: 'Architecture blogs Pakistan, Real Estate design guidelines, DHA Lahore house bylaws, Bahria Town construction rules'
     }
@@ -162,7 +162,7 @@ const routes = [
     name: 'BlogPostDetail',
     component: BlogPostDetail,
     meta: {
-      title: 'Architectural Design Guide & Real Estate | H&Q',
+      title: 'Architectural Design & House Construction Guide',
       description: 'Detailed architectural analysis and house layout recommendations from H&Q chief architects in Lahore, Pakistan.',
       keywords: 'Architectural design advice, house construction guide, Pakistan real estate layouts'
     }
@@ -172,7 +172,7 @@ const routes = [
     name: 'Contact',
     component: Contact,
     meta: {
-      title: 'Contact H&Q Design Services | Studio Lahore',
+      title: 'Contact Architects in Lahore - Free Design Consultation',
       description: 'Book a consultation or request an instant design quote from top architects and interior designers in Lahore. Call or WhatsApp 0341-6887454 for house design fees and turnkey quotation.',
       keywords: 'Interior Designer Near Me, Architect Near Me, Interior Designer Consultation Lahore, Architect Consultation Lahore, Interior Design Quotation Lahore, House Design Cost Lahore, Interior Designer Charges Lahore, Architect Fees Lahore, Hire Interior Designer Lahore, Hire Architect Lahore'
     }
@@ -182,7 +182,7 @@ const routes = [
     name: 'Partners',
     component: BacklinksHub,
     meta: {
-      title: 'Industry Partners & Collaborations | H&Q Studio',
+      title: 'Engineering Partners & Building Material Collaborations',
       description: 'Explore H&Q Design Services verified architectural engineering partners, building material manufacturers, sanitary brands, and real estate associates.',
       keywords: 'architecture partners, engineering consultants Lahore, building material suppliers, construction partners Pakistan',
       noindex: true
@@ -193,7 +193,7 @@ const routes = [
     name: 'KeywordsDirectory',
     component: KeywordsDirectory,
     meta: {
-      title: 'Architecture & Construction Knowledge Glossary | H&Q Studio',
+      title: 'Architecture & House Construction Glossary - Pakistan',
       description: 'Comprehensive architectural glossary and spatial planning resource covering 3 Marla to 4 Kanal layouts, 3D elevations, structural engineering, and construction costs.',
       keywords: 'architecture glossary, construction terminology Lahore, house planning standards, building bylaws Pakistan',
       noindex: true
@@ -204,7 +204,7 @@ const routes = [
     name: 'KeywordDetail',
     component: KeywordDetail,
     meta: {
-      title: 'Architectural Design Guide & Specifications | H&Q Studio',
+      title: 'Architectural Design Plans & Cost Guide - Pakistan',
       description: 'Comprehensive 2026 architectural design, floor plans, and construction cost estimates for trending topics in Pakistan.',
       keywords: 'architectural design, 3D elevation Lahore, turnkey construction Pakistan',
       noindex: true
@@ -219,7 +219,7 @@ const routes = [
     name: 'PrivacyPolicy',
     component: PrivacyPolicy,
     meta: {
-      title: 'Privacy Policy | H&Q Design Services Studio Lahore',
+      title: 'Privacy Policy - Data Protection & AdSense Disclosure',
       description: 'Learn how H&Q Design Services collects, uses, and protects visitor data, including Google AdSense, cookies, and privacy rights.',
       keywords: 'privacy policy, H&Q design services privacy, cookies disclosure, user privacy'
     }
@@ -229,7 +229,7 @@ const routes = [
     name: 'TermsOfService',
     component: TermsOfService,
     meta: {
-      title: 'Terms of Service | H&Q Design Services Studio Lahore',
+      title: 'Terms of Service - Architectural Drawings & Estimates',
       description: 'Terms and conditions governing architectural planning, 3D elevation modeling, turnkey estimates, and website use for H&Q Design Services.',
       keywords: 'terms of service, architectural terms, legal conditions H&Q'
     }
@@ -239,7 +239,7 @@ const routes = [
     name: 'Disclaimer',
     component: Disclaimer,
     meta: {
-      title: 'Website & Architectural Disclaimer | H&Q Design Services',
+      title: 'Website Disclaimer - Construction Cost & Bylaws Guide',
       description: 'Official disclaimers regarding construction cost calculations, municipal building approvals, and property listings.',
       keywords: 'disclaimer, construction cost estimate disclaimer, architectural bylaws disclaimer'
     }
@@ -249,7 +249,7 @@ const routes = [
     name: 'EmbedCalculator',
     component: EmbedCalculator,
     meta: {
-      title: 'Construction Cost Calculator Widget | H&Q Studio',
+      title: '2026 House Construction Cost Calculator Widget',
       description: 'Embeddable 2026 house construction cost calculator for real estate and construction websites.',
       hideHeaderFooter: true,
       noindex: true
@@ -260,7 +260,7 @@ const routes = [
     name: 'Reviews',
     component: Reviews,
     meta: {
-      title: 'Google Reviews & Ratings (5.0 ★) | H&Q Studio',
+      title: 'Verified 5.0-Star Client Reviews - Architects in Lahore',
       description: 'Read 100% verified 5.0-star Google reviews for H&Q Design Services Lahore. Homeowners and commercial clients praise our 3D elevations, floor plans, and turnkey construction.',
       keywords: 'H&Q Design Services reviews, Google reviews H&Q, best architects in Lahore reviews, architect rating Lahore, architectural firm reviews DHA Lahore'
     }
@@ -270,7 +270,7 @@ const routes = [
     name: 'NotFound',
     component: NotFound,
     meta: {
-      title: 'Page Not Found (404) | H&Q Design Services',
+      title: 'Page Not Found (404) - Architecture & Design Studio',
       description: 'The requested page could not be found. Browse H&Q Design Services architectural portfolio, services, and editorial guides.',
       noindex: true
     }
@@ -322,9 +322,8 @@ router.afterEach(async (to) => {
     const kw = getKeywordBySlug(to.params.slug)
     if (kw) {
       const slug = slugifyKeyword(kw)
-      const brand = ' | H&Q Studio'
-      let finalTitle = `${kw}${brand}`
-      if (finalTitle.length > 60) finalTitle = `${kw} | H&Q`
+      let finalTitle = `${kw} - Plans & Cost Guide`
+      if (finalTitle.length > 60) finalTitle = `${kw} - Design Guide`
       if (finalTitle.length > 60) finalTitle = kw.length <= 60 ? kw : kw.slice(0, 57).replace(/\s+\S*$/, '') + '...'
       to.meta.title = finalTitle
       to.meta.description = `Comprehensive 2026 architectural designs, 3D elevations, floor plans, and construction cost estimates for ${kw} in Pakistan. Consult H&Q Senior Architects.`

@@ -31,10 +31,8 @@ const escapeXml = (str) => {
     .replace(/'/g, '&#039;')
 }
 
-const optimizeTitle = (rawTitle, brand = ' | H&Q Studio', max = 60) => {
-  let clean = String(rawTitle || '').replace(/\s+/g, ' ').trim()
-  if (escapeXml(`${clean}${brand}`).length <= max) return `${clean}${brand}`
-  if (escapeXml(`${clean} | H&Q`).length <= max) return `${clean} | H&Q`
+const optimizeTitle = (rawTitle, max = 60) => {
+  let clean = String(rawTitle || '').replace(/\s*\|\s*/g, ' - ').replace(/\s+/g, ' ').trim()
   if (escapeXml(clean).length <= max) return clean
 
   let cut = clean.slice(0, max - 3)
@@ -259,7 +257,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
     const dirSchema = {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "Architecture, Construction & Design Glossary | H&Q Design Services",
+      "name": "Architecture, Construction & Design Glossary - Pakistan",
       "url": canonicalUrl,
       "mainEntity": {
         "@type": "DefinedTermSet",
@@ -496,7 +494,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
       </div>
     </footer>
   `
-  renderPage(p.route, optimizeTitle(p.title), p.desc, canonicalUrl, 'https://www.hqdesignservices.com/logo.jpg', bodyHtml, extraHeadHtml)
+  renderPage(p.route, optimizeTitle(p.title, 60), p.desc, canonicalUrl, 'https://www.hqdesignservices.com/logo.jpg', bodyHtml, extraHeadHtml)
 })
 
 // 3. Pre-render Blog Pages
@@ -510,7 +508,7 @@ const renderSingleBlog = (b, slugOverride = null) => {
 
   const routePath = `blog/${targetSlug}`
   const canonicalUrl = `https://www.hqdesignservices.com/blog/${targetSlug}`
-  const pageTitle = optimizeTitle(b.title, ' | H&Q Studio', 60)
+  const pageTitle = optimizeTitle(b.title, 60)
   const pageDesc = b.excerpt || `Detailed architectural design, floor plans, and 2026 construction cost analysis for ${b.title}.`
 
   const blogPostingSchema = {
@@ -647,7 +645,7 @@ let renderedKeywordCount = 0
 
 // 5. Generate dist/404.html as a full SPA fallback so Vercel can never show a generic 404 error
 const fallback404Path = path.join(distDir, '404.html')
-const fallbackHtml = baseTemplate.replace(/<title>.*?<\/title>/s, '<title>H&amp;Q Design Services | Studio Lahore</title>')
+const fallbackHtml = baseTemplate.replace(/<title>.*?<\/title>/s, '<title>Page Not Found (404) - Architecture &amp; Design Studio</title>')
 fs.writeFileSync(fallback404Path, fallbackHtml, 'utf8')
 console.log('Successfully generated dist/404.html SPA fallback.')
 

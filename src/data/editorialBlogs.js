@@ -414,7 +414,7 @@ export const editorialBlogs = [
   {
     id: 11,
     slug: 'roof-heatproofing-thermal-insulation-pakistan',
-    title: 'Roof Heatproofing & Thermal Insulation for Pakistani Homes',
+    title: 'Roof Heatproofing & Thermal Insulation Guide Pakistan',
     category: '2026 Construction Rates & Costs',
     author: 'Engr. Bilal Tariq (PEC)',
     date: 'August 5, 2026',

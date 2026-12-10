@@ -50,7 +50,7 @@ const formatRfc822 = (dateStr) => {
 let xml = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
-  <title>${escapeXml('H&Q Design Services | Architecture & Interior Design Studio Lahore')}</title>
+  <title>${escapeXml('Architecture & Interior Design Guides - Lahore')}</title>
   <link>${baseUrl}</link>
   <description>${escapeXml("Pakistan's premier architecture & interior design studio in Lahore. Original architectural guides, 3D elevation renders, building bylaws, and floor plans in DHA, Gulberg, & Bahria Town.")}</description>
   <language>en</language>
@@ -119,7 +119,7 @@ console.log(`Successfully generated RSS feed with ${addedFeedUrls.size} unique i
 let pinXml = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
-  <title>${escapeXml('H&Q Design Services | 3D Elevations, House Plans & Luxury Interiors')}</title>
+  <title>${escapeXml('3D Elevations, House Plans & Luxury Interiors - Lahore')}</title>
   <link>${baseUrl}/blog</link>
   <description>${escapeXml('Daily 3D front elevations, 5 Marla, 10 Marla & 1 Kanal house plans, and luxury interior architecture by H&Q Design Services Lahore (0341-6887454).')}</description>
   <language>en</language>

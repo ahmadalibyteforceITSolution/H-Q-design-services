@@ -507,9 +507,8 @@ watchEffect(() => {
   const kw = activeKeyword.value
   const slug = slugifyKeyword(kw)
   const canonicalUrl = `https://www.hqdesignservices.com/keywords/${slug}`
-  const brand = ' | H&Q Studio'
-  let pageTitle = `${kw}${brand}`
-  if (pageTitle.length > 60) pageTitle = `${kw} | H&Q`
+  let pageTitle = `${kw} - Plans & Cost Guide`
+  if (pageTitle.length > 60) pageTitle = `${kw} - Design Guide`
   if (pageTitle.length > 60) pageTitle = kw.length <= 60 ? kw : kw.slice(0, 57).replace(/\s+\S*$/, '') + '...'
   const pageDesc = `Comprehensive 2026 architectural designs, 3D elevations, floor plans, and construction cost estimates for ${kw} in Pakistan. Consult H&Q Senior Architects.`
   const pageImage = keywordImage.value
