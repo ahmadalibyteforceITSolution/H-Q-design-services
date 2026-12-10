@@ -1,24 +1,27 @@
 <template>
   <header class="sticky top-0 left-0 right-0 z-50 transition-colors duration-300 shadow-2xl">
     
-    <!-- TOP ARCHITECTURAL UTILITY STRIP -->
-    <div class="bg-[#20201D] text-[#F6F2EA]/80 py-2 px-3 sm:px-6 text-[11px] border-b border-white/10">
-      <div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+    <!-- MOBILE HEADER BAR ONLY (Announcement bar removed on desktop) -->
+    <div class="lg:hidden bg-white/95 dark:bg-[#20201D]/95 backdrop-blur-md text-[#20201D] dark:text-[#F6F2EA] py-2.5 px-3 sm:px-6 text-[11px] border-b border-[#E2D8C5] dark:border-white/10">
+      <div class="max-w-[1440px] mx-auto flex items-center justify-between gap-2">
         
         <!-- Mobile Header Bar: Logo on Left, Controls on Right -->
-        <div class="flex lg:hidden items-center justify-between w-full gap-2">
+        <div class="flex items-center justify-between w-full gap-2">
           <router-link to="/" class="flex items-center gap-2 shrink-0 py-0.5 min-w-0">
             <img 
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
-              width="35"
-              height="36"
+              width="32"
+              height="32"
               decoding="async"
-              class="h-9 w-auto object-contain drop-shadow-md shrink-0"
+              class="h-8 w-auto object-contain shrink-0"
             />
-            <div class="flex flex-col min-w-0">
-              <span class="font-extrabold text-white text-[11px] sm:text-xs tracking-wider truncate">H&amp;Q DESIGN SERVICES</span>
-              <span class="text-[8px] sm:text-[9px] text-[#F9E6B3] tracking-widest uppercase font-semibold">ARCHITECTURE</span>
+            <span class="h-6 w-px bg-[#D9D2C3] dark:bg-white/20 shrink-0"></span>
+            <div class="flex flex-col justify-center leading-none min-w-0">
+              <span class="font-display text-xs sm:text-sm font-normal tracking-tight text-[#20201D] dark:text-[#F6F2EA] truncate">
+                H<span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span>Q Design Services <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span> Studio
+              </span>
+              <span class="text-[7.5px] sm:text-[8px] text-[#6B655C] dark:text-[#F6F2EA]/70 tracking-[0.2em] uppercase font-medium mt-0.5 truncate">ARCHITECTURE &amp; INTERIORS</span>
             </div>
           </router-link>
 
@@ -26,139 +29,31 @@
             <!-- Mobile Call Button -->
             <a 
               href="tel:03416887454" 
-              class="bg-white/5 hover:bg-[#F9E6B3]/20 text-white w-8 h-8 rounded-lg text-xs border border-white/10 flex items-center justify-center cursor-pointer transition-colors"
+              class="bg-[#F6F2EA] dark:bg-white/5 hover:bg-[#F9E6B3] text-[#20201D] dark:text-[#F9E6B3] w-8 h-8 rounded-lg text-xs border border-[#E2D8C5] dark:border-white/10 flex items-center justify-center cursor-pointer transition-colors"
               title="Call Studio Lahore"
             >
-              <i class="fa-solid fa-phone text-xs text-[#F9E6B3]"></i>
+              <i class="fa-solid fa-phone text-xs"></i>
             </a>
 
             <!-- Mobile WhatsApp Button -->
             <button 
               type="button" 
               @click="openWhatsApp('923416887454')" 
-              class="bg-[#20201D]/30 hover:bg-[#38291F]/50 text-white w-8 h-8 rounded-lg text-xs border border-[#E5CD8E]/30 flex items-center justify-center cursor-pointer transition-colors"
+              class="bg-[#F6F2EA] dark:bg-white/5 hover:bg-[#F9E6B3] text-[#20201D] dark:text-[#F9E6B3] w-8 h-8 rounded-lg text-xs border border-[#E2D8C5] dark:border-white/10 flex items-center justify-center cursor-pointer transition-colors"
               title="WhatsApp 0341-6887454"
             >
-              <i class="fa-brands fa-whatsapp text-sm text-[#F9E6B3]"></i>
+              <i class="fa-brands fa-whatsapp text-sm"></i>
             </button>
 
-            <!-- Mobile Hamburger Toggle (Always Visible & Prominent) -->
+            <!-- Mobile Hamburger Toggle -->
             <button 
               @click="mobileMenuOpen = !mobileMenuOpen"
-              class="bg-[#F9E6B3] hover:bg-[#F2D99B] text-[#20201D] w-9 h-9 rounded-lg text-base focus:outline-none cursor-pointer flex items-center justify-center font-bold shadow-lg shrink-0 ml-1"
+              class="bg-[#F9E6B3] hover:bg-[#F2D99B] text-[#20201D] border border-[#E5CD8E] w-9 h-9 rounded-lg text-base focus:outline-none cursor-pointer flex items-center justify-center font-bold shadow-sm shrink-0 ml-1"
               aria-label="Toggle Navigation Menu"
             >
               <i v-if="!mobileMenuOpen" class="fa-solid fa-bars text-sm"></i>
               <i v-else class="fa-solid fa-xmark text-sm"></i>
             </button>
-          </div>
-        </div>
-
-        <!-- Left Side / Marquee Announcement Ticker (Smooth Continuous Moving Left Ticker) -->
-        <div class="hidden lg:flex items-center overflow-hidden flex-1 mr-4 relative mask-gradient">
-          <div class="animate-announcement-ticker text-xs text-slate-300 font-semibold flex items-center gap-10 whitespace-nowrap">
-            <div class="flex items-center gap-8 shrink-0">
-              <span class="flex items-center gap-1.5 text-slate-200">
-                <i class="fa-solid fa-award text-[#F9E6B3] text-xs"></i>
-                <span>Licensed PCATP &amp; PEC Architects · 15+ Years Experience</span>
-              </span>
-              <span class="text-white/20">|</span>
-              <span class="flex items-center gap-1.5 text-slate-200">
-                <i class="fa-solid fa-location-dot text-[#F9E6B3] text-xs"></i>
-                <span>Lahore Studio · DHA &amp; Park View City</span>
-              </span>
-              <span class="text-white/20">|</span>
-              <a href="tel:03416887454" class="hover:text-[#F9E6B3] transition-colors flex items-center gap-1.5 text-[#F9E6B3] font-bold" title="Call Studio Lahore">
-                <i class="fa-solid fa-phone text-[#F9E6B3] text-xs"></i>
-                <span>0341-6887454</span>
-              </a>
-              <span class="text-white/20">|</span>
-              <span class="flex items-center gap-1.5 text-[#F9E6B3] font-bold">
-                <i class="fa-brands fa-whatsapp text-sm"></i>
-                <span>Direct WhatsApp Desk: 0341-6887454</span>
-              </span>
-              <span class="text-white/20">|</span>
-              <span class="flex items-center gap-1.5 text-amber-300">
-                <i class="fa-solid fa-star text-xs"></i>
-                <span>5.0 Google Rating · 500+ Luxury Residences</span>
-              </span>
-            </div>
-            <!-- Duplicate for Seamless Infinite Loop -->
-            <div class="flex items-center gap-8 shrink-0">
-              <span class="flex items-center gap-1.5 text-slate-200">
-                <i class="fa-solid fa-award text-[#F9E6B3] text-xs"></i>
-                <span>Licensed PCATP &amp; PEC Architects · 15+ Years Experience</span>
-              </span>
-              <span class="text-white/20">|</span>
-              <span class="flex items-center gap-1.5 text-slate-200">
-                <i class="fa-solid fa-location-dot text-[#F9E6B3] text-xs"></i>
-                <span>Lahore Studio · DHA &amp; Park View City</span>
-              </span>
-              <span class="text-white/20">|</span>
-              <a href="tel:03416887454" class="hover:text-[#F9E6B3] transition-colors flex items-center gap-1.5 text-[#F9E6B3] font-bold" title="Call Studio Lahore">
-                <i class="fa-solid fa-phone text-[#F9E6B3] text-xs"></i>
-                <span>0341-6887454</span>
-              </a>
-              <span class="text-white/20">|</span>
-              <span class="flex items-center gap-1.5 text-[#F9E6B3] font-bold">
-                <i class="fa-brands fa-whatsapp text-sm"></i>
-                <span>Direct WhatsApp Desk: 0341-6887454</span>
-              </span>
-              <span class="text-white/20">|</span>
-              <span class="flex items-center gap-1.5 text-amber-300">
-                <i class="fa-solid fa-star text-xs"></i>
-                <span>5.0 Google Rating · 500+ Luxury Residences</span>
-              </span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Side (Desktop): WhatsApp Desk, Blog, Keywords, Lang, Theme -->
-        <div class="hidden lg:flex items-center gap-4 shrink-0 font-bold text-xs lg:text-[12.5px]">
-          <button 
-            type="button" 
-            @click="openWhatsApp('923416887454')" 
-            class="hover:text-[#F9E6B3] transition-colors flex items-center gap-1.5 text-[#F9E6B3] font-bold cursor-pointer bg-transparent border-0 p-0 text-xs lg:text-[12.5px] whitespace-nowrap"
-          >
-            <i class="fa-brands fa-whatsapp text-[#F9E6B3] text-sm"></i>
-            <span>WhatsApp Desk</span>
-          </button>
-
-          <span class="text-white/20">|</span>
-
-          <div class="flex items-center gap-3.5 uppercase tracking-[0.14em] text-slate-400 text-[11.5px] whitespace-nowrap">
-            <router-link to="/blog" class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors" active-class="text-[#F9E6B3] font-black">GUIDES</router-link>
-            <router-link to="/portfolio" class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors" active-class="text-[#F9E6B3] font-black">PORTFOLIO</router-link>
-            <router-link to="/tools" class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors" active-class="text-[#F9E6B3] font-black">COST CALCULATOR</router-link>
-          </div>
-
-          <span class="text-white/20">|</span>
-
-          <!-- Language Selector -->
-          <div ref="langDropdownRef" class="relative cursor-pointer">
-            <button 
-              @click="toggleLangDropdown" 
-              class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] bg-white/5 hover:bg-white/10 px-2 py-1 rounded border border-white/10 text-xs text-slate-300 whitespace-nowrap"
-            >
-              <i class="fa-solid fa-globe text-xs text-[#F9E6B3]"></i>
-              <span>{{ activeLangLabel }}</span>
-              <i class="fa-solid fa-caret-down text-[10px] text-slate-400"></i>
-            </button>
-
-            <div 
-              v-if="langHovered" 
-              class="absolute right-0 top-full mt-1.5 w-40 bg-[#2A2723] text-slate-200 rounded-xl shadow-2xl py-2 border border-white/10 z-50 text-xs font-bold"
-            >
-              <button @click="selectLang('EN')" class="w-full px-3.5 py-2 text-left flex items-center gap-2 hover:bg-white/5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">
-                <span>GB English</span>
-              </button>
-              <button @click="selectLang('UR')" class="w-full px-3.5 py-2 text-left flex items-center gap-2 hover:bg-white/5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">
-                <span>PK اردو</span>
-              </button>
-              <button @click="selectLang('AR')" class="w-full px-3.5 py-2 text-left flex items-center gap-2 hover:bg-white/5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">
-                <span>SA العربية</span>
-              </button>
-            </div>
           </div>
         </div>
 
@@ -170,20 +65,29 @@
       <div class="max-w-[1440px] mx-auto px-3 sm:px-4 lg:px-6 xl:px-8">
         <div class="flex items-center justify-between h-20 gap-3 xl:gap-6 flex-nowrap">
           
-          <!-- Brand Logo (Only Logo Emblem) -->
-          <router-link to="/" class="h-full flex items-center group focus:outline-none shrink-0 py-2" title="H&Q Design Services Home">
+          <!-- Brand Lockup (Editorial Serif + Divider + Tracked Subtitle) -->
+          <router-link to="/" class="h-full flex items-center gap-3 group focus:outline-none shrink-0 py-2" title="H&Q Design Services & Studio Home">
             <img 
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
-              width="55"
-              height="56"
+              width="44"
+              height="44"
               decoding="async"
-              class="h-12 xl:h-14 w-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-300"
+              class="h-10 xl:h-11 w-auto object-contain group-hover:scale-105 transition-transform duration-300 shrink-0"
             />
+            <span class="h-8 w-px bg-[#D9D2C3] dark:bg-white/20 shrink-0"></span>
+            <div class="flex flex-col justify-center leading-none">
+              <span class="font-display text-[15px] xl:text-[18px] font-normal tracking-tight text-[#20201D] dark:text-[#F6F2EA] whitespace-nowrap">
+                H<span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span>Q Design Services <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span> Studio
+              </span>
+              <span class="text-[8px] xl:text-[9px] tracking-[0.26em] uppercase font-medium text-[#6B655C] dark:text-[#F6F2EA]/70 mt-1 whitespace-nowrap">
+                ARCHITECTURE &amp; INTERIORS
+              </span>
+            </div>
           </router-link>
 
           <!-- Core Service Business Navigation Links -->
-          <nav class="hidden lg:flex items-center gap-4 xl:gap-7 2xl:gap-8 text-[11px] xl:text-xs font-semibold text-[#20201D] dark:text-[#F6F2EA] uppercase tracking-[0.16em] shrink-0 whitespace-nowrap">
+          <nav class="hidden lg:flex items-center gap-3 xl:gap-5 2xl:gap-7 text-[11px] xl:text-xs font-semibold text-[#20201D] dark:text-[#F6F2EA] uppercase tracking-[0.14em] shrink-0 whitespace-nowrap">
             
             <router-link 
               to="/" 
@@ -291,6 +195,27 @@
 
           </nav>
 
+          <!-- Right Action Controls: Theme Toggle + Book Consultation -->
+          <div class="hidden lg:flex items-center gap-2.5 shrink-0">
+            <button 
+              @click="toggleTheme" 
+              aria-label="Toggle Light/Dark Theme"
+              title="Toggle Light/Dark Theme"
+              class="w-10 h-10 rounded-full bg-[#F6F2EA] dark:bg-white/10 hover:bg-[#F9E6B3] text-[#20201D] dark:text-[#F9E6B3] hover:text-[#20201D] border border-[#E2D8C5] dark:border-white/15 flex items-center justify-center transition-all cursor-pointer shrink-0"
+            >
+              <i v-if="isDark" class="fa-solid fa-sun text-sm"></i>
+              <i v-else class="fa-solid fa-moon text-sm"></i>
+            </button>
+
+            <button 
+              @click="$emit('open-start-project')"
+              class="px-5 xl:px-6 py-2.5 xl:py-3 rounded-full tecture-btn-gold text-xs shadow-sm cursor-pointer flex items-center gap-2 whitespace-nowrap"
+            >
+              <i class="fa-solid fa-calendar-check text-xs"></i>
+              <span>Book Consultation</span>
+            </button>
+          </div>
+
         </div>
       </div>
     </div>
@@ -321,7 +246,15 @@
       </router-link>
 
       <div class="pt-4 border-t border-[#E2D8C5] dark:border-white/10 space-y-3">
-        <div class="flex flex-wrap justify-between items-center gap-3 text-xs font-bold text-[#6B655C] dark:text-[#F9E6B3]/80">
+        <button 
+          @click="openRequestServiceFromMobile"
+          class="w-full py-3 rounded-full tecture-btn-gold text-xs text-center flex items-center justify-center gap-2 cursor-pointer shadow-sm"
+        >
+          <i class="fa-solid fa-calendar-check text-xs"></i>
+          <span>Book Architectural Consultation</span>
+        </button>
+
+        <div class="flex flex-wrap justify-between items-center gap-3 pt-2 border-t border-[#E2D8C5] dark:border-white/10 text-xs font-bold text-[#6B655C] dark:text-[#F9E6B3]/80">
           <div class="flex items-center gap-2">
             <button @click="selectLang('EN')" :class="currentLang === 'EN' ? 'text-[#20201D] dark:text-[#F9E6B3] font-black' : 'hover:text-[#20201D] dark:hover:text-white'">GB English</button>
             <span>|</span>
@@ -329,6 +262,11 @@
             <span>|</span>
             <button @click="selectLang('AR')" :class="currentLang === 'AR' ? 'text-[#20201D] dark:text-[#F9E6B3] font-black' : 'hover:text-[#20201D] dark:hover:text-white'">SA العربية</button>
           </div>
+          <button @click="toggleTheme" class="px-3 py-1.5 rounded-full bg-[#F6F2EA] dark:bg-white/10 border border-[#E2D8C5] dark:border-white/15 text-xs text-[#20201D] dark:text-[#F9E6B3] flex items-center gap-1.5 cursor-pointer">
+            <i v-if="isDark" class="fa-solid fa-sun"></i>
+            <i v-else class="fa-solid fa-moon"></i>
+            <span>{{ isDark ? 'Light' : 'Dark' }}</span>
+          </button>
         </div>
       </div>
     </div>

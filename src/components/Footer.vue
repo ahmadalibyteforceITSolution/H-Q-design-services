@@ -48,15 +48,18 @@
             <img 
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
-              width="63"
-              height="64"
+              width="48"
+              height="48"
               loading="lazy"
               decoding="async"
-              class="h-16 w-auto object-contain drop-shadow-xl hover:scale-105 transition-transform"
+              class="h-12 w-auto object-contain group-hover:scale-105 transition-transform shrink-0"
             />
-            <div class="flex flex-col">
-              <span class="text-base font-extrabold tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA]">H&amp;Q DESIGN</span>
-              <span class="text-[9px] font-bold tracking-[0.22em] text-[#5E584F] dark:text-[#F9E6B3] uppercase">STUDIO LAHORE</span>
+            <span class="h-9 w-px bg-[#D9D2C3] dark:bg-white/20 shrink-0"></span>
+            <div class="flex flex-col justify-center leading-none">
+              <span class="font-display text-base font-normal tracking-tight text-[#20201D] dark:text-[#F6F2EA]">
+                H<span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span>Q Design Services <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span> Studio
+              </span>
+              <span class="text-[8.5px] font-medium tracking-[0.22em] text-[#6B655C] dark:text-[#F6F2EA]/70 uppercase mt-1">ARCHITECTURE &amp; INTERIORS</span>
             </div>
           </router-link>
 
