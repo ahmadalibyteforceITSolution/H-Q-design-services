@@ -3,15 +3,15 @@
     
     <!-- Editorial Portfolio Header -->
     <div class="text-center max-w-3xl mx-auto space-y-4">
-      <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F] inline-flex items-center gap-2.5 bg-white dark:bg-[#2A2723] px-4 py-1.5 rounded-full border border-[#E2D8C5] dark:border-white/15 shadow-sm">
-        <span class="w-4 h-px bg-[#F9BB4F]"></span>
+      <span class="tecture-tag text-[#5E584F] dark:text-[#F4F1E9] inline-flex items-center gap-2.5 bg-white dark:bg-[#2A2723] px-4 py-1.5 rounded-full border border-[#E2D8C5] dark:border-white/15 shadow-sm">
+        <span class="w-4 h-px bg-[#F4F1E9]"></span>
         <span>Official Architectural Portfolio</span>
       </span>
       <h1 class="font-display font-normal text-4xl sm:text-6xl text-[#20201D] dark:text-[#F6F2EA] tracking-tight leading-tight">
         Featured <span class="text-gradient-gold">3D Elevations</span> &amp; Luxury Blueprints
       </h1>
       <p class="text-[#6B655C] dark:text-[#F6F2EA]/75 text-sm sm:text-base leading-relaxed">
-        Explore 500+ completed <router-link to="/keywords/5-marla-house-design" class="underline text-[#B87D14] dark:text-[#F9BB4F] font-semibold hover:text-[#20201D] dark:hover:text-white">5 Marla</router-link>, <router-link to="/keywords/10-marla-house-design" class="underline text-[#B87D14] dark:text-[#F9BB4F] font-semibold hover:text-[#20201D] dark:hover:text-white">10 Marla</router-link>, and <router-link to="/keywords/1-kanal-house-plan" class="underline text-[#B87D14] dark:text-[#F9BB4F] font-semibold hover:text-[#20201D] dark:hover:text-white">1 Kanal residential villas</router-link>, <router-link to="/keywords/commercial-plaza-design" class="underline text-[#B87D14] dark:text-[#F9BB4F] font-semibold hover:text-[#20201D] dark:hover:text-white">commercial plazas</router-link>, and <router-link to="/keywords/interior-designers-in-lahore" class="underline text-[#B87D14] dark:text-[#F9BB4F] font-semibold hover:text-[#20201D] dark:hover:text-white">luxury interiors</router-link> designed by <router-link to="/about" class="underline text-[#B87D14] dark:text-[#F9BB4F] font-semibold hover:text-[#20201D] dark:hover:text-white">H&amp;Q Studio</router-link> in <router-link to="/area-guides?society=dha-lahore" class="underline text-[#B87D14] dark:text-[#F9BB4F] font-semibold hover:text-[#20201D] dark:hover:text-white">DHA</router-link> &amp; <router-link to="/area-guides?society=bahria-town-lahore" class="underline text-[#B87D14] dark:text-[#F9BB4F] font-semibold hover:text-[#20201D] dark:hover:text-white">Bahria Town Lahore</router-link>.
+        Explore 500+ completed <router-link to="/keywords/5-marla-house-design" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold hover:text-[#20201D] dark:hover:text-white">5 Marla</router-link>, <router-link to="/keywords/10-marla-house-design" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold hover:text-[#20201D] dark:hover:text-white">10 Marla</router-link>, and <router-link to="/keywords/1-kanal-house-plan" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold hover:text-[#20201D] dark:hover:text-white">1 Kanal residential villas</router-link>, <router-link to="/keywords/commercial-plaza-design" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold hover:text-[#20201D] dark:hover:text-white">commercial plazas</router-link>, and <router-link to="/keywords/interior-designers-in-lahore" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold hover:text-[#20201D] dark:hover:text-white">luxury interiors</router-link> designed by <router-link to="/about" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold hover:text-[#20201D] dark:hover:text-white">H&amp;Q Studio</router-link> in <router-link to="/area-guides?society=dha-lahore" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold hover:text-[#20201D] dark:hover:text-white">DHA</router-link> &amp; <router-link to="/area-guides?society=bahria-town-lahore" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold hover:text-[#20201D] dark:hover:text-white">Bahria Town Lahore</router-link>.
       </p>
     </div>
 
@@ -19,10 +19,10 @@
     <div class="space-y-4">
       <div class="flex items-center justify-between border-b border-[#E2D8C5] dark:border-white/10 pb-4">
         <h2 class="text-xl sm:text-2xl text-[#20201D] dark:text-[#F6F2EA] flex items-center gap-2.5">
-          <i class="fa-solid fa-play-circle text-[#F9BB4F]"></i>
+          <i class="fa-solid fa-play-circle text-[#F4F1E9]"></i>
           <span>Official 4K Cinematic Showcase</span>
         </h2>
-        <span class="text-xs font-semibold text-[#B87D14] dark:text-[#F9BB4F] bg-[#F9BB4F]/15 px-3.5 py-1.5 rounded-full border border-[#F9BB4F]/30">
+        <span class="text-xs font-semibold text-[#5E584F] dark:text-[#F4F1E9] bg-[#F4F1E9]/15 px-3.5 py-1.5 rounded-full border border-[#F4F1E9]/30">
           60-Second Full Tour
         </span>
       </div>
@@ -38,8 +38,8 @@
         :class="[
           'px-6 py-3 rounded-full text-xs font-semibold transition-all cursor-pointer border tracking-[0.14em] uppercase',
           activeCategory === cat 
-            ? 'tecture-btn-gold shadow-xl border-[#F9BB4F]' 
-            : 'bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] border-[#E2D8C5] dark:border-white/15 hover:border-[#F9BB4F] shadow-sm'
+            ? 'tecture-btn-gold shadow-xl border-[#F4F1E9]' 
+            : 'bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] border-[#E2D8C5] dark:border-white/15 hover:border-[#F4F1E9] shadow-sm'
         ]"
       >
         {{ cat }}
@@ -64,21 +64,21 @@
             <div class="absolute top-4 left-4 px-3.5 py-1.5 rounded-full tecture-btn-gold text-[10px] shadow-lg">
               {{ project.price }}
             </div>
-            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#20201D]/85 backdrop-blur-md text-[#F9BB4F] text-xs font-semibold border border-white/15 flex items-center gap-1.5">
-              <i class="fa-solid fa-circle-check text-[#F9BB4F]"></i> Verified Project
+            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-[#20201D]/85 backdrop-blur-md text-[#F4F1E9] text-xs font-semibold border border-white/15 flex items-center gap-1.5">
+              <i class="fa-solid fa-circle-check text-[#F4F1E9]"></i> Verified Project
             </div>
           </div>
 
           <!-- Content Info -->
           <div class="p-6 sm:p-8 space-y-3">
             <div class="flex items-center justify-between text-xs text-[#6B655C] dark:text-[#F6F2EA]/75">
-              <span class="flex items-center gap-1.5 text-[#B87D14] dark:text-[#F9BB4F] font-semibold"><i class="fa-solid fa-location-dot text-[#F9BB4F]"></i> {{ project.location }}</span>
+              <span class="flex items-center gap-1.5 text-[#5E584F] dark:text-[#F4F1E9] font-semibold"><i class="fa-solid fa-location-dot text-[#F4F1E9]"></i> {{ project.location }}</span>
               <span class="font-mono text-[#20201D] dark:text-[#F6F2EA] text-[11px] font-semibold">{{ project.plotSize }}</span>
             </div>
 
             <h3 
               @click="selectedProject = project" 
-              class="text-xl text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#B87D14] dark:group-hover:text-[#F9BB4F] transition-colors cursor-pointer line-clamp-1"
+              class="text-xl text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors cursor-pointer line-clamp-1"
             >
               {{ project.title }}
             </h3>
@@ -90,14 +90,14 @@
             <!-- Specification Badges (Residential vs Commercial) -->
             <div class="flex flex-wrap items-center gap-3 text-xs text-[#20201D] dark:text-[#F6F2EA]/85 pt-3 border-t border-[#E2D8C5] dark:border-white/10">
               <template v-if="project.isCommercial">
-                <span class="flex items-center gap-1"><i class="fa-solid fa-building text-[#F9BB4F]"></i> {{ project.type }}</span>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-layer-group text-[#F9BB4F]"></i> {{ project.floors }}</span>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-square-parking text-[#F9BB4F]"></i> {{ project.parking }}</span>
+                <span class="flex items-center gap-1"><i class="fa-solid fa-building text-[#F4F1E9]"></i> {{ project.type }}</span>
+                <span class="flex items-center gap-1"><i class="fa-solid fa-layer-group text-[#F4F1E9]"></i> {{ project.floors }}</span>
+                <span class="flex items-center gap-1"><i class="fa-solid fa-square-parking text-[#F4F1E9]"></i> {{ project.parking }}</span>
               </template>
               <template v-else>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-bed text-[#F9BB4F]"></i> {{ project.beds }}</span>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-bath text-[#F9BB4F]"></i> {{ project.baths }}</span>
-                <span class="flex items-center gap-1"><i class="fa-solid fa-layer-group text-[#F9BB4F]"></i> {{ project.floors }}</span>
+                <span class="flex items-center gap-1"><i class="fa-solid fa-bed text-[#F4F1E9]"></i> {{ project.beds }}</span>
+                <span class="flex items-center gap-1"><i class="fa-solid fa-bath text-[#F4F1E9]"></i> {{ project.baths }}</span>
+                <span class="flex items-center gap-1"><i class="fa-solid fa-layer-group text-[#F4F1E9]"></i> {{ project.floors }}</span>
               </template>
             </div>
           </div>
@@ -115,7 +115,7 @@
           <button 
             type="button"
             @click="openWhatsApp('923416887454')" 
-            class="w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white transition-all text-sm cursor-pointer flex items-center justify-center shadow-lg shrink-0 border-0"
+            class="w-11 h-11 rounded-full bg-[#20201D] hover:bg-[#38291F] text-white transition-all text-sm cursor-pointer flex items-center justify-center shadow-lg shrink-0 border-0"
             title="Chat on WhatsApp"
           >
             <i class="fa-brands fa-whatsapp text-lg"></i>
@@ -128,7 +128,7 @@
     <div class="p-8 sm:p-10 rounded-2xl bg-white dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-4 shadow-xl">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
         <div>
-          <span class="tecture-tag text-[#B87D14] dark:text-[#F9BB4F]">TURNKEY ENGINEERING WORKFLOW</span>
+          <span class="tecture-tag text-[#5E584F] dark:text-[#F4F1E9]">TURNKEY ENGINEERING WORKFLOW</span>
           <h3 class="text-xl sm:text-2xl text-[#20201D] dark:text-[#F6F2EA] mt-1">Ready to Design or Estimate Your House?</h3>
         </div>
         <div class="flex flex-wrap items-center gap-3 text-xs font-bold">
@@ -137,15 +137,15 @@
             <span>Calculate Cost</span>
           </router-link>
           <router-link to="/services" class="px-5 py-3 rounded-full tecture-btn-outline flex items-center gap-2">
-            <i class="fa-solid fa-compass-drafting text-[#F9BB4F]"></i>
+            <i class="fa-solid fa-compass-drafting text-[#F4F1E9]"></i>
             <span>All Services</span>
           </router-link>
           <router-link to="/area-guides" class="px-5 py-3 rounded-full tecture-btn-outline flex items-center gap-2">
-            <i class="fa-solid fa-location-dot text-[#F9BB4F]"></i>
+            <i class="fa-solid fa-location-dot text-[#F4F1E9]"></i>
             <span>Society Bylaws</span>
           </router-link>
           <router-link to="/case-studies" class="px-5 py-3 rounded-full tecture-btn-outline flex items-center gap-2">
-            <i class="fa-solid fa-file-invoice text-[#F9BB4F]"></i>
+            <i class="fa-solid fa-file-invoice text-[#F4F1E9]"></i>
             <span>Case Studies</span>
           </router-link>
           <router-link to="/contact" class="px-5 py-3 rounded-full tecture-btn-gold flex items-center gap-2">
@@ -168,7 +168,7 @@
       <div class="bg-white dark:bg-[#2A2723] text-slate-900 dark:text-slate-100 max-w-3xl w-full rounded-3xl overflow-hidden border border-[#E2D8C5] dark:border-white/15 shadow-2xl space-y-6 p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
         <button 
           @click="selectedProject = null" 
-          class="absolute top-5 right-5 w-10 h-10 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-[#F9BB4F] text-slate-600 dark:text-slate-400 hover:text-[#20201D] flex items-center justify-center font-bold text-base cursor-pointer border border-[#E2D8C5] dark:border-white/10 transition-colors"
+          class="absolute top-5 right-5 w-10 h-10 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-[#F4F1E9] text-slate-600 dark:text-slate-400 hover:text-[#20201D] flex items-center justify-center font-bold text-base cursor-pointer border border-[#E2D8C5] dark:border-white/10 transition-colors"
         >
           ✕
         </button>
@@ -182,8 +182,8 @@
             <span class="px-4 py-1.5 rounded-full tecture-btn-gold text-xs font-black">
               {{ selectedProject.price }}
             </span>
-            <span class="text-xs font-bold text-[#B87D14] dark:text-[#F9BB4F] flex items-center gap-1.5">
-              <i class="fa-solid fa-certificate text-[#F9BB4F]"></i> Verified Premium Standard
+            <span class="text-xs font-bold text-[#5E584F] dark:text-[#F4F1E9] flex items-center gap-1.5">
+              <i class="fa-solid fa-certificate text-[#F4F1E9]"></i> Verified Premium Standard
             </span>
           </div>
 
@@ -212,7 +212,7 @@
           <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-[#E2D8C5] dark:border-white/10">
             <div class="text-xs text-slate-600 dark:text-slate-400 font-bold">
               <span>Direct Architect Desk: </span>
-              <strong class="text-[#B87D14] dark:text-[#F9BB4F] font-mono">0341-6887454</strong>
+              <strong class="text-[#5E584F] dark:text-[#F4F1E9] font-mono">0341-6887454</strong>
             </div>
             <button 
               @click="requestThisProject"

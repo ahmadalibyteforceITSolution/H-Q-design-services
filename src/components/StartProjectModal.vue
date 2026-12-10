@@ -29,7 +29,7 @@
           <!-- Progress Bar -->
           <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5">
             <div 
-              class="bg-gradient-to-r from-emerald-500 to-amber-500 h-1.5 transition-all duration-300"
+              class="bg-gradient-to-r from-[#20201D] to-amber-500 h-1.5 transition-all duration-300"
               :style="{ width: `${(currentStep / 3) * 100}%` }"
             ></div>
           </div>
@@ -37,16 +37,16 @@
           <!-- Form Content -->
           <div class="p-6 sm:p-8">
             <div v-if="submitted" class="text-center py-8 space-y-4">
-              <div class="w-16 h-16 rounded-full bg-emerald-500/10 text-emerald-500 flex items-center justify-center mx-auto mb-2 animate-bounce">
+              <div class="w-16 h-16 rounded-full bg-[#20201D]/10 text-[#5E584F] flex items-center justify-center mx-auto mb-2 animate-bounce">
                 <i class="fa-brands fa-whatsapp text-3xl"></i>
               </div>
               <h3 class="text-2xl font-bold">Opening WhatsApp Chat...</h3>
               <p class="text-slate-600 dark:text-slate-400 max-w-md mx-auto text-sm">
-                Thank you, <span class="font-semibold text-slate-900 dark:text-white">{{ form.name }}</span>! Opening WhatsApp to send your project details to <strong class="text-emerald-500">0341-6887454</strong>.
+                Thank you, <span class="font-semibold text-slate-900 dark:text-white">{{ form.name }}</span>! Opening WhatsApp to send your project details to <strong class="text-[#5E584F]">0341-6887454</strong>.
               </p>
               <button 
                 @click="resetAndClose"
-                class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold transition-all shadow-lg shadow-emerald-500/20 cursor-pointer"
+                class="px-6 py-3 rounded-xl bg-[#20201D] hover:bg-[#38291F] text-white font-semibold transition-all shadow-lg shadow-[#20201D]/20 cursor-pointer"
               >
                 Close Window
               </button>
@@ -65,11 +65,11 @@
                   :class="[
                     'p-4 rounded-2xl border cursor-pointer transition-all flex items-center gap-3.5',
                     form.service === service.title 
-                      ? 'border-emerald-500 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 ring-2 ring-emerald-500/30' 
+                      ? 'border-[#D9D2C3] bg-[#20201D]/10 text-[#5E584F] dark:text-[#F4F1E9] ring-2 ring-[#D9D2C3]/30' 
                       : 'border-[#E2D8C5] dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40'
                   ]"
                 >
-                  <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
+                  <div class="w-10 h-10 rounded-xl bg-[#20201D]/10 text-[#5E584F] flex items-center justify-center shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" v-html="service.svgPath"></svg>
                   </div>
                   <div>
@@ -83,7 +83,7 @@
                 <button 
                   @click="currentStep = 2"
                   :disabled="!form.service"
-                  class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 disabled:cursor-not-allowed text-white font-semibold transition-all flex items-center gap-2"
+                  class="px-6 py-3 rounded-xl bg-[#20201D] hover:bg-[#38291F] disabled:opacity-50 disabled:cursor-not-allowed text-white font-semibold transition-all flex items-center gap-2"
                 >
                   Next: Plot Size & Scope →
                 </button>
@@ -106,7 +106,7 @@
                   :class="[
                     'py-3 px-2 rounded-xl text-xs font-semibold border transition-all text-center',
                     form.plotSize === p 
-                      ? 'border-emerald-500 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400' 
+                      ? 'border-[#D9D2C3] bg-[#20201D]/10 text-[#5E584F] dark:text-[#F4F1E9]' 
                       : 'border-[#E2D8C5] dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
                   ]"
                 >
@@ -125,7 +125,7 @@
                   :class="[
                     'py-3 px-2 rounded-xl text-xs font-semibold border transition-all text-center',
                     form.location === loc 
-                      ? 'border-emerald-500 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400' 
+                      ? 'border-[#D9D2C3] bg-[#20201D]/10 text-[#5E584F] dark:text-[#F4F1E9]' 
                       : 'border-[#E2D8C5] dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
                   ]"
                 >
@@ -143,7 +143,7 @@
                 <button 
                   @click="currentStep = 3"
                   :disabled="!form.plotSize || !form.location"
-                  class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 disabled:cursor-not-allowed text-white font-semibold transition-all flex items-center gap-2"
+                  class="px-6 py-3 rounded-xl bg-[#20201D] hover:bg-[#38291F] disabled:opacity-50 disabled:cursor-not-allowed text-white font-semibold transition-all flex items-center gap-2"
                 >
                   Next: Your Contact Details →
                 </button>
@@ -164,7 +164,7 @@
                       required 
                       type="text" 
                       placeholder="e.g. Asad Ali"
-                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
                     />
                   </div>
                   <div>
@@ -174,7 +174,7 @@
                       required 
                       type="tel" 
                       placeholder="0341-6887454"
-                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
                     />
                   </div>
                 </div>
@@ -186,14 +186,14 @@
                       v-model="form.email" 
                       type="email" 
                       placeholder="hqdesignservice@gmail.com"
-                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
                     />
                   </div>
                   <div>
                     <label class="block text-xs font-medium mb-1 text-slate-600 dark:text-slate-400">Preferred Contact Time</label>
                     <select 
                       v-model="form.time" 
-                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
                     >
                       <option>Morning (9 AM - 12 PM)</option>
                       <option>Afternoon (12 PM - 5 PM)</option>
@@ -208,7 +208,7 @@
                     v-model="form.description" 
                     rows="3" 
                     placeholder="Tell us about your plot orientation, preferred architectural style (Modern Spanish, Minimalist, Classic), or interior budget..."
-                    class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-emerald-500 text-sm"
+                    class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
                   ></textarea>
                 </div>
 
@@ -224,7 +224,7 @@
                   <button 
                     type="submit" 
                     :disabled="loading" 
-                    class="px-8 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold transition-all shadow-lg shadow-emerald-500/25 flex items-center gap-2 cursor-pointer"
+                    class="px-8 py-3 rounded-xl bg-[#20201D] hover:bg-[#38291F] text-white font-semibold transition-all shadow-lg shadow-[#20201D]/25 flex items-center gap-2 cursor-pointer"
                   >
                     <i class="fa-brands fa-whatsapp text-lg"></i>
                     <span>Send Inquiry to WhatsApp (0341-6887454)</span>

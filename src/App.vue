@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen flex flex-col bg-[#F6F2EA] dark:bg-[#20201D] text-[#20201D] dark:text-[#F6F2EA] transition-colors duration-300 font-sans selection:bg-[#F9BB4F] selection:text-[#20201D]">
+  <div class="min-h-screen flex flex-col bg-[#F6F2EA] dark:bg-[#20201D] text-[#20201D] dark:text-[#F6F2EA] transition-colors duration-300 font-sans selection:bg-[#F4F1E9] selection:text-[#20201D]">
     <!-- Main Top Navigation (Tecture Style) -->
     <Navbar 
       v-if="!route.meta?.hideHeaderFooter"
@@ -64,7 +64,7 @@
         href="https://api.whatsapp.com/send/?phone=923416887454&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0"
         target="_blank"
         rel="noopener noreferrer"
-        class="col-span-2 flex flex-col items-center justify-center gap-1 py-2.5 bg-[#F9BB4F] hover:bg-[#FCD07A] active:bg-[#D99B26] text-[#20201D] transition-colors"
+        class="col-span-2 flex flex-col items-center justify-center gap-1 py-2.5 bg-[#F4F1E9] hover:bg-[#E8E3D6] active:bg-[#B5ADA0] text-[#20201D] transition-colors"
       >
         <i class="fa-brands fa-whatsapp text-xl"></i>
         <span class="text-xs font-bold leading-tight tracking-wide">WhatsApp us</span>
@@ -87,7 +87,7 @@
       target="_blank" 
       rel="noopener noreferrer"
       aria-label="Direct WhatsApp Chat with Chief Architect"
-      class="hidden md:flex fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-[#F9BB4F] text-[#20201D] shadow-2xl flex items-center justify-center hover:bg-[#FCD07A] hover:scale-110 active:scale-95 transition-all duration-300 group cursor-pointer border border-[#20201D]/15"
+      class="hidden md:flex fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-[#F4F1E9] text-[#20201D] shadow-2xl flex items-center justify-center hover:bg-[#E8E3D6] hover:scale-110 active:scale-95 transition-all duration-300 group cursor-pointer border border-[#20201D]/15"
     >
       <i class="fa-brands fa-whatsapp text-2xl group-hover:rotate-12 transition-transform"></i>
       <span class="absolute left-full ml-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-[#F6F2EA] text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl pointer-events-none border border-white/10">

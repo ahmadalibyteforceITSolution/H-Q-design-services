@@ -2,14 +2,14 @@ import { highAuthorityContentBacklinks } from '../src/data/citationsData.js'
 
 const staticAuthorityLinksHtml = highAuthorityContentBacklinks.map(item => `
   <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 space-y-1.5">
-    <div class="flex items-center justify-between text-[10px] font-bold uppercase text-[#088C7E]">
+    <div class="flex items-center justify-between text-[10px] font-bold uppercase text-[#20201D]">
       <span>${item.keyword}</span>
       <span>DA ${item.da} · Spam ${item.spamScore}</span>
     </div>
     <h3 class="text-sm font-bold text-slate-900 dark:text-white">${item.title}</h3>
     <p class="text-xs text-slate-600 dark:text-slate-400">${item.context}</p>
     <div class="pt-1 flex items-center justify-between text-xs">
-      <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="font-bold text-[#088C7E] hover:underline">${item.anchorText}</a>
+      <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="font-bold text-[#20201D] hover:underline">${item.anchorText}</a>
       <a href="${item.internalPath}" class="text-slate-500 hover:underline">Guide →</a>
     </div>
   </div>
@@ -69,7 +69,7 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">About H&Q Design Services</h1>
-        <p class="text-lg font-medium text-[#088C7E]">Crafting Iconic Architecture, Bespoke Interiors & Structural Excellence Across Pakistan.</p>
+        <p class="text-lg font-medium text-[#20201D]">Crafting Iconic Architecture, Bespoke Interiors & Structural Excellence Across Pakistan.</p>
         <p>Founded with a vision to redefine residential and commercial architecture in Pakistan, <strong>H&Q Design Services (HANDQ)</strong> is a premier multidisciplinary studio based in Lahore. Our team unites licensed PCATP architects, PEC registered structural engineers, and luxury interior stylists.</p>
         <p>Our studio is located in DHA Lahore and Parkview City, with an international desk supporting clients in Saudi Arabia and the UAE. Call 0341-6887454 or email hqdesignservice@gmail.com.</p>
       </div>
@@ -82,7 +82,7 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architectural & Engineering Services</h1>
-        <p class="text-lg font-medium text-[#088C7E]">Turnkey Design Deliverables From Concept Blueprints to Handover.</p>
+        <p class="text-lg font-medium text-[#20201D]">Turnkey Design Deliverables From Concept Blueprints to Handover.</p>
         <p>We provide full-service architectural planning, 4K 3D elevations, structural stability documentation, and luxury interior styling tailored to residential villas and commercial complexes.</p>
       </div>
     `
@@ -94,7 +94,7 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architectural Portfolio & 3D Elevations</h1>
-        <p class="text-lg font-medium text-[#088C7E]">Showcasing 5 Marla, 10 Marla, 1 Kanal Villas and Commercial Landmarks.</p>
+        <p class="text-lg font-medium text-[#20201D]">Showcasing 5 Marla, 10 Marla, 1 Kanal Villas and Commercial Landmarks.</p>
         <p>Explore our curated showcase of completed and ongoing architectural marvels across DHA Phase 5, Phase 6, Phase 7, Bahria Town, and Gulberg Lahore.</p>
       </div>
     `
@@ -106,7 +106,7 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Construction Cost Calculator & Tools</h1>
-        <p class="text-lg font-medium text-[#088C7E]">Accurate 2026 Material Rates & Turnkey Estimation Calculators for Pakistan.</p>
+        <p class="text-lg font-medium text-[#20201D]">Accurate 2026 Material Rates & Turnkey Estimation Calculators for Pakistan.</p>
         <p>Estimate the grey structure and turnkey construction cost of your 5 Marla, 10 Marla, or 1 Kanal home with itemized rates for cement, steel rebar, bricks, and finishing.</p>
       </div>
     `
@@ -118,13 +118,13 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Industry Partners & Strategic Collaborations</h1>
-        <p class="text-lg font-medium text-[#088C7E]">Delivering Quality Construction Through Certified Material & Engineering Partners.</p>
+        <p class="text-lg font-medium text-[#20201D]">Delivering Quality Construction Through Certified Material & Engineering Partners.</p>
         <p>H&Q Design Services maintains rigorous engineering relationships with statutory regulatory bodies (PCATP, PEC) and certified manufacturers of Grade 60 steel, ready-mix concrete, and luxury sanitary fittings across Pakistan.</p>
         <div class="p-6 rounded-2xl bg-slate-100 dark:bg-slate-800 space-y-3">
           <h2 class="text-xl font-bold text-slate-900 dark:text-white">National Media & Economic Research Citations</h2>
           <p class="text-xs text-slate-600 dark:text-slate-400">Featured editorial partner report on Pakistan macroeconomic logistics, fuel subsidies, and transport cost impacts:</p>
           <div class="pt-2">
-            <a href="https://www.theopinion.com.pk/fuel-subsidy-pakistan-2026-check-new-petrol-token-system-and-eligibility-rules/" target="_blank" rel="noopener" class="text-xs font-bold text-[#088C7E] hover:underline inline-flex items-center gap-1.5">
+            <a href="https://www.theopinion.com.pk/fuel-subsidy-pakistan-2026-check-new-petrol-token-system-and-eligibility-rules/" target="_blank" rel="noopener" class="text-xs font-bold text-[#20201D] hover:underline inline-flex items-center gap-1.5">
               <span>Fuel Subsidy Pakistan 2026: Check New Petrol Token System & Eligibility Rules – The Opinion Pakistan</span>
               <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
             </a>
@@ -147,7 +147,7 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Google Reviews & Client Ratings</h1>
-        <p class="text-lg font-medium text-[#088C7E]">Rated 5.0 / 5.0 Stars by Verified Homeowners & Commercial Developers.</p>
+        <p class="text-lg font-medium text-[#20201D]">Rated 5.0 / 5.0 Stars by Verified Homeowners & Commercial Developers.</p>
         <p>Explore 100% verified customer feedback from clients in DHA Lahore, Bahria Town, Park View City, Gulberg, and Saudi Arabia who partnered with H&Q Design Services for 3D elevation renders, floor plans, and turnkey construction.</p>
       </div>
     `
@@ -159,7 +159,7 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architecture & Construction Knowledge Index</h1>
-        <p class="text-lg font-medium text-[#088C7E]">Authoritative Technical Glossary for Builders, Architects & Homeowners.</p>
+        <p class="text-lg font-medium text-[#20201D]">Authoritative Technical Glossary for Builders, Architects & Homeowners.</p>
         <p>Browse our indexed library of spatial dimensions, foundation vetting procedures, municipal bylaw guidelines, and material specifications for residential architecture in Pakistan.</p>
       </div>
     `
@@ -171,7 +171,7 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Contact H&Q Design Services</h1>
-        <p class="text-lg font-medium text-[#088C7E]">Book An In-Person Consultation at Our Lahore Studio or Online Worldwide.</p>
+        <p class="text-lg font-medium text-[#20201D]">Book An In-Person Consultation at Our Lahore Studio or Online Worldwide.</p>
         <p>Studio Address: DHA Lahore & Parkview City, Lahore, Punjab, Pakistan. Phone: 0341-6887454. WhatsApp KSA: 0341-6887454.</p>
       </div>
     `

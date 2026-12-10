@@ -3,7 +3,7 @@
     
     <!-- Breadcrumb Navigation -->
     <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500">
-      <router-link to="/" class="hover:text-[#088C7E] flex items-center gap-1">
+      <router-link to="/" class="hover:text-[#20201D] flex items-center gap-1">
         <i class="fa-solid fa-house text-[10px]"></i> Home
       </router-link>
       <span>/</span>
@@ -12,7 +12,7 @@
 
     <!-- Header -->
     <div class="space-y-3 border-b border-[#E2D8C5] dark:border-slate-800 pb-6">
-      <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#088C7E]/10 text-[#088C7E] border border-[#088C7E]/20 uppercase tracking-wider">
+      <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#20201D]/10 text-[#20201D] border border-[#20201D]/20 uppercase tracking-wider">
         Legal & Compliance
       </span>
       <h1 class="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white">
@@ -29,10 +29,10 @@
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">1. Introduction & Overview</h2>
         <p>
-          At <strong>H&Q Design Services</strong> (accessible from <a href="https://www.hqdesignservices.com/" class="text-[#088C7E] hover:underline font-semibold">https://www.hqdesignservices.com/</a>), one of our main priorities is the privacy of our visitors. This Privacy Policy document outlines the types of personal and non-personal information collected and recorded by H&Q Design Services and how we use, safeguard, and disclose it.
+          At <strong>H&Q Design Services</strong> (accessible from <a href="https://www.hqdesignservices.com/" class="text-[#20201D] hover:underline font-semibold">https://www.hqdesignservices.com/</a>), one of our main priorities is the privacy of our visitors. This Privacy Policy document outlines the types of personal and non-personal information collected and recorded by H&Q Design Services and how we use, safeguard, and disclose it.
         </p>
         <p>
-          If you have additional questions or require more information about our Privacy Policy, please contact us directly at <a href="mailto:hqdesignservice@gmail.com" class="text-[#088C7E] font-semibold hover:underline">hqdesignservice@gmail.com</a> or call our studio at <a href="tel:03416887454" class="text-[#088C7E] font-semibold hover:underline">+92 341 6887454</a>.
+          If you have additional questions or require more information about our Privacy Policy, please contact us directly at <a href="mailto:hqdesignservice@gmail.com" class="text-[#20201D] font-semibold hover:underline">hqdesignservice@gmail.com</a> or call our studio at <a href="tel:03416887454" class="text-[#20201D] font-semibold hover:underline">+92 341 6887454</a>.
         </p>
       </section>
 
@@ -50,16 +50,16 @@
         </p>
       </section>
 
-      <section class="space-y-3 p-6 rounded-2xl bg-emerald-50/50 dark:bg-slate-900 border border-[#088C7E]/20">
+      <section class="space-y-3 p-6 rounded-2xl bg-[#F4F1E9]/50 dark:bg-slate-900 border border-[#20201D]/20">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-          <i class="fa-brands fa-google text-[#088C7E]"></i> 4. Google DoubleClick DART Cookie & Google AdSense
+          <i class="fa-brands fa-google text-[#20201D]"></i> 4. Google DoubleClick DART Cookie & Google AdSense
         </h2>
         <p>
           Google is one of our third-party vendors on our site. It also uses cookies, known as DART cookies, to serve ads to our site visitors based upon their visit to our site and other sites on the internet.
         </p>
         <p>
           Visitors may choose to decline the use of DART cookies by visiting the Google ad and content network Privacy Policy at the following URL: 
-          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" class="text-[#088C7E] font-semibold hover:underline break-all">https://policies.google.com/technologies/ads</a>.
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" class="text-[#20201D] font-semibold hover:underline break-all">https://policies.google.com/technologies/ads</a>.
         </p>
         <p>
           Some of our advertising partners may use cookies and web beacons on our site. Our primary advertising partner is <strong>Google AdSense</strong>. Each of our advertising partners has their own Privacy Policy for their policies on user data.
@@ -125,13 +125,13 @@
           Phone: +92 341 6887454 | WhatsApp KSA: 0341-6887454
         </p>
         <div class="flex flex-wrap items-center gap-3 pt-2 text-xs font-bold border-t border-[#E2D8C5] dark:border-slate-800">
-          <router-link to="/" class="text-[#088C7E] hover:underline">← Home</router-link>
+          <router-link to="/" class="text-[#20201D] hover:underline">← Home</router-link>
           <span>·</span>
-          <router-link to="/about" class="text-[#088C7E] hover:underline">About Studio</router-link>
+          <router-link to="/about" class="text-[#20201D] hover:underline">About Studio</router-link>
           <span>·</span>
-          <router-link to="/services" class="text-[#088C7E] hover:underline">Design Services</router-link>
+          <router-link to="/services" class="text-[#20201D] hover:underline">Design Services</router-link>
           <span>·</span>
-          <router-link to="/contact" class="text-[#088C7E] hover:underline">Contact Desk</router-link>
+          <router-link to="/contact" class="text-[#20201D] hover:underline">Contact Desk</router-link>
         </div>
       </section>
 

@@ -3,7 +3,7 @@
     
     <!-- Breadcrumb Navigation -->
     <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500">
-      <router-link to="/" class="hover:text-[#088C7E] flex items-center gap-1">
+      <router-link to="/" class="hover:text-[#20201D] flex items-center gap-1">
         <i class="fa-solid fa-house text-[10px]"></i> Home
       </router-link>
       <span>/</span>
@@ -12,7 +12,7 @@
 
     <!-- Header -->
     <div class="space-y-3 border-b border-[#E2D8C5] dark:border-slate-800 pb-6">
-      <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#088C7E]/10 text-[#088C7E] border border-[#088C7E]/20 uppercase tracking-wider">
+      <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#20201D]/10 text-[#20201D] border border-[#20201D]/20 uppercase tracking-wider">
         Legal & Compliance
       </span>
       <h1 class="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white">
@@ -29,7 +29,7 @@
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">1. Agreement to Terms</h2>
         <p>
-          Welcome to <strong>H&Q Design Services</strong> ("Company", "we", "our", "us"). By accessing or using our website located at <a href="https://www.hqdesignservices.com/" class="text-[#088C7E] hover:underline font-semibold">https://www.hqdesignservices.com/</a>, you agree to be bound by these Terms of Service and all applicable laws and regulations in Pakistan.
+          Welcome to <strong>H&Q Design Services</strong> ("Company", "we", "our", "us"). By accessing or using our website located at <a href="https://www.hqdesignservices.com/" class="text-[#20201D] hover:underline font-semibold">https://www.hqdesignservices.com/</a>, you agree to be bound by these Terms of Service and all applicable laws and regulations in Pakistan.
         </p>
       </section>
 
@@ -89,13 +89,13 @@
           DHA Lahore & Parkview City, Lahore, Punjab, Pakistan
         </p>
         <div class="flex flex-wrap items-center gap-3 pt-2 text-xs font-bold border-t border-[#E2D8C5] dark:border-slate-800">
-          <router-link to="/" class="text-[#088C7E] hover:underline">← Home</router-link>
+          <router-link to="/" class="text-[#20201D] hover:underline">← Home</router-link>
           <span>·</span>
-          <router-link to="/about" class="text-[#088C7E] hover:underline">About Studio</router-link>
+          <router-link to="/about" class="text-[#20201D] hover:underline">About Studio</router-link>
           <span>·</span>
-          <router-link to="/services" class="text-[#088C7E] hover:underline">Design Services</router-link>
+          <router-link to="/services" class="text-[#20201D] hover:underline">Design Services</router-link>
           <span>·</span>
-          <router-link to="/contact" class="text-[#088C7E] hover:underline">Contact Desk</router-link>
+          <router-link to="/contact" class="text-[#20201D] hover:underline">Contact Desk</router-link>
         </div>
       </section>
 

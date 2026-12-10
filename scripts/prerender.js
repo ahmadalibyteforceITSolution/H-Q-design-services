@@ -111,8 +111,8 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
       <header class="sticky top-0 left-0 right-0 z-50 bg-[#20201D]/95 border-b border-white/10 shadow-2xl">
         <div class="bg-[#20201D] text-slate-300 py-2 px-3 sm:px-6 text-[11px] border-b border-white/5">
           <div class="max-w-[1440px] mx-auto flex items-center justify-between gap-2">
-            <span class="font-extrabold text-white text-xs tracking-wider">H&amp;Q DESIGN SERVICES <span class="text-[#F9BB4F] ml-1.5 font-semibold">ARCHITECTURE</span></span>
-            <span class="hidden sm:inline-flex text-emerald-400 font-bold">Direct WhatsApp Desk: 0341-6887454</span>
+            <span class="font-extrabold text-white text-xs tracking-wider">H&amp;Q DESIGN SERVICES <span class="text-[#F4F1E9] ml-1.5 font-semibold">ARCHITECTURE</span></span>
+            <span class="hidden sm:inline-flex text-[#F4F1E9] font-bold">Direct WhatsApp Desk: 0341-6887454</span>
           </div>
         </div>
         <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
@@ -135,7 +135,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
             <div class="absolute inset-0 bg-gradient-to-t from-[#20201D] via-transparent to-[#20201D]/70 pointer-events-none"></div>
           </div>
           <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 sm:pt-8 relative z-10">
-            <span class="tecture-tag text-[#F9BB4F] inline-flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10">
+            <span class="tecture-tag text-[#F4F1E9] inline-flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10">
               <span>ARCHITECTURAL DESIGN &amp; BLUEPRINTS</span>
             </span>
           </div>
@@ -143,14 +143,14 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
             <div class="max-w-3xl space-y-4 sm:space-y-6">
               <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-black tracking-tight text-white leading-[1.1]">
                 <span class="block">Visionary Architectural</span>
-                <span class="block text-[#F9BB4F]">Design &amp; Engineering Services</span>
+                <span class="block text-[#F4F1E9]">Design &amp; Engineering Services</span>
               </h1>
               <p class="text-slate-200 text-base sm:text-lg lg:text-xl font-medium leading-relaxed max-w-2xl">
                 Licensed PCATP architects &amp; PEC structural engineers in Lahore. Specializing in luxury 5 Marla, 10 Marla, 1 Kanal and 2 Kanal villas, guaranteed LDA/DHA approved submission drawings, and precision BIM modeling.
               </p>
               <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
-                <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#F9BB4F] text-[#20201D] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
-                <a href="/services" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full border border-[#F9BB4F]/60 text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-black/30">Explore All Services</a>
+                <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#F4F1E9] text-[#20201D] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
+                <a href="/services" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full border border-[#F4F1E9]/60 text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-black/30">Explore All Services</a>
               </div>
             </div>
           </div>
@@ -191,11 +191,11 @@ const sharedInternalLinkingHtml = `
         <p style="font-size:12px;color:#94a3b8;margin:0;">PCATP &amp; PEC Licensed Architects · DHA Lahore &amp; Park View City · Call 0341-6887454</p>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:10px;font-size:12px;font-weight:700;">
-        <a href="/services" style="color:#F9BB4F;text-decoration:none;">Services</a> ·
-        <a href="/portfolio" style="color:#F9BB4F;text-decoration:none;">3D Portfolio</a> ·
-        <a href="/tools" style="color:#F9BB4F;text-decoration:none;">Cost Calculator</a> ·
-        <a href="/blog" style="color:#F9BB4F;text-decoration:none;">Editorial Guides</a> ·
-        <a href="/contact" style="color:#10b981;text-decoration:none;">Book Consultation</a>
+        <a href="/services" style="color:#F4F1E9;text-decoration:none;">Services</a> ·
+        <a href="/portfolio" style="color:#F4F1E9;text-decoration:none;">3D Portfolio</a> ·
+        <a href="/tools" style="color:#F4F1E9;text-decoration:none;">Cost Calculator</a> ·
+        <a href="/blog" style="color:#F4F1E9;text-decoration:none;">Editorial Guides</a> ·
+        <a href="/contact" style="color:#5E584F;text-decoration:none;">Book Consultation</a>
       </div>
     </div>
   </section>
@@ -280,18 +280,18 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
             <div class="p-6 rounded-2xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-3">
               <div class="flex items-center justify-between">
                 <h3 class="font-extrabold text-slate-900 dark:text-white text-base">${escapeXml(cluster.name)}</h3>
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white dark:bg-slate-900 text-[#088C7E]">${escapeXml(cluster.intent)}</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white dark:bg-slate-900 text-[#20201D]">${escapeXml(cluster.intent)}</span>
               </div>
               <p class="text-xs text-slate-600 dark:text-slate-400">${escapeXml(cluster.description)}</p>
               <div class="flex flex-wrap gap-1.5 pt-1">
                 ${cluster.keywords.slice(0, 5).map(kw => `
-                  <a href="/keywords/${slugifyKeyword(kw)}" class="px-2 py-1 rounded bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-[#088C7E]">
+                  <a href="/keywords/${slugifyKeyword(kw)}" class="px-2 py-1 rounded bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-[#20201D]">
                     ${escapeXml(kw)}
                   </a>
                 `).join('')}
               </div>
               <div class="pt-2 border-t border-slate-200 dark:border-slate-700">
-                <a href="${cluster.targetPage}" class="text-xs font-bold text-[#088C7E]">Explore ${escapeXml(cluster.targetPageLabel)} →</a>
+                <a href="${cluster.targetPage}" class="text-xs font-bold text-[#20201D]">Explore ${escapeXml(cluster.targetPageLabel)} →</a>
               </div>
             </div>
           `).join('')}
@@ -305,12 +305,12 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
         <div class="p-6 rounded-2xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-4">
           <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center justify-between">
             <span>${escapeXml(cat.category)}</span>
-            <span class="text-xs text-[#088C7E] font-bold">(${cat.keywords.length} Topics)</span>
+            <span class="text-xs text-[#20201D] font-bold">(${cat.keywords.length} Topics)</span>
           </h2>
           <p class="text-xs text-slate-600 dark:text-slate-400">${escapeXml(cat.description)}</p>
           <div class="flex flex-wrap gap-2 pt-2">
             ${cat.keywords.map(kw => `
-              <a href="/keywords/${slugifyKeyword(kw)}" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-[#088C7E] hover:border-[#088C7E] transition-all">
+              <a href="/keywords/${slugifyKeyword(kw)}" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-[#20201D] hover:border-[#20201D] transition-all">
                 ${escapeXml(kw)}
               </a>
             `).join('')}
@@ -375,20 +375,20 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
         <div class="relative h-48 w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
           <img src="${item.images && item.images[0] ? item.images[0] : 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80'}" alt="${escapeXml(item.title)}" loading="lazy" class="w-full h-full object-cover" />
           <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
-            <span class="bg-[#088C7E] text-white text-[10px] font-black uppercase px-2.5 py-1 rounded-md shadow-sm">
+            <span class="bg-[#20201D] text-white text-[10px] font-black uppercase px-2.5 py-1 rounded-md shadow-sm">
               ${item.featured ? '★ Featured' : 'Verified'}
             </span>
             <span class="bg-slate-900/80 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-1 rounded-md">
               ${escapeXml(item.type)}
             </span>
           </div>
-          <div class="absolute bottom-2 right-2 bg-black/70 backdrop-blur-sm text-emerald-400 font-bold text-[11px] px-2 py-0.5 rounded">
+          <div class="absolute bottom-2 right-2 bg-black/70 backdrop-blur-sm text-[#F4F1E9] font-bold text-[11px] px-2 py-0.5 rounded">
             ${escapeXml(item.possessionStatus || 'Possession Ready')}
           </div>
         </div>
         <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
           <div>
-            <div class="text-xl font-black text-[#088C7E]">${escapeXml(item.price)}</div>
+            <div class="text-xl font-black text-[#20201D]">${escapeXml(item.price)}</div>
             <h2 class="text-base font-bold text-slate-900 dark:text-white line-clamp-1 mt-1">${escapeXml(item.title)}</h2>
             <div class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1 mt-1">
               <span>📍</span> <span>${escapeXml(item.location)}</span>
@@ -403,17 +403,17 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
 
           <div class="bg-slate-50 dark:bg-slate-900/60 p-2.5 rounded-lg border border-slate-100 dark:border-slate-800 text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
             <div><strong class="text-slate-700 dark:text-slate-200">Bylaw Status:</strong> ${escapeXml(item.bylawCompliance || 'LDA Approved')}</div>
-            ${item.installmentDetail ? `<div><strong class="text-emerald-600 dark:text-emerald-400">Installments:</strong> ${escapeXml(item.installmentDetail)}</div>` : ''}
+            ${item.installmentDetail ? `<div><strong class="text-[#5E584F] dark:text-[#F4F1E9]">Installments:</strong> ${escapeXml(item.installmentDetail)}</div>` : ''}
             <div class="text-[10px] text-slate-500 flex gap-2">
               <span>⚡ Elec</span> <span>🔥 Gas</span> <span>💧 Water</span> <span>🏗️ Structural Cert</span>
             </div>
           </div>
 
           <div class="pt-2 flex items-center gap-2">
-            <a href="/contact" class="flex-1 text-center bg-[#088C7E] hover:bg-[#07776b] text-white font-bold text-xs py-2 px-3 rounded-lg transition-colors">
+            <a href="/contact" class="flex-1 text-center bg-[#20201D] hover:bg-[#20201D] text-white font-bold text-xs py-2 px-3 rounded-lg transition-colors">
               Schedule Inspection
             </a>
-            <button type="button" onclick="window.open('https://wa.me/923416887454?text=${encodeURIComponent('Assalam-o-Alaikum, I am inquiring about property: ' + item.title + ' (' + item.price + ')')}', '_blank', 'noopener,noreferrer')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-2 px-3 rounded-lg transition-colors flex items-center justify-center gap-1">
+            <button type="button" onclick="window.open('https://wa.me/923416887454?text=${encodeURIComponent('Assalam-o-Alaikum, I am inquiring about property: ' + item.title + ' (' + item.price + ')')}', '_blank', 'noopener,noreferrer')" class="bg-[#20201D] hover:bg-[#38291F] text-white font-bold text-xs py-2 px-3 rounded-lg transition-colors flex items-center justify-center gap-1">
               WhatsApp
             </button>
           </div>
@@ -424,7 +424,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
     mainBody = `
       <div class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div class="space-y-4">
-          <div class="flex items-center gap-2 text-xs font-bold text-[#088C7E] uppercase tracking-wider">
+          <div class="flex items-center gap-2 text-xs font-bold text-[#20201D] uppercase tracking-wider">
             <span>Verified Pakistan Real Estate Portal</span> · <span>Zameen-Grade Due Diligence</span>
           </div>
           <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">
@@ -437,7 +437,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
           <div class="flex flex-wrap gap-2 pt-2">
             ${cityStats.map(c => `
               <div class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
-                ${escapeXml(c.name)}: <span class="text-[#088C7E]">${c.count}</span>
+                ${escapeXml(c.name)}: <span class="text-[#20201D]">${c.count}</span>
               </div>
             `).join('')}
           </div>
@@ -458,17 +458,17 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
   const bodyHtml = `
     <header class="bg-slate-900 text-white border-b border-slate-800 py-4 px-6">
       <div class="max-w-7xl mx-auto flex items-center justify-between flex-wrap gap-4">
-        <a href="/" class="text-xl font-extrabold text-[#088C7E]">H&Q Design Services</a>
+        <a href="/" class="text-xl font-extrabold text-[#20201D]">H&Q Design Services</a>
         <nav class="flex flex-wrap gap-4 text-xs font-semibold">
-          <a href="/about" class="hover:text-emerald-400">About</a>
-          <a href="/services" class="hover:text-emerald-400">Services</a>
-          <a href="/portfolio" class="hover:text-emerald-400">Portfolio</a>
-          <a href="/tools" class="hover:text-emerald-400">Cost Calculator</a>
-          <a href="/area-guides" class="hover:text-emerald-400">Area Guides</a>
-          <a href="/properties" class="hover:text-emerald-400">Properties</a>
+          <a href="/about" class="hover:text-[#F4F1E9]">About</a>
+          <a href="/services" class="hover:text-[#F4F1E9]">Services</a>
+          <a href="/portfolio" class="hover:text-[#F4F1E9]">Portfolio</a>
+          <a href="/tools" class="hover:text-[#F4F1E9]">Cost Calculator</a>
+          <a href="/area-guides" class="hover:text-[#F4F1E9]">Area Guides</a>
+          <a href="/properties" class="hover:text-[#F4F1E9]">Properties</a>
           <a href="/reviews" class="hover:text-amber-400 font-bold text-amber-300">Reviews (5.0 ★)</a>
-          <a href="/blog" class="hover:text-emerald-400">Guides</a>
-          <a href="/contact" class="hover:text-emerald-400">Contact</a>
+          <a href="/blog" class="hover:text-[#F4F1E9]">Guides</a>
+          <a href="/contact" class="hover:text-[#F4F1E9]">Contact</a>
         </nav>
       </div>
     </header>
@@ -559,32 +559,32 @@ const renderSingleBlog = (b, slugOverride = null) => {
   const bodyHtml = `
     <header class="bg-slate-900 text-white border-b border-slate-800 py-4 px-6">
       <div class="max-w-7xl mx-auto flex items-center justify-between flex-wrap gap-4">
-        <a href="/" class="text-xl font-extrabold text-[#088C7E]">H&Q Design Services</a>
+        <a href="/" class="text-xl font-extrabold text-[#20201D]">H&Q Design Services</a>
         <nav class="flex flex-wrap gap-4 text-xs font-semibold">
-          <a href="/about" class="hover:text-emerald-400">About</a>
-          <a href="/services" class="hover:text-emerald-400">Services</a>
-          <a href="/portfolio" class="hover:text-emerald-400">Portfolio</a>
-          <a href="/tools" class="hover:text-emerald-400">Cost Calculator</a>
-          <a href="/area-guides" class="hover:text-emerald-400">Area Guides</a>
-          <a href="/properties" class="hover:text-emerald-400">Properties</a>
+          <a href="/about" class="hover:text-[#F4F1E9]">About</a>
+          <a href="/services" class="hover:text-[#F4F1E9]">Services</a>
+          <a href="/portfolio" class="hover:text-[#F4F1E9]">Portfolio</a>
+          <a href="/tools" class="hover:text-[#F4F1E9]">Cost Calculator</a>
+          <a href="/area-guides" class="hover:text-[#F4F1E9]">Area Guides</a>
+          <a href="/properties" class="hover:text-[#F4F1E9]">Properties</a>
           <a href="/reviews" class="hover:text-amber-400 font-bold text-amber-300">Reviews (5.0 ★)</a>
-          <a href="/blog" class="hover:text-emerald-400">Guides</a>
-          <a href="/contact" class="hover:text-emerald-400">Contact</a>
+          <a href="/blog" class="hover:text-[#F4F1E9]">Guides</a>
+          <a href="/contact" class="hover:text-[#F4F1E9]">Contact</a>
         </nav>
       </div>
     </header>
 
     <div class="py-12 space-y-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500">
-        <a href="/" class="hover:text-[#088C7E]">Home</a>
+        <a href="/" class="hover:text-[#20201D]">Home</a>
         <span>/</span>
-        <a href="/blog" class="hover:text-[#088C7E]">Architectural Guides</a>
+        <a href="/blog" class="hover:text-[#20201D]">Architectural Guides</a>
         <span>/</span>
         <span class="text-slate-900 dark:text-white font-semibold truncate">${escapeXml(b.title)}</span>
       </nav>
 
       <div class="space-y-3">
-        <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-[#088C7E]/10 text-[#088C7E] border border-[#088C7E]/30 uppercase tracking-wider">${escapeXml(b.category)}</span>
+        <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-[#20201D]/10 text-[#20201D] border border-[#20201D]/30 uppercase tracking-wider">${escapeXml(b.category)}</span>
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white leading-tight">${escapeXml(b.title)}</h1>
         <div class="text-xs text-slate-500 border-b border-slate-200 dark:border-slate-800 pb-3">
           By H&Q Chief Architect • PCATP Registered • Parkview City Studio, Lahore
@@ -604,9 +604,9 @@ const renderSingleBlog = (b, slugOverride = null) => {
         <h4 class="font-extrabold text-lg">Consult With H&Q Senior Architects</h4>
         <p class="text-xs text-slate-300">Plot consultations, 4K elevation rendering, and municipal map approval in DHA & Bahria Town.</p>
         <div class="flex flex-wrap gap-3 pt-2">
-          <a href="tel:03416887454" class="inline-block px-5 py-2.5 rounded-xl bg-[#088C7E] text-white text-xs font-bold uppercase">Call Studio (0341-6887454)</a>
+          <a href="tel:03416887454" class="inline-block px-5 py-2.5 rounded-xl bg-[#20201D] text-white text-xs font-bold uppercase">Call Studio (0341-6887454)</a>
           <a href="tel:03416887454" class="inline-block px-5 py-2.5 rounded-xl bg-slate-800 text-white text-xs font-bold uppercase">Call (0341-6887454)</a>
-          <button type="button" onclick="window.open('https://wa.me/923416887454','_blank','noopener,noreferrer')" class="inline-block px-5 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold uppercase cursor-pointer border-0">KSA WhatsApp Desk</button>
+          <button type="button" onclick="window.open('https://wa.me/923416887454','_blank','noopener,noreferrer')" class="inline-block px-5 py-2.5 rounded-xl bg-[#20201D] text-white text-xs font-bold uppercase cursor-pointer border-0">KSA WhatsApp Desk</button>
         </div>
       </div>
 

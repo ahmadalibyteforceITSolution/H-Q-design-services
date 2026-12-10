@@ -4,7 +4,7 @@
     <!-- Widget Top Header -->
     <div class="flex items-center justify-between border-b border-slate-800 pb-3 flex-wrap gap-2">
       <div class="flex items-center gap-2.5">
-        <div class="w-8 h-8 rounded-xl bg-[#088C7E] flex items-center justify-center font-black text-white text-xs shadow-md">
+        <div class="w-8 h-8 rounded-xl bg-[#20201D] flex items-center justify-center font-black text-white text-xs shadow-md">
           H&Q
         </div>
         <div>
@@ -14,7 +14,7 @@
           <p class="text-[11px] text-slate-400">Live updated market rates for Lahore, Islamabad & Karachi</p>
         </div>
       </div>
-      <span class="px-2.5 py-1 rounded-full bg-[#088C7E]/20 text-[#088C7E] text-[10px] font-bold uppercase tracking-wider border border-[#088C7E]/30">
+      <span class="px-2.5 py-1 rounded-full bg-[#20201D]/20 text-[#20201D] text-[10px] font-bold uppercase tracking-wider border border-[#20201D]/30">
         Live 2026 Index
       </span>
     </div>
@@ -24,7 +24,7 @@
       <!-- Plot Size -->
       <div class="space-y-1">
         <label class="text-[10px] uppercase tracking-wider text-slate-400 block">House Size</label>
-        <select v-model="calcSize" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-[#088C7E]">
+        <select v-model="calcSize" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-[#20201D]">
           <option value="3 Marla">3 Marla (1,150 sq.ft.)</option>
           <option value="5 Marla">5 Marla (1,950 sq.ft.)</option>
           <option value="10 Marla">10 Marla (3,300 sq.ft.)</option>
@@ -36,7 +36,7 @@
       <!-- Finish Quality -->
       <div class="space-y-1">
         <label class="text-[10px] uppercase tracking-wider text-slate-400 block">Scope of Work</label>
-        <select v-model="calcScope" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-[#088C7E]">
+        <select v-model="calcScope" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-[#20201D]">
           <option value="turnkey_premium">Complete Turnkey (A+ Luxury)</option>
           <option value="turnkey_standard">Complete Turnkey (A-Grade)</option>
           <option value="grey_structure">Grey Structure (Bricks & Steel)</option>
@@ -46,7 +46,7 @@
       <!-- City -->
       <div class="space-y-1">
         <label class="text-[10px] uppercase tracking-wider text-slate-400 block">Location</label>
-        <select v-model="calcCity" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-[#088C7E]">
+        <select v-model="calcCity" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-[#20201D]">
           <option value="Lahore">Lahore (DHA / Bahria / Gulberg)</option>
           <option value="Islamabad">Islamabad & Rawalpindi</option>
           <option value="Karachi">Karachi</option>
@@ -55,9 +55,9 @@
     </div>
 
     <!-- Output Banner -->
-    <div class="p-5 rounded-2xl bg-gradient-to-r from-emerald-950 via-slate-900 to-slate-950 border border-[#088C7E]/40 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-lg">
+    <div class="p-5 rounded-2xl bg-gradient-to-r from-[#20201D] via-slate-900 to-slate-950 border border-[#20201D]/40 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-lg">
       <div class="space-y-1 text-center sm:text-left">
-        <span class="text-[10px] font-bold text-emerald-400 uppercase tracking-wider">Estimated Total Budget</span>
+        <span class="text-[10px] font-bold text-[#F4F1E9] uppercase tracking-wider">Estimated Total Budget</span>
         <div class="text-3xl sm:text-4xl font-black text-white">
           {{ calculatedCost.totalFormatted }}
         </div>
@@ -69,7 +69,7 @@
       <button 
         type="button"
         @click="openWhatsApp('923416887454', 'Assalam-o-Alaikum H&Q Design Services, I checked the construction cost calculator for ' + calcSize + ' in ' + calcCity + ' (Estimated: ' + calculatedCost.totalFormatted + '). I want a 3D elevation and turnkey quote.')"
-        class="px-5 py-3 rounded-xl bg-[#088C7E] hover:bg-[#066D62] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-lg flex items-center gap-2 shrink-0 cursor-pointer border-0"
+        class="px-5 py-3 rounded-xl bg-[#20201D] hover:bg-[#20201D] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-lg flex items-center gap-2 shrink-0 cursor-pointer border-0"
       >
         <i class="fa-brands fa-whatsapp text-sm"></i>
         <span>Get Official BOQ on WhatsApp</span>
@@ -84,7 +84,7 @@
           <span class="text-[10px] text-slate-400 block">{{ item.quantity }}</span>
         </div>
         <div class="text-right">
-          <span class="font-black text-[#088C7E] text-xs">{{ item.cost }}</span>
+          <span class="font-black text-[#20201D] text-xs">{{ item.cost }}</span>
           <span class="text-[9px] text-slate-400 block">{{ item.share }}</span>
         </div>
       </div>
@@ -98,7 +98,7 @@
           href="https://www.hqdesignservices.com/?utm_source=embed_calc_widget&utm_medium=referral&utm_campaign=partner_network" 
           target="_blank" 
           rel="noopener"
-          class="text-[#088C7E] hover:text-emerald-300 font-extrabold text-[11px] underline underline-offset-2 flex items-center gap-1"
+          class="text-[#20201D] hover:text-[#F4F1E9] font-extrabold text-[11px] underline underline-offset-2 flex items-center gap-1"
         >
           <span>H&Q Design Services (Best Architects in Lahore)</span>
           <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>

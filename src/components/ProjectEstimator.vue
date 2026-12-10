@@ -3,7 +3,7 @@
     
     <!-- Title Header -->
     <div class="text-center max-w-2xl mx-auto space-y-2">
-      <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#088C7E]/10 text-[#088C7E] uppercase tracking-wider border border-[#088C7E]/20">
+      <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#20201D]/10 text-[#20201D] uppercase tracking-wider border border-[#20201D]/20">
         Official Pakistan Architectural Rates Estimator
       </span>
       <h3 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">Calculate Your Design & Blueprint Package</h3>
@@ -18,7 +18,7 @@
         <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Property Type</label>
         <select 
           v-model="propertyType" 
-          class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800 text-xs font-bold text-slate-900 dark:text-white focus:outline-none focus:border-[#088C7E]"
+          class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800 text-xs font-bold text-slate-900 dark:text-white focus:outline-none focus:border-[#20201D]"
         >
           <option value="Residential Villa">Residential Villa</option>
           <option value="Commercial Plaza">Commercial Plaza</option>
@@ -31,7 +31,7 @@
         <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Plot Scale</label>
         <select 
           v-model="plotScale" 
-          class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800 text-xs font-bold text-slate-900 dark:text-white focus:outline-none focus:border-[#088C7E]"
+          class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800 text-xs font-bold text-slate-900 dark:text-white focus:outline-none focus:border-[#20201D]"
         >
           <option value="5 Marla">Up to 7 Marla (1,375 - 1,925 sq ft)</option>
           <option value="10 Marla">8 to 12 Marla (2,200 - 3,300 sq ft)</option>
@@ -45,7 +45,7 @@
         <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Pricing Model</label>
         <select 
           v-model="packageTier" 
-          class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800 text-xs font-bold text-slate-900 dark:text-white focus:outline-none focus:border-[#088C7E]"
+          class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800 text-xs font-bold text-slate-900 dark:text-white focus:outline-none focus:border-[#20201D]"
         >
           <option value="Fixed Package (2D + 3D Elevation)">Fixed Package (2D Plans + 3D Renders)</option>
           <option value="Per Sq. Ft Rate (PKR 50 - 150/sq ft)">Per Sq. Ft Rate (PKR 50 - 150/sq ft)</option>
@@ -78,7 +78,7 @@
     <div class="p-6 sm:p-8 rounded-2xl bg-slate-900 text-white flex flex-col sm:flex-row items-center justify-between gap-6 border border-slate-800">
       <div class="space-y-1 text-center sm:text-left">
         <span class="text-xs text-slate-400 font-medium">Official Rate Design Estimate</span>
-        <div class="text-3xl sm:text-4xl font-black text-emerald-400 font-mono">
+        <div class="text-3xl sm:text-4xl font-black text-[#F4F1E9] font-mono">
           PKR {{ estimatedPriceRange }}
         </div>
         <p class="text-[11px] text-slate-400">Calculated based on standard PKR 50 – 150 / sq. ft architectural design rates.</p>
@@ -86,7 +86,7 @@
 
       <button 
         @click="sendEstimateToWhatsApp"
-        class="w-full sm:w-auto px-8 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs uppercase tracking-wider transition-all shadow-xl shadow-emerald-500/25 flex items-center justify-center gap-2 shrink-0 cursor-pointer"
+        class="w-full sm:w-auto px-8 py-4 rounded-xl bg-[#20201D] hover:bg-[#38291F] text-white font-extrabold text-xs uppercase tracking-wider transition-all shadow-xl shadow-[#20201D]/25 flex items-center justify-center gap-2 shrink-0 cursor-pointer"
       >
         <i class="fa-brands fa-whatsapp text-lg"></i>
         <span>Send Quote to WhatsApp (+923416887454)</span>

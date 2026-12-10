@@ -8,7 +8,7 @@
         <span class="tracking-wider uppercase">4K Cinematic Commercial</span>
       </div>
       <div class="px-3.5 py-1.5 rounded-full bg-slate-950/80 backdrop-blur-md border border-slate-700/60 text-slate-300 text-xs font-medium hidden sm:flex items-center gap-1.5">
-        <i class="fa-solid fa-film text-[#088C7E]"></i>
+        <i class="fa-solid fa-film text-[#20201D]"></i>
         <span>H&Q Design Services Showreel</span>
       </div>
     </div>
@@ -20,7 +20,7 @@
         class="p-2.5 rounded-full bg-slate-900/80 backdrop-blur-md border border-slate-700/70 text-slate-200 hover:text-white hover:bg-slate-800 transition-all cursor-pointer shadow-lg"
         :title="audioEnabled ? 'Mute Audio & Voiceover' : 'Enable Voiceover & Ambient Soundtrack'"
       >
-        <i :class="audioEnabled ? 'fa-solid fa-volume-high text-emerald-400' : 'fa-solid fa-volume-xmark text-slate-400'"></i>
+        <i :class="audioEnabled ? 'fa-solid fa-volume-high text-[#F4F1E9]' : 'fa-solid fa-volume-xmark text-slate-400'"></i>
       </button>
 
       <button 
@@ -60,7 +60,7 @@
         @click="togglePlay"
         class="absolute inset-0 z-20 flex flex-col items-center justify-center bg-slate-950/40 backdrop-blur-xs cursor-pointer group-hover:bg-slate-950/30 transition-all"
       >
-        <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-[#088C7E]/90 text-white flex items-center justify-center pl-1 shadow-2xl shadow-[#088C7E]/50 transform group-hover:scale-110 transition-transform duration-300 border border-emerald-300/40">
+        <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-[#20201D]/90 text-white flex items-center justify-center pl-1 shadow-2xl shadow-[#20201D]/50 transform group-hover:scale-110 transition-transform duration-300 border border-[#D9D2C3]/40">
           <i class="fa-solid fa-play text-2xl sm:text-3xl text-white"></i>
         </div>
         <p class="mt-4 text-white text-sm sm:text-base font-bold tracking-widest uppercase drop-shadow-md">
@@ -73,7 +73,7 @@
         <transition name="slide-up" mode="out-in">
           <div :key="currentSceneIndex" class="space-y-2 max-w-2xl">
             <!-- Scene Tag / Badge -->
-            <span class="inline-block px-3 py-1 rounded-md bg-[#088C7E]/90 text-white text-[10px] sm:text-xs font-black uppercase tracking-widest shadow-lg">
+            <span class="inline-block px-3 py-1 rounded-md bg-[#20201D]/90 text-white text-[10px] sm:text-xs font-black uppercase tracking-widest shadow-lg">
               {{ scenes[currentSceneIndex].tag }}
             </span>
 
@@ -93,7 +93,7 @@
       <!-- Timeline Progress Bar -->
       <div class="absolute bottom-0 inset-x-0 h-1.5 bg-slate-800/80 z-30 cursor-pointer" @click="seekTimeline">
         <div 
-          class="h-full bg-gradient-to-r from-[#088C7E] via-emerald-400 to-amber-400 transition-all duration-200"
+          class="h-full bg-gradient-to-r from-[#20201D] via-[#2A2723] to-amber-400 transition-all duration-200"
           :style="{ width: `${totalProgressPercent}%` }"
         ></div>
       </div>
@@ -106,7 +106,7 @@
       <div class="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-start">
         <button 
           @click="togglePlay" 
-          class="px-5 py-2.5 rounded-xl bg-[#088C7E] hover:bg-[#066D62] text-white font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2 shadow-lg shadow-[#088C7E]/30 cursor-pointer"
+          class="px-5 py-2.5 rounded-xl bg-[#20201D] hover:bg-[#20201D] text-white font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2 shadow-lg shadow-[#20201D]/30 cursor-pointer"
         >
           <i :class="isPlaying ? 'fa-solid fa-pause' : 'fa-solid fa-play'"></i>
           <span>{{ isPlaying ? 'Pause' : 'Play Commercial' }}</span>

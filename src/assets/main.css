@@ -53,75 +53,75 @@
   --sa-ink: #20201D;
   --sa-umber: #38291F;
   --sa-stone: #6B655C;
-  --hq-emerald: #088C7E;
-  --hq-emerald-dark: #066D62;
-  --hq-emerald-light: #E6F4F2;
-  --hq-gold: #F9BB4F;
-  --hq-gold-light: #FCD07A;
-  --hq-gold-dark: #D99B26;
+  --hq-emerald: #20201D;
+  --hq-emerald-dark: #20201D;
+  --hq-emerald-light: #F4F1E9;
+  --hq-gold: #F4F1E9;
+  --hq-gold-light: #E8E3D6;
+  --hq-gold-dark: #B5ADA0;
   --tecture-dark: #20201D;
   --tecture-dark-card: #2A2723;
   --tecture-dark-border: rgba(226, 216, 197, 0.14);
 }
 
 .text-hq-gold {
-  color: #F9BB4F;
+  color: #F4F1E9;
 }
 
 .bg-hq-gold {
-  background-color: #F9BB4F;
+  background-color: #F4F1E9;
 }
 
 .border-hq-gold {
-  border-color: #F9BB4F;
+  border-color: #F4F1E9;
 }
 
 .text-hq-emerald {
-  color: #088C7E;
+  color: #20201D;
 }
 
 .bg-hq-emerald {
-  background-color: #088C7E;
+  background-color: #20201D;
 }
 
 .bg-hq-emerald-dark {
-  background-color: #066D62;
+  background-color: #20201D;
 }
 
 .border-hq-emerald {
-  border-color: #088C7E;
+  border-color: #20201D;
 }
 
 .text-gradient-gold {
-  background: linear-gradient(135deg, #FCD07A 0%, #F9BB4F 50%, #D99B26 100%);
+  background: linear-gradient(135deg, #E8E3D6 0%, #F4F1E9 50%, #B5ADA0 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-hq {
-  background: linear-gradient(135deg, #FCD07A 0%, #F9BB4F 40%, #10B981 100%);
+  background: linear-gradient(135deg, #E8E3D6 0%, #F4F1E9 40%, #5E584F 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, #F9BB4F 0%, #3B82F6 60%, #10B981 100%);
+  background: linear-gradient(135deg, #F4F1E9 0%, #3B82F6 60%, #5E584F 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .text-gradient-cyan {
-  background: linear-gradient(135deg, #38BDF8 0%, #10B981 100%);
+  background: linear-gradient(135deg, #38BDF8 0%, #5E584F 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .bg-gradient-gold {
-  background: linear-gradient(135deg, #F9BB4F 0%, #D99B26 100%);
+  background: linear-gradient(135deg, #F4F1E9 0%, #B5ADA0 100%);
 }
 
 .bg-gradient-brand {
-  background: linear-gradient(135deg, #088C7E 0%, #066D62 100%);
+  background: linear-gradient(135deg, #20201D 0%, #20201D 100%);
 }
 
 /* Editorial Architectural Styling */
@@ -150,18 +150,19 @@
 }
 
 .tecture-card:hover {
-  border-color: #F9BB4F;
+  border-color: #F4F1E9;
   box-shadow: 0 26px 55px -30px rgba(32, 32, 29, 0.32);
 }
 
 .dark .tecture-card:hover {
-  border-color: rgba(249, 187, 79, 0.55);
+  border-color: rgba(244, 241, 233, 0.55);
   box-shadow: 0 24px 50px -28px rgba(0, 0, 0, 0.65);
 }
 
 .tecture-btn-gold {
-  background: #F9BB4F;
+  background: #F4F1E9;
   color: #20201D;
+  border: 1px solid #D9D2C3;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -170,8 +171,8 @@
 }
 
 .tecture-btn-gold:hover {
-  background: #FCD07A;
-  box-shadow: 0 12px 28px -8px rgba(249, 187, 79, 0.45);
+  background: #E8E3D6;
+  box-shadow: 0 12px 28px -8px rgba(244, 241, 233, 0.45);
   transform: translateY(-1px);
 }
 
@@ -191,8 +192,8 @@
 }
 
 .tecture-btn-outline:hover {
-  background: #F9BB4F;
-  border-color: #F9BB4F;
+  background: #F4F1E9;
+  border-color: #F4F1E9;
   color: #20201D !important;
   transform: translateY(-1px);
 }
@@ -262,12 +263,12 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #F9BB4F;
+  background: #F4F1E9;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #FCD07A;
+  background: #E8E3D6;
 }
 
 /* Hide Google Translate top bar, widget, banner, and popups */

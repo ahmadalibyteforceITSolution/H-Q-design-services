@@ -3,23 +3,23 @@
     
     <!-- Hero Banner (Tecture Architectural Style) -->
     <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9BB4F]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F4F1E9]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
         
         <div class="flex items-center gap-2 text-xs font-bold text-slate-400">
-          <router-link to="/" class="hover:text-[#F9BB4F] transition-colors">Home</router-link>
+          <router-link to="/" class="hover:text-[#F4F1E9] transition-colors">Home</router-link>
           <span>/</span>
-          <span class="text-[#F9BB4F]">Pakistan Real Estate Area Guides</span>
+          <span class="text-[#F4F1E9]">Pakistan Real Estate Area Guides</span>
         </div>
 
         <div class="max-w-3xl space-y-2">
-          <span class="tecture-tag text-[#F9BB4F]">SOCIETY BYLAWS &amp; RATES</span>
+          <span class="tecture-tag text-[#F4F1E9]">SOCIETY BYLAWS &amp; RATES</span>
           <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             Comprehensive <span class="text-gradient-gold">Society &amp; Neighborhood</span> Guides
           </h1>
           <p class="text-slate-300 text-xs sm:text-sm font-medium leading-relaxed">
-            In-depth analysis of Pakistan's premier housing societies: <router-link to="/properties?society=Lake+City" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">Lake City</router-link>, <router-link to="/properties?society=DHA+Lahore" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">DHA Lahore</router-link>, <router-link to="/properties?society=Bahria+Town" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">Bahria Town</router-link>, and <router-link to="/properties?society=Gulberg+Lahore" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">Gulberg</router-link>. Compare average plot rates, calculate <router-link to="/tools?tab=cost-calc" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">construction costs</router-link>, explore <router-link to="/portfolio" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">3D elevations</router-link>, and verify <router-link to="/blog/dha-lahore-building-bylaws-2026" class="text-[#F9BB4F] underline hover:text-amber-300 font-semibold transition-colors">municipal bylaws</router-link>.
+            In-depth analysis of Pakistan's premier housing societies: <router-link to="/properties?society=Lake+City" class="text-[#F4F1E9] underline hover:text-amber-300 font-semibold transition-colors">Lake City</router-link>, <router-link to="/properties?society=DHA+Lahore" class="text-[#F4F1E9] underline hover:text-amber-300 font-semibold transition-colors">DHA Lahore</router-link>, <router-link to="/properties?society=Bahria+Town" class="text-[#F4F1E9] underline hover:text-amber-300 font-semibold transition-colors">Bahria Town</router-link>, and <router-link to="/properties?society=Gulberg+Lahore" class="text-[#F4F1E9] underline hover:text-amber-300 font-semibold transition-colors">Gulberg</router-link>. Compare average plot rates, calculate <router-link to="/tools?tab=cost-calc" class="text-[#F4F1E9] underline hover:text-amber-300 font-semibold transition-colors">construction costs</router-link>, explore <router-link to="/portfolio" class="text-[#F4F1E9] underline hover:text-amber-300 font-semibold transition-colors">3D elevations</router-link>, and verify <router-link to="/blog/dha-lahore-building-bylaws-2026" class="text-[#F4F1E9] underline hover:text-amber-300 font-semibold transition-colors">municipal bylaws</router-link>.
           </p>
         </div>
 
@@ -41,7 +41,7 @@
           <div class="relative h-64 overflow-hidden bg-slate-950">
             <img :src="guide.image" :alt="guide.name" class="w-full h-full object-cover" />
             <div class="absolute top-4 left-4 bg-[#20201D]/85 backdrop-blur-md px-3 py-1.5 rounded-xl text-white font-bold text-xs flex items-center gap-2 border border-white/10">
-              <i class="fa-solid fa-location-dot text-[#F9BB4F]"></i>
+              <i class="fa-solid fa-location-dot text-[#F4F1E9]"></i>
               <span>{{ guide.city }}</span>
             </div>
             <div class="absolute bottom-4 right-4 tecture-btn-gold text-[#20201D] font-black text-xs px-3.5 py-1.5 rounded-xl shadow-lg flex items-center gap-1.5">
@@ -57,7 +57,7 @@
               <h2 class="text-2xl font-black text-slate-900 dark:text-white leading-tight">
                 {{ guide.name }}
               </h2>
-              <p class="text-xs font-bold text-[#B87D14] dark:text-[#F9BB4F]">
+              <p class="text-xs font-bold text-[#5E584F] dark:text-[#F4F1E9]">
                 {{ guide.tagline }}
               </p>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
@@ -87,7 +87,7 @@
             <!-- Amenities Ratings Grid -->
             <div class="space-y-2">
               <h3 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-1.5">
-                <i class="fa-solid fa-list-check text-[#F9BB4F]"></i>
+                <i class="fa-solid fa-list-check text-[#F4F1E9]"></i>
                 <span>Neighborhood Amenities Rating</span>
               </h3>
               <div class="grid grid-cols-2 gap-2 text-xs">
@@ -97,18 +97,18 @@
                   class="p-2.5 rounded-xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between font-bold"
                 >
                   <span class="text-slate-700 dark:text-slate-300 flex items-center gap-2 truncate">
-                    <i :class="amenity.icon + ' text-[#F9BB4F] text-xs shrink-0'"></i>
+                    <i :class="amenity.icon + ' text-[#F4F1E9] text-xs shrink-0'"></i>
                     <span class="truncate">{{ amenity.name }}</span>
                   </span>
-                  <span class="text-[#B87D14] dark:text-[#F9BB4F] font-black ml-1 shrink-0">{{ amenity.rating }}</span>
+                  <span class="text-[#5E584F] dark:text-[#F4F1E9] font-black ml-1 shrink-0">{{ amenity.rating }}</span>
                 </div>
               </div>
             </div>
 
             <!-- Municipal Bylaws Hint -->
-            <div class="p-3.5 rounded-2xl bg-[#F9BB4F]/10 border border-[#F9BB4F]/30 text-slate-800 dark:text-slate-200 text-xs leading-relaxed font-medium">
+            <div class="p-3.5 rounded-2xl bg-[#F4F1E9]/10 border border-[#F4F1E9]/30 text-slate-800 dark:text-slate-200 text-xs leading-relaxed font-medium">
               <strong class="font-bold flex items-center gap-1.5 mb-1 text-slate-900 dark:text-white">
-                <i class="fa-solid fa-file-contract text-[#F9BB4F]"></i>
+                <i class="fa-solid fa-file-contract text-[#F4F1E9]"></i>
                 <span>Architectural &amp; Bylaws Summary:</span>
               </strong>
               <span>{{ guide.bylawsSummary }}</span>
@@ -128,14 +128,14 @@
                   to="/tools?tab=cost-calc" 
                   class="p-2.5 rounded-full tecture-btn-outline transition-colors flex items-center justify-center gap-1.5"
                 >
-                  <i class="fa-solid fa-calculator text-[#F9BB4F]"></i>
+                  <i class="fa-solid fa-calculator text-[#F4F1E9]"></i>
                   <span>Cost Calculator</span>
                 </router-link>
                 <router-link 
                   to="/portfolio" 
                   class="p-2.5 rounded-full tecture-btn-outline transition-colors flex items-center justify-center gap-1.5"
                 >
-                  <i class="fa-solid fa-cubes text-[#F9BB4F]"></i>
+                  <i class="fa-solid fa-cubes text-[#F4F1E9]"></i>
                   <span>3D Elevations</span>
                 </router-link>
               </div>
