@@ -150,7 +150,7 @@
             <!-- WORK WITH US + DROPDOWN -->
             <div class="relative group py-2 whitespace-nowrap">
               <router-link 
-                to="/tools" 
+                to="/work-with-us/full-service" 
                 class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors uppercase cursor-pointer whitespace-nowrap"
                 active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
               >
@@ -158,23 +158,41 @@
                 <span class="text-[#9C7A4C] dark:text-[#F9E6B3] font-semibold">+</span>
               </router-link>
 
-              <div class="absolute left-0 top-full hidden group-hover:block w-64 bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] rounded-2xl shadow-2xl py-3 border border-[#E2D8C5] dark:border-white/10 z-50 text-xs normal-case tracking-normal">
-                <router-link to="/tools" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 font-bold flex items-center gap-3">
-                  <i class="fa-solid fa-calculator text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
-                  <span>Construction Cost Calculator</span>
-                </router-link>
-                <router-link to="/properties" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 font-bold flex items-center gap-3">
-                  <i class="fa-solid fa-house text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
-                  <span>Verified Properties</span>
-                </router-link>
-                <router-link to="/area-guides" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 font-bold flex items-center gap-3">
-                  <i class="fa-solid fa-map-location-dot text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
-                  <span>Area &amp; Bylaw Guides</span>
-                </router-link>
-                <router-link to="/case-studies" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 font-bold flex items-center gap-3">
-                  <i class="fa-solid fa-building-columns text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
-                  <span>Case Studies</span>
-                </router-link>
+              <div class="absolute left-1/2 top-full hidden group-hover:block w-[560px] max-w-[92vw] -translate-x-1/2 bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] rounded-2xl shadow-2xl p-4 border border-[#E2D8C5] dark:border-white/10 z-50 text-xs normal-case tracking-normal">
+                <div class="grid grid-cols-2 gap-3">
+                  <router-link to="/work-with-us/full-service" class="group/card block overflow-hidden rounded-xl p-2 hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
+                    <div class="aspect-[5/3] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
+                      <img src="/images/portfolio/interior_render_04.webp" alt="Full-Service Design" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
+                    </div>
+                    <span class="mt-2.5 block font-display text-base font-normal text-[#20201D] dark:text-[#F6F2EA]">Full-Service Design</span>
+                    <span class="mt-0.5 block text-[11px] leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">End-to-end architecture &amp; turnkey interior delivery.</span>
+                  </router-link>
+                  <router-link to="/tools" class="group/card block overflow-hidden rounded-xl p-2 hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
+                    <div class="aspect-[5/3] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
+                      <img src="/images/portfolio/VA.webp" alt="Construction Cost Tools" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
+                    </div>
+                    <span class="mt-2.5 block font-display text-base font-normal text-[#20201D] dark:text-[#F6F2EA]">Construction &amp; Cost Tools</span>
+                    <span class="mt-0.5 block text-[11px] leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">2026 grey structure &amp; finishing calculators.</span>
+                  </router-link>
+                  <router-link to="/area-guides" class="group/card block overflow-hidden rounded-xl p-2 hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
+                    <div class="aspect-[5/3] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
+                      <img src="/images/portfolio/D.webp" alt="Area & Bylaw Guides" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
+                    </div>
+                    <span class="mt-2.5 block font-display text-base font-normal text-[#20201D] dark:text-[#F6F2EA]">Area &amp; Bylaw Guides</span>
+                    <span class="mt-0.5 block text-[11px] leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">DHA, Bahria &amp; LDA building regulations across Lahore.</span>
+                  </router-link>
+                  <div class="flex flex-col justify-center gap-2 rounded-xl bg-[#F6F2EA]/70 dark:bg-[#20201D]/60 p-3">
+                    <span class="text-[10px] font-medium uppercase tracking-[0.2em] text-[#9C7A4C] dark:text-[#F9E6B3]">Explore More</span>
+                    <router-link to="/properties" class="flex items-center gap-2.5 py-1.5 font-semibold hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3] transition-colors">
+                      <i class="fa-solid fa-house w-4 text-center text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
+                      <span>Verified Properties</span>
+                    </router-link>
+                    <router-link to="/case-studies" class="flex items-center gap-2.5 py-1.5 font-semibold hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3] transition-colors">
+                      <i class="fa-solid fa-building-columns w-4 text-center text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
+                      <span>Completed Case Studies</span>
+                    </router-link>
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -325,6 +343,7 @@ const selectLang = (langCode) => {
 }
 
 const mobileNavLinks = [
+  { name: 'WORK WITH US (FULL-SERVICE)', path: '/work-with-us/full-service', iconClass: 'fa-solid fa-gem' },
   { name: 'ARCHITECTURAL & INTERIOR SERVICES', path: '/services', iconClass: 'fa-solid fa-compass-drafting' },
   { name: 'FEATURED 3D PORTFOLIO & ELEVATIONS', path: '/portfolio', iconClass: 'fa-solid fa-cubes' },
   { name: '2026 CONSTRUCTION COST ESTIMATOR', path: '/tools?tab=cost-calc', iconClass: 'fa-solid fa-calculator' },

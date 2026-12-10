@@ -1,205 +1,165 @@
 <template>
-  <div class="py-12 space-y-16 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
-    
-    <!-- Hero Header (Tecture Architectural Style) -->
-    <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
-        <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9E6B3]/15 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="bg-transparent text-[#20201D] dark:text-[#F6F2EA] font-sans transition-colors duration-300">
 
-        <div class="max-w-3xl space-y-4 relative z-10">
-          <span class="tecture-tag text-[#F9E6B3] inline-flex items-center gap-1.5">
-            <i class="fa-solid fa-compass-drafting text-[#F9E6B3]"></i> H&amp;Q Architecture &amp; Design Knowledge Base
-          </span>
-          <h1 class="text-4xl sm:text-5xl font-black tracking-tight leading-tight">
-            Architectural &amp; <span class="text-gradient-gold">Interior Editorial Guides</span>
-          </h1>
-          <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-            In-depth, architect-written guides on 5 Marla to 1 Kanal floor plans, DHA &amp; Bahria Town building bylaws, 4K 3D visualization, luxury kitchen &amp; bedroom interiors, and 2026 construction cost planning.
-          </p>
-        </div>
-      </div>
+    <!-- Centered Editorial Page Header (sadesigns.com.pk/blog style) -->
+    <section class="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8 pb-12 pt-16 text-center md:pt-24">
+      <span class="block text-[0.7rem] font-medium uppercase tracking-[0.22em] text-[#6B655C] dark:text-[#A49C8F]">
+        Journal
+      </span>
+      <h1 class="mx-auto mt-5 max-w-4xl font-display text-4xl font-normal leading-[1.05] text-[#20201D] dark:text-[#F6F2EA] sm:text-6xl md:text-7xl">
+        Notes on design
+      </h1>
+      <p class="mx-auto mt-6 max-w-xl text-base leading-relaxed text-[#6B655C] dark:text-[#A49C8F] md:text-lg">
+        Thoughts on timeless interiors, contemporary architecture, DHA &amp; LDA bylaws, and the materials behind our work.
+      </p>
     </section>
 
-    <!-- Search & Filter Bar -->
-    <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-      <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-4">
-        
-        <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-          <!-- Real-Time Search Bar -->
-          <div class="w-full md:w-96 relative">
-            <input 
-              v-model="searchQuery" 
-              type="text" 
-              placeholder="Search topics (e.g., 5 Marla, DHA Phase 6, Travertine, Cost)..."
-              class="w-full pl-10 pr-4 py-3 rounded-2xl border border-slate-300 dark:border-white/10 bg-slate-50 dark:bg-[#2A2723] text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 text-xs focus:outline-none focus:border-[#F9E6B3] focus:ring-2 focus:ring-[#F9E6B3]/20 font-medium"
-            />
-            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-slate-400 text-xs"></i>
-          </div>
+    <!-- Filter Toolbar, Uniform 3-Column Grid & Circular Pagination -->
+    <section class="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8 pb-20 md:pb-28">
+      <div id="journal-grid" class="scroll-mt-28">
 
-          <!-- Total Count Badge -->
-          <span class="text-xs font-bold text-slate-600 dark:text-slate-400">
-            Showing <strong class="text-[#5E584F] dark:text-[#F9E6B3]">{{ filteredPosts.length }}</strong> Architecture Guides (Page {{ currentPage }} of {{ totalPages || 1 }})
-          </span>
-        </div>
-
-        <!-- Category Pills -->
-        <div class="flex flex-wrap gap-2 pt-2 border-t border-[#E2D8C5] dark:border-white/10">
-          <button 
-            v-for="cat in categories" 
-            :key="cat"
-            @click="selectCategory(cat)"
-            :class="[
-              'px-4 py-2 rounded-full text-xs font-bold transition-all uppercase cursor-pointer border tracking-wider',
-              selectedCat === cat 
-                ? 'tecture-btn-gold shadow-md border-[#F9E6B3]' 
-                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3]'
-            ]"
-          >
-            {{ cat }}
-          </button>
-        </div>
-
-      </div>
-
-      <!-- Google AdSense Policy-Compliant Banner -->
-      <AdSenseUnit format="horizontal" />
-    </section>
-
-    <!-- 2,000+ Articles Grid -->
-    <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div v-if="paginatedPosts.length > 0" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <article 
-          v-for="post in paginatedPosts" 
-          :key="post.id"
-          class="group rounded-3xl overflow-hidden tecture-card text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3] hover:shadow-2xl transition-all duration-300 flex flex-col justify-between"
-        >
-          <div>
-            <div class="relative h-56 overflow-hidden bg-black">
-              <img :src="post.image" :alt="post.title" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
-              <div class="absolute top-4 left-4 px-3 py-1 rounded-full tecture-btn-gold text-[10px] shadow">
-                {{ post.category }}
-              </div>
-            </div>
-            <div class="p-6 space-y-3">
-              <div class="text-xs text-slate-500 dark:text-slate-400 font-semibold flex items-center justify-between">
-                <span><i class="fa-solid fa-calendar text-[#F9E6B3] mr-1"></i> {{ post.date }}</span>
-                <span><i class="fa-solid fa-clock text-amber-500 mr-1"></i> {{ post.readTime }}</span>
-              </div>
-              <h3 class="text-base font-extrabold group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors leading-snug line-clamp-2">{{ post.title }}</h3>
-              <p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-3 leading-relaxed font-medium">{{ post.excerpt }}</p>
-            </div>
-          </div>
-
-          <div class="px-6 pb-6 pt-3 border-t border-[#E2D8C5] dark:border-white/10 flex items-center justify-between gap-2">
-            <router-link 
-              :to="`/blog/${post.slug}`" 
-              class="text-xs font-extrabold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1.5"
+        <!-- Category Filter Pills & Search Toolbar -->
+        <div class="mb-12 flex flex-col gap-5 border-b border-[#E2D8C5] dark:border-white/10 pb-6 lg:flex-row lg:items-center lg:justify-between">
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              v-for="cat in categories"
+              :key="cat"
+              type="button"
+              @click="selectCategory(cat)"
+              :class="[
+                'cursor-pointer rounded-full border px-5 py-2 text-[0.72rem] font-medium uppercase tracking-[0.16em] transition-all duration-300',
+                selectedCat === cat
+                  ? 'border-[#20201D] bg-[#20201D] text-[#F6F2EA] dark:border-[#F9E6B3] dark:bg-[#F9E6B3] dark:text-[#20201D]'
+                  : 'border-[#E2D8C5] dark:border-white/15 bg-transparent text-[#6B655C] dark:text-[#A49C8F] hover:border-[#20201D] hover:text-[#20201D] dark:hover:border-[#F9E6B3] dark:hover:text-[#F6F2EA]'
+              ]"
             >
-              <span>Read Full Guide</span>
-              <i class="fa-solid fa-arrow-right text-xs"></i>
-            </router-link>
-
-            <div class="flex items-center gap-1.5">
-              <button
-                type="button"
-                @click="openWhatsApp('923416887454', `Hello H&Q Design Services! I would like a consultation regarding: ${post.title} (https://www.hqdesignservices.com/blog/${post.slug})`)"
-                class="w-7 h-7 rounded-lg flex items-center justify-center bg-[#20201D] hover:bg-[#38291F] text-white text-xs transition-colors cursor-pointer border-0"
-                title="Consult on WhatsApp"
-              >
-                <i class="fa-brands fa-whatsapp"></i>
-              </button>
-              <a 
-                :href="'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://www.hqdesignservices.com/blog/' + post.slug)"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-7 h-7 rounded-lg flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white text-xs transition-colors"
-                title="Share to Facebook Page"
-              >
-                <i class="fa-brands fa-facebook-f"></i>
-              </a>
-              <a 
-                :href="buildPinterestShareUrl(post, 'https://www.hqdesignservices.com/blog/' + post.slug)"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-7 h-7 rounded-lg flex items-center justify-center bg-red-600 hover:bg-red-500 text-white text-xs transition-colors"
-                title="Pin on Pinterest"
-              >
-                <i class="fa-brands fa-pinterest-p"></i>
-              </a>
-            </div>
+              {{ cat }}
+            </button>
           </div>
-        </article>
-      </div>
 
-      <!-- No Results State -->
-      <div v-else class="text-center py-16 tecture-card rounded-3xl border border-[#E2D8C5] dark:border-white/10 p-8 shadow-sm">
-        <i class="fa-solid fa-magnifying-glass text-4xl text-[#F9E6B3] mb-3"></i>
-        <h3 class="text-lg font-bold text-slate-900 dark:text-white">No architecture guides found matching "{{ searchQuery }}"</h3>
-        <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Try searching for keywords like "5 Marla", "10 Marla Spanish", "DHA", "Interior", "Bylaws", or reset filter.</p>
-        <button @click="searchQuery = ''; selectedCat = 'All'" class="mt-4 px-5 py-2.5 tecture-btn-gold text-xs rounded-full cursor-pointer">
-          Reset All Filters
-        </button>
-      </div>
-    </section>
+          <div class="relative flex items-center lg:w-72">
+            <i class="fa-solid fa-magnifying-glass pointer-events-none absolute left-3.5 text-xs text-[#A49C8F]"></i>
+            <input
+              v-model="searchQuery"
+              type="search"
+              placeholder="Search articles…"
+              @input="currentPage = 1"
+              class="w-full rounded-full border border-[#E2D8C5] dark:border-white/15 bg-transparent py-2.5 pl-9 pr-4 text-sm text-[#20201D] dark:text-[#F6F2EA] outline-none transition-colors placeholder:text-[#A49C8F] focus:border-[#20201D] dark:focus:border-[#F9E6B3]"
+            />
+          </div>
+        </div>
 
-    <!-- Smart Sliding Pagination Bar for 2,000+ Articles -->
-    <section v-if="totalPages > 1" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-center items-center gap-2">
-      <!-- First Page -->
-      <button 
-        @click="goToPage(1)" 
-        :disabled="currentPage === 1"
-        class="px-3.5 py-2.5 rounded-full border border-[#E2D8C5] dark:border-white/10 bg-white dark:bg-[#2A2723] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9E6B3] hover:text-[#20201D] transition-colors cursor-pointer"
-        title="First Page"
-      >
-        <i class="fa-solid fa-angles-left"></i>
-      </button>
-
-      <!-- Prev Page -->
-      <button 
-        @click="goToPage(currentPage - 1)" 
-        :disabled="currentPage === 1"
-        class="px-4 py-2.5 rounded-full border border-[#E2D8C5] dark:border-white/10 bg-white dark:bg-[#2A2723] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9E6B3] hover:text-[#20201D] transition-colors cursor-pointer"
-      >
-        ← Prev
-      </button>
-
-      <!-- Page Numbers with Sliding Window & Ellipses -->
-      <div class="flex items-center gap-1.5">
-        <template v-for="page in visiblePages" :key="page">
-          <span v-if="page === '...'" class="px-2 text-xs font-bold text-slate-400">...</span>
-          <button 
-            v-else
-            @click="goToPage(page)"
-            :class="[
-              'w-9 h-9 rounded-full text-xs font-extrabold transition-all cursor-pointer shrink-0 border',
-              currentPage === page 
-                ? 'tecture-btn-gold shadow-md border-[#F9E6B3] scale-105' 
-                : 'bg-white dark:bg-[#2A2723] border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-300 hover:border-[#F9E6B3]'
-            ]"
+        <!-- Uniform 3-Column Editorial Article Grid -->
+        <div v-if="paginatedPosts.length > 0" class="grid grid-cols-1 gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+          <article
+            v-for="(post, idx) in paginatedPosts"
+            :key="post.id"
           >
-            {{ page }}
+            <router-link :to="`/blog/${post.slug}`" class="group block">
+              <div class="relative aspect-[16/11] overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723]">
+                <img
+                  :src="post.image"
+                  :alt="post.title"
+                  :loading="idx < 3 ? 'eager' : 'lazy'"
+                  decoding="async"
+                  @error="onImgError"
+                  class="h-full w-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
+                />
+              </div>
+
+              <div class="mt-5">
+                <div class="flex items-center gap-3 text-[0.68rem] font-medium uppercase tracking-[0.2em]">
+                  <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">{{ post.category }}</span>
+                  <span class="text-[#A49C8F]">·</span>
+                  <span class="text-[#6B655C] dark:text-[#A49C8F]">{{ post.readTime }}</span>
+                </div>
+
+                <h2 class="mt-3 font-display text-xl font-normal leading-snug text-[#20201D] dark:text-[#F6F2EA] md:text-2xl">
+                  <span class="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat pb-0.5 transition-[background-size] duration-500 group-hover:bg-[length:100%_1px]">
+                    {{ post.title }}
+                  </span>
+                </h2>
+
+                <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
+                  {{ post.excerpt }}
+                </p>
+
+                <div class="mt-4 text-xs uppercase tracking-[0.18em] text-[#A49C8F]">
+                  {{ post.date }}
+                </div>
+              </div>
+            </router-link>
+          </article>
+        </div>
+
+        <!-- Empty State -->
+        <div v-else class="border border-[#E2D8C5] dark:border-white/10 bg-[#EFE7D9]/40 dark:bg-[#2A2723] py-16 px-6 text-center">
+          <i class="fa-solid fa-magnifying-glass mb-3 text-2xl text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
+          <h3 class="font-display text-2xl font-normal text-[#20201D] dark:text-[#F6F2EA]">
+            No guides found matching “{{ searchQuery }}”
+          </h3>
+          <p class="mx-auto mt-2 max-w-md text-sm text-[#6B655C] dark:text-[#A49C8F]">
+            Try searching for “5 Marla”, “10 Marla”, “DHA Phase 6”, “Interior”, or reset filters to browse all architecture notes.
+          </p>
+          <button
+            type="button"
+            @click="searchQuery = ''; selectedCat = 'All'; currentPage = 1"
+            class="tecture-btn-gold mt-6 cursor-pointer rounded-full px-6 py-2.5 text-xs"
+          >
+            Reset Filters
           </button>
-        </template>
+        </div>
+
+        <!-- Circular Editorial Pagination Bar -->
+        <nav
+          v-if="totalPages > 1"
+          aria-label="Journal pagination"
+          class="mt-16 flex flex-wrap items-center justify-center gap-2"
+        >
+          <button
+            type="button"
+            @click="goToPage(currentPage - 1)"
+            :disabled="currentPage === 1"
+            aria-label="Previous page"
+            class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 text-xs text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#20201D] hover:text-[#20201D] dark:hover:border-[#F9E6B3] dark:hover:text-[#F6F2EA] disabled:cursor-not-allowed disabled:opacity-30"
+          >
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <template v-for="page in visiblePages" :key="page">
+            <span v-if="page === '...'" class="px-2 text-xs text-[#A49C8F]">…</span>
+            <button
+              v-else
+              type="button"
+              @click="goToPage(page)"
+              :class="[
+                'flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-xs font-medium transition-colors',
+                currentPage === page
+                  ? 'bg-[#20201D] text-[#F6F2EA] dark:bg-[#F9E6B3] dark:text-[#20201D]'
+                  : 'border border-[#E2D8C5] dark:border-white/15 text-[#6B655C] dark:text-[#A49C8F] hover:border-[#20201D] hover:text-[#20201D] dark:hover:border-[#F9E6B3] dark:hover:text-[#F6F2EA]'
+              ]"
+            >
+              {{ page }}
+            </button>
+          </template>
+
+          <button
+            type="button"
+            @click="goToPage(currentPage + 1)"
+            :disabled="currentPage === totalPages"
+            aria-label="Next page"
+            class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 text-xs text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#20201D] hover:text-[#20201D] dark:hover:border-[#F9E6B3] dark:hover:text-[#F6F2EA] disabled:cursor-not-allowed disabled:opacity-30"
+          >
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </nav>
+
       </div>
 
-      <!-- Next Page -->
-      <button 
-        @click="goToPage(currentPage + 1)" 
-        :disabled="currentPage === totalPages"
-        class="px-4 py-2.5 rounded-full border border-[#E2D8C5] dark:border-white/10 bg-white dark:bg-[#2A2723] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9E6B3] hover:text-[#20201D] transition-colors cursor-pointer"
-      >
-        Next →
-      </button>
-
-      <!-- Last Page -->
-      <button 
-        @click="goToPage(totalPages)" 
-        :disabled="currentPage === totalPages"
-        class="px-3.5 py-2.5 rounded-full border border-[#E2D8C5] dark:border-white/10 bg-white dark:bg-[#2A2723] text-xs font-bold disabled:opacity-40 disabled:cursor-not-allowed hover:bg-[#F9E6B3] hover:text-[#20201D] transition-colors cursor-pointer"
-        title="Last Page"
-      >
-        <i class="fa-solid fa-angles-right"></i>
-      </button>
+      <!-- AdSense Banner Integrated Below Grid -->
+      <div class="mt-16">
+        <AdSenseUnit format="horizontal" />
+      </div>
     </section>
 
     <!-- Comprehensive Internal Linking Network -->
@@ -213,20 +173,18 @@ import { ref, computed } from 'vue'
 import { allBlogs } from '../data/blogData.js'
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import AdSenseUnit from '../components/AdSenseUnit.vue'
-import { openWhatsApp } from '../utils/whatsapp.js'
-import { buildPinterestShareUrl } from '../utils/pinterest.js'
 
 const searchQuery = ref('')
 const selectedCat = ref('All')
 const currentPage = ref(1)
-const itemsPerPage = 12
+const itemsPerPage = 9
 
 const categories = [
-  'All', 
-  'House Sizes & Layout Plans', 
-  'Architectural Styles & 3D', 
-  'Luxury Interior Design', 
-  'Housing Societies & Bylaws', 
+  'All',
+  'House Sizes & Layout Plans',
+  'Architectural Styles & 3D',
+  'Luxury Interior Design',
+  'Housing Societies & Bylaws',
   '2026 Construction Rates & Costs'
 ]
 
@@ -238,8 +196,20 @@ const selectCategory = (cat) => {
 const goToPage = (page) => {
   if (page >= 1 && page <= totalPages.value) {
     currentPage.value = page
-    window.scrollTo({ top: 350, behavior: 'smooth' })
+    const el = document.getElementById('journal-grid')
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    } else {
+      window.scrollTo({ top: 280, behavior: 'smooth' })
+    }
   }
+}
+
+const onImgError = (e) => {
+  const img = e?.target
+  if (!img || img.dataset.fallbackApplied) return
+  img.dataset.fallbackApplied = '1'
+  img.src = '/images/portfolio/hero_landmark_building.webp'
 }
 
 const filteredPosts = computed(() => {
@@ -255,7 +225,7 @@ const filteredPosts = computed(() => {
       return matchesCat
     }
 
-    const matchesSearch = p.title.toLowerCase().includes(rawQuery) || 
+    const matchesSearch = p.title.toLowerCase().includes(rawQuery) ||
                           p.excerpt.toLowerCase().includes(rawQuery) ||
                           (p.keyword && p.keyword.toLowerCase().includes(rawQuery))
     return matchesCat && matchesSearch

@@ -3,6 +3,7 @@ import Home from '../views/Home.vue'
 
 const About = () => import('../views/About.vue')
 const Services = () => import('../views/Services.vue')
+const WorkWithUs = () => import('../views/WorkWithUs.vue')
 const Portfolio = () => import('../views/Portfolio.vue')
 const CaseStudies = () => import('../views/CaseStudies.vue')
 const Blog = () => import('../views/Blog.vue')
@@ -125,6 +126,17 @@ const routes = [
       title: 'Architectural, 3D Elevation & Interior Design Services',
       description: 'Full-scope architectural design services, luxury interior design, 3D rendering, commercial office fitouts, and complete home renovation in Lahore.',
       keywords: 'Architectural Design Services, Interior Design Services, Best Interior Designer in Lahore, Commercial Interior Design Lahore, Renovation Services Lahore, 3D Rendering Services, Office Interior Design Lahore, Retail Interior Design, Villa Interior Design'
+    }
+  },
+  {
+    path: '/work-with-us/full-service',
+    alias: ['/work-with-us'],
+    name: 'WorkWithUs',
+    component: WorkWithUs,
+    meta: {
+      title: 'Full-Service Architectural & Interior Design - Lahore',
+      description: 'End-to-end architectural planning, luxury interior design, 4K visualization, and turnkey delivery handled by one studio in Lahore.',
+      keywords: 'Full-Service Architecture Lahore, Turnkey Interior Design Pakistan, H&Q Design Services, DHA Lahore Architects'
     }
   },
   {
