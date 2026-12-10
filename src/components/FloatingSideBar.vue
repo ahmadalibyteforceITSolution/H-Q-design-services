@@ -11,7 +11,7 @@
         @click="isOpen = !isOpen"
         :title="isOpen ? 'Collapse Quick Bar' : 'Expand Quick Bar'"
         aria-label="Toggle Quick Contact Bar"
-        class="w-7 h-11 bg-[#20201D] text-white flex items-center justify-center rounded-l-xl shadow-2xl border-l border-t border-b border-white/15 hover:bg-[#F4F1E9] hover:text-[#20201D] transition-colors cursor-pointer text-xs focus:outline-none"
+        class="w-7 h-11 bg-[#20201D] text-white flex items-center justify-center rounded-l-xl shadow-2xl border-l border-t border-b border-white/15 hover:bg-[#F9E6B3] hover:text-[#20201D] transition-colors cursor-pointer text-xs focus:outline-none"
       >
         <i 
           class="fa-solid transition-transform duration-300 text-xs" 
@@ -25,7 +25,7 @@
         <!-- 1. Contact Us Button -->
         <button 
           @click="$emit('open-start-project')"
-          class="group relative w-full bg-[#F4F1E9] hover:bg-[#E8E3D6] text-[#20201D] py-5 flex flex-col items-center justify-center transition-colors cursor-pointer focus:outline-none font-bold"
+          class="group relative w-full bg-[#F9E6B3] hover:bg-[#F2D99B] text-[#20201D] py-5 flex flex-col items-center justify-center transition-colors cursor-pointer focus:outline-none font-bold"
           title="Contact Us / Book Consultation"
         >
           <i class="fa-regular fa-envelope text-base sm:text-lg mb-2 group-hover:scale-110 transition-transform"></i>
@@ -35,7 +35,7 @@
 
           <!-- Tooltip -->
           <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15 flex items-center gap-1.5">
-            <i class="fa-solid fa-calendar-check text-[#F4F1E9]"></i>
+            <i class="fa-solid fa-calendar-check text-[#F9E6B3]"></i>
             <span>Schedule Architectural Consultation</span>
           </div>
         </button>
@@ -106,7 +106,7 @@
         >
           <i class="fa-brands fa-whatsapp group-hover:scale-110 transition-transform"></i>
           <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15 flex items-center gap-1.5">
-            <i class="fa-brands fa-whatsapp text-[#F4F1E9]"></i>
+            <i class="fa-brands fa-whatsapp text-[#F9E6B3]"></i>
             <span>WhatsApp 0341-6887454</span>
           </div>
         </a>
@@ -168,7 +168,7 @@
         aria-label="Call H&Q Studio"
       >
         <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-xs">
-          <i class="fa-solid fa-phone text-[#F4F1E9]"></i>
+          <i class="fa-solid fa-phone text-[#F9E6B3]"></i>
         </div>
         <span>Call</span>
       </a>
@@ -178,11 +178,11 @@
         href="https://api.whatsapp.com/send/?phone=923416887454&amp;text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&amp;type=phone_number&amp;app_absent=0" 
         target="_blank" 
         rel="noopener noreferrer"
-        class="flex flex-col items-center gap-1 text-[10px] font-bold text-[#F4F1E9] hover:text-[#F4F1E9]"
+        class="flex flex-col items-center gap-1 text-[10px] font-bold text-[#F9E6B3] hover:text-[#F9E6B3]"
         aria-label="WhatsApp Desk"
       >
         <div class="w-8 h-8 rounded-full bg-[#20201D]/20 flex items-center justify-center text-xs">
-          <i class="fa-brands fa-whatsapp text-[#F4F1E9]"></i>
+          <i class="fa-brands fa-whatsapp text-[#F9E6B3]"></i>
         </div>
         <span>WhatsApp</span>
       </a>
@@ -190,7 +190,7 @@
       <!-- Center Action: Consultation CTA -->
       <button 
         @click="$emit('open-start-project')"
-        class="px-4 py-2 rounded-full tecture-btn-gold text-[11px] font-black shadow-lg flex items-center gap-1.5 cursor-pointer -mt-4 border border-[#F4F1E9]/40"
+        class="px-4 py-2 rounded-full tecture-btn-gold text-[11px] font-black shadow-lg flex items-center gap-1.5 cursor-pointer -mt-4 border border-[#F9E6B3]/40"
       >
         <i class="fa-solid fa-pen-ruler text-xs"></i>
         <span>Book Design</span>

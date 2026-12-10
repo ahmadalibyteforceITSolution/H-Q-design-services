@@ -3,11 +3,11 @@
     
     <!-- Breadcrumb -->
     <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 font-bold">
-      <router-link to="/" class="hover:text-[#5E584F] dark:hover:text-[#F4F1E9] flex items-center gap-1 transition-colors">
+      <router-link to="/" class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] flex items-center gap-1 transition-colors">
         <i class="fa-solid fa-house text-[10px]"></i> Home
       </router-link>
       <span>/</span>
-      <router-link to="/blog" class="hover:text-[#5E584F] dark:hover:text-[#F4F1E9] transition-colors">Architectural Guides</router-link>
+      <router-link to="/blog" class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors">Architectural Guides</router-link>
       <span>/</span>
       <span class="text-slate-900 dark:text-white font-extrabold truncate">{{ activePost.title }}</span>
     </nav>
@@ -18,7 +18,7 @@
         <span class="px-3.5 py-1 rounded-full text-xs font-black tecture-btn-gold uppercase tracking-wider">
           {{ activePost.category }}
         </span>
-        <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#F4F1E9]/15 text-[#5E584F] dark:text-[#F4F1E9] border border-[#F4F1E9]/30">
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30">
           <i class="fa-solid fa-circle-check mr-1 text-[10px]"></i> PCATP Verified
         </span>
       </div>
@@ -26,13 +26,13 @@
         {{ activePost.title }}
       </h1>
       <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 dark:text-slate-400 border-b border-[#E2D8C5] dark:border-white/10 pb-4 font-semibold">
-        <span><i class="fa-solid fa-user-tie text-[#F4F1E9] mr-1"></i> By H&amp;Q Chief Architect</span>
+        <span><i class="fa-solid fa-user-tie text-[#F9E6B3] mr-1"></i> By H&amp;Q Chief Architect</span>
         <span>•</span>
-        <span><i class="fa-solid fa-calendar text-[#F4F1E9] mr-1"></i> {{ activePost.date }}</span>
+        <span><i class="fa-solid fa-calendar text-[#F9E6B3] mr-1"></i> {{ activePost.date }}</span>
         <span>•</span>
         <span><i class="fa-solid fa-clock text-amber-500 mr-1"></i> {{ activePost.readTime }}</span>
         <span>•</span>
-        <span><i class="fa-solid fa-location-dot text-[#F4F1E9] mr-1"></i> DHA Studio, Lahore</span>
+        <span><i class="fa-solid fa-location-dot text-[#F9E6B3] mr-1"></i> DHA Studio, Lahore</span>
       </div>
     </div>
 
@@ -40,7 +40,7 @@
     <div class="rounded-3xl overflow-hidden border border-[#E2D8C5] dark:border-white/10 h-80 sm:h-[440px] lg:h-[540px] shadow-2xl relative group bg-black">
       <img :src="activePost.image" :alt="activePost.title" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
       <div class="absolute bottom-4 left-4 bg-[#20201D]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-white text-xs font-bold border border-white/20 flex items-center gap-1.5 shadow-xl">
-        <i class="fa-solid fa-camera text-[#F4F1E9]"></i> H&amp;Q 4K Architectural Visualization
+        <i class="fa-solid fa-camera text-[#F9E6B3]"></i> H&amp;Q 4K Architectural Visualization
       </div>
     </div>
 
@@ -54,7 +54,7 @@
         <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 p-5 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-md">
           <div class="space-y-1">
             <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-800 dark:text-slate-200 flex items-center gap-2">
-              <i class="fa-solid fa-share-nodes text-[#F4F1E9]"></i> Share This Architectural Guide
+              <i class="fa-solid fa-share-nodes text-[#F9E6B3]"></i> Share This Architectural Guide
             </h4>
             <p class="text-xs text-slate-600 dark:text-slate-400 font-medium">Help overseas Pakistanis and home builders calculate realistic construction costs.</p>
           </div>
@@ -136,38 +136,38 @@
         <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 space-y-4 shadow-sm">
           <div class="flex items-center justify-between">
             <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-1.5">
-              <i class="fa-solid fa-tags text-[#F4F1E9]"></i>
+              <i class="fa-solid fa-tags text-[#F9E6B3]"></i>
               <span>Related Architectural Topics &amp; Cost Benchmarks</span>
             </h4>
-            <router-link to="/keywords-directory" class="text-xs font-bold text-[#5E584F] dark:text-[#F4F1E9] hover:underline flex items-center gap-1">
+            <router-link to="/keywords-directory" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1">
               <span>All 1,000+ Topics</span>
               <i class="fa-solid fa-arrow-right text-[10px]"></i>
             </router-link>
           </div>
           <div class="flex flex-wrap gap-2 text-xs font-semibold">
-            <router-link to="/keywords/5-marla-house-design" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F4F1E9] hover:border-[#F4F1E9] transition-all">
+            <router-link to="/keywords/5-marla-house-design" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
               5 Marla House Design
             </router-link>
-            <router-link to="/keywords/10-marla-spanish-villa" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F4F1E9] hover:border-[#F4F1E9] transition-all">
+            <router-link to="/keywords/10-marla-spanish-villa" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
               10 Marla Spanish Villa
             </router-link>
-            <router-link to="/keywords/1-kanal-house-plan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F4F1E9] hover:border-[#F4F1E9] transition-all">
+            <router-link to="/keywords/1-kanal-house-plan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
               1 Kanal Modern House Plan
             </router-link>
-            <router-link to="/keywords/house-construction-cost-in-pakistan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F4F1E9] hover:border-[#F4F1E9] transition-all">
+            <router-link to="/keywords/house-construction-cost-in-pakistan" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
               House Construction Cost 2026
             </router-link>
-            <router-link to="/keywords/interior-designers-in-lahore" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F4F1E9] hover:border-[#F4F1E9] transition-all">
+            <router-link to="/keywords/interior-designers-in-lahore" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
               Interior Designers in Lahore
             </router-link>
             <router-link to="/tools?tab=cost-calc" class="px-3.5 py-1.5 rounded-full tecture-btn-gold text-[11px] font-bold flex items-center gap-1">
               <i class="fa-solid fa-calculator text-xs"></i>
               <span>Instant Cost Estimator</span>
             </router-link>
-            <router-link to="/portfolio" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F4F1E9] hover:border-[#F4F1E9] transition-all">
+            <router-link to="/portfolio" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
               3D House Elevations
             </router-link>
-            <router-link to="/area-guides" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F4F1E9] hover:border-[#F4F1E9] transition-all">
+            <router-link to="/area-guides" class="px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] hover:border-[#F9E6B3] transition-all">
               Society Bylaws Guide
             </router-link>
           </div>
@@ -181,11 +181,11 @@
         <!-- Architect Consultation Card -->
         <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-5 bg-gradient-to-br from-slate-900 to-[#2A2723] text-white">
           <div class="flex items-center gap-3">
-            <div class="w-12 h-12 rounded-2xl bg-[#F4F1E9]/20 border border-[#F4F1E9]/40 flex items-center justify-center text-[#F4F1E9] text-lg font-black shrink-0">
+            <div class="w-12 h-12 rounded-2xl bg-[#F9E6B3]/20 border border-[#F9E6B3]/40 flex items-center justify-center text-[#F9E6B3] text-lg font-black shrink-0">
               <i class="fa-solid fa-compass-drafting"></i>
             </div>
             <div>
-              <span class="text-[10px] uppercase font-black text-[#F4F1E9] tracking-widest block">PCATP Registered</span>
+              <span class="text-[10px] uppercase font-black text-[#F9E6B3] tracking-widest block">PCATP Registered</span>
               <h3 class="text-base font-black text-white leading-tight">Consult Chief Architect</h3>
             </div>
           </div>
@@ -206,7 +206,7 @@
               href="tel:03416887454" 
               class="w-full py-3 px-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all"
             >
-              <i class="fa-solid fa-phone text-xs text-[#F4F1E9]"></i>
+              <i class="fa-solid fa-phone text-xs text-[#F9E6B3]"></i>
               <span>Call: 0341-6887454</span>
             </a>
           </div>
@@ -227,16 +227,16 @@
             Estimate grey structure and turnkey premium finishing costs for 3, 5, 10 Marla and 1 Kanal plots in Pakistan.
           </p>
           <div class="grid grid-cols-2 gap-2 text-xs font-bold">
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F4F1E9] transition-colors">
+            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F9E6B3] transition-colors">
               5 Marla Cost →
             </router-link>
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F4F1E9] transition-colors">
+            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F9E6B3] transition-colors">
               10 Marla Cost →
             </router-link>
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F4F1E9] transition-colors">
+            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-center hover:border-[#F9E6B3] transition-colors">
               1 Kanal Cost →
             </router-link>
-            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-[#F4F1E9]/15 text-[#5E584F] dark:text-[#F4F1E9] border border-[#F4F1E9]/30 text-center font-extrabold hover:bg-[#F4F1E9]/25 transition-colors">
+            <router-link to="/tools?tab=cost-calc" class="p-2.5 rounded-xl bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30 text-center font-extrabold hover:bg-[#F9E6B3]/25 transition-colors">
               All Sizes Calculator →
             </router-link>
           </div>
@@ -245,7 +245,7 @@
         <!-- Verified Standards & Regulatory Badges -->
         <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm space-y-3">
           <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-2">
-            <i class="fa-solid fa-stamp text-[#F4F1E9]"></i> Architectural Vetting
+            <i class="fa-solid fa-stamp text-[#F9E6B3]"></i> Architectural Vetting
           </h4>
           <ul class="space-y-2 text-xs text-slate-600 dark:text-slate-400">
             <li class="flex items-center gap-2">
@@ -278,9 +278,9 @@
     <div class="space-y-6 pt-10 border-t border-[#E2D8C5] dark:border-white/10">
       <div class="flex items-center justify-between">
         <h3 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white flex items-center gap-2">
-          <i class="fa-solid fa-newspaper text-[#F4F1E9]"></i> Related Architectural Guides
+          <i class="fa-solid fa-newspaper text-[#F9E6B3]"></i> Related Architectural Guides
         </h3>
-        <router-link to="/blog" class="text-xs font-bold text-[#5E584F] dark:text-[#F4F1E9] hover:underline flex items-center gap-1">
+        <router-link to="/blog" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1">
           View All 2,000+ Guides <i class="fa-solid fa-arrow-right text-[10px]"></i>
         </router-link>
       </div>
@@ -289,20 +289,20 @@
           v-for="rel in relatedPosts" 
           :key="rel.id" 
           :to="'/blog/' + rel.slug"
-          class="group p-5 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 hover:border-[#F4F1E9] hover:shadow-xl transition-all flex flex-col justify-between space-y-4"
+          class="group p-5 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3] hover:shadow-xl transition-all flex flex-col justify-between space-y-4"
         >
           <div class="space-y-3">
             <div class="rounded-2xl overflow-hidden h-44 w-full bg-black shadow-inner">
               <img :src="rel.image" :alt="rel.title" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             </div>
-            <span class="text-[10px] font-black text-[#5E584F] dark:text-[#F4F1E9] uppercase tracking-wider block">{{ rel.category }}</span>
-            <h4 class="text-sm font-black text-slate-900 dark:text-white line-clamp-2 group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors leading-snug">
+            <span class="text-[10px] font-black text-[#5E584F] dark:text-[#F9E6B3] uppercase tracking-wider block">{{ rel.category }}</span>
+            <h4 class="text-sm font-black text-slate-900 dark:text-white line-clamp-2 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors leading-snug">
               {{ rel.title }}
             </h4>
           </div>
           <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 pt-3 border-t border-[#E2D8C5] dark:border-white/10">
             <span>{{ rel.date }}</span>
-            <span class="text-[#5E584F] dark:text-[#F4F1E9] font-bold flex items-center gap-1">Read Guide <i class="fa-solid fa-chevron-right text-[9px]"></i></span>
+            <span class="text-[#5E584F] dark:text-[#F9E6B3] font-bold flex items-center gap-1">Read Guide <i class="fa-solid fa-chevron-right text-[9px]"></i></span>
           </div>
         </router-link>
       </div>

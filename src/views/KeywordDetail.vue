@@ -2,18 +2,18 @@
   <div class="space-y-12 pb-24 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     <!-- Top Hero Banner with Dynamic Keyword Info (Tecture Architectural Style) -->
     <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F4F1E9]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9E6B3]/15 rounded-full blur-3xl pointer-events-none"></div>
       
       <div class="max-w-[1440px] mx-auto space-y-6 relative z-10">
         
         <!-- Breadcrumb -->
         <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-400">
-          <router-link to="/" class="hover:text-[#F4F1E9] flex items-center gap-1 transition-colors">
+          <router-link to="/" class="hover:text-[#F9E6B3] flex items-center gap-1 transition-colors">
             <i class="fa-solid fa-house text-[10px]"></i>
             <span>Home</span>
           </router-link>
           <span>/</span>
-          <router-link to="/keywords-directory" class="hover:text-[#F4F1E9] transition-colors">
+          <router-link to="/keywords-directory" class="hover:text-[#F9E6B3] transition-colors">
             Glossary &amp; Directory
           </router-link>
           <span>/</span>
@@ -29,19 +29,19 @@
               <i :class="categoryIcon"></i>
               <span>{{ categoryName }}</span>
             </span>
-            <span v-if="activeCluster" class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#F4F1E9]/15 text-[#F4F1E9] border border-[#F4F1E9]/30 flex items-center gap-1.5 shadow-md">
+            <span v-if="activeCluster" class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#F9E6B3]/15 text-[#F9E6B3] border border-[#F9E6B3]/30 flex items-center gap-1.5 shadow-md">
               <i :class="activeCluster.icon"></i>
               <span>{{ activeCluster.name }} Cluster</span>
             </span>
             <span v-if="activeCluster?.intent" class="px-3.5 py-1 rounded-full text-xs font-semibold bg-white/10 text-slate-200 border border-white/15 flex items-center gap-1">
-              <i class="fa-solid fa-bullseye text-[10px] text-[#F4F1E9]"></i>
+              <i class="fa-solid fa-bullseye text-[10px] text-[#F9E6B3]"></i>
               <span>Intent: {{ activeCluster.intent }}</span>
             </span>
             <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30 flex items-center gap-1">
               <i class="fa-solid fa-stamp text-[10px]"></i>
               <span>PCATP &amp; PEC Vetted</span>
             </span>
-            <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#20201D]/20 text-[#F4F1E9] border border-[#D9D2C3]/30 flex items-center gap-1">
+            <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-[#20201D]/20 text-[#F9E6B3] border border-[#E5CD8E]/30 flex items-center gap-1">
               <i class="fa-solid fa-calendar-check text-[10px]"></i>
               <span>2026 Updated Rates</span>
             </span>
@@ -52,7 +52,7 @@
           </h1>
 
           <p class="text-slate-300 text-sm sm:text-base font-medium leading-relaxed max-w-3xl">
-            Complete 2026 <router-link to="/services" class="underline text-[#F4F1E9] hover:text-amber-300 font-semibold transition-colors">architectural blueprints</router-link>, <router-link to="/portfolio" class="underline text-[#F4F1E9] hover:text-amber-300 font-semibold transition-colors">4K 3D elevation renderings</router-link>, spatial floor planning, and <router-link to="/tools?tab=cost-calc" class="underline text-[#F4F1E9] hover:text-amber-300 font-semibold transition-colors">turnkey construction cost benchmarks</router-link> for <strong class="text-white">{{ activeKeyword }}</strong> in <router-link to="/properties?city=Lahore" class="underline text-[#F4F1E9] hover:text-amber-300 transition-colors">Lahore</router-link>, <router-link to="/properties?city=Islamabad" class="underline text-[#F4F1E9] hover:text-amber-300 transition-colors">Islamabad</router-link>, and nationwide.
+            Complete 2026 <router-link to="/services" class="underline text-[#F9E6B3] hover:text-amber-300 font-semibold transition-colors">architectural blueprints</router-link>, <router-link to="/portfolio" class="underline text-[#F9E6B3] hover:text-amber-300 font-semibold transition-colors">4K 3D elevation renderings</router-link>, spatial floor planning, and <router-link to="/tools?tab=cost-calc" class="underline text-[#F9E6B3] hover:text-amber-300 font-semibold transition-colors">turnkey construction cost benchmarks</router-link> for <strong class="text-white">{{ activeKeyword }}</strong> in <router-link to="/properties?city=Lahore" class="underline text-[#F9E6B3] hover:text-amber-300 transition-colors">Lahore</router-link>, <router-link to="/properties?city=Islamabad" class="underline text-[#F9E6B3] hover:text-amber-300 transition-colors">Islamabad</router-link>, and nationwide.
           </p>
 
           <!-- Quick Consultation Action Bar -->
@@ -76,7 +76,7 @@
               to="/tools" 
               class="px-5 py-3 rounded-full tecture-btn-outline text-xs font-bold transition-all flex items-center gap-2"
             >
-              <i class="fa-solid fa-calculator text-[#F4F1E9]"></i>
+              <i class="fa-solid fa-calculator text-[#F9E6B3]"></i>
               <span>Cost Calculator</span>
             </router-link>
           </div>
@@ -105,10 +105,10 @@
               <!-- Image Caption Overlays -->
               <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 text-white">
                 <div class="bg-[#20201D]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-white/20 flex items-center gap-1.5 shadow-xl">
-                  <i class="fa-solid fa-camera text-[#F4F1E9]"></i>
+                  <i class="fa-solid fa-camera text-[#F9E6B3]"></i>
                   <span>H&amp;Q 4K Photorealistic Facade Visualization</span>
                 </div>
-                <div class="bg-[#20201D]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-white/20 flex items-center gap-1.5 text-[#F4F1E9] shadow-xl">
+                <div class="bg-[#20201D]/80 backdrop-blur-md px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-white/20 flex items-center gap-1.5 text-[#F9E6B3] shadow-xl">
                   <i class="fa-solid fa-building-circle-check"></i>
                   <span>DHA &amp; LDA Bylaw Compliant</span>
                 </div>
@@ -120,7 +120,7 @@
           <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#E2D8C5] dark:border-white/10 pb-4">
               <div>
-                <span class="text-xs font-extrabold uppercase text-[#5E584F] dark:text-[#F4F1E9] tracking-wider">Spatial &amp; Engineering Benchmark</span>
+                <span class="text-xs font-extrabold uppercase text-[#5E584F] dark:text-[#F9E6B3] tracking-wider">Spatial &amp; Engineering Benchmark</span>
                 <h3 class="text-xl font-black text-slate-900 dark:text-white">Technical Specifications &amp; Cost Matrix</h3>
               </div>
               <span class="text-xs font-mono font-bold px-3 py-1 rounded-lg bg-slate-100 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 text-slate-800 dark:text-slate-200">
@@ -143,7 +143,7 @@
               </div>
               <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">Grey Structure Rate (2026)</span>
-                <div class="font-black text-[#5E584F] dark:text-[#F4F1E9] text-sm">PKR 3,000 - 3,400 / Sq.Ft</div>
+                <div class="font-black text-[#5E584F] dark:text-[#F9E6B3] text-sm">PKR 3,000 - 3,400 / Sq.Ft</div>
               </div>
               <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">A+ Turnkey Finishing Rate</span>
@@ -156,12 +156,12 @@
             </div>
 
             <!-- Municipal Approvals Guidance -->
-            <div class="p-4 rounded-2xl bg-[#F4F1E9]/10 border border-[#F4F1E9]/30 flex items-start gap-3 text-xs">
+            <div class="p-4 rounded-2xl bg-[#F9E6B3]/10 border border-[#F9E6B3]/30 flex items-start gap-3 text-xs">
               <i class="fa-solid fa-circle-check text-[#5E584F] text-base mt-0.5"></i>
               <div class="space-y-1">
                 <div class="font-extrabold text-slate-900 dark:text-white">Municipal Submission &amp; NOC Guarantee</div>
                 <p class="text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
-                  All blueprints for <em>{{ activeKeyword }}</em> are drafted by <router-link to="/agents" class="underline text-[#F4F1E9]">licensed PCATP architects</router-link> in strict alignment with <router-link to="/area-guides?society=dha-lahore" class="underline text-[#F4F1E9]">DHA Lahore</router-link>, <router-link to="/blog/lda-map-approval-process-guide" class="underline text-[#F4F1E9]">LDA</router-link>, <router-link to="/blog/cda-approved-societies-islamabad-2026" class="underline text-[#F4F1E9]">CDA</router-link>, <router-link to="/blog/sbca-approved-high-rise-projects-karachi" class="underline text-[#F4F1E9]">SBCA</router-link>, and <router-link to="/area-guides?society=bahria-town-lahore" class="underline text-[#F4F1E9]">Bahria Town</router-link> town-planning bylaws to ensure immediate sanctioning.
+                  All blueprints for <em>{{ activeKeyword }}</em> are drafted by <router-link to="/agents" class="underline text-[#F9E6B3]">licensed PCATP architects</router-link> in strict alignment with <router-link to="/area-guides?society=dha-lahore" class="underline text-[#F9E6B3]">DHA Lahore</router-link>, <router-link to="/blog/lda-map-approval-process-guide" class="underline text-[#F9E6B3]">LDA</router-link>, <router-link to="/blog/cda-approved-societies-islamabad-2026" class="underline text-[#F9E6B3]">CDA</router-link>, <router-link to="/blog/sbca-approved-high-rise-projects-karachi" class="underline text-[#F9E6B3]">SBCA</router-link>, and <router-link to="/area-guides?society=bahria-town-lahore" class="underline text-[#F9E6B3]">Bahria Town</router-link> town-planning bylaws to ensure immediate sanctioning.
                 </p>
               </div>
             </div>
@@ -176,7 +176,7 @@
             <!-- Social Sharing -->
             <div class="pt-6 border-t border-[#E2D8C5] dark:border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div class="text-xs font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 flex items-center gap-2">
-                <i class="fa-solid fa-share-nodes text-[#F4F1E9]"></i>
+                <i class="fa-solid fa-share-nodes text-[#F9E6B3]"></i>
                 <span>Share This Topic</span>
               </div>
               <div class="flex items-center gap-2">
@@ -223,38 +223,38 @@
           <!-- Frequently Asked Questions for this Keyword -->
           <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-6">
             <div class="space-y-1">
-              <span class="text-xs font-extrabold uppercase text-[#5E584F] dark:text-[#F4F1E9] tracking-wider">Client Inquiries &amp; Clarifications</span>
+              <span class="text-xs font-extrabold uppercase text-[#5E584F] dark:text-[#F9E6B3] tracking-wider">Client Inquiries &amp; Clarifications</span>
               <h3 class="text-xl font-black text-slate-900 dark:text-white">Frequently Asked Questions: {{ activeKeyword }}</h3>
             </div>
 
             <div class="space-y-4 text-xs sm:text-sm">
               <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-2">
                 <h4 class="font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
-                  <i class="fa-solid fa-circle-question text-[#F4F1E9]"></i>
+                  <i class="fa-solid fa-circle-question text-[#F9E6B3]"></i>
                   <span>How long does it take to prepare 2D floor plans and 3D elevations for {{ activeKeyword }}?</span>
                 </h4>
                 <p class="text-slate-600 dark:text-slate-300 leading-relaxed pl-6 font-medium">
-                  Standard 2D architectural drawings and municipal submission blueprints take 7 to 10 working days. A complete design package including 4K photorealistic 3D elevations, MEP engineering layouts, and structural vetting takes approximately 2 to 3 weeks. Browse our <router-link to="/portfolio" class="underline text-[#F4F1E9] font-semibold">completed 3D elevations</router-link> or calculate costs on our <router-link to="/tools?tab=cost-calc" class="underline text-[#F4F1E9] font-semibold">construction calculator</router-link>.
+                  Standard 2D architectural drawings and municipal submission blueprints take 7 to 10 working days. A complete design package including 4K photorealistic 3D elevations, MEP engineering layouts, and structural vetting takes approximately 2 to 3 weeks. Browse our <router-link to="/portfolio" class="underline text-[#F9E6B3] font-semibold">completed 3D elevations</router-link> or calculate costs on our <router-link to="/tools?tab=cost-calc" class="underline text-[#F9E6B3] font-semibold">construction calculator</router-link>.
                 </p>
               </div>
 
               <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-2">
                 <h4 class="font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
-                  <i class="fa-solid fa-circle-question text-[#F4F1E9]"></i>
+                  <i class="fa-solid fa-circle-question text-[#F9E6B3]"></i>
                   <span>Does H&amp;Q Design Services provide on-site supervision in Lahore and DHA?</span>
                 </h4>
                 <p class="text-slate-600 dark:text-slate-300 leading-relaxed pl-6 font-medium">
-                  Yes. Our resident site engineers conduct rigorous phase-wise inspections during foundation excavation, steel rebar binding, slab casting, and plumbing pressure tests to ensure 100% adherence to architectural drawings. Review our <router-link to="/case-studies" class="underline text-[#F4F1E9] font-semibold">villa case studies</router-link> or visit our <router-link to="/contact" class="underline text-[#F4F1E9] font-semibold">Lahore studio</router-link>.
+                  Yes. Our resident site engineers conduct rigorous phase-wise inspections during foundation excavation, steel rebar binding, slab casting, and plumbing pressure tests to ensure 100% adherence to architectural drawings. Review our <router-link to="/case-studies" class="underline text-[#F9E6B3] font-semibold">villa case studies</router-link> or visit our <router-link to="/contact" class="underline text-[#F9E6B3] font-semibold">Lahore studio</router-link>.
                 </p>
               </div>
 
               <div class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-2">
                 <h4 class="font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
-                  <i class="fa-solid fa-circle-question text-[#F4F1E9]"></i>
+                  <i class="fa-solid fa-circle-question text-[#F9E6B3]"></i>
                   <span>Can I request turnkey construction cost estimates with material brand specifications?</span>
                 </h4>
                 <p class="text-slate-600 dark:text-slate-300 leading-relaxed pl-6 font-medium">
-                  Certainly. We provide comprehensive <router-link to="/tools?tab=cost-calc" class="underline text-[#F4F1E9] font-semibold">Bill of Quantities (BOQ)</router-link> with transparent line-item pricing covering <router-link to="/blog/steel-rate-in-pakistan-today-2026" class="underline text-[#F4F1E9]">Mughal/Amreli Grade 60 steel</router-link>, <router-link to="/blog/cement-bag-price-in-pakistan-today" class="underline text-[#F4F1E9]">Bestway cement</router-link>, imported porcelain tiles, Chawla aluminum, and Grohe/Kohler bathroom fittings.
+                  Certainly. We provide comprehensive <router-link to="/tools?tab=cost-calc" class="underline text-[#F9E6B3] font-semibold">Bill of Quantities (BOQ)</router-link> with transparent line-item pricing covering <router-link to="/blog/steel-rate-in-pakistan-today-2026" class="underline text-[#F9E6B3]">Mughal/Amreli Grade 60 steel</router-link>, <router-link to="/blog/cement-bag-price-in-pakistan-today" class="underline text-[#F9E6B3]">Bestway cement</router-link>, imported porcelain tiles, Chawla aluminum, and Grohe/Kohler bathroom fittings.
                 </p>
               </div>
             </div>
@@ -268,11 +268,11 @@
           <!-- Core Strategy Pillar Card -->
           <div v-if="activeCluster" class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-4">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-black uppercase tracking-wider text-[#5E584F] dark:text-[#F4F1E9] flex items-center gap-1.5">
+              <span class="text-xs font-black uppercase tracking-wider text-[#5E584F] dark:text-[#F9E6B3] flex items-center gap-1.5">
                 <i :class="activeCluster.icon"></i>
                 <span>Core Strategy Pillar</span>
               </span>
-              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#F4F1E9]/15 text-[#5E584F] dark:text-[#F4F1E9] border border-[#F4F1E9]/30">
+              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30">
                 {{ activeCluster.intent }}
               </span>
             </div>
@@ -326,7 +326,7 @@
 
             <div class="pt-3 border-t border-[#E2D8C5] dark:border-white/10 space-y-2 text-[11px] text-slate-600 dark:text-slate-400 font-semibold">
               <div class="flex items-center gap-2">
-                <i class="fa-solid fa-location-dot text-[#F4F1E9]"></i>
+                <i class="fa-solid fa-location-dot text-[#F9E6B3]"></i>
                 <span>Studio: Parkview City &amp; DHA Lahore</span>
               </div>
               <div class="flex items-center gap-2">
@@ -339,41 +339,41 @@
           <!-- Quick Navigation Tools Widget -->
           <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm space-y-4">
             <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-2">
-              <i class="fa-solid fa-toolbox text-[#F4F1E9]"></i>
+              <i class="fa-solid fa-toolbox text-[#F9E6B3]"></i>
               <span>Architectural Tools</span>
             </h4>
             
             <div class="space-y-2 text-xs font-semibold">
               <router-link 
                 to="/tools" 
-                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F4F1E9] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
+                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F9E6B3] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
               >
-                <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9]">2026 Cost Calculator</span>
-                <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9]"></i>
+                <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]">2026 Cost Calculator</span>
+                <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]"></i>
               </router-link>
 
               <router-link 
                 to="/portfolio" 
-                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F4F1E9] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
+                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F9E6B3] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
               >
-                <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9]">3D Elevation Portfolio</span>
-                <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9]"></i>
+                <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]">3D Elevation Portfolio</span>
+                <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]"></i>
               </router-link>
 
               <router-link 
                 to="/area-guides" 
-                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F4F1E9] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
+                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F9E6B3] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
               >
-                <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9]">DHA &amp; Bahria Town Guides</span>
-                <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9]"></i>
+                <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]">DHA &amp; Bahria Town Guides</span>
+                <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]"></i>
               </router-link>
 
               <router-link 
                 to="/keywords-directory" 
-                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F4F1E9] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
+                class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F9E6B3] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
               >
-                <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9]">Complete 3,000+ Keyword Directory</span>
-                <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9]"></i>
+                <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]">Complete 3,000+ Keyword Directory</span>
+                <i class="fa-solid fa-chevron-right text-[10px] text-slate-400 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]"></i>
               </router-link>
             </div>
           </div>
@@ -382,10 +382,10 @@
           <div class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm space-y-4">
             <div class="flex items-center justify-between">
               <h4 class="text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-2">
-                <i class="fa-solid fa-tags text-[#F4F1E9]"></i>
+                <i class="fa-solid fa-tags text-[#F9E6B3]"></i>
                 <span>Related Topics &amp; Pages</span>
               </h4>
-              <router-link to="/keywords-directory" class="text-[11px] font-bold text-[#5E584F] dark:text-[#F4F1E9] hover:underline">
+              <router-link to="/keywords-directory" class="text-[11px] font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline">
                 View All
               </router-link>
             </div>
@@ -399,10 +399,10 @@
                 v-for="relKw in relatedKeywords" 
                 :key="relKw"
                 :to="'/keywords/' + slugifyKeyword(relKw)"
-                class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-[#F4F1E9] text-slate-800 dark:text-slate-200 hover:text-[#20201D] text-[11px] font-bold transition-all border border-[#E2D8C5] dark:border-white/10 hover:border-[#F4F1E9] truncate max-w-full"
+                class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-[#F9E6B3] text-slate-800 dark:text-slate-200 hover:text-[#20201D] text-[11px] font-bold transition-all border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3] truncate max-w-full"
                 :title="'Explore ' + relKw"
               >
-                <i class="fa-solid fa-arrow-right text-[8px] mr-1 text-[#F4F1E9] group-hover:text-[#20201D]"></i>
+                <i class="fa-solid fa-arrow-right text-[8px] mr-1 text-[#F9E6B3] group-hover:text-[#20201D]"></i>
                 <span>{{ relKw }}</span>
               </router-link>
             </div>

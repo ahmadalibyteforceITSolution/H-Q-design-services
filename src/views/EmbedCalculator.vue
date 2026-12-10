@@ -57,7 +57,7 @@
     <!-- Output Banner -->
     <div class="p-5 rounded-2xl bg-gradient-to-r from-[#20201D] via-slate-900 to-slate-950 border border-[#20201D]/40 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-lg">
       <div class="space-y-1 text-center sm:text-left">
-        <span class="text-[10px] font-bold text-[#F4F1E9] uppercase tracking-wider">Estimated Total Budget</span>
+        <span class="text-[10px] font-bold text-[#F9E6B3] uppercase tracking-wider">Estimated Total Budget</span>
         <div class="text-3xl sm:text-4xl font-black text-white">
           {{ calculatedCost.totalFormatted }}
         </div>
@@ -98,7 +98,7 @@
           href="https://www.hqdesignservices.com/?utm_source=embed_calc_widget&utm_medium=referral&utm_campaign=partner_network" 
           target="_blank" 
           rel="noopener"
-          class="text-[#20201D] hover:text-[#F4F1E9] font-extrabold text-[11px] underline underline-offset-2 flex items-center gap-1"
+          class="text-[#20201D] hover:text-[#F9E6B3] font-extrabold text-[11px] underline underline-offset-2 flex items-center gap-1"
         >
           <span>H&Q Design Services (Best Architects in Lahore)</span>
           <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>

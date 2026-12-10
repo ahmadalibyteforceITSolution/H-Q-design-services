@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen flex flex-col bg-[#F6F2EA] dark:bg-[#20201D] text-[#20201D] dark:text-[#F6F2EA] transition-colors duration-300 font-sans selection:bg-[#F4F1E9] selection:text-[#20201D]">
+  <div class="min-h-screen flex flex-col bg-[#F6F2EA] dark:bg-[#20201D] text-[#20201D] dark:text-[#F6F2EA] transition-colors duration-300 font-sans selection:bg-[#F9E6B3] selection:text-[#20201D]">
     <!-- Main Top Navigation (Tecture Style) -->
     <Navbar 
       v-if="!route.meta?.hideHeaderFooter"
@@ -64,7 +64,7 @@
         href="https://api.whatsapp.com/send/?phone=923416887454&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0"
         target="_blank"
         rel="noopener noreferrer"
-        class="col-span-2 flex flex-col items-center justify-center gap-1 py-2.5 bg-[#F4F1E9] hover:bg-[#E8E3D6] active:bg-[#B5ADA0] text-[#20201D] transition-colors"
+        class="col-span-2 flex flex-col items-center justify-center gap-1 py-2.5 bg-[#F9E6B3] hover:bg-[#F2D99B] active:bg-[#B5ADA0] text-[#20201D] transition-colors"
       >
         <i class="fa-brands fa-whatsapp text-xl"></i>
         <span class="text-xs font-bold leading-tight tracking-wide">WhatsApp us</span>
@@ -87,7 +87,7 @@
       target="_blank" 
       rel="noopener noreferrer"
       aria-label="Direct WhatsApp Chat with Chief Architect"
-      class="hidden md:flex fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-[#F4F1E9] text-[#20201D] shadow-2xl flex items-center justify-center hover:bg-[#E8E3D6] hover:scale-110 active:scale-95 transition-all duration-300 group cursor-pointer border border-[#20201D]/15"
+      class="hidden md:flex fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-[#F9E6B3] text-[#20201D] shadow-2xl flex items-center justify-center hover:bg-[#F2D99B] hover:scale-110 active:scale-95 transition-all duration-300 group cursor-pointer border border-[#20201D]/15"
     >
       <i class="fa-brands fa-whatsapp text-2xl group-hover:rotate-12 transition-transform"></i>
       <span class="absolute left-full ml-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-[#F6F2EA] text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl pointer-events-none border border-white/10">
@@ -98,7 +98,7 @@
 </template>
 
 <script setup>
-import { ref, defineAsyncComponent } from 'vue'
+import { ref, defineAsyncComponent, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useRoute } from 'vue-router'
 import Navbar from './components/Navbar.vue'
 
@@ -114,18 +114,69 @@ const showAddPropertyModal = ref(false)
 const showLeadModal = ref(false)
 
 const route = useRoute()
+
+let revealObserver = null
+let revealTimer = null
+
+const setupScrollReveals = () => {
+  if (typeof window === 'undefined' || !('IntersectionObserver' in window)) return
+  if (revealObserver) revealObserver.disconnect()
+
+  const targets = Array.from(document.querySelectorAll('main section, main .tecture-card')).filter((el, idx) => {
+    if (idx === 0 && el.tagName === 'SECTION') return false
+    if (el.classList.contains('gsap-service-card') || el.classList.contains('gsap-workflow-step')) return false
+    return true
+  })
+
+  if (!targets.length) return
+
+  revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible')
+        revealObserver.unobserve(entry.target)
+      }
+    })
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' })
+
+  targets.forEach((el) => {
+    const rect = el.getBoundingClientRect()
+    if (rect.top < window.innerHeight * 0.95) {
+      el.classList.add('sa-reveal', 'is-visible')
+    } else {
+      el.classList.add('sa-reveal')
+      revealObserver.observe(el)
+    }
+  })
+}
+
+const scheduleReveals = () => {
+  if (revealTimer) clearTimeout(revealTimer)
+  nextTick(() => {
+    setupScrollReveals()
+    revealTimer = setTimeout(setupScrollReveals, 350)
+  })
+}
+
+onMounted(scheduleReveals)
+watch(() => route.fullPath, scheduleReveals)
+
+onUnmounted(() => {
+  if (revealObserver) revealObserver.disconnect()
+  if (revealTimer) clearTimeout(revealTimer)
+})
 </script>
 
 <style>
 /* Page Transition Animation */
 .page-fade-enter-active,
 .page-fade-leave-active {
-  transition: opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1), transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .page-fade-enter-from {
   opacity: 0;
-  transform: translateY(8px);
+  transform: translateY(12px);
 }
 
 .page-fade-leave-to {

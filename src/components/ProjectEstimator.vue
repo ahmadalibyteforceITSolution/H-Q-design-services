@@ -78,7 +78,7 @@
     <div class="p-6 sm:p-8 rounded-2xl bg-slate-900 text-white flex flex-col sm:flex-row items-center justify-between gap-6 border border-slate-800">
       <div class="space-y-1 text-center sm:text-left">
         <span class="text-xs text-slate-400 font-medium">Official Rate Design Estimate</span>
-        <div class="text-3xl sm:text-4xl font-black text-[#F4F1E9] font-mono">
+        <div class="text-3xl sm:text-4xl font-black text-[#F9E6B3] font-mono">
           PKR {{ estimatedPriceRange }}
         </div>
         <p class="text-[11px] text-slate-400">Calculated based on standard PKR 50 – 150 / sq. ft architectural design rates.</p>

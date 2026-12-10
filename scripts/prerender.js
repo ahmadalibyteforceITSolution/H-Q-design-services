@@ -111,8 +111,8 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
       <header class="sticky top-0 left-0 right-0 z-50 bg-[#20201D]/95 border-b border-white/10 shadow-2xl">
         <div class="bg-[#20201D] text-slate-300 py-2 px-3 sm:px-6 text-[11px] border-b border-white/5">
           <div class="max-w-[1440px] mx-auto flex items-center justify-between gap-2">
-            <span class="font-extrabold text-white text-xs tracking-wider">H&amp;Q DESIGN SERVICES <span class="text-[#F4F1E9] ml-1.5 font-semibold">ARCHITECTURE</span></span>
-            <span class="hidden sm:inline-flex text-[#F4F1E9] font-bold">Direct WhatsApp Desk: 0341-6887454</span>
+            <span class="font-extrabold text-white text-xs tracking-wider">H&amp;Q DESIGN SERVICES <span class="text-[#F9E6B3] ml-1.5 font-semibold">ARCHITECTURE</span></span>
+            <span class="hidden sm:inline-flex text-[#F9E6B3] font-bold">Direct WhatsApp Desk: 0341-6887454</span>
           </div>
         </div>
         <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
@@ -135,7 +135,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
             <div class="absolute inset-0 bg-gradient-to-t from-[#20201D] via-transparent to-[#20201D]/70 pointer-events-none"></div>
           </div>
           <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 sm:pt-8 relative z-10">
-            <span class="tecture-tag text-[#F4F1E9] inline-flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10">
+            <span class="tecture-tag text-[#F9E6B3] inline-flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10">
               <span>ARCHITECTURAL DESIGN &amp; BLUEPRINTS</span>
             </span>
           </div>
@@ -143,14 +143,14 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
             <div class="max-w-3xl space-y-4 sm:space-y-6">
               <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-black tracking-tight text-white leading-[1.1]">
                 <span class="block">Visionary Architectural</span>
-                <span class="block text-[#F4F1E9]">Design &amp; Engineering Services</span>
+                <span class="block text-[#F9E6B3]">Design &amp; Engineering Services</span>
               </h1>
               <p class="text-slate-200 text-base sm:text-lg lg:text-xl font-medium leading-relaxed max-w-2xl">
                 Licensed PCATP architects &amp; PEC structural engineers in Lahore. Specializing in luxury 5 Marla, 10 Marla, 1 Kanal and 2 Kanal villas, guaranteed LDA/DHA approved submission drawings, and precision BIM modeling.
               </p>
               <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
-                <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#F4F1E9] text-[#20201D] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
-                <a href="/services" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full border border-[#F4F1E9]/60 text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-black/30">Explore All Services</a>
+                <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#F9E6B3] text-[#20201D] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
+                <a href="/services" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full border border-[#F9E6B3]/60 text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-black/30">Explore All Services</a>
               </div>
             </div>
           </div>
@@ -191,10 +191,10 @@ const sharedInternalLinkingHtml = `
         <p style="font-size:12px;color:#94a3b8;margin:0;">PCATP &amp; PEC Licensed Architects · DHA Lahore &amp; Park View City · Call 0341-6887454</p>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:10px;font-size:12px;font-weight:700;">
-        <a href="/services" style="color:#F4F1E9;text-decoration:none;">Services</a> ·
-        <a href="/portfolio" style="color:#F4F1E9;text-decoration:none;">3D Portfolio</a> ·
-        <a href="/tools" style="color:#F4F1E9;text-decoration:none;">Cost Calculator</a> ·
-        <a href="/blog" style="color:#F4F1E9;text-decoration:none;">Editorial Guides</a> ·
+        <a href="/services" style="color:#F9E6B3;text-decoration:none;">Services</a> ·
+        <a href="/portfolio" style="color:#F9E6B3;text-decoration:none;">3D Portfolio</a> ·
+        <a href="/tools" style="color:#F9E6B3;text-decoration:none;">Cost Calculator</a> ·
+        <a href="/blog" style="color:#F9E6B3;text-decoration:none;">Editorial Guides</a> ·
         <a href="/contact" style="color:#5E584F;text-decoration:none;">Book Consultation</a>
       </div>
     </div>
@@ -382,7 +382,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
               ${escapeXml(item.type)}
             </span>
           </div>
-          <div class="absolute bottom-2 right-2 bg-black/70 backdrop-blur-sm text-[#F4F1E9] font-bold text-[11px] px-2 py-0.5 rounded">
+          <div class="absolute bottom-2 right-2 bg-black/70 backdrop-blur-sm text-[#F9E6B3] font-bold text-[11px] px-2 py-0.5 rounded">
             ${escapeXml(item.possessionStatus || 'Possession Ready')}
           </div>
         </div>
@@ -403,7 +403,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
 
           <div class="bg-slate-50 dark:bg-slate-900/60 p-2.5 rounded-lg border border-slate-100 dark:border-slate-800 text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
             <div><strong class="text-slate-700 dark:text-slate-200">Bylaw Status:</strong> ${escapeXml(item.bylawCompliance || 'LDA Approved')}</div>
-            ${item.installmentDetail ? `<div><strong class="text-[#5E584F] dark:text-[#F4F1E9]">Installments:</strong> ${escapeXml(item.installmentDetail)}</div>` : ''}
+            ${item.installmentDetail ? `<div><strong class="text-[#5E584F] dark:text-[#F9E6B3]">Installments:</strong> ${escapeXml(item.installmentDetail)}</div>` : ''}
             <div class="text-[10px] text-slate-500 flex gap-2">
               <span>⚡ Elec</span> <span>🔥 Gas</span> <span>💧 Water</span> <span>🏗️ Structural Cert</span>
             </div>
@@ -460,15 +460,15 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
       <div class="max-w-7xl mx-auto flex items-center justify-between flex-wrap gap-4">
         <a href="/" class="text-xl font-extrabold text-[#20201D]">H&Q Design Services</a>
         <nav class="flex flex-wrap gap-4 text-xs font-semibold">
-          <a href="/about" class="hover:text-[#F4F1E9]">About</a>
-          <a href="/services" class="hover:text-[#F4F1E9]">Services</a>
-          <a href="/portfolio" class="hover:text-[#F4F1E9]">Portfolio</a>
-          <a href="/tools" class="hover:text-[#F4F1E9]">Cost Calculator</a>
-          <a href="/area-guides" class="hover:text-[#F4F1E9]">Area Guides</a>
-          <a href="/properties" class="hover:text-[#F4F1E9]">Properties</a>
+          <a href="/about" class="hover:text-[#F9E6B3]">About</a>
+          <a href="/services" class="hover:text-[#F9E6B3]">Services</a>
+          <a href="/portfolio" class="hover:text-[#F9E6B3]">Portfolio</a>
+          <a href="/tools" class="hover:text-[#F9E6B3]">Cost Calculator</a>
+          <a href="/area-guides" class="hover:text-[#F9E6B3]">Area Guides</a>
+          <a href="/properties" class="hover:text-[#F9E6B3]">Properties</a>
           <a href="/reviews" class="hover:text-amber-400 font-bold text-amber-300">Reviews (5.0 ★)</a>
-          <a href="/blog" class="hover:text-[#F4F1E9]">Guides</a>
-          <a href="/contact" class="hover:text-[#F4F1E9]">Contact</a>
+          <a href="/blog" class="hover:text-[#F9E6B3]">Guides</a>
+          <a href="/contact" class="hover:text-[#F9E6B3]">Contact</a>
         </nav>
       </div>
     </header>
@@ -561,15 +561,15 @@ const renderSingleBlog = (b, slugOverride = null) => {
       <div class="max-w-7xl mx-auto flex items-center justify-between flex-wrap gap-4">
         <a href="/" class="text-xl font-extrabold text-[#20201D]">H&Q Design Services</a>
         <nav class="flex flex-wrap gap-4 text-xs font-semibold">
-          <a href="/about" class="hover:text-[#F4F1E9]">About</a>
-          <a href="/services" class="hover:text-[#F4F1E9]">Services</a>
-          <a href="/portfolio" class="hover:text-[#F4F1E9]">Portfolio</a>
-          <a href="/tools" class="hover:text-[#F4F1E9]">Cost Calculator</a>
-          <a href="/area-guides" class="hover:text-[#F4F1E9]">Area Guides</a>
-          <a href="/properties" class="hover:text-[#F4F1E9]">Properties</a>
+          <a href="/about" class="hover:text-[#F9E6B3]">About</a>
+          <a href="/services" class="hover:text-[#F9E6B3]">Services</a>
+          <a href="/portfolio" class="hover:text-[#F9E6B3]">Portfolio</a>
+          <a href="/tools" class="hover:text-[#F9E6B3]">Cost Calculator</a>
+          <a href="/area-guides" class="hover:text-[#F9E6B3]">Area Guides</a>
+          <a href="/properties" class="hover:text-[#F9E6B3]">Properties</a>
           <a href="/reviews" class="hover:text-amber-400 font-bold text-amber-300">Reviews (5.0 ★)</a>
-          <a href="/blog" class="hover:text-[#F4F1E9]">Guides</a>
-          <a href="/contact" class="hover:text-[#F4F1E9]">Contact</a>
+          <a href="/blog" class="hover:text-[#F9E6B3]">Guides</a>
+          <a href="/contact" class="hover:text-[#F9E6B3]">Contact</a>
         </nav>
       </div>
     </header>

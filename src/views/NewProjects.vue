@@ -3,18 +3,18 @@
     
     <!-- Hero Banner (Tecture Architectural Style) -->
     <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F4F1E9]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9E6B3]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
         
         <div class="flex items-center gap-2 text-xs font-bold text-slate-400">
-          <router-link to="/" class="hover:text-[#F4F1E9] transition-colors">Home</router-link>
+          <router-link to="/" class="hover:text-[#F9E6B3] transition-colors">Home</router-link>
           <span>/</span>
-          <span class="text-[#F4F1E9]">New Projects &amp; Mega Developments in Pakistan</span>
+          <span class="text-[#F9E6B3]">New Projects &amp; Mega Developments in Pakistan</span>
         </div>
 
         <div class="max-w-3xl space-y-2">
-          <span class="tecture-tag text-[#F4F1E9]">MASTER COMMUNITIES &amp; TOWERS</span>
+          <span class="tecture-tag text-[#F9E6B3]">MASTER COMMUNITIES &amp; TOWERS</span>
           <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             Verified <span class="text-gradient-gold">New Housing &amp; Commercial</span> Developments
           </h1>
@@ -33,7 +33,7 @@
       <div class="flex flex-wrap items-center justify-between gap-4 p-5 rounded-2xl tecture-card border border-[#E2D8C5] dark:border-white/10 text-xs font-bold text-slate-700 dark:text-slate-300 shadow-xl">
         <div class="flex items-center gap-2">
           <span class="text-sm font-black text-slate-900 dark:text-white">{{ projectsData.length }} Mega Projects</span>
-          <span class="px-2.5 py-0.5 rounded-full bg-[#F4F1E9]/20 text-[#5E584F] dark:text-[#F4F1E9] text-[11px] font-extrabold border border-[#F4F1E9]/30">All Approved</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-[#F9E6B3]/20 text-[#5E584F] dark:text-[#F9E6B3] text-[11px] font-extrabold border border-[#F9E6B3]/30">All Approved</span>
         </div>
 
         <div class="flex items-center gap-2">
@@ -44,8 +44,8 @@
             :class="[
               'px-4 py-1.5 rounded-full text-xs font-extrabold transition-all cursor-pointer border tracking-wider',
               filterCity === city 
-                ? 'tecture-btn-gold shadow-md border-[#F4F1E9]' 
-                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F4F1E9]'
+                ? 'tecture-btn-gold shadow-md border-[#F9E6B3]' 
+                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3]'
             ]"
           >
             {{ city }}
@@ -84,8 +84,8 @@
           <div class="lg:col-span-7 p-6 sm:p-8 space-y-6 flex flex-col justify-between">
             
             <div class="space-y-3">
-              <div class="flex items-center gap-2 text-xs font-bold text-[#5E584F] dark:text-[#F4F1E9]">
-                <i class="fa-solid fa-location-dot text-[#F4F1E9]"></i>
+              <div class="flex items-center gap-2 text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3]">
+                <i class="fa-solid fa-location-dot text-[#F9E6B3]"></i>
                 <span>{{ project.location }}</span>
               </div>
 
@@ -101,7 +101,7 @@
             <!-- Installments & Payment Offerings Table -->
             <div class="space-y-2">
               <h3 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-2">
-                <i class="fa-solid fa-money-check-dollar text-[#F4F1E9]"></i>
+                <i class="fa-solid fa-money-check-dollar text-[#F9E6B3]"></i>
                 <span>Available Units &amp; Payment Plans ({{ project.installmentPlan }})</span>
               </h3>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
@@ -115,7 +115,7 @@
                     <span class="text-[10px] text-slate-500 dark:text-slate-400">Monthly: {{ offering.monthly }}</span>
                   </div>
                   <div class="text-right">
-                    <span class="text-[#5E584F] dark:text-[#F4F1E9] font-black">{{ offering.price }}</span>
+                    <span class="text-[#5E584F] dark:text-[#F9E6B3] font-black">{{ offering.price }}</span>
                     <span class="text-[10px] text-amber-500 dark:text-amber-400 block font-bold">Down: {{ offering.downPayment }}</span>
                   </div>
                 </div>
@@ -127,9 +127,9 @@
               <span 
                 v-for="(feat, idx) in project.features" 
                 :key="idx"
-                class="px-2.5 py-1 rounded-lg bg-[#F4F1E9]/10 text-[#5E584F] dark:text-[#F4F1E9] border border-[#F4F1E9]/20 flex items-center gap-1.5 font-bold"
+                class="px-2.5 py-1 rounded-lg bg-[#F9E6B3]/10 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/20 flex items-center gap-1.5 font-bold"
               >
-                <i class="fa-solid fa-check text-[10px] text-[#F4F1E9]"></i>
+                <i class="fa-solid fa-check text-[10px] text-[#F9E6B3]"></i>
                 <span>{{ feat }}</span>
               </span>
             </div>
@@ -149,7 +149,7 @@
                 href="tel:03416887454"
                 class="w-full sm:w-auto px-5 py-3 rounded-full tecture-btn-outline text-slate-900 dark:text-white font-bold text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-2 cursor-pointer"
               >
-                <i class="fa-solid fa-phone text-[#F4F1E9]"></i>
+                <i class="fa-solid fa-phone text-[#F9E6B3]"></i>
                 <span>Call Project Desk</span>
               </a>
             </div>

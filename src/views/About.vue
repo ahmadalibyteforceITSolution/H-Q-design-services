@@ -4,18 +4,18 @@
     <!-- About Hero in Tecture Architectural Style -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="relative rounded-3xl p-8 sm:p-14 bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 text-white overflow-hidden border border-slate-800 dark:border-white/10 shadow-2xl">
-        <div class="absolute -top-20 -right-20 w-80 h-80 bg-[#F4F1E9]/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -top-20 -right-20 w-80 h-80 bg-[#F9E6B3]/15 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-3xl space-y-4">
-          <span class="tecture-tag text-[#F4F1E9] flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
-            <i class="fa-solid fa-building-user text-[#F4F1E9]"></i>
+          <span class="tecture-tag text-[#F9E6B3] flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
+            <i class="fa-solid fa-building-user text-[#F9E6B3]"></i>
             <span>About HANDQ · H&amp;Q Design Services</span>
           </span>
           <h1 class="text-4xl sm:text-6xl font-black tracking-tight leading-tight">
             Crafting Timeless <span class="text-gradient-gold">Architectural Landmarks</span>
           </h1>
           <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-            Founded with a vision to redefine modern spatial design and <router-link to="/keywords/interior-designers-in-lahore" class="underline hover:text-[#F4F1E9]">luxury interior architecture</router-link>, <router-link to="/" class="underline hover:text-[#F4F1E9]">H&amp;Q Design Services</router-link> is Pakistan's premier <router-link to="/services" class="underline hover:text-[#F4F1E9]">architecture and engineering studio</router-link> based in <router-link to="/properties?city=Lahore" class="underline hover:text-[#F4F1E9]">Lahore, Pakistan</router-link>.
+            Founded with a vision to redefine modern spatial design and <router-link to="/keywords/interior-designers-in-lahore" class="underline hover:text-[#F9E6B3]">luxury interior architecture</router-link>, <router-link to="/" class="underline hover:text-[#F9E6B3]">H&amp;Q Design Services</router-link> is Pakistan's premier <router-link to="/services" class="underline hover:text-[#F9E6B3]">architecture and engineering studio</router-link> based in <router-link to="/properties?city=Lahore" class="underline hover:text-[#F9E6B3]">Lahore, Pakistan</router-link>.
           </p>
         </div>
       </div>
@@ -26,18 +26,18 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         
         <div class="lg:col-span-6 space-y-6">
-          <span class="tecture-tag text-[#F4F1E9] flex items-center gap-2">
-            <span class="w-6 h-px bg-[#F4F1E9]"></span>
+          <span class="tecture-tag text-[#F9E6B3] flex items-center gap-2">
+            <span class="w-6 h-px bg-[#F9E6B3]"></span>
             <span>OUR HERITAGE &amp; EXPERTISE</span>
           </span>
           <h2 class="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white leading-tight">
             Where Precision Structural Engineering Meets Luxury Elegance
           </h2>
           <p class="text-slate-700 dark:text-slate-300 leading-relaxed text-sm">
-            H&amp;Q Design Services has conceptualized and delivered over 500+ <router-link to="/case-studies" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">luxury villas</router-link>, <router-link to="/keywords/commercial-plaza-design" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">commercial plazas</router-link>, and high-end residential interiors across <router-link to="/area-guides?society=dha-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">DHA Lahore</router-link>, <router-link to="/properties?society=Gulberg+Lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">Gulberg</router-link>, and <router-link to="/area-guides?society=bahria-town-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">Bahria Town</router-link>.
+            H&amp;Q Design Services has conceptualized and delivered over 500+ <router-link to="/case-studies" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">luxury villas</router-link>, <router-link to="/keywords/commercial-plaza-design" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">commercial plazas</router-link>, and high-end residential interiors across <router-link to="/area-guides?society=dha-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">DHA Lahore</router-link>, <router-link to="/properties?society=Gulberg+Lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">Gulberg</router-link>, and <router-link to="/area-guides?society=bahria-town-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">Bahria Town</router-link>.
           </p>
           <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-sm">
-            We hold ourselves to the highest standards of structural integrity, municipal approval compliance (<router-link to="/blog/lda-map-approval-process-guide" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">LDA</router-link>, <router-link to="/blog/cda-approved-societies-islamabad-2026" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">CDA</router-link>, <router-link to="/blog/dha-lahore-building-bylaws-2026" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">DHA</router-link>), and aesthetic perfection showcased in our <router-link to="/portfolio" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">3D portfolio</router-link>.
+            We hold ourselves to the highest standards of structural integrity, municipal approval compliance (<router-link to="/blog/lda-map-approval-process-guide" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">LDA</router-link>, <router-link to="/blog/cda-approved-societies-islamabad-2026" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">CDA</router-link>, <router-link to="/blog/dha-lahore-building-bylaws-2026" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">DHA</router-link>), and aesthetic perfection showcased in our <router-link to="/portfolio" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">3D portfolio</router-link>.
           </p>
 
           <div class="pt-4 grid grid-cols-2 gap-4">
@@ -61,12 +61,12 @@
             />
             <div class="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-[#20201D]/90 backdrop-blur-md border border-white/10 text-white flex items-center justify-between">
               <div>
-                <div class="text-xs font-bold text-[#F4F1E9] uppercase tracking-wider flex items-center gap-1.5">
-                  <i class="fa-solid fa-location-dot text-[#F4F1E9]"></i> DHA Lahore Studio
+                <div class="text-xs font-bold text-[#F9E6B3] uppercase tracking-wider flex items-center gap-1.5">
+                  <i class="fa-solid fa-location-dot text-[#F9E6B3]"></i> DHA Lahore Studio
                 </div>
                 <div class="text-sm font-semibold text-slate-200">Lahore, Punjab, Pakistan</div>
               </div>
-              <span class="px-3 py-1 rounded-full text-[10px] font-black bg-[#F4F1E9] text-[#20201D] uppercase">
+              <span class="px-3 py-1 rounded-full text-[10px] font-black bg-[#F9E6B3] text-[#20201D] uppercase">
                 PEC Verified
               </span>
             </div>
@@ -81,14 +81,14 @@
       <div class="p-8 sm:p-10 rounded-3xl bg-[#2A2723] border border-white/10 text-white space-y-6 shadow-xl">
         <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div class="space-y-2 max-w-2xl">
-            <span class="tecture-tag text-[#F4F1E9]">
+            <span class="tecture-tag text-[#F9E6B3]">
               STRATEGIC PARTNER &amp; TEXTILE BRAND
             </span>
             <h3 class="text-2xl font-black text-white">
               Ahmad Cloths - Premium Fabrics &amp; Clothing Brand
             </h3>
             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              We collaborate with premier Pakistani textile manufacturers for high-grade upholstery, curtains, and bespoke luxury fabrics. For the finest men's unstitched suits, designer cotton, wash &amp; wear fabrics, and festive clothing collections, explore <a href="https://ahmad-cloths.vercel.app/" target="_blank" rel="noopener" class="text-[#F4F1E9] underline font-bold hover:text-amber-300 transition-colors">Ahmad Cloths</a>.
+              We collaborate with premier Pakistani textile manufacturers for high-grade upholstery, curtains, and bespoke luxury fabrics. For the finest men's unstitched suits, designer cotton, wash &amp; wear fabrics, and festive clothing collections, explore <a href="https://ahmad-cloths.vercel.app/" target="_blank" rel="noopener" class="text-[#F9E6B3] underline font-bold hover:text-amber-300 transition-colors">Ahmad Cloths</a>.
             </p>
           </div>
 
@@ -109,42 +109,42 @@
     <!-- Core Engineering Values Section (Tecture Numbered Style) -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       <div class="text-center max-w-2xl mx-auto space-y-2">
-        <span class="tecture-tag text-[#F4F1E9] block">DESIGN ETHOS</span>
+        <span class="tecture-tag text-[#F9E6B3] block">DESIGN ETHOS</span>
         <h2 class="text-3xl font-black text-slate-900 dark:text-white">Our Architectural Values</h2>
         <p class="text-sm text-slate-600 dark:text-slate-400">The core principles guiding every blueprint, 3D visualization, and interior space.</p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="p-8 rounded-3xl tecture-card space-y-4 group">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F4F1E9] text-[#5E584F] dark:text-[#F4F1E9] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9E6B3] text-[#5E584F] dark:text-[#F9E6B3] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-ruler-combined"></i>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors">Precision Planning</h3>
-          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Exact dimensional accuracy matching society bylaws for <router-link to="/area-guides?society=dha-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">DHA</router-link> and <router-link to="/area-guides?society=bahria-town-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">Bahria Town</router-link>.</p>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Precision Planning</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Exact dimensional accuracy matching society bylaws for <router-link to="/area-guides?society=dha-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">DHA</router-link> and <router-link to="/area-guides?society=bahria-town-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">Bahria Town</router-link>.</p>
         </div>
 
         <div class="p-8 rounded-3xl tecture-card space-y-4 group">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F4F1E9] text-[#5E584F] dark:text-[#F4F1E9] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9E6B3] text-[#5E584F] dark:text-[#F9E6B3] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-cube"></i>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors">4K 3D Renderings</h3>
-          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Photorealistic walkthroughs so you see your building before laying a single brick. Browse our <router-link to="/keywords/4k-photorealistic-renders" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">4K render visualizations</router-link>.</p>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">4K 3D Renderings</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Photorealistic walkthroughs so you see your building before laying a single brick. Browse our <router-link to="/keywords/4k-photorealistic-renders" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">4K render visualizations</router-link>.</p>
         </div>
 
         <div class="p-8 rounded-3xl tecture-card space-y-4 group">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F4F1E9] text-[#5E584F] dark:text-[#F4F1E9] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9E6B3] text-[#5E584F] dark:text-[#F9E6B3] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-gem"></i>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors">Luxury Finishings</h3>
-          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Handpicked Italian marble, custom woodwork, and bespoke architectural illumination crafted with <router-link to="/keywords/interior-designers-in-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">luxury interior standards</router-link>.</p>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Luxury Finishings</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Handpicked Italian marble, custom woodwork, and bespoke architectural illumination crafted with <router-link to="/keywords/interior-designers-in-lahore" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">luxury interior standards</router-link>.</p>
         </div>
 
         <div class="p-8 rounded-3xl tecture-card space-y-4 group">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F4F1E9] text-[#5E584F] dark:text-[#F4F1E9] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9E6B3] text-[#5E584F] dark:text-[#F9E6B3] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-award"></i>
           </div>
-          <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors">Guaranteed Trust</h3>
-          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Registered <router-link to="/agents" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">PCATP architects</router-link> ensuring transparent pricing via our <router-link to="/tools?tab=cost-calc" class="underline hover:text-[#5E584F] dark:hover:text-[#F4F1E9]">2026 construction calculator</router-link> and guaranteed delivery timelines.</p>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Guaranteed Trust</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Registered <router-link to="/agents" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">PCATP architects</router-link> ensuring transparent pricing via our <router-link to="/tools?tab=cost-calc" class="underline hover:text-[#5E584F] dark:hover:text-[#F9E6B3]">2026 construction calculator</router-link> and guaranteed delivery timelines.</p>
         </div>
       </div>
     </section>
@@ -152,7 +152,7 @@
     <!-- Frequently Asked Questions (Tecture Interactive Accordion) -->
     <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
       <div class="text-center max-w-2xl mx-auto space-y-2">
-        <span class="tecture-tag text-[#F4F1E9] block">FREQUENTLY ASKED QUESTIONS</span>
+        <span class="tecture-tag text-[#F9E6B3] block">FREQUENTLY ASKED QUESTIONS</span>
         <h2 class="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white">
           Everything You Need to Know About <span class="text-gradient-gold">H&amp;Q Studio</span>
         </h2>
@@ -166,7 +166,7 @@
           v-for="(faq, idx) in faqs" 
           :key="idx"
           class="rounded-2xl tecture-card transition-all duration-300 overflow-hidden border border-[#E2D8C5]/80 dark:border-white/10"
-          :class="openFaq === idx ? 'ring-1 ring-[#F4F1E9]/50 shadow-lg' : 'hover:border-[#F4F1E9]/30'"
+          :class="openFaq === idx ? 'ring-1 ring-[#F9E6B3]/50 shadow-lg' : 'hover:border-[#F9E6B3]/30'"
         >
           <button 
             type="button"
@@ -175,7 +175,7 @@
             :aria-expanded="openFaq === idx"
           >
             <div class="flex items-center gap-3.5">
-              <span class="w-8 h-8 rounded-xl bg-slate-100 dark:bg-white/5 text-[#5E584F] dark:text-[#F4F1E9] flex items-center justify-center text-xs shrink-0">
+              <span class="w-8 h-8 rounded-xl bg-slate-100 dark:bg-white/5 text-[#5E584F] dark:text-[#F9E6B3] flex items-center justify-center text-xs shrink-0">
                 <i class="fa-solid fa-circle-question"></i>
               </span>
               <span class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
@@ -183,8 +183,8 @@
               </span>
             </div>
             <span 
-              class="w-7 h-7 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-xs text-[#5E584F] dark:text-[#F4F1E9] shrink-0 transition-transform duration-300"
-              :class="{ 'rotate-180 bg-[#F4F1E9] !text-[#20201D]': openFaq === idx }"
+              class="w-7 h-7 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-xs text-[#5E584F] dark:text-[#F9E6B3] shrink-0 transition-transform duration-300"
+              :class="{ 'rotate-180 bg-[#F9E6B3] !text-[#20201D]': openFaq === idx }"
             >
               <i class="fa-solid fa-chevron-down"></i>
             </span>
@@ -206,10 +206,10 @@
     <!-- Studio Contact & Cross-Navigation CTA -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="p-8 sm:p-12 rounded-3xl bg-[#2A2723] text-white text-center space-y-6 border border-white/10 shadow-2xl">
-        <span class="tecture-tag text-[#F4F1E9] block">SCHEDULE A MEETING</span>
+        <span class="tecture-tag text-[#F9E6B3] block">SCHEDULE A MEETING</span>
         <h3 class="text-2xl sm:text-4xl font-black">Visit Our Studio in Lahore</h3>
         <p class="text-slate-400 max-w-xl mx-auto text-sm">
-          Discuss your <router-link to="/keywords/5-marla-house-design" class="underline text-[#F4F1E9]">5 Marla</router-link>, <router-link to="/keywords/10-marla-house-design" class="underline text-[#F4F1E9]">10 Marla</router-link>, or <router-link to="/keywords/1-kanal-house-plan" class="underline text-[#F4F1E9]">1 Kanal</router-link> plot floor plans over tea with our chief architects in <router-link to="/properties?society=DHA+Lahore" class="underline text-[#F4F1E9]">DHA Lahore</router-link> or <router-link to="/properties?society=Park+View+City" class="underline text-[#F4F1E9]">Park View City</router-link>.
+          Discuss your <router-link to="/keywords/5-marla-house-design" class="underline text-[#F9E6B3]">5 Marla</router-link>, <router-link to="/keywords/10-marla-house-design" class="underline text-[#F9E6B3]">10 Marla</router-link>, or <router-link to="/keywords/1-kanal-house-plan" class="underline text-[#F9E6B3]">1 Kanal</router-link> plot floor plans over tea with our chief architects in <router-link to="/properties?society=DHA+Lahore" class="underline text-[#F9E6B3]">DHA Lahore</router-link> or <router-link to="/properties?society=Park+View+City" class="underline text-[#F9E6B3]">Park View City</router-link>.
         </p>
         <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
           <router-link 
@@ -223,21 +223,21 @@
             to="/services"
             class="px-6 py-3.5 rounded-full tecture-btn-outline text-xs inline-flex items-center gap-2"
           >
-            <i class="fa-solid fa-compass-drafting text-[#F4F1E9]"></i>
+            <i class="fa-solid fa-compass-drafting text-[#F9E6B3]"></i>
             <span>Explore Services</span>
           </router-link>
           <router-link 
             to="/portfolio"
             class="px-6 py-3.5 rounded-full tecture-btn-outline text-xs inline-flex items-center gap-2"
           >
-            <i class="fa-solid fa-cubes text-[#F4F1E9]"></i>
+            <i class="fa-solid fa-cubes text-[#F9E6B3]"></i>
             <span>3D Elevation Portfolio</span>
           </router-link>
           <router-link 
             to="/tools?tab=cost-calc"
             class="px-6 py-3.5 rounded-full tecture-btn-outline text-xs inline-flex items-center gap-2"
           >
-            <i class="fa-solid fa-calculator text-[#F4F1E9]"></i>
+            <i class="fa-solid fa-calculator text-[#F9E6B3]"></i>
             <span>2026 Cost Calculator</span>
           </router-link>
         </div>
@@ -285,7 +285,7 @@ const faqs = [
   },
   {
     question: "How can I estimate construction costs before starting my project?",
-    answer: "You can utilize our free online <a href='/tools?tab=cost-calc' class='text-[#5E584F] dark:text-[#F4F1E9] font-bold underline'>2026 House Construction Cost Estimator</a> on our website, or book an appointment at our Lahore studio for an itemized Bill of Quantities (BOQ) covering grey structure and premium turnkey finishing."
+    answer: "You can utilize our free online <a href='/tools?tab=cost-calc' class='text-[#5E584F] dark:text-[#F9E6B3] font-bold underline'>2026 House Construction Cost Estimator</a> on our website, or book an appointment at our Lahore studio for an itemized Bill of Quantities (BOQ) covering grey structure and premium turnkey finishing."
   }
 ]
 

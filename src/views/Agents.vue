@@ -3,18 +3,18 @@
     
     <!-- Hero Banner (Tecture Architectural Style) -->
     <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F4F1E9]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9E6B3]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
         
         <div class="flex items-center gap-2 text-xs font-bold text-slate-400">
-          <router-link to="/" class="hover:text-[#F4F1E9] transition-colors">Home</router-link>
+          <router-link to="/" class="hover:text-[#F9E6B3] transition-colors">Home</router-link>
           <span>/</span>
-          <span class="text-[#F4F1E9]">Find Certified Architects &amp; Verified Agents</span>
+          <span class="text-[#F9E6B3]">Find Certified Architects &amp; Verified Agents</span>
         </div>
 
         <div class="max-w-3xl space-y-2">
-          <span class="tecture-tag text-[#F4F1E9]">PCATP &amp; PEC LICENSED ARCHITECTS</span>
+          <span class="tecture-tag text-[#F9E6B3]">PCATP &amp; PEC LICENSED ARCHITECTS</span>
           <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             Pakistan's Certified <span class="text-gradient-gold">Architects &amp; Real Estate</span> Experts
           </h1>
@@ -40,10 +40,10 @@
           <div class="space-y-4">
             <!-- Header Row -->
             <div class="flex items-start gap-4">
-              <img :src="agent.avatar" :alt="agent.name" class="w-20 h-20 rounded-2xl object-cover shadow-md shrink-0 border-2 border-[#F4F1E9]" />
+              <img :src="agent.avatar" :alt="agent.name" class="w-20 h-20 rounded-2xl object-cover shadow-md shrink-0 border-2 border-[#F9E6B3]" />
               <div class="space-y-1 flex-1">
                 <div class="flex items-center justify-between">
-                  <span class="px-2.5 py-0.5 rounded-full bg-[#F4F1E9]/15 text-[#5E584F] dark:text-[#F4F1E9] border border-[#F4F1E9]/30 text-[10px] font-black uppercase">
+                  <span class="px-2.5 py-0.5 rounded-full bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30 text-[10px] font-black uppercase">
                     {{ agent.verifiedBadge }}
                   </span>
                   <div class="flex items-center gap-1 text-xs font-black text-amber-400">
@@ -53,7 +53,7 @@
                   </div>
                 </div>
                 <h2 class="text-xl font-black text-slate-900 dark:text-white">{{ agent.name }}</h2>
-                <p class="text-xs font-bold text-[#5E584F] dark:text-[#F4F1E9]">{{ agent.role }}</p>
+                <p class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3]">{{ agent.role }}</p>
                 <p class="text-xs text-slate-500 dark:text-slate-400 font-semibold">{{ agent.company }}</p>
               </div>
             </div>
@@ -82,7 +82,7 @@
               </div>
               <div>
                 <span class="text-slate-500 dark:text-slate-400 text-[10px] block font-extrabold uppercase">Projects</span>
-                <span class="text-[#5E584F] dark:text-[#F4F1E9] font-black">{{ agent.completedProjects }}+</span>
+                <span class="text-[#5E584F] dark:text-[#F9E6B3] font-black">{{ agent.completedProjects }}+</span>
               </div>
               <div>
                 <span class="text-slate-500 dark:text-slate-400 text-[10px] block font-extrabold uppercase">Listings</span>
@@ -98,7 +98,7 @@
               :href="'tel:' + agent.phone"
               class="flex-1 py-3 rounded-full tecture-btn-outline text-slate-900 dark:text-white text-xs font-black uppercase tracking-wider transition-colors flex items-center justify-center gap-2 cursor-pointer"
             >
-              <i class="fa-solid fa-phone text-[#F4F1E9]"></i>
+              <i class="fa-solid fa-phone text-[#F9E6B3]"></i>
               <span>Call: {{ agent.phone }}</span>
             </a>
             <button 

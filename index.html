@@ -4,12 +4,8 @@
     <script>
   (function() {
     try {
-      var saved = localStorage.getItem('hq-theme');
-      if (saved === 'dark') {
-        document.documentElement.classList.add('dark');
-      } else {
-        document.documentElement.classList.remove('dark');
-      }
+      localStorage.removeItem('hq-theme');
+      document.documentElement.classList.remove('dark');
     } catch(e) {}
   })();
 </script>

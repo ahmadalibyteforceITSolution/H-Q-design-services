@@ -3,18 +3,18 @@
     
     <!-- Hero Banner (Tecture Architectural Style) -->
     <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F4F1E9]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9E6B3]/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
         
         <div class="flex items-center gap-2 text-xs font-bold text-slate-400">
-          <router-link to="/" class="hover:text-[#F4F1E9] transition-colors">Home</router-link>
+          <router-link to="/" class="hover:text-[#F9E6B3] transition-colors">Home</router-link>
           <span>/</span>
-          <span class="text-[#F4F1E9]">Pakistan Real Estate Trends &amp; Price Index</span>
+          <span class="text-[#F9E6B3]">Pakistan Real Estate Trends &amp; Price Index</span>
         </div>
 
         <div class="max-w-3xl space-y-2">
-          <span class="tecture-tag text-[#F4F1E9]">2021-2026 VALUATION ANALYTICS</span>
+          <span class="tecture-tag text-[#F9E6B3]">2021-2026 VALUATION ANALYTICS</span>
           <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             Real Estate <span class="text-gradient-gold">Price Index &amp; Market</span> Trends
           </h1>
@@ -27,7 +27,7 @@
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-4">
           <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md space-y-1">
             <span class="text-[10px] uppercase font-bold text-slate-400">Avg. YoY Capital Growth</span>
-            <div class="text-2xl font-black text-[#F4F1E9]">+18.4%</div>
+            <div class="text-2xl font-black text-[#F9E6B3]">+18.4%</div>
           </div>
           <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md space-y-1">
             <span class="text-[10px] uppercase font-bold text-slate-400">Top Demand Sector</span>
@@ -35,7 +35,7 @@
           </div>
           <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md space-y-1">
             <span class="text-[10px] uppercase font-bold text-slate-400">Average Construction Cost</span>
-            <div class="text-base font-extrabold text-[#F4F1E9]">PKR 4,850 / sq.ft.</div>
+            <div class="text-base font-extrabold text-[#F9E6B3]">PKR 4,850 / sq.ft.</div>
           </div>
           <div class="p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md space-y-1">
             <span class="text-[10px] uppercase font-bold text-slate-400">Monthly Searches</span>
@@ -60,7 +60,7 @@
             <p class="text-xs text-slate-600 dark:text-slate-400 font-medium">Compound capital appreciation over 5 years across major metros.</p>
           </div>
           <div class="flex items-center gap-3 text-xs font-bold text-slate-700 dark:text-slate-300">
-            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-[#F4F1E9]"></span> Lahore</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-[#F9E6B3]"></span> Lahore</span>
             <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-[#20201D]"></span> Islamabad</span>
             <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-cyan-500"></span> Karachi</span>
           </div>
@@ -74,7 +74,7 @@
               <!-- Lahore Bar -->
               <div 
                 :style="{ height: (point.lahore / 262 * 100) + '%' }" 
-                class="w-3 sm:w-5 bg-[#F4F1E9] rounded-t-md transition-all hover:opacity-80 shadow"
+                class="w-3 sm:w-5 bg-[#F9E6B3] rounded-t-md transition-all hover:opacity-80 shadow"
                 :title="'Lahore: ' + point.lahore"
               ></div>
               <!-- Islamabad Bar -->
@@ -123,9 +123,9 @@
               <tr v-for="item in marketTrendsData.topTrendingSocieties" :key="item.name" class="hover:bg-slate-50 dark:hover:bg-white/5 transition-colors">
                 <td class="py-4 px-4 font-black text-slate-900 dark:text-white">{{ item.name }}</td>
                 <td class="py-4 px-4 text-slate-600 dark:text-slate-300">{{ item.city }}</td>
-                <td class="py-4 px-4"><span class="px-2 py-0.5 rounded bg-[#F4F1E9] dark:bg-[#2A2723]/60 text-[#5E584F] dark:text-[#F4F1E9] text-[10px] border border-[#D9D2C3]/20">{{ item.type }}</span></td>
+                <td class="py-4 px-4"><span class="px-2 py-0.5 rounded bg-[#F9E6B3] dark:bg-[#2A2723]/60 text-[#5E584F] dark:text-[#F9E6B3] text-[10px] border border-[#E5CD8E]/20">{{ item.type }}</span></td>
                 <td class="py-4 px-4 text-slate-900 dark:text-white font-extrabold">{{ item.avg5MarlaPrice }}</td>
-                <td class="py-4 px-4 text-[#5E584F] dark:text-[#F4F1E9] font-black">{{ item.growth1Year }}</td>
+                <td class="py-4 px-4 text-[#5E584F] dark:text-[#F9E6B3] font-black">{{ item.growth1Year }}</td>
                 <td class="py-4 px-4"><span class="px-2.5 py-1 rounded-md tecture-btn-gold text-[10px] font-black shadow-sm">{{ item.demandScore }}</span></td>
               </tr>
             </tbody>

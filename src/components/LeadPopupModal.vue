@@ -15,19 +15,19 @@
             class="relative w-full max-w-lg max-h-[92vh] flex flex-col bg-white dark:bg-[#20201D] text-slate-900 dark:text-slate-100 rounded-3xl border border-[#E2D8C5] dark:border-white/10 shadow-2xl overflow-hidden transform transition-all my-auto animate-modal-scale"
           >
             <!-- Top Obsidian & Gold Header Banner -->
-            <div class="shrink-0 relative bg-gradient-to-r from-[#20201D] via-[#161B26] to-[#20201D] px-5 sm:px-6 py-4 sm:py-5 text-white flex items-center justify-between border-b border-[#F4F1E9]/20 overflow-hidden">
-              <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#F4F1E9]/15 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="shrink-0 relative bg-gradient-to-r from-[#20201D] via-[#161B26] to-[#20201D] px-5 sm:px-6 py-4 sm:py-5 text-white flex items-center justify-between border-b border-[#F9E6B3]/20 overflow-hidden">
+              <div class="absolute -top-10 -right-10 w-40 h-40 bg-[#F9E6B3]/15 rounded-full blur-2xl pointer-events-none"></div>
               
               <div class="flex items-center gap-3 relative z-10">
                 <img :src="logoImg" alt="H&Q Design Services" class="h-10 w-auto object-contain rounded-xl bg-white/10 p-1 border border-white/10" />
                 <div>
                   <div class="flex items-center gap-2">
-                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#F4F1E9]/15 text-[#F4F1E9] border border-[#F4F1E9]/30 uppercase tracking-wider">
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-[#F9E6B3]/15 text-[#F9E6B3] border border-[#F9E6B3]/30 uppercase tracking-wider">
                       Studio Consultation Desk
                     </span>
                     <span class="flex h-2 w-2 relative">
-                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F4F1E9] opacity-75"></span>
-                      <span class="relative inline-flex rounded-full h-2 w-2 bg-[#F4F1E9]"></span>
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F9E6B3] opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-2 w-2 bg-[#F9E6B3]"></span>
                     </span>
                   </div>
                   <h3 id="modal-title" class="text-base sm:text-lg font-black tracking-tight mt-1 text-white">
@@ -37,7 +37,7 @@
               </div>
               <button 
                 @click="handleClose"
-                class="relative z-10 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/10 hover:bg-[#F4F1E9] text-white/80 hover:text-[#20201D] flex items-center justify-center transition-all cursor-pointer text-sm font-bold border border-white/10"
+                class="relative z-10 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/10 hover:bg-[#F9E6B3] text-white/80 hover:text-[#20201D] flex items-center justify-center transition-all cursor-pointer text-sm font-bold border border-white/10"
                 aria-label="Close form"
               >
                 ✕
@@ -48,12 +48,12 @@
             <div class="p-5 sm:p-7 overflow-y-auto flex-1">
               <!-- Success State -->
               <div v-if="submitted" class="text-center py-6 sm:py-8 space-y-4">
-                <div class="w-16 h-16 rounded-full bg-[#20201D]/10 text-[#5E584F] flex items-center justify-center mx-auto ring-8 ring-[#D9D2C3]/10">
+                <div class="w-16 h-16 rounded-full bg-[#20201D]/10 text-[#5E584F] flex items-center justify-center mx-auto ring-8 ring-[#E5CD8E]/10">
                   <i class="fa-solid fa-check text-3xl"></i>
                 </div>
                 <h4 class="text-2xl font-black text-slate-900 dark:text-white">Inquiry Submitted Successfully!</h4>
                 <p class="text-slate-600 dark:text-slate-300 text-sm max-w-sm mx-auto leading-relaxed">
-                  Your project query has been sent to our team at <strong class="text-slate-900 dark:text-white">hqdesignservice@gmail.com</strong> and redirected to our WhatsApp desk (<strong class="text-[#5E584F] dark:text-[#F4F1E9]">0341-6887454</strong>).
+                  Your project query has been sent to our team at <strong class="text-slate-900 dark:text-white">hqdesignservice@gmail.com</strong> and redirected to our WhatsApp desk (<strong class="text-[#5E584F] dark:text-[#F9E6B3]">0341-6887454</strong>).
                 </p>
 
                 <!-- WhatsApp Redirect Button Fallback -->
@@ -89,17 +89,17 @@
                   <div>
                     <label class="flex items-center justify-between text-xs font-extrabold text-slate-800 dark:text-slate-200 mb-1.5">
                       <span class="flex items-center gap-1.5">
-                        <i class="fa-solid fa-phone text-[#F4F1E9] text-xs"></i>
+                        <i class="fa-solid fa-phone text-[#F9E6B3] text-xs"></i>
                         WhatsApp / Phone Number <span class="text-rose-500">*</span>
                       </span>
-                      <span class="text-[10px] text-[#5E584F] dark:text-[#F4F1E9] font-bold">1-Click WhatsApp Reply</span>
+                      <span class="text-[10px] text-[#5E584F] dark:text-[#F9E6B3] font-bold">1-Click WhatsApp Reply</span>
                     </label>
                     <input 
                       v-model="form.phone"
                       type="tel"
                       required
                       placeholder="e.g. 0341-6887454 (or Overseas with Country Code)"
-                      class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F4F1E9] focus:ring-2 focus:ring-[#F4F1E9]/20 text-xs sm:text-sm transition-all font-semibold shadow-sm"
+                      class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9E6B3] focus:ring-2 focus:ring-[#F9E6B3]/20 text-xs sm:text-sm transition-all font-semibold shadow-sm"
                     />
                   </div>
 
@@ -117,8 +117,8 @@
                         :class="[
                           'py-2 px-1 rounded-xl border text-[11px] font-extrabold transition-all cursor-pointer text-center',
                           form.plotSize === size 
-                            ? 'bg-[#F4F1E9] text-[#20201D] border-[#F4F1E9] shadow-sm' 
-                            : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F4F1E9]'
+                            ? 'bg-[#F9E6B3] text-[#20201D] border-[#F9E6B3] shadow-sm' 
+                            : 'bg-slate-50 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3]'
                         ]"
                       >
                         {{ size }}
@@ -156,7 +156,7 @@
                     </label>
                     <select 
                       v-model="form.location"
-                      class="w-full px-4 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white text-xs font-semibold focus:outline-none focus:border-[#F4F1E9] cursor-pointer"
+                      class="w-full px-4 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white text-xs font-semibold focus:outline-none focus:border-[#F9E6B3] cursor-pointer"
                     >
                       <option value="DHA Lahore">DHA Lahore</option>
                       <option value="Bahria Town Lahore">Bahria Town Lahore</option>
@@ -174,7 +174,7 @@
                       v-model="form.message"
                       type="text"
                       placeholder="Optional notes: e.g. Spanish style, basement required..."
-                      class="w-full px-4 py-2 rounded-xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 text-xs focus:outline-none focus:border-[#F4F1E9]"
+                      class="w-full px-4 py-2 rounded-xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 text-xs focus:outline-none focus:border-[#F9E6B3]"
                     />
                   </div>
 
@@ -185,7 +185,7 @@
                       100% Privacy Guaranteed
                     </span>
                     <span class="flex items-center gap-1.5">
-                      <i class="fa-solid fa-bolt text-[#F4F1E9]"></i>
+                      <i class="fa-solid fa-bolt text-[#F9E6B3]"></i>
                       Instant BOQ &amp; Blueprint Quote
                     </span>
                   </div>
@@ -194,7 +194,7 @@
                   <button 
                     type="submit" 
                     :disabled="loading"
-                    class="w-full py-3.5 px-4 rounded-2xl bg-[#20201D] hover:bg-[#38291F] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-all shadow-xl shadow-[#20201D]/30 flex items-center justify-center gap-2 cursor-pointer border border-[#D9D2C3]/30 disabled:opacity-75"
+                    class="w-full py-3.5 px-4 rounded-2xl bg-[#20201D] hover:bg-[#38291F] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-all shadow-xl shadow-[#20201D]/30 flex items-center justify-center gap-2 cursor-pointer border border-[#E5CD8E]/30 disabled:opacity-75"
                   >
                     <span v-if="loading" class="inline-block animate-spin mr-1">⟳</span>
                     <i v-else class="fa-brands fa-whatsapp text-lg"></i>
@@ -216,11 +216,11 @@
 
             <!-- Footer Strip -->
             <div class="px-6 py-3 bg-slate-100 dark:bg-[#20201D] border-t border-[#E2D8C5] dark:border-white/10 flex items-center justify-between text-xs text-slate-700 dark:text-slate-300 font-bold">
-              <a href="tel:03416887454" class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F4F1E9] transition-colors">
-                <i class="fa-solid fa-phone text-[#F4F1E9]"></i> 0341-6887454
+              <a href="tel:03416887454" class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors">
+                <i class="fa-solid fa-phone text-[#F9E6B3]"></i> 0341-6887454
               </a>
-              <a href="mailto:hqdesignservice@gmail.com" class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F4F1E9] transition-colors">
-                <i class="fa-solid fa-envelope text-[#F4F1E9]"></i> hqdesignservice@gmail.com
+              <a href="mailto:hqdesignservice@gmail.com" class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors">
+                <i class="fa-solid fa-envelope text-[#F9E6B3]"></i> hqdesignservice@gmail.com
               </a>
             </div>
           </div>
@@ -235,14 +235,14 @@
     >
       <button 
         @click="openModal"
-        class="group flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-[#2A2723]/95 text-white shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 transition-all duration-300 border border-[#F4F1E9]/40 cursor-pointer backdrop-blur-md"
+        class="group flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-[#2A2723]/95 text-white shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95 transition-all duration-300 border border-[#F9E6B3]/40 cursor-pointer backdrop-blur-md"
         title="Get Free Architectural Consultation &amp; Quote"
       >
         <span class="relative flex h-2.5 w-2.5">
-          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F4F1E9] opacity-75"></span>
-          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#F4F1E9]"></span>
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F9E6B3] opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#F9E6B3]"></span>
         </span>
-        <i class="fa-solid fa-pen-to-square text-xs text-[#F4F1E9] group-hover:rotate-12 transition-transform"></i>
+        <i class="fa-solid fa-pen-to-square text-xs text-[#F9E6B3] group-hover:rotate-12 transition-transform"></i>
         <span class="text-xs font-bold tracking-wide text-slate-100">Free Design Quote</span>
       </button>
     </div>

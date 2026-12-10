@@ -65,7 +65,7 @@
                   :class="[
                     'p-4 rounded-2xl border cursor-pointer transition-all flex items-center gap-3.5',
                     form.service === service.title 
-                      ? 'border-[#D9D2C3] bg-[#20201D]/10 text-[#5E584F] dark:text-[#F4F1E9] ring-2 ring-[#D9D2C3]/30' 
+                      ? 'border-[#E5CD8E] bg-[#20201D]/10 text-[#5E584F] dark:text-[#F9E6B3] ring-2 ring-[#E5CD8E]/30' 
                       : 'border-[#E2D8C5] dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 bg-slate-50/50 dark:bg-slate-900/40'
                   ]"
                 >
@@ -106,7 +106,7 @@
                   :class="[
                     'py-3 px-2 rounded-xl text-xs font-semibold border transition-all text-center',
                     form.plotSize === p 
-                      ? 'border-[#D9D2C3] bg-[#20201D]/10 text-[#5E584F] dark:text-[#F4F1E9]' 
+                      ? 'border-[#E5CD8E] bg-[#20201D]/10 text-[#5E584F] dark:text-[#F9E6B3]' 
                       : 'border-[#E2D8C5] dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
                   ]"
                 >
@@ -125,7 +125,7 @@
                   :class="[
                     'py-3 px-2 rounded-xl text-xs font-semibold border transition-all text-center',
                     form.location === loc 
-                      ? 'border-[#D9D2C3] bg-[#20201D]/10 text-[#5E584F] dark:text-[#F4F1E9]' 
+                      ? 'border-[#E5CD8E] bg-[#20201D]/10 text-[#5E584F] dark:text-[#F9E6B3]' 
                       : 'border-[#E2D8C5] dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
                   ]"
                 >
@@ -164,7 +164,7 @@
                       required 
                       type="text" 
                       placeholder="e.g. Asad Ali"
-                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#E5CD8E] text-sm"
                     />
                   </div>
                   <div>
@@ -174,7 +174,7 @@
                       required 
                       type="tel" 
                       placeholder="0341-6887454"
-                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#E5CD8E] text-sm"
                     />
                   </div>
                 </div>
@@ -186,14 +186,14 @@
                       v-model="form.email" 
                       type="email" 
                       placeholder="hqdesignservice@gmail.com"
-                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#E5CD8E] text-sm"
                     />
                   </div>
                   <div>
                     <label class="block text-xs font-medium mb-1 text-slate-600 dark:text-slate-400">Preferred Contact Time</label>
                     <select 
                       v-model="form.time" 
-                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
+                      class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#E5CD8E] text-sm"
                     >
                       <option>Morning (9 AM - 12 PM)</option>
                       <option>Afternoon (12 PM - 5 PM)</option>
@@ -208,7 +208,7 @@
                     v-model="form.description" 
                     rows="3" 
                     placeholder="Tell us about your plot orientation, preferred architectural style (Modern Spanish, Minimalist, Classic), or interior budget..."
-                    class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#D9D2C3] text-sm"
+                    class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#E5CD8E] text-sm"
                   ></textarea>
                 </div>
 

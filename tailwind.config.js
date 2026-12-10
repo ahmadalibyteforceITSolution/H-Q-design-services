@@ -44,8 +44,8 @@ export default {
           amber: '#F59E0B'
         },
         tecture: {
-          gold: '#F4F1E9',
-          'gold-light': '#E8E3D6',
+          gold: '#F9E6B3',
+          'gold-light': '#F2D99B',
           'gold-dark': '#B5ADA0',
           dark: '#20201D',
           card: '#2A2723',

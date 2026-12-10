@@ -2,17 +2,17 @@
   <div class="space-y-12 pb-20 bg-transparent text-slate-900 dark:text-slate-100 font-sans transition-colors duration-300">
     <!-- Hero Banner for Knowledge Index (Tecture Architectural Style) -->
     <section class="bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border-b border-slate-800 dark:border-white/10 text-white py-14 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F4F1E9]/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-[#F9E6B3]/15 rounded-full blur-3xl pointer-events-none"></div>
       
       <div class="max-w-[1440px] mx-auto space-y-4 relative z-10">
         <div class="flex items-center gap-2 text-xs font-bold text-slate-400">
-          <router-link to="/" class="hover:text-[#F4F1E9] transition-colors">Home</router-link>
+          <router-link to="/" class="hover:text-[#F9E6B3] transition-colors">Home</router-link>
           <span>/</span>
-          <span class="text-[#F4F1E9]">Architecture &amp; Construction Knowledge Index</span>
+          <span class="text-[#F9E6B3]">Architecture &amp; Construction Knowledge Index</span>
         </div>
 
         <div class="max-w-3xl space-y-2">
-          <span class="tecture-tag text-[#F4F1E9]">TECHNICAL STANDARDS &amp; SPECIFICATIONS</span>
+          <span class="tecture-tag text-[#F9E6B3]">TECHNICAL STANDARDS &amp; SPECIFICATIONS</span>
           <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
             Architecture, Construction &amp; <span class="text-gradient-gold">Design Glossary</span>
           </h1>
@@ -29,7 +29,7 @@
       <!-- Architectural Reference Guide Cards -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-2">
-          <span class="text-xs font-black uppercase text-[#5E584F] dark:text-[#F4F1E9]">Plot Sizes &amp; Covered Areas</span>
+          <span class="text-xs font-black uppercase text-[#5E584F] dark:text-[#F9E6B3]">Plot Sizes &amp; Covered Areas</span>
           <h3 class="font-extrabold text-slate-900 dark:text-white text-base">Standard Plot Dimensions in Pakistan</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
             5 Marla (25'x45' = 1,125 sq.ft with ~2,000-2,200 sq.ft covered area), 10 Marla (35'x65' or 35'x70' = 2,250 sq.ft with ~3,500 sq.ft covered area), 1 Kanal (50'x90' = 4,500 sq.ft with ~5,500-6,500 sq.ft covered area).
@@ -43,7 +43,7 @@
           </p>
         </div>
         <div class="p-6 sm:p-8 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-xl space-y-2">
-          <span class="text-xs font-black uppercase text-[#5E584F] dark:text-[#F4F1E9]">Municipal Bylaw Clearances</span>
+          <span class="text-xs font-black uppercase text-[#5E584F] dark:text-[#F9E6B3]">Municipal Bylaw Clearances</span>
           <h3 class="font-extrabold text-slate-900 dark:text-white text-base">DHA, LDA &amp; CDA Submission Maps</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
             Compulsory Open Space (COS) requirements, front setback lines, rainwater harvesting reservoirs, overhead water tank limits, and maximum building height ceilings (35-38 feet for residential).
@@ -55,8 +55,8 @@
       <section class="space-y-6">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-black uppercase bg-[#F4F1E9]/15 text-[#5E584F] dark:text-[#F4F1E9] border border-[#F4F1E9]/30 mb-2">
-              <i class="fa-solid fa-bullseye text-[#F4F1E9]"></i>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-black uppercase bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30 mb-2">
+              <i class="fa-solid fa-bullseye text-[#F9E6B3]"></i>
               <span>High-Intent Architectural Pillars</span>
             </div>
             <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
@@ -72,11 +72,11 @@
           <div 
             v-for="cluster in keywordClusterMap" 
             :key="cluster.id"
-            class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm hover:shadow-xl hover:border-[#F4F1E9] transition-all flex flex-col justify-between space-y-4 group"
+            class="p-6 rounded-3xl tecture-card border border-[#E2D8C5] dark:border-white/10 shadow-sm hover:shadow-xl hover:border-[#F9E6B3] transition-all flex flex-col justify-between space-y-4 group"
           >
             <div class="space-y-3">
               <div class="flex items-center justify-between">
-                <div class="w-10 h-10 rounded-2xl bg-[#F4F1E9]/15 text-[#F4F1E9] flex items-center justify-center text-lg border border-[#F4F1E9]/30">
+                <div class="w-10 h-10 rounded-2xl bg-[#F9E6B3]/15 text-[#F9E6B3] flex items-center justify-center text-lg border border-[#F9E6B3]/30">
                   <i :class="cluster.icon"></i>
                 </div>
                 <span class="text-[10px] font-extrabold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border border-[#E2D8C5] dark:border-white/10 uppercase tracking-wider">
@@ -85,7 +85,7 @@
               </div>
 
               <div>
-                <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors">
+                <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">
                   {{ cluster.name }}
                 </h3>
                 <p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-2 mt-1 font-medium">
@@ -101,7 +101,7 @@
                     v-for="kw in cluster.keywords.slice(0, 5)" 
                     :key="kw"
                     :to="'/keywords/' + slugifyKeyword(kw)"
-                    class="px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-[#F4F1E9] text-slate-800 dark:text-slate-300 hover:text-[#20201D] text-[11px] font-bold border border-[#E2D8C5] dark:border-white/10 transition-all"
+                    class="px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-[#F9E6B3] text-slate-800 dark:text-slate-300 hover:text-[#20201D] text-[11px] font-bold border border-[#E2D8C5] dark:border-white/10 transition-all"
                   >
                     {{ kw }}
                   </router-link>
@@ -116,7 +116,7 @@
             <div class="pt-3 border-t border-[#E2D8C5] dark:border-white/10 flex items-center justify-between">
               <router-link 
                 :to="cluster.targetPage"
-                class="text-xs font-bold text-[#5E584F] dark:text-[#F4F1E9] hover:underline flex items-center gap-1 group/btn"
+                class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1 group/btn"
               >
                 <span>Visit {{ cluster.targetPageLabel }}</span>
                 <i class="fa-solid fa-arrow-right text-[10px] group-hover/btn:translate-x-1 transition-transform"></i>
@@ -142,7 +142,7 @@
                 <i class="fa-solid fa-book-open"></i>
                 <span>Architectural Glossary &amp; Topic Index</span>
               </span>
-              <span class="px-3 py-1 rounded-full text-[10px] font-bold bg-[#F4F1E9]/15 text-[#5E584F] dark:text-[#F4F1E9] border border-[#F4F1E9]/30">
+              <span class="px-3 py-1 rounded-full text-[10px] font-bold bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] border border-[#F9E6B3]/30">
                 Curated Design Library
               </span>
             </div>
@@ -159,7 +159,7 @@
                 v-model="keywordSearchQuery" 
                 type="text" 
                 placeholder="Search topics (e.g. 5 Marla, DHA, Spanish)..." 
-                class="w-full pl-9 pr-4 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F4F1E9] focus:ring-2 focus:ring-[#F4F1E9]/20 transition-colors font-medium"
+                class="w-full pl-9 pr-4 py-2.5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9E6B3] focus:ring-2 focus:ring-[#F9E6B3]/20 transition-colors font-medium"
               />
               <button 
                 v-if="keywordSearchQuery" 
@@ -179,8 +179,8 @@
             :class="[
               'px-4 py-2 rounded-full text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 border tracking-wider',
               selectedCategoryIndex === -1 
-                ? 'tecture-btn-gold shadow-md border-[#F4F1E9]' 
-                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F4F1E9]'
+                ? 'tecture-btn-gold shadow-md border-[#F9E6B3]' 
+                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3]'
             ]"
           >
             <i class="fa-solid fa-layer-group"></i>
@@ -194,8 +194,8 @@
             :class="[
               'px-4 py-2 rounded-full text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 border tracking-wider',
               selectedCategoryIndex === idx 
-                ? 'tecture-btn-gold shadow-md border-[#F4F1E9]' 
-                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F4F1E9]'
+                ? 'tecture-btn-gold shadow-md border-[#F9E6B3]' 
+                : 'bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3]'
             ]"
           >
             <i :class="cat.icon"></i>
@@ -213,7 +213,7 @@
             <!-- Category Title & Description -->
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#E2D8C5] dark:border-white/10 pb-3">
               <div class="flex items-center gap-2.5">
-                <div class="w-8 h-8 rounded-xl bg-[#F4F1E9]/15 text-[#F4F1E9] flex items-center justify-center text-sm font-black border border-[#F4F1E9]/30">
+                <div class="w-8 h-8 rounded-xl bg-[#F9E6B3]/15 text-[#F9E6B3] flex items-center justify-center text-sm font-black border border-[#F9E6B3]/30">
                   <i :class="cat.icon"></i>
                 </div>
                 <div>
@@ -221,7 +221,7 @@
                   <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">{{ cat.description }}</p>
                 </div>
               </div>
-              <span class="text-[11px] font-mono text-[#5E584F] dark:text-[#F4F1E9] font-extrabold self-start sm:self-auto">
+              <span class="text-[11px] font-mono text-[#5E584F] dark:text-[#F9E6B3] font-extrabold self-start sm:self-auto">
                 {{ cat.displayedKeywords.length }} Topics
               </span>
             </div>
@@ -232,10 +232,10 @@
                 v-for="kw in cat.displayedKeywords" 
                 :key="kw"
                 :to="getKeywordTargetLink(kw)"
-                class="px-3 py-1.5 rounded-full bg-white dark:bg-[#20201D] hover:bg-[#F4F1E9] text-slate-800 dark:text-slate-200 hover:text-[#20201D] text-xs font-bold border border-[#E2D8C5] dark:border-white/10 hover:border-[#F4F1E9] transition-all hover:scale-105 shadow-sm inline-flex items-center gap-1.5"
+                class="px-3 py-1.5 rounded-full bg-white dark:bg-[#20201D] hover:bg-[#F9E6B3] text-slate-800 dark:text-slate-200 hover:text-[#20201D] text-xs font-bold border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3] transition-all hover:scale-105 shadow-sm inline-flex items-center gap-1.5"
                 :title="'Explore ' + kw"
               >
-                <i class="fa-solid fa-compass-drafting text-[9px] text-[#F4F1E9]"></i>
+                <i class="fa-solid fa-compass-drafting text-[9px] text-[#F9E6B3]"></i>
                 <span>{{ kw }}</span>
               </router-link>
             </div>

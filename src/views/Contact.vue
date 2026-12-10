@@ -3,15 +3,15 @@
     
     <!-- Hero Header in Tecture Style -->
     <div class="text-center max-w-3xl mx-auto space-y-4">
-      <span class="tecture-tag text-[#5E584F] dark:text-[#F4F1E9] inline-flex items-center gap-2 bg-white dark:bg-[#2A2723] px-4 py-1.5 rounded-full border border-[#E2D8C5] dark:border-white/10 shadow-sm">
-        <i class="fa-solid fa-headset text-[#F4F1E9]"></i>
+      <span class="tecture-tag text-[#5E584F] dark:text-[#F9E6B3] inline-flex items-center gap-2 bg-white dark:bg-[#2A2723] px-4 py-1.5 rounded-full border border-[#E2D8C5] dark:border-white/10 shadow-sm">
+        <i class="fa-solid fa-headset text-[#F9E6B3]"></i>
         <span>Lahore Studio Consultation Desk</span>
       </span>
       <h1 class="text-4xl sm:text-6xl font-black text-slate-900 dark:text-white tracking-tight leading-tight">
         Connect with Our <span class="text-gradient-gold">Senior Architects</span>
       </h1>
       <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-        Visit our studio in <router-link to="/properties?city=Lahore" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold">Lahore, Pakistan</router-link>, discuss your <router-link to="/keywords/5-marla-house-design" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold">5 Marla</router-link>, <router-link to="/keywords/10-marla-house-design" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold">10 Marla</router-link>, or <router-link to="/keywords/1-kanal-house-plan" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold">1 Kanal</router-link> floor plans, review our <router-link to="/portfolio" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold">3D elevations</router-link>, or calculate project budgets with our <router-link to="/tools?tab=cost-calc" class="underline text-[#5E584F] dark:text-[#F4F1E9] font-semibold">2026 cost estimator</router-link>.
+        Visit our studio in <router-link to="/properties?city=Lahore" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold">Lahore, Pakistan</router-link>, discuss your <router-link to="/keywords/5-marla-house-design" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold">5 Marla</router-link>, <router-link to="/keywords/10-marla-house-design" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold">10 Marla</router-link>, or <router-link to="/keywords/1-kanal-house-plan" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold">1 Kanal</router-link> floor plans, review our <router-link to="/portfolio" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold">3D elevations</router-link>, or calculate project budgets with our <router-link to="/tools?tab=cost-calc" class="underline text-[#5E584F] dark:text-[#F9E6B3] font-semibold">2026 cost estimator</router-link>.
       </p>
     </div>
 
@@ -21,14 +21,14 @@
       <!-- Call Direct -->
       <div class="p-8 rounded-3xl tecture-card space-y-4 flex flex-col justify-between group">
         <div class="space-y-4">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F4F1E9] text-[#5E584F] dark:text-[#F4F1E9] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-white/5 group-hover:bg-[#F9E6B3] text-[#5E584F] dark:text-[#F9E6B3] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
             <i class="fa-solid fa-phone"></i>
           </div>
-          <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors">Call Chief Architect</h3>
+          <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Call Chief Architect</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400">Direct phone line for quick plot inquiries &amp; 3D render consultations.</p>
         </div>
         <div class="pt-2">
-          <a href="tel:03416887454" class="text-sm font-black text-[#5E584F] dark:text-[#F4F1E9] hover:underline block font-mono">0341-6887454</a>
+          <a href="tel:03416887454" class="text-sm font-black text-[#5E584F] dark:text-[#F9E6B3] hover:underline block font-mono">0341-6887454</a>
         </div>
       </div>
 
@@ -38,7 +38,7 @@
           <div class="w-12 h-12 rounded-2xl bg-[#20201D]/10 text-[#5E584F] flex items-center justify-center text-xl">
             <i class="fa-brands fa-whatsapp"></i>
           </div>
-          <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors">WhatsApp Direct Desk</h3>
+          <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">WhatsApp Direct Desk</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400">Send plot dimensions or architectural sketches directly to our WhatsApp desk.</p>
         </div>
         <div class="pt-2">
@@ -56,10 +56,10 @@
       <!-- Email Direct via Gmail -->
       <div class="p-8 rounded-3xl tecture-card space-y-4 flex flex-col justify-between group">
         <div class="space-y-4">
-          <div class="w-12 h-12 rounded-2xl bg-[#F4F1E9]/15 text-[#5E584F] dark:text-[#F4F1E9] flex items-center justify-center text-xl">
+          <div class="w-12 h-12 rounded-2xl bg-[#F9E6B3]/15 text-[#5E584F] dark:text-[#F9E6B3] flex items-center justify-center text-xl">
             <i class="fa-solid fa-envelope"></i>
           </div>
-          <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors">Official Gmail Inbox</h3>
+          <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Official Gmail Inbox</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400">Send blueprints, CAD files, or project RFPs directly to our Gmail inbox.</p>
         </div>
         <div class="pt-2">
@@ -69,7 +69,7 @@
             rel="noopener noreferrer"
             class="px-4 py-2.5 rounded-full tecture-btn-outline text-xs inline-flex items-center gap-2 w-full justify-center text-center"
           >
-            <i class="fa-solid fa-paper-plane text-xs text-[#F4F1E9]"></i>
+            <i class="fa-solid fa-paper-plane text-xs text-[#F9E6B3]"></i>
             <span>Open in Gmail</span>
           </a>
         </div>
@@ -81,7 +81,7 @@
           <div class="w-12 h-12 rounded-2xl bg-[#0A66C2]/15 text-[#0A66C2] flex items-center justify-center text-xl">
             <i class="fa-brands fa-linkedin-in"></i>
           </div>
-          <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F4F1E9] transition-colors">Official LinkedIn</h3>
+          <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Official LinkedIn</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400">Follow our corporate profile, architectural updates, and career opportunities.</p>
         </div>
         <div class="pt-2">
@@ -105,7 +105,7 @@
       <!-- Inquiry Form -->
       <div class="p-8 sm:p-10 rounded-3xl tecture-card shadow-2xl space-y-6">
         <div class="space-y-1">
-          <span class="tecture-tag text-[#F4F1E9]">PROJECT INQUIRY</span>
+          <span class="tecture-tag text-[#F9E6B3]">PROJECT INQUIRY</span>
           <h3 class="text-2xl font-black text-slate-900 dark:text-white">Send Us Your Plot Details</h3>
           <p class="text-xs text-slate-600 dark:text-slate-400">Submitting will send all project inquiry details directly to our WhatsApp (0341-6887454).</p>
         </div>
@@ -119,7 +119,7 @@
                 type="text" 
                 required
                 placeholder="e.g. Asad Ali" 
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F4F1E9] transition-colors"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9E6B3] transition-colors"
               />
             </div>
 
@@ -130,7 +130,7 @@
                 type="tel" 
                 required
                 placeholder="0341-6887454" 
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F4F1E9] transition-colors"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9E6B3] transition-colors"
               />
             </div>
           </div>
@@ -140,7 +140,7 @@
               <label class="block font-bold text-slate-700 dark:text-slate-300 mb-1">City / Society Location</label>
               <select 
                 v-model="form.location"
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F4F1E9] transition-colors cursor-pointer"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9E6B3] transition-colors cursor-pointer"
               >
                 <option value="DHA Lahore">DHA Lahore</option>
                 <option value="Gulberg Lahore">Gulberg 3, Lahore</option>
@@ -153,7 +153,7 @@
               <label class="block font-bold text-slate-700 dark:text-slate-300 mb-1">Plot Size &amp; Scale</label>
               <select 
                 v-model="form.plotSize"
-                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F4F1E9] transition-colors cursor-pointer"
+                class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9E6B3] transition-colors cursor-pointer"
               >
                 <option value="5 Marla">5 Marla</option>
                 <option value="10 Marla">10 Marla</option>
@@ -169,7 +169,7 @@
               v-model="form.message"
               rows="4" 
               placeholder="Tell us about floor requirements, 3D render style preferences, or budget..." 
-              class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F4F1E9] transition-colors"
+              class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/10 text-slate-900 dark:text-white focus:outline-none focus:border-[#F9E6B3] transition-colors"
             ></textarea>
           </div>
 
@@ -181,7 +181,7 @@
             <span>Send Details to WhatsApp (0341-6887454)</span>
           </button>
           
-          <p v-if="submitted" class="text-xs text-center text-[#5E584F] dark:text-[#F4F1E9] font-bold flex items-center justify-center gap-1">
+          <p v-if="submitted" class="text-xs text-center text-[#5E584F] dark:text-[#F9E6B3] font-bold flex items-center justify-center gap-1">
             <i class="fa-solid fa-circle-check text-[#5E584F]"></i> Redirecting to WhatsApp (0341-6887454)...
           </p>
         </form>

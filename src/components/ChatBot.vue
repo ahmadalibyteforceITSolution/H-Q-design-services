@@ -15,7 +15,7 @@
             </div>
             <div>
               <h4 class="font-bold text-sm leading-tight flex items-center gap-1.5">
-                <i class="fa-solid fa-headset text-[#F4F1E9] text-xs"></i>
+                <i class="fa-solid fa-headset text-[#F9E6B3] text-xs"></i>
                 H&Q Studio Design Desk
               </h4>
               <p class="text-[10px] text-slate-400">Lahore Studio · Certified Architects</p>
@@ -80,11 +80,11 @@
             v-model="inputQuery" 
             type="text" 
             placeholder="Ask about floor plans, 3D renders, DHA Lahore..."
-            class="flex-1 px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-xs border border-transparent focus:border-[#D9D2C3] focus:outline-none"
+            class="flex-1 px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-xs border border-transparent focus:border-[#E5CD8E] focus:outline-none"
           />
           <button 
             type="submit"
-            class="px-3.5 py-2 bg-[#F4F1E9] hover:bg-[#E8E3D6] text-[#20201D] rounded-xl font-semibold text-xs transition-colors shrink-0 flex items-center gap-1"
+            class="px-3.5 py-2 bg-[#F9E6B3] hover:bg-[#F2D99B] text-[#20201D] rounded-xl font-semibold text-xs transition-colors shrink-0 flex items-center gap-1"
           >
             <i class="fa-solid fa-paper-plane text-xs"></i>
           </button>
@@ -97,13 +97,13 @@
     <button 
       @click="isOpen = !isOpen"
       aria-label="Open H&Q Studio Design Desk"
-      class="relative group w-14 h-14 rounded-full bg-gradient-to-tr from-[#20201D] to-[#F4F1E9] text-white shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer text-xl border border-[#F4F1E9]/50"
+      class="relative group w-14 h-14 rounded-full bg-gradient-to-tr from-[#20201D] to-[#F9E6B3] text-white shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer text-xl border border-[#F9E6B3]/50"
     >
       <i v-if="isOpen" class="fa-solid fa-xmark"></i>
       <i v-else class="fa-solid fa-comments"></i>
       <span class="absolute -top-1 -right-1 flex h-3.5 w-3.5">
-        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F4F1E9] opacity-75"></span>
-        <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#F4F1E9] border-2 border-white dark:border-slate-900"></span>
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F9E6B3] opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#F9E6B3] border-2 border-white dark:border-slate-900"></span>
       </span>
     </button>
   </div>

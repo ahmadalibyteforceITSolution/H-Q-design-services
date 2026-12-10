@@ -50,7 +50,7 @@
         </p>
       </section>
 
-      <section class="space-y-3 p-6 rounded-2xl bg-[#F4F1E9]/50 dark:bg-slate-900 border border-[#20201D]/20">
+      <section class="space-y-3 p-6 rounded-2xl bg-[#F9E6B3]/50 dark:bg-slate-900 border border-[#20201D]/20">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
           <i class="fa-brands fa-google text-[#20201D]"></i> 4. Google DoubleClick DART Cookie & Google AdSense
         </h2>
