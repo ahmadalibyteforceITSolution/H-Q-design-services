@@ -76,48 +76,30 @@
               </p>
             </div>
 
-            <!-- Service Consultation Action CTAs with GSAP Fade -->
-            <div class="gsap-hero-ctas flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
-              <button 
-                @click="$emit('open-start-project')"
-                class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full tecture-btn-gold text-xs sm:text-sm shadow-2xl flex items-center gap-2.5 cursor-pointer font-extrabold tracking-wider uppercase"
+            <!-- Minimal Editorial Hero CTA + Inline Google Rating -->
+            <div class="gsap-hero-ctas flex flex-wrap items-center gap-6 pt-3">
+              <router-link
+                to="/portfolio"
+                class="px-8 py-4 rounded-full bg-[#F6F2EA] hover:bg-[#F9E6B3] text-[#20201D] text-xs font-medium tracking-[0.16em] uppercase transition-all duration-300 shadow-lg hover:-translate-y-0.5 whitespace-nowrap"
               >
-                <i class="fa-solid fa-calendar-check text-sm"></i>
-                <span>Book Free Consultation</span>
-              </button>
-
-              <router-link 
-                to="/services" 
-                class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full tecture-btn-outline text-xs sm:text-sm flex items-center gap-2.5 cursor-pointer backdrop-blur-md bg-black/30 font-extrabold tracking-wider uppercase"
-              >
-                <i class="fa-solid fa-compass-drafting text-[#F9E6B3]"></i>
-                <span>Explore All Services</span>
+                EXPLORE OUR WORK
               </router-link>
 
-              <button 
-                type="button"
-                @click="openWhatsApp('923416887454')" 
-                class="px-5 sm:px-6 py-3.5 sm:py-4 rounded-full bg-[#20201D]/40 hover:bg-[#38291F]/60 text-[#F9E6B3] border border-[#E5CD8E]/50 text-xs sm:text-sm font-bold tracking-wider uppercase transition-all flex items-center gap-2 cursor-pointer backdrop-blur-md"
+              <router-link
+                to="/reviews"
+                class="inline-flex items-center gap-2.5 text-sm text-[#F6F2EA] hover:text-[#F9E6B3] transition-colors"
               >
-                <i class="fa-brands fa-whatsapp text-base text-[#F9E6B3]"></i>
-                <span>WhatsApp Architect Desk</span>
-              </button>
-            </div>
-
-            <!-- Verified Real Estate & Architect Badges -->
-            <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-xs sm:text-sm text-slate-200 font-semibold">
-              <div class="flex items-center gap-2">
-                <i class="fa-solid fa-certificate text-[#F9E6B3]"></i>
-                <span>PCATP &amp; PEC Registered</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <i class="fa-solid fa-star text-amber-400"></i>
-                <span>5.0 Rated (500+ Luxury Projects)</span>
-              </div>
-              <div class="flex items-center gap-2 text-[#F9E6B3]">
-                <i class="fa-solid fa-circle-check"></i>
-                <span>DHA, Bahria &amp; Park View Approved</span>
-              </div>
+                <span class="flex items-center gap-0.5 text-[#C59B5F] text-sm" aria-label="5 out of 5 stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </span>
+                <span class="font-semibold text-white">5.0</span>
+                <span class="text-white/40">·</span>
+                <span class="text-[#F6F2EA]/90 font-normal">500+ Google reviews</span>
+              </router-link>
             </div>
           </div>
 
@@ -1104,6 +1086,7 @@
 import { ref, reactive, computed, watch, onMounted, onUnmounted, defineAsyncComponent } from 'vue'
 import { useRouter } from 'vue-router'
 import { openWhatsApp } from '../utils/whatsapp.js'
+import { animateHeroEntrance } from '../composables/useGsapAnimations.js'
 
 const GoogleReviews = defineAsyncComponent(() => import('../components/GoogleReviews.vue'))
 const InternalLinkingHub = defineAsyncComponent(() => import('../components/InternalLinkingHub.vue'))
@@ -1290,67 +1273,12 @@ Estimated Budget: ${computedEstimate.value}`
   openWhatsApp('923416887454', msg)
 }
 
-let gsapCtx = null
-let gsapInstance = null
-
-const animateHeroText = () => {
-  if (!gsapInstance) return
-  gsapInstance.fromTo(
-    ['.gsap-hero-tag', '.gsap-hero-title1', '.gsap-hero-title2', '.gsap-hero-desc', '.gsap-hero-ctas'],
-    { y: 26, opacity: 0 },
-    { y: 0, opacity: 1, duration: 0.85, stagger: 0.09, ease: 'power3.out', clearProps: 'transform,opacity' }
-  )
-}
-
 watch(currentSlide, () => {
-  animateHeroText()
+  animateHeroEntrance(heroSectionRef.value || document)
 })
 
-onMounted(async () => {
+onMounted(() => {
   startAutoplay()
-
-  if (typeof window !== 'undefined') {
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (!prefersReduced) {
-      try {
-        const [{ default: gsap }, { ScrollTrigger }] = await Promise.all([
-          import('gsap'),
-          import('gsap/ScrollTrigger')
-        ])
-        gsap.registerPlugin(ScrollTrigger)
-        gsapInstance = gsap
-        gsapCtx = gsap.context(() => {
-          animateHeroText()
-          gsap.from('.gsap-service-card', {
-            y: 36,
-            opacity: 0,
-            duration: 0.85,
-            stagger: 0.1,
-            ease: 'power3.out',
-            clearProps: 'transform,opacity',
-            scrollTrigger: {
-              trigger: '#services-section',
-              start: 'top 86%',
-              once: true
-            }
-          })
-          gsap.from('.gsap-workflow-step', {
-            y: 32,
-            opacity: 0,
-            duration: 0.8,
-            stagger: 0.11,
-            ease: 'power3.out',
-            clearProps: 'transform,opacity',
-            scrollTrigger: {
-              trigger: '#workflow-section',
-              start: 'top 86%',
-              once: true
-            }
-          })
-        })
-      } catch (e) {}
-    }
-  }
 
   if (typeof window !== 'undefined' && 'IntersectionObserver' in window) {
     const statsSection = document.querySelector('#stats-section')
@@ -1380,6 +1308,5 @@ onMounted(async () => {
 
 onUnmounted(() => {
   pauseAutoplay()
-  if (gsapCtx) gsapCtx.revert()
 })
 </script>

@@ -101,6 +101,7 @@
 import { ref, defineAsyncComponent, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useRoute } from 'vue-router'
 import Navbar from './components/Navbar.vue'
+import { initSiteGsapAnimations } from './composables/useGsapAnimations.js'
 
 const Footer = defineAsyncComponent(() => import('./components/Footer.vue'))
 const ChatBot = defineAsyncComponent(() => import('./components/ChatBot.vue'))
@@ -115,55 +116,31 @@ const showLeadModal = ref(false)
 
 const route = useRoute()
 
-let revealObserver = null
-let revealTimer = null
+let cleanupGsap = null
+let initTimer = null
 
-const setupScrollReveals = () => {
-  if (typeof window === 'undefined' || !('IntersectionObserver' in window)) return
-  if (revealObserver) revealObserver.disconnect()
-
-  const targets = Array.from(document.querySelectorAll('main section, main .tecture-card')).filter((el, idx) => {
-    if (idx === 0 && el.tagName === 'SECTION') return false
-    if (el.classList.contains('gsap-service-card') || el.classList.contains('gsap-workflow-step')) return false
-    return true
-  })
-
-  if (!targets.length) return
-
-  revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible')
-        revealObserver.unobserve(entry.target)
-      }
-    })
-  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' })
-
-  targets.forEach((el) => {
-    const rect = el.getBoundingClientRect()
-    if (rect.top < window.innerHeight * 0.95) {
-      el.classList.add('sa-reveal', 'is-visible')
-    } else {
-      el.classList.add('sa-reveal')
-      revealObserver.observe(el)
-    }
-  })
-}
-
-const scheduleReveals = () => {
-  if (revealTimer) clearTimeout(revealTimer)
+const setupAnimations = () => {
+  if (initTimer) clearTimeout(initTimer)
+  if (cleanupGsap) {
+    cleanupGsap()
+    cleanupGsap = null
+  }
   nextTick(() => {
-    setupScrollReveals()
-    revealTimer = setTimeout(setupScrollReveals, 350)
+    initTimer = setTimeout(() => {
+      cleanupGsap = initSiteGsapAnimations()
+    }, 80)
   })
 }
 
-onMounted(scheduleReveals)
-watch(() => route.fullPath, scheduleReveals)
+onMounted(setupAnimations)
+watch(() => route.fullPath, setupAnimations)
 
 onUnmounted(() => {
-  if (revealObserver) revealObserver.disconnect()
-  if (revealTimer) clearTimeout(revealTimer)
+  if (initTimer) clearTimeout(initTimer)
+  if (cleanupGsap) {
+    cleanupGsap()
+    cleanupGsap = null
+  }
 })
 </script>
 

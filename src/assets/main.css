@@ -198,6 +198,23 @@
   transform: translateY(-1px);
 }
 
+.tecture-btn-outline-light {
+  background: rgba(32, 32, 29, 0.45);
+  border: 1px solid rgba(246, 242, 234, 0.55);
+  color: #F6F2EA !important;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tecture-btn-outline-light:hover {
+  background: #F9E6B3;
+  border-color: #F9E6B3;
+  color: #20201D !important;
+  transform: translateY(-1px);
+}
+
 /* Reviews Continuous Right-to-Left Auto-Slider */
 @keyframes reviews-slider-rtl {
   0% {
