@@ -86,15 +86,15 @@
             </div>
           </router-link>
 
-          <!-- Core Service Business Navigation Links -->
-          <nav class="hidden lg:flex items-center gap-3 xl:gap-5 2xl:gap-7 text-[11px] xl:text-xs font-semibold text-[#20201D] dark:text-[#F6F2EA] uppercase tracking-[0.14em] shrink-0 whitespace-nowrap">
+          <!-- Core Service Business Navigation Links (sadesigns.com.pk naming) -->
+          <nav class="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-8 text-[11px] xl:text-xs font-medium text-[#20201D] dark:text-[#F6F2EA] uppercase tracking-[0.16em] shrink-0 whitespace-nowrap">
             
             <router-link 
-              to="/" 
+              to="/portfolio" 
               class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
             >
-              <span>HOME</span>
+              <span>WORK</span>
               <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#20201D] dark:bg-[#F9E6B3] transition-all duration-300 group-hover:w-full"></span>
             </router-link>
 
@@ -102,11 +102,10 @@
             <div class="relative group py-2 whitespace-nowrap">
               <router-link 
                 to="/services" 
-                class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors font-semibold uppercase cursor-pointer whitespace-nowrap"
+                class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors uppercase cursor-pointer whitespace-nowrap"
                 active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
               >
                 <span>SERVICES</span>
-                <i class="fa-solid fa-angle-down text-[10px] text-[#5E584F] dark:text-[#F9E6B3]/70 transition-transform group-hover:rotate-180"></i>
               </router-link>
 
               <div class="absolute left-0 top-full hidden group-hover:block w-72 bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] rounded-2xl shadow-2xl py-3 border border-[#E2D8C5] dark:border-white/10 z-50 text-xs normal-case tracking-normal">
@@ -148,30 +147,43 @@
               </div>
             </div>
 
-            <router-link 
-              to="/portfolio" 
-              class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors py-2 relative group whitespace-nowrap"
-              active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
-            >
-              <span>PORTFOLIO</span>
-              <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#20201D] dark:bg-[#F9E6B3] transition-all duration-300 group-hover:w-full"></span>
-            </router-link>
+            <!-- WORK WITH US + DROPDOWN -->
+            <div class="relative group py-2 whitespace-nowrap">
+              <router-link 
+                to="/tools" 
+                class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors uppercase cursor-pointer whitespace-nowrap"
+                active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
+              >
+                <span>WORK WITH US</span>
+                <span class="text-[#9C7A4C] dark:text-[#F9E6B3] font-semibold">+</span>
+              </router-link>
 
-            <router-link 
-              to="/tools" 
-              class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors py-2 relative group whitespace-nowrap"
-              active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
-            >
-              <span>CALCULATOR</span>
-              <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#20201D] dark:bg-[#F9E6B3] transition-all duration-300 group-hover:w-full"></span>
-            </router-link>
+              <div class="absolute left-0 top-full hidden group-hover:block w-64 bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] rounded-2xl shadow-2xl py-3 border border-[#E2D8C5] dark:border-white/10 z-50 text-xs normal-case tracking-normal">
+                <router-link to="/tools" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 font-bold flex items-center gap-3">
+                  <i class="fa-solid fa-calculator text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
+                  <span>Construction Cost Calculator</span>
+                </router-link>
+                <router-link to="/properties" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 font-bold flex items-center gap-3">
+                  <i class="fa-solid fa-house text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
+                  <span>Verified Properties</span>
+                </router-link>
+                <router-link to="/area-guides" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 font-bold flex items-center gap-3">
+                  <i class="fa-solid fa-map-location-dot text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
+                  <span>Area &amp; Bylaw Guides</span>
+                </router-link>
+                <router-link to="/case-studies" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 font-bold flex items-center gap-3">
+                  <i class="fa-solid fa-building-columns text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
+                  <span>Case Studies</span>
+                </router-link>
+              </div>
+            </div>
 
             <router-link 
               to="/about" 
               class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
             >
-              <span>ABOUT</span>
+              <span>STUDIO</span>
               <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#20201D] dark:bg-[#F9E6B3] transition-all duration-300 group-hover:w-full"></span>
             </router-link>
 
@@ -180,7 +192,7 @@
               class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
             >
-              <span>GUIDES</span>
+              <span>JOURNAL</span>
               <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-[#20201D] dark:bg-[#F9E6B3] transition-all duration-300 group-hover:w-full"></span>
             </router-link>
 

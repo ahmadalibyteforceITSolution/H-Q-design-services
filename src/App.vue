@@ -105,7 +105,7 @@ import { ref, defineAsyncComponent, watch, onMounted, onUnmounted, nextTick } fr
 import { useRoute } from 'vue-router'
 import Navbar from './components/Navbar.vue'
 import CustomCursor from './components/CustomCursor.vue'
-import { initSiteGsapAnimations } from './composables/useGsapAnimations.js'
+import { initSiteGsapAnimations, initSmoothScroll, scrollToTopSmooth } from './composables/useGsapAnimations.js'
 
 const Footer = defineAsyncComponent(() => import('./components/Footer.vue'))
 const ChatBot = defineAsyncComponent(() => import('./components/ChatBot.vue'))
@@ -121,6 +121,7 @@ const showLeadModal = ref(false)
 const route = useRoute()
 
 let cleanupGsap = null
+let cleanupLenis = null
 let initTimer = null
 
 const setupAnimations = () => {
@@ -136,14 +137,25 @@ const setupAnimations = () => {
   })
 }
 
-onMounted(setupAnimations)
-watch(() => route.fullPath, setupAnimations)
+onMounted(() => {
+  cleanupLenis = initSmoothScroll()
+  setupAnimations()
+})
+
+watch(() => route.fullPath, () => {
+  scrollToTopSmooth()
+  setupAnimations()
+})
 
 onUnmounted(() => {
   if (initTimer) clearTimeout(initTimer)
   if (cleanupGsap) {
     cleanupGsap()
     cleanupGsap = null
+  }
+  if (cleanupLenis) {
+    cleanupLenis()
+    cleanupLenis = null
   }
 })
 </script>

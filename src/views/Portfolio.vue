@@ -57,7 +57,7 @@
     <!-- 3-Column Borderless Editorial Portfolio Grid -->
     <div v-if="visibleProjects.length" class="grid grid-cols-1 gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
       <article 
-        v-for="project in visibleProjects" 
+        v-for="(project, idx) in visibleProjects" 
         :key="project.id"
         @click="selectedProject = project"
         class="group block cursor-pointer sa-portfolio-card"
@@ -66,8 +66,10 @@
           <img 
             :src="project.image" 
             :alt="project.title" 
-            loading="lazy"
+            :loading="idx < 3 ? 'eager' : 'lazy'"
+            :fetchpriority="idx < 3 ? 'high' : 'auto'"
             decoding="async"
+            @error="onImgError"
             class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
           />
         </div>
@@ -268,7 +270,7 @@ const projects = ref([
     type: '14-Story Commercial & Residential Tower',
     floors: '2 Basements + G + 14 Floors',
     parking: 'Double Basement Parking',
-    image: '/images/portfolio/NAHD.jpg',
+    image: '/images/portfolio/NAHD.webp',
     description: 'Modern high-rise architectural blueprint featuring perforated gold mashrabiya solar screens, double-glazed energy-efficient curtain walls, high-speed lift shafts, and DHA/LDA municipal submission approval compliance.'
   },
   {
@@ -282,7 +284,7 @@ const projects = ref([
     type: 'Hypermart & Retail Arcade Complex',
     floors: 'Basement + Ground + Mezzanine + 1st',
     parking: 'Front Dedicated Customer Parking Bay',
-    image: '/images/portfolio/VA.jpg',
+    image: '/images/portfolio/VA.webp',
     description: 'Monumental retail shopping arcade featuring arched double-height showroom glass facades, classical pilasters, integrated hypermart anchor store layout, and pedestrian colonnade walkway.'
   },
   {
@@ -296,7 +298,7 @@ const projects = ref([
     type: 'Multi-Unit Retail Strip Arcade',
     floors: 'Ground + Mezzanine + Rooftop Terrace',
     parking: 'Full Front Parking Paved Forecourt',
-    image: '/images/portfolio/0111.jpg',
+    image: '/images/portfolio/0111.webp',
     description: 'Linear commercial shopping arcade showcasing monumental Moorish archways, intricate laser-cut jaali screens, bronze LED signage pelmets, and high-visibility glass entrance doors.'
   },
   {
@@ -310,7 +312,7 @@ const projects = ref([
     type: 'Double-Height Commercial Showrooms',
     floors: 'G + Mezzanine + First Floor',
     parking: 'Dedicated 8-Car Customer Parking',
-    image: '/images/portfolio/A_FINAL.jpg',
+    image: '/images/portfolio/A_FINAL.webp',
     description: 'Symmetric double-bay retail plaza elevation with arched two-story glass entrance portals, decorative stone jaali panels, wood-slat rooftop privacy parapet, and integrated night illumination.'
   },
   {
@@ -324,7 +326,7 @@ const projects = ref([
     beds: '6 Master Suites',
     baths: '7 En-Suite Baths',
     floors: 'Triple Story + Basement',
-    image: '/images/portfolio/D.jpg',
+    image: '/images/portfolio/D.webp',
     description: 'Stately neoclassical estate elevation featuring symmetrical Corinthian pilasters, balustraded first-floor viewing balconies, warm exterior up/down sconce lighting, and grand arched portico.'
   },
   {
@@ -338,7 +340,7 @@ const projects = ref([
     beds: '5 Master Suites',
     baths: '6 Baths',
     floors: 'Double Story + Grand Arch Portal',
-    image: '/images/portfolio/KHATABII.jpg',
+    image: '/images/portfolio/KHATABII.webp',
     description: 'Monumental central horseshoe arch entryway with solid timber double doors, geometric Islamic brickwork parapet cornice, illuminated side pilasters, and 4-car paved driveway court.'
   },
   {
@@ -352,7 +354,7 @@ const projects = ref([
     beds: '5 Beds',
     baths: '6 Baths',
     floors: 'Double Story + Louvered Parapet',
-    image: '/images/portfolio/V011.jpg',
+    image: '/images/portfolio/V011.webp',
     description: 'Minimalist modern rectangular villa elevation with illuminated geometric stone jaali rooftop border, warm architectural wall sconces, integrated window louvers, and recessed entryway.'
   },
   {
@@ -380,7 +382,7 @@ const projects = ref([
     beds: '4 Beds',
     baths: '5 Baths',
     floors: 'Double Story + Car Porch',
-    image: '/images/portfolio/ATTIBI.jpg',
+    image: '/images/portfolio/ATTIBI.webp',
     description: 'Modern vertical volume villa design featuring warm architectural LED wash lighting, textured travertine boundary wall, rooftop louvered parapet, and manicured entryway greenery.'
   },
   {
@@ -394,7 +396,7 @@ const projects = ref([
     beds: 'Family Lounge',
     baths: 'Powder Room',
     floors: 'Ground Floor Lounge',
-    image: '/images/portfolio/interior_render_33.jpg',
+    image: '/images/portfolio/interior_render_33.webp',
     description: 'Open-concept family living room featuring bookmatched marble and geometric wood media wall, open glass display shelving, gold halo ring chandelier, and bespoke modular seating.'
   },
   {
@@ -408,7 +410,7 @@ const projects = ref([
     beds: 'Staircase Foyer',
     baths: 'Powder Room',
     floors: 'Double-Height Foyer',
-    image: '/images/portfolio/interior_render_52.jpg',
+    image: '/images/portfolio/interior_render_52.webp',
     description: 'Spectacular double-height foyer with vertical bookmatched grey marble wall panels, frameless tempered glass railings, architectural sconce lights, and cascading tiered gold ring chandelier.'
   },
   {
@@ -422,7 +424,7 @@ const projects = ref([
     beds: '3 Beds',
     baths: '4 Baths',
     floors: 'Double Story',
-    image: '/images/portfolio/interior_render_28.jpg',
+    image: '/images/portfolio/interior_render_28.webp',
     description: 'Space-optimized luxury master bedroom with backlit textured landscape headboard mural, full-height walnut storage wardrobes, compact vanity station, and warm ceiling cove LED lighting.'
   },
   {
@@ -436,7 +438,7 @@ const projects = ref([
     beds: 'Ground Floor Lounge',
     baths: 'Powder Room',
     floors: 'Ground Floor',
-    image: '/images/portfolio/interior_render_45.jpg',
+    image: '/images/portfolio/interior_render_45.webp',
     description: 'Smart 5 Marla floor plan interior featuring fluted oak wall paneling, floating marble TV panel with LED halo glow, illuminated vertical shelving, and wall moldings.'
   },
   {
@@ -464,7 +466,7 @@ const projects = ref([
     beds: 'Dressing Suite',
     baths: 'Vanity Suite',
     floors: 'Upper Floor Suite',
-    image: '/images/portfolio/interior_render_01.jpg',
+    image: '/images/portfolio/interior_render_01.webp',
     description: 'Bespoke walk-in wardrobe dressing suite featuring full-height illuminated smoked glass wardrobes, suspended slatted partition with backlit oval vanity mirror, and marble dressing table with ottoman.'
   },
   {
@@ -478,7 +480,7 @@ const projects = ref([
     beds: 'Executive Club Salon',
     baths: 'Powder Room',
     floors: 'Basement Entertainment Suite',
-    image: '/images/portfolio/interior_render_08.jpg',
+    image: '/images/portfolio/interior_render_08.webp',
     description: 'Sophisticated executive club lounge featuring tufted caramel Chesterfield leather banquettes, coffered grid ceiling with brass globe pendants, dark navy wainscoting, and marble cocktail tables.'
   },
   {
@@ -492,7 +494,7 @@ const projects = ref([
     beds: 'Media Salon',
     baths: 'Powder Room',
     floors: 'Ground Floor',
-    image: '/images/portfolio/interior_render_11.jpg',
+    image: '/images/portfolio/interior_render_11.webp',
     description: 'Dramatic media entertainment centerpiece with bookmatched grey-veined marble slab, integrated panoramic electric flame fireplace, and twin navy display bookcases with ambient shelf LED lighting.'
   },
   {
@@ -506,7 +508,7 @@ const projects = ref([
     beds: 'Private Elevator Foyer',
     baths: 'Gallery Corridor',
     floors: 'Penthouse Level',
-    image: '/images/portfolio/interior_render_07.jpg',
+    image: '/images/portfolio/interior_render_07.webp',
     description: 'Private penthouse elevator vestibule featuring bookmatched marble lift cladding with digital floor indicator, matte graphite wainscot paneling, botanical accent mural, and marble console table.'
   },
   {
@@ -520,7 +522,7 @@ const projects = ref([
     type: 'Commercial Reception Foyer',
     floors: 'Ground Floor Reception',
     parking: 'Dedicated Customer Parking',
-    image: '/images/portfolio/interior_render_15.jpg',
+    image: '/images/portfolio/interior_render_15.webp',
     description: 'Biophilic architectural reception space with integrated indoor planter box partitions, fluted timber canopy ceiling, chartreuse sofa seating, marble accent columns, and track spotlights.'
   },
   {
@@ -534,7 +536,7 @@ const projects = ref([
     beds: 'Powder Room',
     baths: '1 Bath',
     floors: 'Ground Floor',
-    image: '/images/portfolio/interior_render_18.jpg',
+    image: '/images/portfolio/interior_render_18.webp',
     description: 'Italian grey marble slab walls, polished Nero Marquina marble floor with inlaid brass geometric dividing strips, round backlit vanity mirror, concrete cylindrical pendant lamps, and floating marble vanity.'
   },
   {
@@ -548,7 +550,7 @@ const projects = ref([
     beds: 'Master Suite',
     baths: 'En-Suite Spa Bath',
     floors: 'Upper Floor Master',
-    image: '/images/portfolio/interior_render_04.jpg',
+    image: '/images/portfolio/interior_render_04.webp',
     description: 'Expansive luxury master bedroom featuring vertical oak acoustic slat partition walls, diamond-coffered ceiling with recessed perimeter cove lighting, black-and-gold marble columns, and garden window views.'
   },
   {
@@ -562,7 +564,7 @@ const projects = ref([
     beds: 'Master Suite',
     baths: 'Dressing Area',
     floors: 'First Floor',
-    image: '/images/portfolio/interior_render_02.jpg',
+    image: '/images/portfolio/interior_render_02.webp',
     description: 'Curated master dressing hallway with backlit capsule vanity mirrors, textured metallic feature wall, bronze-tinted glass wardrobes with internal sensor lighting, and contemporary vanity station.'
   },
   {
@@ -576,7 +578,7 @@ const projects = ref([
     beds: 'Chef Kitchen',
     baths: 'Scullery Pantry',
     floors: 'Ground Floor',
-    image: '/images/portfolio/interior_render_21.jpg',
+    image: '/images/portfolio/interior_render_21.webp',
     description: 'Contemporary open-plan kitchen with dual-tone charcoal and warm walnut upper cabinetry, full-height Calacatta marble backsplash, quartz waterfall breakfast bar with stools, and matte black drum pendants.'
   },
   {
@@ -590,7 +592,7 @@ const projects = ref([
     beds: 'Show Kitchen',
     baths: 'Dirty Kitchen',
     floors: 'Ground Floor',
-    image: '/images/portfolio/interior_render_54.jpg',
+    image: '/images/portfolio/interior_render_54.webp',
     description: 'Floor-to-ceiling handleless charcoal cabinetry with integrated microwave and espresso station, Nero Marquina marble waterfall island with cantilevered timber dining table, and modern rectangular suspended LED fixture.'
   },
   {
@@ -604,7 +606,7 @@ const projects = ref([
     beds: 'Living Suite',
     baths: 'Powder Room',
     floors: 'Ground Floor',
-    image: '/images/portfolio/interior_render_26.jpg',
+    image: '/images/portfolio/interior_render_26.webp',
     description: 'Minimalist living room showcase featuring high-gloss black glass TV panel with brass inlay reveals, vertical natural oak fluted paneling, floating media credenza, and embedded electric flame fireplace.'
   }
 ])
@@ -638,5 +640,12 @@ watch([activeCategory, searchQuery], () => {
 const requestThisProject = () => {
   selectedProject.value = null
   emit('open-start-project')
+}
+
+const onImgError = (e) => {
+  const img = e?.target
+  if (!img || img.dataset.fallbackApplied) return
+  img.dataset.fallbackApplied = '1'
+  img.src = '/images/portfolio/hero_landmark_building.webp'
 }
 </script>
