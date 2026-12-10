@@ -19,7 +19,7 @@
             <span class="h-6 w-px bg-[#D9D2C3] dark:bg-white/20 shrink-0"></span>
             <div class="flex flex-col justify-center leading-none min-w-0">
               <span class="font-display text-xs sm:text-sm font-normal tracking-tight text-[#20201D] dark:text-[#F6F2EA] truncate">
-                H<span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span>Q Design Services <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span> Studio
+                H<span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span>Q Design <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span> Studio
               </span>
               <span class="text-[7.5px] sm:text-[8px] text-[#6B655C] dark:text-[#F6F2EA]/70 tracking-[0.2em] uppercase font-medium mt-0.5 truncate">ARCHITECTURE &amp; INTERIORS</span>
             </div>
@@ -78,7 +78,7 @@
             <span class="h-8 w-px bg-[#D9D2C3] dark:bg-white/20 shrink-0"></span>
             <div class="flex flex-col justify-center leading-none">
               <span class="font-display text-[15px] xl:text-[18px] font-normal tracking-tight text-[#20201D] dark:text-[#F6F2EA] whitespace-nowrap">
-                H<span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span>Q Design Services <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span> Studio
+                H<span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span>Q Design <span class="text-[#9C7A4C] dark:text-[#F9E6B3]">&amp;</span> Studio
               </span>
               <span class="text-[8px] xl:text-[9px] tracking-[0.26em] uppercase font-medium text-[#6B655C] dark:text-[#F6F2EA]/70 mt-1 whitespace-nowrap">
                 ARCHITECTURE &amp; INTERIORS
