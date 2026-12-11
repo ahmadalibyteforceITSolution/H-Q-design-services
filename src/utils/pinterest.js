@@ -45,7 +45,7 @@ export const buildPinterestHashtags = (post) => {
 
 export const buildPinterestPinDescription = (post) => {
   const hashtags = buildPinterestHashtags(post)
-  const raw = `${post?.excerpt || post?.title || ''} | Book 2D Floor Plans, 4K 3D Elevations & Turnkey Estimates: Call/WhatsApp 0341-6887454 ${hashtags}`
+  const raw = `${post?.excerpt || post?.title || ''} | Book 2D Floor Plans, 4K 3D Elevations & Turnkey Estimates: Call/WhatsApp +92 341 688 7454 ${hashtags}`
   return raw.slice(0, 500)
 }
 

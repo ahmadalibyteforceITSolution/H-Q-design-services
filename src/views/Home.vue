@@ -134,12 +134,12 @@
                 </div>
                 <h4 class="text-xl font-black text-white">Inquiry Received!</h4>
                 <p class="text-sm text-slate-300 max-w-xs mx-auto leading-relaxed">
-                  Thank you, <strong class="text-white">{{ heroQueryForm.name }}</strong>! We have forwarded your project details to our chief architect on WhatsApp (<strong class="text-[#F9E6B3]">0341-6887454</strong>).
+                  Thank you, <strong class="text-white">{{ heroQueryForm.name }}</strong>! We have forwarded your project details to our chief architect on WhatsApp (<strong class="text-[#F9E6B3]">+92 341 688 7454</strong>).
                 </p>
                 <div class="pt-2 flex flex-col gap-2.5">
                   <button 
                     type="button"
-                    @click="openWhatsApp('923416887454', `Hi H&Q Architects, I just submitted an inquiry for ${heroQueryForm.service} (${heroQueryForm.scale}). Please connect with me.`)"
+                    @click="openWhatsApp(STUDIO_WHATSAPP_NUMBER, lastHeroWaText)"
                     class="w-full py-3 rounded-xl bg-[#20201D] hover:bg-[#38291F] text-white font-black text-sm flex items-center justify-center gap-2 transition-all cursor-pointer shadow-lg shadow-[#20201D]/40"
                   >
                     <i class="fa-brands fa-whatsapp text-lg"></i>
@@ -185,7 +185,7 @@
                         v-model="heroQueryForm.phone"
                         type="tel" 
                         required 
-                        placeholder="0341-6887454"
+                        placeholder="+92 341 688 7454"
                         class="w-full pl-9 pr-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:border-[#F9E6B3] focus:ring-1 focus:ring-[#F9E6B3] transition-all font-medium"
                       />
                     </div>
@@ -358,8 +358,19 @@
         </div>
 
         <!-- Service Inquiry Form Controls -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm font-bold">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 text-sm font-bold">
           
+          <!-- Phone / WhatsApp -->
+          <div class="space-y-1.5">
+            <label class="tecture-tag text-slate-700 dark:text-slate-400 block text-xs">Phone / WhatsApp</label>
+            <input
+              v-model="quickPhone"
+              type="tel"
+              placeholder="e.g. +92 341 688 7454"
+              class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/15 focus:outline-none focus:border-[#F9E6B3] shadow-inner font-semibold text-sm placeholder:text-slate-400"
+            />
+          </div>
+
           <!-- Service Type -->
           <div class="space-y-1.5">
             <label class="tecture-tag text-slate-700 dark:text-slate-400 block text-xs">Service Needed</label>
@@ -430,7 +441,7 @@
           <span class="text-[#F9E6B3]">—</span>
           <span class="flex items-center gap-2">Turnkey Construction Engineering</span>
           <span class="text-[#F9E6B3]">—</span>
-          <span class="flex items-center gap-2">Direct Studio Desk: 0341-6887454</span>
+          <span class="flex items-center gap-2">Direct Studio Desk: +92 341 688 7454</span>
           <span class="text-[#F9E6B3]">—</span>
         </div>
         <div class="flex items-center gap-10 font-display text-base sm:text-lg tracking-wide shrink-0 pr-10">
@@ -446,7 +457,7 @@
           <span class="text-[#F9E6B3]">—</span>
           <span class="flex items-center gap-2">Turnkey Construction Engineering</span>
           <span class="text-[#F9E6B3]">—</span>
-          <span class="flex items-center gap-2">Direct Studio Desk: 0341-6887454</span>
+          <span class="flex items-center gap-2">Direct Studio Desk: +92 341 688 7454</span>
           <span class="text-[#F9E6B3]">—</span>
         </div>
       </div>
@@ -1065,6 +1076,11 @@
 import { ref, reactive, computed, watch, onMounted, onUnmounted, defineAsyncComponent } from 'vue'
 import { useRouter } from 'vue-router'
 import { openWhatsApp } from '../utils/whatsapp.js'
+import {
+  buildWhatsAppQueryMessage,
+  sendInquiryToGmail,
+  STUDIO_WHATSAPP_NUMBER
+} from '../utils/inquiry.js'
 import { animateHeroEntrance } from '../composables/useGsapAnimations.js'
 
 const GoogleReviews = defineAsyncComponent(() => import('../components/GoogleReviews.vue'))
@@ -1085,26 +1101,29 @@ const heroQueryForm = reactive({
 })
 const heroQuerySubmitted = ref(false)
 const heroQueryLoading = ref(false)
+const lastHeroWaText = ref('')
 
 const handleHeroQuerySubmit = () => {
   if (!heroQueryForm.name || !heroQueryForm.phone) return
   heroQueryLoading.value = true
 
-  const waText = 
-    `🌟 *NEW ARCHITECTURAL / REAL ESTATE QUERY*\n` +
-    `━━━━━━━━━━━━━━━━━━━━\n` +
-    `👤 *Client Name:* ${heroQueryForm.name}\n` +
-    `📞 *Phone / WhatsApp:* ${heroQueryForm.phone}\n` +
-    `🏗️ *Service Required:* ${heroQueryForm.service}\n` +
-    `📐 *Plot Scale / Location:* ${heroQueryForm.scale}\n` +
-    `📝 *Query / Details:* ${heroQueryForm.message || 'Consultation request from website hero'}\n` +
-    `━━━━━━━━━━━━━━━━━━━━\n` +
-    `Sent from H&Q Design Services Portal`
+  const inquiryPayload = {
+    source: 'Home Hero Consultation Form',
+    name: heroQueryForm.name,
+    phone: heroQueryForm.phone,
+    service: heroQueryForm.service,
+    plotSize: heroQueryForm.scale,
+    notes: heroQueryForm.message || 'Consultation request from website hero'
+  }
+
+  sendInquiryToGmail(inquiryPayload)
+  const waText = buildWhatsAppQueryMessage(inquiryPayload)
+  lastHeroWaText.value = waText
 
   setTimeout(() => {
     heroQueryLoading.value = false
     heroQuerySubmitted.value = true
-    openWhatsApp('923416887454', waText)
+    openWhatsApp(STUDIO_WHATSAPP_NUMBER, waText)
   }, 350)
 }
 
@@ -1112,6 +1131,7 @@ const resetHeroQuery = () => {
   heroQueryForm.name = ''
   heroQueryForm.phone = ''
   heroQueryForm.message = ''
+  lastHeroWaText.value = ''
   heroQuerySubmitted.value = false
 }
 
@@ -1204,18 +1224,24 @@ const pauseAutoplay = () => {
 }
 
 // 2. Quick Service Inquiry Form State
+const quickPhone = ref('')
 const quickServiceType = ref('Architectural Design & Floor Plans')
 const quickPlotSize = ref('10 Marla (35x70)')
 const quickLocation = ref('DHA Lahore')
 
 const submitQuickInquiry = () => {
-  const msg = `*Assalam-o-Alaikum H&Q Architectural Studio* 🏛️\n\n` +
-    `I would like to inquire about design services for my project:\n` +
-    `📌 *Service Needed:* ${quickServiceType.value}\n` +
-    `📐 *Plot Scale:* ${quickPlotSize.value}\n` +
-    `📍 *Location:* ${quickLocation.value}\n\n` +
-    `Please share your portfolio, packages, and consultation availability.`
-  openWhatsApp('923416887454', msg)
+  const inquiryPayload = {
+    source: 'Home Quick Service Inquiry',
+    phone: quickPhone.value,
+    service: quickServiceType.value,
+    plotSize: quickPlotSize.value,
+    location: quickLocation.value,
+    notes: 'Please share portfolio, packages, and consultation availability.'
+  }
+
+  sendInquiryToGmail(inquiryPayload)
+  const msg = buildWhatsAppQueryMessage(inquiryPayload)
+  openWhatsApp(STUDIO_WHATSAPP_NUMBER, msg)
 }
 
 // 3. Estimator Widget State
@@ -1244,12 +1270,14 @@ const computedEstimate = computed(() => {
 })
 
 const openEstimateWhatsApp = () => {
-  const msg = `Assalam-o-Alaikum H&Q Architects, I want a detailed 2026 BOQ quotation for:
-Plot Dimension: ${estimatorPlot.value}
-Covered Area: ~${computedCoveredArea.value} sq. ft.
-Package: ${estimatorType.value} Structure
-Estimated Budget: ${computedEstimate.value}`
-  openWhatsApp('923416887454', msg)
+  const msg = buildWhatsAppQueryMessage({
+    source: 'Home 2026 Construction Cost Estimator',
+    service: `${estimatorType.value} Structure BOQ Quotation`,
+    plotSize: `${estimatorPlot.value} (~${computedCoveredArea.value} sq. ft.)`,
+    budget: computedEstimate.value,
+    notes: 'Requesting detailed 2026 BOQ quotation.'
+  })
+  openWhatsApp(STUDIO_WHATSAPP_NUMBER, msg)
 }
 
 watch(currentSlide, () => {

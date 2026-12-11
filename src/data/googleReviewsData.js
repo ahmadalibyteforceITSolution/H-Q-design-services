@@ -14,8 +14,8 @@ export const GOOGLE_BUSINESS = {
   address: 'Topaz Block, Park View City, Multan Road, Lahore, Pakistan',
   mapsUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJg8CWDkSXPw8R1VdS2bYbavw',
   writeReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJg8CWDkSXPw8R1VdS2bYbavw',
-  phone: '0341-6887454',
-  whatsappKSA: '0341-6887454'
+  phone: '+92 341 688 7454',
+  whatsappKSA: '+92 341 688 7454'
 };
 
 export const initialGoogleReviews = [

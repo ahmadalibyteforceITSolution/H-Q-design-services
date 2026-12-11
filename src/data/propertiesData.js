@@ -60,7 +60,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -120,7 +120,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -178,7 +178,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -233,7 +233,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -288,7 +288,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -342,7 +342,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -395,7 +395,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -450,7 +450,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -503,7 +503,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -556,7 +556,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -609,7 +609,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -662,7 +662,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -714,7 +714,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -769,7 +769,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -827,7 +827,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -880,7 +880,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -932,7 +932,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -983,7 +983,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1034,7 +1034,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1087,7 +1087,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1144,7 +1144,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1196,7 +1196,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1248,7 +1248,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1299,7 +1299,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1350,7 +1350,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1406,7 +1406,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1458,7 +1458,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1510,7 +1510,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1562,7 +1562,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1613,7 +1613,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1665,7 +1665,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },
@@ -1716,7 +1716,7 @@ export const propertiesData = [
       name: 'Engr. Asad Ali',
       role: 'Chief Architect & Project Lead',
       agency: 'H&Q Design Services',
-      phone: '0341-6887454',
+      phone: '+92 341 688 7454',
       whatsapp: '923416887454',
       email: 'hqdesignservice@gmail.com'
     },

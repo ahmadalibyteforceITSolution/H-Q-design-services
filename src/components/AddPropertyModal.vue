@@ -140,7 +140,7 @@
                 v-model="form.phone" 
                 type="tel" 
                 required 
-                placeholder="0341-6887454" 
+                placeholder="+92 341 688 7454" 
                 class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9E6B3] focus:ring-2 focus:ring-[#F9E6B3]/20 font-medium"
               />
             </div>
@@ -166,6 +166,7 @@
 
 <script setup>
 import { ref } from 'vue'
+import { sendInquiryToGmail } from '../utils/inquiry.js'
 
 defineProps({
   isOpen: {
@@ -189,6 +190,16 @@ const form = ref({
 })
 
 const handleSubmit = () => {
+  sendInquiryToGmail({
+    source: 'Property & Project Listing Form',
+    name: form.value.name,
+    phone: form.value.phone,
+    service: `${form.value.purpose} - ${form.value.type}`,
+    plotSize: form.value.size,
+    location: `${form.value.location}, ${form.value.city}`,
+    budget: form.value.price || 'Not specified',
+    notes: 'Submitted via Add Property / List Architectural Project modal.'
+  })
   submitted.value = true
 }
 

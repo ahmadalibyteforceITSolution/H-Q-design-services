@@ -126,7 +126,7 @@
             </li>
             <li class="flex items-center gap-2.5">
               <i class="fa-solid fa-phone shrink-0 text-xs text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
-              <a href="tel:03416887454" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">0341-6887454</a>
+              <a href="tel:+923416887454" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">+92 341 688 7454</a>
             </li>
             <li class="flex items-center gap-2.5">
               <i class="fa-regular fa-envelope shrink-0 text-xs text-[#9C7A4C] dark:text-[#F9E6B3]"></i>

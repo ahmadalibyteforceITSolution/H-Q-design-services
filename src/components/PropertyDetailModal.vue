@@ -232,11 +232,11 @@
 
           <div class="flex items-center gap-3 w-full sm:w-auto">
             <a 
-              :href="'tel:' + (property.agent?.phone || '03416887454')"
+              :href="'tel:' + (property.agent?.phone || '+923416887454')"
               class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-slate-200 dark:bg-white/10 hover:bg-slate-300 dark:hover:bg-white/15 text-slate-900 dark:text-white text-xs font-black uppercase tracking-wider transition-colors flex items-center justify-center gap-2 border border-slate-300 dark:border-white/10"
             >
               <i class="fa-solid fa-phone text-[#F9E6B3]"></i>
-              <span>Call: 0341-6887454</span>
+              <span>Call: +92 341 688 7454</span>
             </a>
             <button 
               type="button"

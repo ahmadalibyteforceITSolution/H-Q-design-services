@@ -202,7 +202,7 @@
           <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-[#E2D8C5] dark:border-white/10">
             <div class="text-xs text-slate-600 dark:text-slate-400 font-bold">
               <span>Direct Architect Desk: </span>
-              <strong class="text-[#5E584F] dark:text-[#F9E6B3] font-mono">0341-6887454</strong>
+              <strong class="text-[#5E584F] dark:text-[#F9E6B3] font-mono">+92 341 688 7454</strong>
             </div>
             <button 
               @click="requestThisProject"

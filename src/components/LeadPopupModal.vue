@@ -53,7 +53,7 @@
                 </div>
                 <h4 class="text-2xl font-black text-slate-900 dark:text-white">Inquiry Submitted Successfully!</h4>
                 <p class="text-slate-600 dark:text-slate-300 text-sm max-w-sm mx-auto leading-relaxed">
-                  Your project query has been sent to our team at <strong class="text-slate-900 dark:text-white">hqdesignservice@gmail.com</strong> and redirected to our WhatsApp desk (<strong class="text-[#5E584F] dark:text-[#F9E6B3]">0341-6887454</strong>).
+                  Your project query has been sent to our team at <strong class="text-slate-900 dark:text-white">hqdesignservice@gmail.com</strong> and redirected to our WhatsApp desk (<strong class="text-[#5E584F] dark:text-[#F9E6B3]">+92 341 688 7454</strong>).
                 </p>
 
                 <!-- WhatsApp Redirect Button Fallback -->
@@ -65,7 +65,7 @@
                     class="w-full py-3.5 px-4 rounded-2xl bg-[#20201D] hover:bg-[#38291F] text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-[#20201D]/25 transition-all"
                   >
                     <i class="fa-brands fa-whatsapp text-lg"></i>
-                    <span>Chat on WhatsApp (0341-6887454)</span>
+                    <span>Chat on WhatsApp (+92 341 688 7454)</span>
                   </a>
                   <button 
                     @click="handleClose"
@@ -98,7 +98,7 @@
                       v-model="form.phone"
                       type="tel"
                       required
-                      placeholder="e.g. 0341-6887454 (or Overseas with Country Code)"
+                      placeholder="e.g. +92 341 688 7454 (or Overseas with Country Code)"
                       class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:outline-none focus:border-[#F9E6B3] focus:ring-2 focus:ring-[#F9E6B3]/20 text-xs sm:text-sm transition-all font-semibold shadow-sm"
                     />
                   </div>
@@ -216,8 +216,8 @@
 
             <!-- Footer Strip -->
             <div class="px-6 py-3 bg-slate-100 dark:bg-[#20201D] border-t border-[#E2D8C5] dark:border-white/10 flex items-center justify-between text-xs text-slate-700 dark:text-slate-300 font-bold">
-              <a href="tel:03416887454" class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors">
-                <i class="fa-solid fa-phone text-[#F9E6B3]"></i> 0341-6887454
+              <a href="tel:+923416887454" class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors">
+                <i class="fa-solid fa-phone text-[#F9E6B3]"></i> +92 341 688 7454
               </a>
               <a href="mailto:hqdesignservice@gmail.com" class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors">
                 <i class="fa-solid fa-envelope text-[#F9E6B3]"></i> hqdesignservice@gmail.com
@@ -252,6 +252,11 @@
 <script setup>
 import { ref, reactive, onMounted, onUnmounted } from 'vue'
 import logoImg from '../assets/logo.png'
+import {
+  buildWhatsAppQueryMessage,
+  sendInquiryToGmail,
+  STUDIO_WHATSAPP_NUMBER
+} from '../utils/inquiry.js'
 
 const props = defineProps({
   isOpen: {
@@ -337,67 +342,24 @@ const submitQuery = async () => {
 
   loading.value = true
 
-  const studioNumber = '923416887454'
-  const currentUrl = typeof window !== 'undefined' ? window.location.href : 'H&Q Website'
-  const pageTitle = typeof document !== 'undefined' ? document.title : 'Architectural Design Consultation'
-
-  // 1. Build Pre-formatted WhatsApp message for Studio desk
-  const waText = 
-    `🏛️ *NEW ARCHITECTURAL INQUIRY (H&Q DESIGN SERVICES)*\n\n` +
-    `📱 *Client Phone / WhatsApp:* ${form.phone}\n` +
-    `📐 *Plot Size:* ${form.plotSize}\n` +
-    `🏗️ *Service Required:* ${form.serviceType}\n` +
-    `📍 *Plot Society / City:* ${form.location}\n` +
-    (form.email ? `✉️ *Email:* ${form.email}\n` : '') +
-    (form.message ? `💬 *Notes:* ${form.message}\n` : '') +
-    `\n🌐 *Source Page:* ${pageTitle}\n` +
-    `⚡ *Sent via Website Quick Consultation Desk*`
-
-  whatsappUrl.value = `https://wa.me/${studioNumber}?text=${encodeURIComponent(waText)}`
-
-  // 2. Submit to backend API (/api/contact)
-  try {
-    fetch('/api/contact', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        name: `Website Client (${form.phone})`,
-        email: form.email || `${form.phone.replace(/[^0-9]/g, '')}@lead.hqdesignservices.com`,
-        phone: form.phone,
-        service: `${form.serviceType} - ${form.plotSize}`,
-        location: form.location,
-        message: `Plot: ${form.plotSize} | Service: ${form.serviceType} | Location: ${form.location} | Notes: ${form.message || 'None'}`
-      })
-    }).catch(err => console.warn('Database logging warning:', err))
-  } catch (err) {
-    console.warn('API error:', err)
+  const inquiryPayload = {
+    source: 'Website Quick Consultation Desk',
+    phone: form.phone,
+    email: form.email,
+    service: form.serviceType,
+    plotSize: form.plotSize,
+    location: form.location,
+    notes: form.message
   }
 
-  // 3. Submit directly to respective email: hqdesignservice@gmail.com
-  try {
-    fetch('https://formsubmit.co/ajax/hqdesignservice@gmail.com', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
-      },
-      body: JSON.stringify({
-        _subject: `New Lead [${form.plotSize}]: ${form.phone} - ${form.serviceType}`,
-        phone: form.phone,
-        plot_size: form.plotSize,
-        service_needed: form.serviceType,
-        location: form.location,
-        email: form.email || 'Not provided',
-        notes: form.message || 'No additional notes',
-        source_page: currentUrl,
-        sent_to: 'hqdesignservice@gmail.com & WhatsApp (0341-6887454)'
-      })
-    }).catch(err => console.warn('Email dispatch warning:', err))
-  } catch (err) {
-    console.warn('Email error:', err)
-  }
+  // 1. Build clean, emoji-free WhatsApp message for Studio desk
+  const waText = buildWhatsAppQueryMessage(inquiryPayload)
+  whatsappUrl.value = `https://wa.me/${STUDIO_WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`
 
-  // 4. Trigger WhatsApp redirection to 0341-6887454
+  // 2. Submit structured inquiry to Gmail (FormSubmit) & /api/contact
+  sendInquiryToGmail(inquiryPayload)
+
+  // 3. Trigger WhatsApp redirection to +92 341 688 7454
   setTimeout(() => {
     loading.value = false
     submitted.value = true

@@ -107,7 +107,7 @@
           <i class="fa-brands fa-whatsapp group-hover:scale-110 transition-transform"></i>
           <div class="absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-white text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-xl border border-white/15 flex items-center gap-1.5">
             <i class="fa-brands fa-whatsapp text-[#F9E6B3]"></i>
-            <span>WhatsApp 0341-6887454</span>
+            <span>WhatsApp +92 341 688 7454</span>
           </div>
         </a>
 
@@ -163,7 +163,7 @@
     >
       <!-- Call -->
       <a 
-        href="tel:03416887454" 
+        href="tel:+923416887454" 
         class="flex flex-col items-center gap-1 text-[10px] font-bold text-slate-300 hover:text-white"
         aria-label="Call H&Q Studio"
       >

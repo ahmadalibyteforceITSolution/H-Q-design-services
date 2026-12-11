@@ -599,8 +599,8 @@ export const generateArticleContent = (topic, category, id) => {
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3 pt-2">
-          <a href="tel:03416887454" class="px-6 py-3 rounded-xl bg-[#20201D] hover:bg-[#20201D] text-white text-xs font-black uppercase tracking-wider transition-all shadow-lg flex items-center gap-2">
-            <i class="fa-solid fa-phone"></i> Call: 0341-6887454
+          <a href="tel:+923416887454" class="px-6 py-3 rounded-xl bg-[#20201D] hover:bg-[#20201D] text-white text-xs font-black uppercase tracking-wider transition-all shadow-lg flex items-center gap-2">
+            <i class="fa-solid fa-phone"></i> Call: +92 341 688 7454
           </a>
           <button type="button" onclick="window.open('${directWhatsAppUrl}', '_blank', 'noopener,noreferrer')" class="px-6 py-3 rounded-xl bg-[#20201D] hover:bg-[#38291F] text-white text-xs font-black uppercase tracking-wider transition-all shadow-lg flex items-center gap-2 cursor-pointer border-0">
             <i class="fa-brands fa-whatsapp"></i> WhatsApp Consultation

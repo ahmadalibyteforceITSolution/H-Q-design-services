@@ -42,7 +42,7 @@
               </div>
               <h3 class="text-2xl font-bold">Opening WhatsApp Chat...</h3>
               <p class="text-slate-600 dark:text-slate-400 max-w-md mx-auto text-sm">
-                Thank you, <span class="font-semibold text-slate-900 dark:text-white">{{ form.name }}</span>! Opening WhatsApp to send your project details to <strong class="text-[#5E584F]">0341-6887454</strong>.
+                Thank you, <span class="font-semibold text-slate-900 dark:text-white">{{ form.name }}</span>! Opening WhatsApp to send your project details to <strong class="text-[#5E584F]">+92 341 688 7454</strong>.
               </p>
               <button 
                 @click="resetAndClose"
@@ -153,7 +153,7 @@
             <!-- Step 3: Contact Information -->
             <div v-else-if="currentStep === 3">
               <h4 class="text-xl font-bold mb-2">Where should we send your initial designs?</h4>
-              <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Submitting will send all project details to WhatsApp desk (0341-6887454).</p>
+              <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Submitting will send all project details to WhatsApp desk (+92 341 688 7454).</p>
 
               <form @submit.prevent="submitForm" class="space-y-4 mb-6">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -173,7 +173,7 @@
                       v-model="form.phone" 
                       required 
                       type="tel" 
-                      placeholder="0341-6887454"
+                      placeholder="+92 341 688 7454"
                       class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#E5CD8E] text-sm"
                     />
                   </div>
@@ -227,7 +227,7 @@
                     class="px-8 py-3 rounded-xl bg-[#20201D] hover:bg-[#38291F] text-white font-semibold transition-all shadow-lg shadow-[#20201D]/25 flex items-center gap-2 cursor-pointer"
                   >
                     <i class="fa-brands fa-whatsapp text-lg"></i>
-                    <span>Send Inquiry to WhatsApp (0341-6887454)</span>
+                    <span>Send Inquiry to WhatsApp (+92 341 688 7454)</span>
                   </button>
                 </div>
               </form>
@@ -242,6 +242,11 @@
 <script setup>
 import { ref, reactive } from 'vue'
 import logoImg from '../assets/logo.png'
+import {
+  buildWhatsAppQueryMessage,
+  sendInquiryToGmail,
+  STUDIO_WHATSAPP_NUMBER
+} from '../utils/inquiry.js'
 
 const props = defineProps({
   isOpen: Boolean
@@ -285,17 +290,21 @@ const submitForm = () => {
 
   loading.value = true
 
-  const waText = `*H&Q Design Services - Consultation Request* 🏛️\n\n` +
-    `👤 *Client Name:* ${form.name}\n` +
-    `📞 *Phone / WhatsApp:* ${form.phone}\n` +
-    `✉️ *Email:* ${form.email || 'N/A'}\n` +
-    `🏗️ *Service Required:* ${form.service}\n` +
-    `📐 *Plot Scale:* ${form.plotSize}\n` +
-    `📍 *Location:* ${form.location}\n` +
-    `⏰ *Contact Time:* ${form.time}\n` +
-    `📝 *Vision / Notes:* ${form.description || '3D consultation requested.'}`
+  const inquiryPayload = {
+    source: 'Start Project Consultation Wizard',
+    name: form.name,
+    phone: form.phone,
+    email: form.email,
+    service: form.service,
+    plotSize: form.plotSize,
+    location: form.location,
+    preferredTime: form.time,
+    notes: form.description || '3D consultation requested.'
+  }
 
-  const targetUrl = `https://wa.me/923416887454?text=${encodeURIComponent(waText)}`
+  sendInquiryToGmail(inquiryPayload)
+  const waText = buildWhatsAppQueryMessage(inquiryPayload)
+  const targetUrl = `https://wa.me/${STUDIO_WHATSAPP_NUMBER}?text=${encodeURIComponent(waText)}`
 
   setTimeout(() => {
     loading.value = false

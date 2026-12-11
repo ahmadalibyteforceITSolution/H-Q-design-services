@@ -31,7 +31,7 @@
           <div class="flex items-center gap-1.5 shrink-0">
             <!-- Mobile Call Button -->
             <a 
-              href="tel:03416887454" 
+              href="tel:+923416887454" 
               class="bg-[#F6F2EA] dark:bg-white/5 hover:bg-[#F9E6B3] text-[#20201D] dark:text-[#F9E6B3] w-8 h-8 rounded-lg text-xs border border-[#E2D8C5] dark:border-white/10 flex items-center justify-center cursor-pointer transition-colors"
               title="Call Studio Lahore"
             >
@@ -43,7 +43,7 @@
               type="button" 
               @click="openWhatsApp('923416887454')" 
               class="bg-[#F6F2EA] dark:bg-white/5 hover:bg-[#F9E6B3] text-[#20201D] dark:text-[#F9E6B3] w-8 h-8 rounded-lg text-xs border border-[#E2D8C5] dark:border-white/10 flex items-center justify-center cursor-pointer transition-colors"
-              title="WhatsApp 0341-6887454"
+              title="WhatsApp +92 341 688 7454"
             >
               <i class="fa-brands fa-whatsapp text-sm"></i>
             </button>

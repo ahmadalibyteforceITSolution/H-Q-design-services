@@ -89,7 +89,7 @@
         class="w-full sm:w-auto px-8 py-4 rounded-xl bg-[#20201D] hover:bg-[#38291F] text-white font-extrabold text-xs uppercase tracking-wider transition-all shadow-xl shadow-[#20201D]/25 flex items-center justify-center gap-2 shrink-0 cursor-pointer"
       >
         <i class="fa-brands fa-whatsapp text-lg"></i>
-        <span>Send Quote to WhatsApp (+923416887454)</span>
+        <span>Send Quote to WhatsApp (+92 341 688 7454)</span>
       </button>
     </div>
 

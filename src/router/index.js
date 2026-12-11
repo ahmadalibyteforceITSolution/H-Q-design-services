@@ -185,7 +185,7 @@ const routes = [
     component: Contact,
     meta: {
       title: 'Contact Architects in Lahore - Free Design Consultation',
-      description: 'Book a consultation or request an instant design quote from top architects and interior designers in Lahore. Call or WhatsApp 0341-6887454 for house design fees and turnkey quotation.',
+      description: 'Book a consultation or request an instant design quote from top architects and interior designers in Lahore. Call or WhatsApp +92 341 688 7454 for house design fees and turnkey quotation.',
       keywords: 'Interior Designer Near Me, Architect Near Me, Interior Designer Consultation Lahore, Architect Consultation Lahore, Interior Design Quotation Lahore, House Design Cost Lahore, Interior Designer Charges Lahore, Architect Fees Lahore, Hire Interior Designer Lahore, Hire Architect Lahore'
     }
   },

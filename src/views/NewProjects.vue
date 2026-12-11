@@ -146,7 +146,7 @@
               </button>
 
               <a 
-                href="tel:03416887454"
+                href="tel:+923416887454"
                 class="w-full sm:w-auto px-5 py-3 rounded-full tecture-btn-outline text-slate-900 dark:text-white font-bold text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-2 cursor-pointer"
               >
                 <i class="fa-solid fa-phone text-[#F9E6B3]"></i>

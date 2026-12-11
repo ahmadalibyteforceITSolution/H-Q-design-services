@@ -44,7 +44,7 @@
                 v-model="form.phone"
                 type="tel"
                 required
-                placeholder="0341-6887454"
+                placeholder="+92 341 688 7454"
                 class="mt-2 w-full rounded border border-[#E2D8C5] dark:border-white/15 bg-white dark:bg-[#2A2723] px-4 py-3 text-sm text-[#20201D] dark:text-[#F6F2EA] outline-none placeholder:text-[#A49C8F] focus:border-[#9C7A4C] focus:ring-2 focus:ring-[#F9E6B3]/40 transition-colors"
               />
             </div>
@@ -127,7 +127,7 @@
 
           <p v-if="submitted" class="flex items-center gap-2 text-xs font-medium text-[#9C7A4C] dark:text-[#F9E6B3]">
             <i class="fa-solid fa-circle-check"></i>
-            <span>Opening WhatsApp consultation desk (0341-6887454)...</span>
+            <span>Inquiry sent to hqdesignservice@gmail.com &amp; opening WhatsApp (+92 341 688 7454)...</span>
           </p>
         </form>
       </div>
@@ -139,10 +139,10 @@
             Call
           </span>
           <a
-            href="tel:03416887454"
+            href="tel:+923416887454"
             class="mt-2 inline-block font-display text-2xl text-[#20201D] dark:text-[#F6F2EA] hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3] transition-colors"
           >
-            0341-6887454
+            +92 341 688 7454
           </a>
         </div>
 
@@ -293,6 +293,11 @@
 import { ref } from 'vue'
 import InternalLinkingHub from '../components/InternalLinkingHub.vue'
 import { openWhatsApp } from '../utils/whatsapp.js'
+import {
+  buildWhatsAppQueryMessage,
+  sendInquiryToGmail,
+  STUDIO_WHATSAPP_NUMBER
+} from '../utils/inquiry.js'
 
 const form = ref({
   name: '',
@@ -310,16 +315,22 @@ const submitForm = () => {
 
   submitted.value = true
 
-  const waText = `*H&Q Design Services - New Website Inquiry* 🏛️\n\n` +
-    `👤 *Client Name:* ${form.value.name}\n` +
-    `📞 *Phone / WhatsApp:* ${form.value.phone}\n` +
-    (form.value.email ? `✉️ *Email:* ${form.value.email}\n` : '') +
-    `📍 *Location:* ${form.value.location}\n` +
-    `📐 *Plot Scale:* ${form.value.plotSize}\n` +
-    `📝 *Details & Vision:* ${form.value.message || 'Floor plan & 3D render consultation requested.'}`
+  const inquiryPayload = {
+    source: 'Contact Page Form',
+    name: form.value.name,
+    phone: form.value.phone,
+    email: form.value.email,
+    service: 'Architectural & Interior Consultation',
+    plotSize: form.value.plotSize,
+    location: form.value.location,
+    notes: form.value.message || 'Floor plan & 3D render consultation requested.'
+  }
+
+  sendInquiryToGmail(inquiryPayload)
+  const waText = buildWhatsAppQueryMessage(inquiryPayload)
 
   setTimeout(() => {
-    openWhatsApp('923416887454', waText)
+    openWhatsApp(STUDIO_WHATSAPP_NUMBER, waText)
     submitted.value = false
   }, 400)
 }
