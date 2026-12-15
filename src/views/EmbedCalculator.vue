@@ -14,7 +14,7 @@
           <p class="text-[11px] text-slate-400">Live updated market rates for Lahore, Islamabad & Karachi</p>
         </div>
       </div>
-      <span class="px-2.5 py-1 rounded-full bg-[#20201D]/20 text-[#20201D] text-[10px] font-bold uppercase tracking-wider border border-[#20201D]/30">
+      <span class="px-2.5 py-1 rounded-full bg-[#F9E6B3]/15 text-[#F9E6B3] text-[10px] font-bold uppercase tracking-wider border border-[#F9E6B3]/30">
         Live 2026 Index
       </span>
     </div>
@@ -84,7 +84,7 @@
           <span class="text-[10px] text-slate-400 block">{{ item.quantity }}</span>
         </div>
         <div class="text-right">
-          <span class="font-black text-[#20201D] text-xs">{{ item.cost }}</span>
+          <span class="font-black text-[#F9E6B3] text-xs">{{ item.cost }}</span>
           <span class="text-[9px] text-slate-400 block">{{ item.share }}</span>
         </div>
       </div>
@@ -98,16 +98,16 @@
           href="https://www.hqdesignservices.com/?utm_source=embed_calc_widget&utm_medium=referral&utm_campaign=partner_network" 
           target="_blank" 
           rel="noopener"
-          class="text-[#20201D] hover:text-[#F9E6B3] font-extrabold text-[11px] underline underline-offset-2 flex items-center gap-1"
+          class="text-[#F9E6B3] hover:text-amber-200 font-extrabold text-[11px] underline underline-offset-2 flex items-center gap-1"
         >
-          <span>H&Q Design Services (Best Architects in Lahore)</span>
+          <span>H&amp;Q Design Services</span>
           <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
         </a>
       </div>
 
       <div class="flex items-center gap-3">
         <a 
-          href="https://www.hqdesignservices.com/partners?utm_source=embed_calc_widget&utm_medium=referral" 
+          href="https://www.hqdesignservices.com/tools?utm_source=embed_calc_widget&utm_medium=referral" 
           target="_blank" 
           rel="noopener"
           class="text-slate-400 hover:text-slate-200 text-[10px] font-semibold transition-colors"
