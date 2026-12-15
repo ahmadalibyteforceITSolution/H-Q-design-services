@@ -7,7 +7,6 @@ import { homePageData } from './static-home.js'
 import { staticPagesDetailed } from './static-pages-data.js'
 import { allFlatKeywords, slugifyKeyword, topKeywordsData, keywordClusterMap } from '../src/data/keywordsData.js'
 import { propertiesData } from '../src/data/propertiesData.js'
-import { generateCitationsJsonLd } from '../src/data/citationsData.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -179,9 +178,8 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
   }
 }
 
-// 1. Pre-render Root Homepage (dist/index.html) with Rich Semantic HTML & Citations Schema
-const citationsJsonLdScript = `<script type="application/ld+json">${JSON.stringify(generateCitationsJsonLd())}</script>`
-renderPage('/', homePageData.title, homePageData.desc, 'https://www.hqdesignservices.com/', 'https://www.hqdesignservices.com/logo.png', homePageData.body, citationsJsonLdScript)
+// 1. Pre-render Root Homepage (dist/index.html) with Rich Semantic HTML
+renderPage('/', homePageData.title, homePageData.desc, 'https://www.hqdesignservices.com/', 'https://www.hqdesignservices.com/logo.png', homePageData.body)
 
 const sharedInternalLinkingHtml = `
   <section style="max-width:100%;margin:32px auto 16px;padding:24px;background:#0f172a;color:#fff;border-radius:20px;border:1px solid #1e293b;font-family:inherit;">
