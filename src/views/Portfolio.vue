@@ -101,14 +101,22 @@
 
     <!-- Load More / Showing Counter -->
     <div class="mt-12 flex flex-col items-center gap-4">
-      <button 
-        v-if="visibleProjects.length < filteredProjects.length"
-        type="button"
-        @click="visibleCount += 9"
-        class="tecture-btn-outline px-7 py-3.5 rounded-full text-xs cursor-pointer"
-      >
-        View more +
-      </button>
+      <div v-if="visibleProjects.length < filteredProjects.length" class="flex flex-wrap items-center justify-center gap-3">
+        <button 
+          type="button"
+          @click="visibleCount += 12"
+          class="tecture-btn-outline px-7 py-3.5 rounded-full text-xs cursor-pointer"
+        >
+          View more +
+        </button>
+        <button 
+          type="button"
+          @click="visibleCount = filteredProjects.length"
+          class="tecture-btn-gold px-7 py-3.5 rounded-full text-xs cursor-pointer"
+        >
+          Show all {{ filteredProjects.length }}
+        </button>
+      </div>
       <span class="text-xs uppercase tracking-[0.18em] text-[#A49C8F] dark:text-[#F6F2EA]/55">
         Showing {{ visibleProjects.length }} of {{ filteredProjects.length }}
       </span>
@@ -227,6 +235,7 @@ const emit = defineEmits(['open-start-project'])
 
 const categories = [
   'All Projects',
+  'Mosques & Civic',
   'Commercial Plazas',
   '1 Kanal Estates',
   '10 Marla Luxury',
@@ -237,11 +246,39 @@ const categories = [
 ]
 const activeCategory = ref('All Projects')
 const searchQuery = ref('')
-const visibleCount = ref(9)
+const visibleCount = ref(12)
 
 const selectedProject = ref(null)
 
 const projects = ref([
+  {
+    id: 200,
+    title: 'Contemporary Jamia Masjid Elevation (Night Illumination View)',
+    category: 'Mosques & Civic',
+    isCommercial: true,
+    location: 'Lahore & Middle East',
+    plotSize: '2 Kanal Mosque Complex',
+    price: 'PKR 8.5 Lac Complete Architectural Package',
+    type: 'Contemporary Islamic Mosque Elevation',
+    floors: 'Ground + First Floor Prayer Hall + Minaret',
+    parking: 'Dedicated Street & Forecourt Parking',
+    image: '/images/portfolio/masjid_elevation_night.webp',
+    description: 'Evening architectural lighting visualization of a contemporary limestone Jamia Masjid featuring a slender illuminated minaret with crescent finial, tall arched mashrabiya jaali prayer-hall windows, crenulated Najdi-inspired parapet cornice, and warm bi-directional facade sconces.'
+  },
+  {
+    id: 199,
+    title: 'Contemporary Jamia Masjid Elevation (Daylight Facade View)',
+    category: 'Mosques & Civic',
+    isCommercial: true,
+    location: 'Lahore & Middle East',
+    plotSize: '2 Kanal Mosque Complex',
+    price: 'PKR 8.5 Lac Complete Architectural Package',
+    type: 'Contemporary Islamic Mosque Elevation',
+    floors: 'Ground + First Floor Prayer Hall + Minaret',
+    parking: 'Dedicated Street & Forecourt Parking',
+    image: '/images/portfolio/masjid_elevation_day.webp',
+    description: 'Daylight architectural elevation showcasing natural travertine stone cladding, recessed geometric lattice archways, traditional crenellated roofline detailing, slender minaret, palm-lined perimeter, and dedicated ablution and entrance bays.'
+  },
   {
     id: 201,
     title: 'Gulberg 14-Story Corporate High-Rise Tower',
@@ -591,6 +628,678 @@ const projects = ref([
     floors: 'Ground Floor',
     image: '/images/portfolio/interior_render_26.webp',
     description: 'Minimalist living room showcase featuring high-gloss black glass TV panel with brass inlay reveals, vertical natural oak fluted paneling, floating media credenza, and embedded electric flame fireplace.'
+  },
+  {
+    id: 226,
+    title: 'Traditional Limestone Mosque Side Elevation & Courtyard Facade',
+    category: 'Mosques & Civic',
+    isCommercial: true,
+    location: 'Bahria Town, Lahore',
+    plotSize: '2 Kanal Mosque Complex',
+    price: 'PKR 7.8 Lac Architectural Package',
+    type: 'Traditional Islamic Mosque Architecture',
+    floors: 'Ground + Mezzanine Prayer Hall',
+    parking: 'Perimeter Street Parking',
+    image: '/images/portfolio/04.webp',
+    description: 'Symmetrical sandstone-toned mosque elevation featuring a grand arched entrance portal, tall arched windows with timber mashrabiya louvers, crenulated roof parapet, and palm-lined forecourt.'
+  },
+  {
+    id: 227,
+    title: 'Corner Jamia Mosque & Tall Minaret (Daylight Perspective)',
+    category: 'Mosques & Civic',
+    isCommercial: true,
+    location: 'DHA Lahore',
+    plotSize: '2.5 Kanal Corner Plot',
+    price: 'PKR 9.2 Lac Complete Blueprint',
+    type: 'Corner Jamia Masjid & Minaret',
+    floors: 'Double-Height Prayer Hall + Minaret',
+    parking: 'Dedicated Forecourt Parking',
+    image: '/images/portfolio/05.webp',
+    description: 'Corner perspective of a contemporary Islamic mosque featuring a soaring slender minaret with golden crescent finial, triple-arched prayer hall openings, warm beige stone cladding, and landscaped palm forecourt.'
+  },
+  {
+    id: 228,
+    title: 'Corner Jamia Mosque & Illuminated Minaret (Twilight View)',
+    category: 'Mosques & Civic',
+    isCommercial: true,
+    location: 'DHA Lahore',
+    plotSize: '2.5 Kanal Corner Plot',
+    price: 'PKR 9.2 Lac Complete Blueprint',
+    type: 'Corner Jamia Masjid Night Lighting',
+    floors: 'Double-Height Prayer Hall + Minaret',
+    parking: 'Dedicated Forecourt Parking',
+    image: '/images/portfolio/13.webp',
+    description: 'Twilight rendering of the corner Jamia Masjid highlighting warm architectural uplighting along the tall minaret shaft, glowing arched prayer hall glazing, and evening perimeter illumination.'
+  },
+  {
+    id: 229,
+    title: 'Al-Bala Grand Arched Commercial Retail Arcade',
+    category: 'Commercial Plazas',
+    isCommercial: true,
+    location: 'DHA Phase 8 Broadway, Lahore',
+    plotSize: '20 Marla L-Shaped Commercial',
+    price: 'PKR 8.8 Lac Architectural Blueprint',
+    type: 'Multi-Bay Commercial Retail Arcade',
+    floors: 'Ground + Mezzanine Showrooms',
+    parking: 'Stone-Paved Central Parking Court',
+    image: '/images/portfolio/ALBLA.webp',
+    description: 'L-shaped commercial shopping arcade featuring rhythmic double-height illuminated arched showroom portals, bronze architectural framing, stone-clad piers, and an expansive stone-paved customer parking courtyard.'
+  },
+  {
+    id: 230,
+    title: '11-Story Contemporary Mixed-Use Corporate & Apartment Tower',
+    category: 'Commercial Plazas',
+    isCommercial: true,
+    location: 'Gulberg 3 Main Boulevard, Lahore',
+    plotSize: '12 Marla High-Rise Commercial',
+    price: 'PKR 11.5 Lac Complete Blueprint',
+    type: '11-Story Mixed-Use High-Rise Tower',
+    floors: 'Basement + Ground + 10 Floors',
+    parking: 'Basement & Forecourt Parking',
+    image: '/images/portfolio/NADI.webp',
+    description: 'Eleven-story modern urban high-rise featuring clean white facade grid framing, recessed vertical window bays, warm timber-toned louvered accents, ground-floor retail lobby arcade, and palm-lined frontage.'
+  },
+  {
+    id: 231,
+    title: 'Contemporary 1 Kanal Corner Residence with Islamic Parapet Detailing',
+    category: '1 Kanal Estates',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal Corner (50x90)',
+    price: 'PKR 6.0 Lac Design Package',
+    beds: '5 Master Suites',
+    baths: '6 Baths',
+    floors: 'Double Story + Mumty',
+    image: '/images/portfolio/V011_UMER.webp',
+    description: 'Modern two-story white stucco and natural stone-clad corner residence featuring geometric Islamic tile parapet frieze, recessed timber-accented windows, warm exterior wall sconces, and paved corner driveway.'
+  },
+  {
+    id: 232,
+    title: 'Grand Landmark Commercial Boulevard & Mixed-Use Complex',
+    category: 'Commercial Plazas',
+    isCommercial: true,
+    location: 'Lahore Ring Road Commercial Corridor',
+    plotSize: '4 Kanal Commercial Master Complex',
+    price: 'PKR 16.5 Lac Master Blueprint',
+    type: 'Landmark Mixed-Use Boulevard Complex',
+    floors: 'Basement + Ground + 3 Upper Floors',
+    parking: 'Landscaped Drop-Off & Basement Parking',
+    image: '/images/portfolio/hero_landmark_building.webp',
+    description: 'Monumental U-shaped commercial and hospitality complex featuring rhythmic arched sandstone facade bays, double-height ground retail colonnade, landscaped central courtyard with water features, and sunset elevation lighting.'
+  },
+  {
+    id: 233,
+    title: 'Bespoke Walk-in Wardrobe with Backlit Oval Mirror Partition',
+    category: 'Master Suites',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal Master Dressing Corridor',
+    price: 'PKR 4.2 Lac Interior Plan',
+    beds: 'Master Dressing Suite',
+    baths: 'En-Suite Vanity',
+    floors: 'First Floor',
+    image: '/images/portfolio/interior_render_03.webp',
+    description: 'Luxury dressing corridor featuring smoked-glass illuminated wardrobes, bronze-framed ribbed screen with backlit oval vanity mirror, marble dressing counter, and dark wood flooring.'
+  },
+  {
+    id: 234,
+    title: 'Neoclassical Charcoal Gallery Corridor with Brass Lattice Doors',
+    category: 'Luxury Interiors',
+    isCommercial: false,
+    location: 'DHA Phase 5, Lahore',
+    plotSize: '1 Kanal Formal Gallery',
+    price: 'PKR 3.8 Lac Interior Plan',
+    beds: 'Formal Hallway',
+    baths: 'Guest Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_05.webp',
+    description: 'Refined hallway gallery with matte charcoal wall moldings, full-height bronze lattice glass double doors, warm gold-lined circular ceiling lights, crystal wall sconces, and marble console table.'
+  },
+  {
+    id: 235,
+    title: 'Executive Lobby Transition & Stone Feature Wall Corridor',
+    category: 'Luxury Interiors',
+    isCommercial: false,
+    location: 'DHA Phase 5, Lahore',
+    plotSize: '1 Kanal Entrance Foyer',
+    price: 'PKR 3.8 Lac Interior Plan',
+    beds: 'Entrance Foyer',
+    baths: 'Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_06.webp',
+    description: 'Architectural foyer corridor combining dark paneled walls and brass-trimmed glass doors with a warm travertine stone feature wall, recessed spotlighting, and indoor bamboo planter.'
+  },
+  {
+    id: 236,
+    title: 'Executive Club Dining & Lounge with Coffered Ceiling',
+    category: 'Luxury Interiors',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: 'Basement Executive Dining & Lounge',
+    price: 'PKR 5.4 Lac Interior Plan',
+    beds: 'Club Dining & Salon',
+    baths: 'Powder Room',
+    floors: 'Basement Entertainment Suite',
+    image: '/images/portfolio/interior_render_09.webp',
+    description: 'Formal club lounge and dining room featuring a geometric coffered ceiling with cascading brass globe pendants, navy paneled walls with gold sconces, tufted cognac leather banquettes, and timber dining table.'
+  },
+  {
+    id: 237,
+    title: 'Bespoke Cigar Salon & Fireplace Lounge with Brass Glass Partitions',
+    category: 'Luxury Interiors',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: 'Basement Executive Salon',
+    price: 'PKR 5.6 Lac Interior Plan',
+    beds: 'Executive Fireplace Salon',
+    baths: 'Powder Room',
+    floors: 'Basement Entertainment Suite',
+    image: '/images/portfolio/interior_render_10.webp',
+    description: 'Opulent social lounge with bookmatched dark marble fireplace and TV media wall, backlit navy shelving, tufted leather booth seating, coffered ceiling with globe pendants, and vertical brass-bar glass partitions.'
+  },
+  {
+    id: 238,
+    title: 'Botanical Private Elevator Vestibule with Gold Arch Portal',
+    category: 'Luxury Interiors',
+    isCommercial: false,
+    location: 'Gulberg 3, Lahore',
+    plotSize: 'Penthouse Lift Vestibule',
+    price: 'PKR 3.4 Lac Interior Plan',
+    beds: 'Elevator Vestibule',
+    baths: 'Lobby Suite',
+    floors: 'Penthouse Level',
+    image: '/images/portfolio/interior_render_12.webp',
+    description: 'Boutique penthouse elevator lobby featuring an illuminated gold-framed arched botanical mural, chartreuse velvet armchair, white-veined marble lift wall, and cascading cylindrical pendant lights.'
+  },
+  {
+    id: 239,
+    title: 'Contemporary Elevator Foyer & Waiting Lounge',
+    category: 'Luxury Interiors',
+    isCommercial: true,
+    location: 'Gulberg 3 Corporate Hub, Lahore',
+    plotSize: 'Executive Lift Lobby',
+    price: 'PKR 3.5 Lac Interior Plan',
+    type: 'Private Elevator Waiting Lounge',
+    floors: 'Upper Floor Lobby',
+    parking: 'Basement Valet Parking',
+    image: '/images/portfolio/interior_render_13.webp',
+    description: 'Bright luxury lift foyer with olive-green accent wall, framed botanical art and oval mirror, chartreuse sofa with twin grey armchairs, white marble elevator surround, and recessed linear lighting.'
+  },
+  {
+    id: 240,
+    title: 'Luxury Lift Lobby with Recessed Cove Ceiling & Botanical Accent',
+    category: 'Luxury Interiors',
+    isCommercial: false,
+    location: 'DHA Phase 6 Boulevard, Lahore',
+    plotSize: 'Penthouse Elevator Landing',
+    price: 'PKR 3.5 Lac Interior Plan',
+    beds: 'Private Lift Landing',
+    baths: 'Gallery Corridor',
+    floors: 'Penthouse Level',
+    image: '/images/portfolio/interior_render_14.webp',
+    description: 'High-end private elevator landing showcasing matte graphite elevator doors framed in Calacatta marble, warm cove-lit ceiling, gold-rimmed botanical arch, and tropical accent artwork.'
+  },
+  {
+    id: 241,
+    title: 'Minimalist Travertine & Wood-Vein Master Bathroom Suite',
+    category: 'Master Suites',
+    isCommercial: false,
+    location: 'DHA Phase 7, Lahore',
+    plotSize: '1 Kanal Master Bath',
+    price: 'PKR 2.6 Lac Interior Plan',
+    beds: 'Master Suite',
+    baths: 'Spa En-Suite Bath',
+    floors: 'First Floor',
+    image: '/images/portfolio/interior_render_16.webp',
+    description: 'Dual-angle contemporary bathroom featuring vertical wood-vein stone wall slabs, frameless walk-in glass shower enclosure, floating white vanity with rectangular mirror, pendant lights, and linear ceiling slots.'
+  },
+  {
+    id: 242,
+    title: 'Calacatta Marble & Walnut Vanity Luxury Bath Suite',
+    category: 'Master Suites',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal En-Suite Bath',
+    price: 'PKR 2.8 Lac Interior Plan',
+    beds: 'Master Suite',
+    baths: 'Designer En-Suite Bath',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_17.webp',
+    description: 'Bright spa-inspired bathroom with white Calacatta marble walls, warm walnut vertical feature panel, oversized backlit oval mirror, marble-topped floating vanity, and frameless glass shower enclosure.'
+  },
+  {
+    id: 243,
+    title: 'White Statuario Marble Media Wall with Panoramic Fireplace',
+    category: '10 Marla Luxury',
+    isCommercial: false,
+    location: 'DHA Phase 8, Lahore',
+    plotSize: '10 Marla (35x70)',
+    price: 'PKR 3.2 Lac Interior Plan',
+    beds: 'Family TV Lounge',
+    baths: 'Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_19.webp',
+    description: 'Modern living room feature wall clad in bookmatched white Statuario marble with brass vertical inlay lines, recessed electric flame fireplace, floating timber console, and minimalist gold ring chandelier.'
+  },
+  {
+    id: 244,
+    title: 'Dual-Tone Matte Charcoal & White Marble Chef Kitchen',
+    category: 'Kitchens & Dining',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal Modern Kitchen',
+    price: 'PKR 4.4 Lac Interior Plan',
+    beds: 'Show Kitchen',
+    baths: 'Scullery Pantry',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_20.webp',
+    description: 'Contemporary open-plan kitchen featuring matte charcoal cabinetry, Calacatta marble backsplash and waterfall island, matte black dome pendants, built-in double oven tower, and breakfast seating.'
+  },
+  {
+    id: 245,
+    title: 'Contemporary Master Bedroom with Acoustic Wall Paneling & Jaali Screen',
+    category: 'Master Suites',
+    isCommercial: false,
+    location: 'DHA Phase 7, Lahore',
+    plotSize: '1 Kanal Master Bedroom',
+    price: 'PKR 4.5 Lac Interior Plan',
+    beds: 'Master Suite',
+    baths: 'En-Suite Bath',
+    floors: 'First Floor',
+    image: '/images/portfolio/interior_render_22.webp',
+    description: 'Serene master bedroom featuring tall upholstered headboard, dark grey fluted paneling with brass vertical inlays, circular lunar wall art, warm pendant lamps, and geometric wooden sliding partition.'
+  },
+  {
+    id: 246,
+    title: 'Open-Plan Master Suite with Geometric Timber Room Divider',
+    category: 'Master Suites',
+    isCommercial: false,
+    location: 'DHA Phase 7, Lahore',
+    plotSize: '1 Kanal Master Bedroom & Lounge',
+    price: 'PKR 4.6 Lac Interior Plan',
+    beds: 'Master Suite + Lounge',
+    baths: 'En-Suite Bath',
+    floors: 'First Floor',
+    image: '/images/portfolio/interior_render_23.webp',
+    description: 'Expansive master bedroom connecting to a private sitting lounge via floor-to-ceiling geometric wood-and-glass sliding screens, linear ceiling light tracks, and contemporary neutral furnishings.'
+  },
+  {
+    id: 247,
+    title: 'Master Suite Private Lounge with Interlocking Gold Ring Chandelier',
+    category: 'Master Suites',
+    isCommercial: false,
+    location: 'DHA Phase 7, Lahore',
+    plotSize: '1 Kanal Master Sitting Lounge',
+    price: 'PKR 4.2 Lac Interior Plan',
+    beds: 'Master Sitting Lounge',
+    baths: 'En-Suite Bath',
+    floors: 'First Floor',
+    image: '/images/portfolio/interior_render_24.webp',
+    description: 'Integrated master suite seating area featuring L-shaped cream sectional sofa, interlocking gold halo ring chandelier, floor-to-ceiling sheer drapes, and geometric timber divider to the sleeping quarters.'
+  },
+  {
+    id: 248,
+    title: 'Formal Drawing Room & Media Lounge with Classic Moldings',
+    category: '10 Marla Luxury',
+    isCommercial: false,
+    location: 'DHA Phase 5, Lahore',
+    plotSize: '10 Marla (35x70)',
+    price: 'PKR 3.5 Lac Interior Plan',
+    beds: 'Drawing & TV Lounge',
+    baths: 'Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_25.webp',
+    description: 'Elegant formal living room combining neoclassical wall molding frames and botanical prints with a modern bookmatched grey marble TV wall, ribbed timber ceiling detail, and tiered gold ring chandelier.'
+  },
+  {
+    id: 249,
+    title: '5 Marla Master Bedroom with Backlit Ocean Wave Mural & Walnut Wardrobes',
+    category: '5 Marla Villas',
+    isCommercial: false,
+    location: 'DHA Phase 9 Prism, Lahore',
+    plotSize: '5 Marla (25x45)',
+    price: 'PKR 2.2 Lac Interior Plan',
+    beds: 'Master Bedroom',
+    baths: 'En-Suite Bath',
+    floors: 'First Floor',
+    image: '/images/portfolio/interior_render_27.webp',
+    description: 'Warm compact master suite featuring a floor-to-ceiling backlit blue-and-sand textured horizon mural behind the bed, built-in walnut full-height wardrobes, cove-lit ceiling, and modern brass sconces.'
+  },
+  {
+    id: 250,
+    title: '10-Seater Formal Dining Room with Bookmatched Onyx Feature Wall',
+    category: 'Kitchens & Dining',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal Formal Dining Hall',
+    price: 'PKR 4.0 Lac Interior Plan',
+    beds: 'Formal Dining Hall',
+    baths: 'Adjacent Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_29.webp',
+    description: 'Grand formal dining room showcasing a long marble-top table with emerald velvet dining chairs, dramatic backlit bookmatched onyx marble feature wall, linear gold geometric chandelier, and full-height drapes.'
+  },
+  {
+    id: 251,
+    title: 'Open-Concept Living & Dining Hall with Integrated Fireplace',
+    category: '10 Marla Luxury',
+    isCommercial: false,
+    location: 'DHA Phase 8, Lahore',
+    plotSize: '10 Marla (35x70)',
+    price: 'PKR 3.6 Lac Interior Plan',
+    beds: 'Open Living & Dining',
+    baths: 'Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_30.webp',
+    description: 'Spacious open-plan ground floor combining a plush L-shaped living lounge, marble TV and electric fireplace media wall, and an adjacent 8-seater dining space with triple globe pendant lights.'
+  },
+  {
+    id: 252,
+    title: 'Double-Height Living Room Atrium with Textured Stone Feature Wall',
+    category: '1 Kanal Estates',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal (50x90)',
+    price: 'PKR 5.2 Lac Interior Plan',
+    beds: 'Double-Height Atrium',
+    baths: 'Powder Room',
+    floors: 'Ground + Mezzanine Gallery',
+    image: '/images/portfolio/interior_render_31.webp',
+    description: 'Dramatic double-height family living hall featuring a two-story textured grey stone accent wall, cascading golden tubular chandelier, upper-floor glass mezzanine gallery, and recessed fireplace media console.'
+  },
+  {
+    id: 253,
+    title: 'Modern Open Dining & Lounge Suite with Brass Accent Paneling',
+    category: 'Kitchens & Dining',
+    isCommercial: false,
+    location: 'Bahria Town, Lahore',
+    plotSize: '10 Marla Dining & Lounge',
+    price: 'PKR 3.4 Lac Interior Plan',
+    beds: 'Dining & Sitting Area',
+    baths: 'Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_32.webp',
+    description: 'Light-filled dining and sitting area featuring matte taupe wall paneling with vertical brass inlay strips, marble dining table with triple spherical pendants, and dual halo ring chandeliers.'
+  },
+  {
+    id: 254,
+    title: 'Two-Tone Graphite & Pearl White Kitchen with Island Bar',
+    category: 'Kitchens & Dining',
+    isCommercial: false,
+    location: 'DHA Phase 7, Lahore',
+    plotSize: '1 Kanal Villa Kitchen',
+    price: 'PKR 4.3 Lac Interior Plan',
+    beds: 'Show Kitchen',
+    baths: 'Utility Pantry',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_34.webp',
+    description: 'Sleek contemporary kitchen with floor-to-ceiling graphite tall pantry units, glossy white base cabinets, glass-front upper display cabinets, waterfall quartz island with bar stools, and triple black dome pendants.'
+  },
+  {
+    id: 255,
+    title: 'Modern Family Kitchen Layout with Quartz Island & Glass Cabinets',
+    category: 'Kitchens & Dining',
+    isCommercial: false,
+    location: 'DHA Phase 7, Lahore',
+    plotSize: '1 Kanal Villa Kitchen',
+    price: 'PKR 4.3 Lac Interior Plan',
+    beds: 'Family Kitchen',
+    baths: 'Dirty Kitchen',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_35.webp',
+    description: 'Wide architectural view of a high-function contemporary kitchen featuring dual-tone dark grey and white cabinetry, integrated refrigerator and oven wall, backlit glass wall cabinets, and central breakfast island.'
+  },
+  {
+    id: 256,
+    title: 'Calacatta Backsplash Modern Kitchen & Breakfast Counter',
+    category: 'Kitchens & Dining',
+    isCommercial: false,
+    location: 'DHA Phase 7, Lahore',
+    plotSize: '10 Marla Modern Kitchen',
+    price: 'PKR 3.8 Lac Interior Plan',
+    beds: 'Open Kitchen',
+    baths: 'Utility Area',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_36.webp',
+    description: 'Bright modern kitchen showcasing gold-veined Calacatta marble wall cladding, sleek stainless range hood, illuminated smoked-glass upper cabinets, and marble-top breakfast island.'
+  },
+  {
+    id: 257,
+    title: 'Executive Director Office Suite with Custom Shelving & Wood Ceiling',
+    category: 'Commercial Plazas',
+    isCommercial: true,
+    location: 'Gulberg 3 Corporate Hub, Lahore',
+    plotSize: '1,200 sq.ft Executive Office',
+    price: 'PKR 4.5 Lac Commercial Interior',
+    type: 'Corporate Executive Office',
+    floors: 'Corporate Floor Suite',
+    parking: 'Dedicated Basement Parking',
+    image: '/images/portfolio/interior_render_37.webp',
+    description: 'Contemporary corporate executive office featuring a custom walnut desk, backlit display bookcase with brass framing, concrete-textured accent wall, warm wood ceiling trim, and linear LED pendant.'
+  },
+  {
+    id: 258,
+    title: 'Corporate Office Corridor with Slatted Timber Ceiling & Marble Floor',
+    category: 'Commercial Plazas',
+    isCommercial: true,
+    location: 'Gulberg 3 Corporate Hub, Lahore',
+    plotSize: 'Corporate Floor Circulation',
+    price: 'PKR 3.2 Lac Commercial Interior',
+    type: 'Corporate Office Gallery',
+    floors: 'Corporate Floor Suite',
+    parking: 'Dedicated Basement Parking',
+    image: '/images/portfolio/interior_render_38.webp',
+    description: 'Refined commercial office hallway featuring a slatted dark walnut ceiling with integrated linear LED strips, white Carrara marble floor tiles, gold-framed abstract wall art, and slim console table.'
+  },
+  {
+    id: 259,
+    title: '10-Seater Corporate Boardroom with Acoustic Timber Ceiling',
+    category: 'Commercial Plazas',
+    isCommercial: true,
+    location: 'Gulberg 3 Corporate Hub, Lahore',
+    plotSize: 'Corporate Conference Suite',
+    price: 'PKR 4.2 Lac Commercial Interior',
+    type: 'Executive Boardroom Interior',
+    floors: 'Corporate Floor Suite',
+    parking: 'Dedicated Basement Parking',
+    image: '/images/portfolio/interior_render_39.webp',
+    description: 'Modern executive conference room with a 10-seat white conference table, slatted walnut ceiling with recessed linear lighting, acoustic dark grey presentation wall, and bold chartreuse accent pillar.'
+  },
+  {
+    id: 260,
+    title: 'Architectural CAD Working Drawing & Interior Elevation Blueprint',
+    category: '5 Marla Villas',
+    isCommercial: false,
+    location: 'Lahore & Nationwide',
+    plotSize: 'Detailed CAD Working Set',
+    price: 'PKR 1.8 Lac Technical Drawings',
+    beds: 'Complete Floor Plan',
+    baths: 'Elevation & Joinery Details',
+    floors: 'Full Architectural Drawing Set',
+    image: '/images/portfolio/interior_render_40.webp',
+    description: 'Detailed technical architectural floor plan, furniture layout, and interior wall elevation CAD working drawings prepared for precise site execution, carpentry fabrication, and municipal approval.'
+  },
+  {
+    id: 261,
+    title: 'Chevron Wood & Dark Marble Living Lounge with Fireplace',
+    category: 'Luxury Interiors',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal Family Lounge',
+    price: 'PKR 4.4 Lac Interior Plan',
+    beds: 'Sitting Lounge',
+    baths: 'Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_41.webp',
+    description: 'Intimate luxury sitting room featuring warm chevron-patterned oak wall paneling, bookmatched dark grey marble TV wall with electric fireplace, backlit display bookcases, and sculptural linear chandelier.'
+  },
+  {
+    id: 262,
+    title: 'Statuario Marble Guest Bath with Triple Circular Mirrors',
+    category: 'Luxury Interiors',
+    isCommercial: false,
+    location: 'DHA Phase 5, Lahore',
+    plotSize: 'Designer Guest Bathroom',
+    price: 'PKR 2.5 Lac Interior Plan',
+    beds: 'Guest Suite',
+    baths: '1 Designer Bath',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_42.webp',
+    description: 'Crisp white Statuario marble bathroom featuring vertical black metallic accent strips, three circular vanity mirrors, floating dark stone countertop with vessel basin, and walk-in glass shower.'
+  },
+  {
+    id: 263,
+    title: 'Minimalist White Marble Shower Suite with Black Accents',
+    category: 'Luxury Interiors',
+    isCommercial: false,
+    location: 'DHA Phase 5, Lahore',
+    plotSize: 'Designer Shower Suite',
+    price: 'PKR 2.5 Lac Interior Plan',
+    beds: 'Guest Suite',
+    baths: '1 Designer Bath',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_43.webp',
+    description: 'Perspective view of a contemporary marble bath showcasing seamless large-format white veined tiles, matte black recessed shower niche, pendant sconce lighting, and frameless glass partition.'
+  },
+  {
+    id: 264,
+    title: 'Blue Agate & White Marble Dual-Zone Master Bathroom',
+    category: 'Master Suites',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal Master Spa Bath',
+    price: 'PKR 3.1 Lac Interior Plan',
+    beds: 'Master Suite',
+    baths: 'Luxury Spa Bath',
+    floors: 'First Floor',
+    image: '/images/portfolio/interior_render_44.webp',
+    description: 'Luxury master bath combining a dramatic deep blue veined marble vanity wall with a soft white striated marble shower enclosure, floating timber-and-white vanity, and recessed linear ceiling lighting.'
+  },
+  {
+    id: 265,
+    title: 'Minimalist Textured Stone Media Wall with Electric Fireplace',
+    category: '5 Marla Villas',
+    isCommercial: false,
+    location: 'DHA Phase 9 Town, Lahore',
+    plotSize: '5 Marla (25x45)',
+    price: 'PKR 1.9 Lac Interior Plan',
+    beds: 'TV Lounge',
+    baths: 'Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_46.webp',
+    description: 'Clean, space-efficient living room media wall featuring a light grey textured stone backing panel with triple recessed spotlights, wall-mounted TV, recessed flame fireplace, and floating matte grey console.'
+  },
+  {
+    id: 266,
+    title: 'White Marble & Brass Shelving Living Room TV Console',
+    category: '5 Marla Villas',
+    isCommercial: false,
+    location: 'DHA Phase 9 Prism, Lahore',
+    plotSize: '5 Marla (25x45)',
+    price: 'PKR 2.1 Lac Interior Plan',
+    beds: 'Family TV Lounge',
+    baths: 'Powder Room',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_47.webp',
+    description: 'Contemporary media wall combining bookmatched white marble slabs, fluted walnut upper soffit, dark charcoal storage cabinet with gold-framed open display shelving, and built-in panoramic fireplace.'
+  },
+  {
+    id: 267,
+    title: 'Architectural Floating Staircase with LED Step Lighting',
+    category: '10 Marla Luxury',
+    isCommercial: false,
+    location: 'DHA Phase 8, Lahore',
+    plotSize: '10 Marla (35x70)',
+    price: 'PKR 3.4 Lac Interior Plan',
+    beds: 'Staircase Lobby',
+    baths: 'Ground Foyer',
+    floors: 'Double Story',
+    image: '/images/portfolio/interior_render_48.webp',
+    description: 'Dramatic modern staircase gallery featuring dark marble treads with recessed warm LED under-step lighting, smoked glass balustrades, white vertical louver screen, and framed monochrome wall art.'
+  },
+  {
+    id: 268,
+    title: 'Double-Height Glass Courtyard Atrium & Concrete Villa Foyer',
+    category: '1 Kanal Estates',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal (50x90)',
+    price: 'PKR 5.8 Lac Architectural Interior',
+    beds: 'Courtyard Atrium',
+    baths: 'Powder Room',
+    floors: 'Double-Height Villa Foyer',
+    image: '/images/portfolio/interior_render_49.webp',
+    description: 'Sunlit double-height villa foyer featuring floor-to-ceiling courtyard glazing, raw architectural concrete columns, vertical timber slat privacy screen, and seamless indoor-outdoor garden connection.'
+  },
+  {
+    id: 269,
+    title: 'Rooftop Pergola Terrace & Architectural Outdoor Lounge',
+    category: '1 Kanal Estates',
+    isCommercial: false,
+    location: 'DHA Phase 6, Lahore',
+    plotSize: '1 Kanal Upper Terrace',
+    price: 'PKR 3.2 Lac Landscape & Terrace Plan',
+    beds: 'Outdoor Lounge',
+    baths: 'Terrace Deck',
+    floors: 'First Floor / Rooftop Terrace',
+    image: '/images/portfolio/interior_render_50.webp',
+    description: 'Contemporary outdoor terrace and balcony lounge featuring a white louvered pergola canopy, concrete-textured feature wall with warm bi-directional sconce lights, built-in stone bench, and integrated planters.'
+  },
+  {
+    id: 270,
+    title: 'Modern Cantilevered Marble Staircase & Timber Soffit',
+    category: '10 Marla Luxury',
+    isCommercial: false,
+    location: 'Bahria Town, Lahore',
+    plotSize: '10 Marla (35x70)',
+    price: 'PKR 3.3 Lac Interior Plan',
+    beds: 'Stairwell Gallery',
+    baths: 'Ground Lobby',
+    floors: 'Double Story',
+    image: '/images/portfolio/interior_render_51.webp',
+    description: 'Sleek residential stairwell with dark veined marble steps, frameless glass handrail with warm timber cap, wooden underside stair cladding, textured stone feature wall, and curated gallery wall.'
+  },
+  {
+    id: 271,
+    title: 'Matte Graphite Full-Height Kitchen with Illuminated Bar Display',
+    category: 'Kitchens & Dining',
+    isCommercial: false,
+    location: 'Gulberg 3, Lahore',
+    plotSize: '1 Kanal Luxury Kitchen',
+    price: 'PKR 4.8 Lac Interior Plan',
+    beds: 'Show Kitchen',
+    baths: 'Dirty Kitchen',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_53.webp',
+    description: 'Ultra-modern handleless matte graphite kitchen featuring integrated appliance tower, illuminated timber-lined glass bar cabinet, Nero Marquina marble backsplash and island, and warm under-cabinet lighting.'
+  },
+  {
+    id: 272,
+    title: 'Warm Taupe & Calacatta Marble U-Shaped Family Kitchen',
+    category: 'Kitchens & Dining',
+    isCommercial: false,
+    location: 'DHA Phase 7, Lahore',
+    plotSize: '10 Marla Modern Kitchen',
+    price: 'PKR 3.9 Lac Interior Plan',
+    beds: 'Family Kitchen',
+    baths: 'Utility Pantry',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_55.webp',
+    description: 'Sophisticated warm-neutral U-shaped kitchen featuring matte taupe handleless cabinetry, bookmatched gold-veined marble backsplash and waterfall counter, backlit walnut display niche, and minimalist linear pendant.'
+  },
+  {
+    id: 273,
+    title: 'Warm Minimalist Taupe Kitchen & Breakfast Bar Perspective',
+    category: 'Kitchens & Dining',
+    isCommercial: false,
+    location: 'DHA Phase 7, Lahore',
+    plotSize: '10 Marla Modern Kitchen',
+    price: 'PKR 3.9 Lac Interior Plan',
+    beds: 'Breakfast Bar & Kitchen',
+    baths: 'Utility Pantry',
+    floors: 'Ground Floor',
+    image: '/images/portfolio/interior_render_56.webp',
+    description: 'Opposite perspective of the warm minimalist kitchen highlighting the marble waterfall breakfast bar with upholstered stools, smoked-glass display cabinets, black double-door refrigerator, and linear LED suspension light.'
   }
 ])
 
@@ -617,7 +1326,7 @@ const filteredProjects = computed(() => {
 const visibleProjects = computed(() => filteredProjects.value.slice(0, visibleCount.value))
 
 watch([activeCategory, searchQuery], () => {
-  visibleCount.value = 9
+  visibleCount.value = 12
 })
 
 const requestThisProject = () => {
