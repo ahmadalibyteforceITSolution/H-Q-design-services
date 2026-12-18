@@ -58,6 +58,11 @@ let xml = `<?xml version="1.0" encoding="UTF-8" ?>
   <atom:link href="${baseUrl}/feed.xml" rel="self" type="application/rss+xml" />
 `
 
+const toAbsoluteImg = (img) => {
+  if (!img) return `${baseUrl}/logo.png`
+  return img.startsWith('/') ? `${baseUrl}${img}` : img
+}
+
 const addedFeedUrls = new Set()
 
 feedBlogs.forEach(b => {
@@ -65,7 +70,7 @@ feedBlogs.forEach(b => {
   if (addedFeedUrls.has(itemLink)) return
   addedFeedUrls.add(itemLink)
   const pubDate = formatRfc822(b.date)
-  const imgUrl = b.image || `${baseUrl}/logo.png`
+  const imgUrl = toAbsoluteImg(b.image)
   
   xml += `  <item>
     <title>${escapeXml(b.title)}</title>
@@ -87,7 +92,7 @@ feedKeywords.forEach((kw, idx) => {
   if (addedFeedUrls.has(itemLink)) return
   addedFeedUrls.add(itemLink)
   const cat = getCategoryForKeyword(kw)
-  const imgUrl = architectureImages[idx % architectureImages.length]
+  const imgUrl = toAbsoluteImg(architectureImages[idx % architectureImages.length])
   
   xml += `  <item>
     <title>${escapeXml(kw + ' - 2026 Architectural Plan & Cost Matrix')}</title>

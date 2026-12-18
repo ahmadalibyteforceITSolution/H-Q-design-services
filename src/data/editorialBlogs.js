@@ -10,7 +10,7 @@ export const editorialBlogs = [
     author: 'Ar. Hamza Qureshi (PCATP)',
     date: 'September 18, 2026',
     readTime: '8 min read',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80',
+    image: '/images/blog/5-marla-house-construction-cost.webp',
     keyword: '5 Marla House Construction Cost Lahore',
     excerpt: 'Itemized 2026 grey structure and turnkey finishing cost breakdown for a standard 25x45 ft double-storey 5 Marla house in DHA, Bahria Town, and LDA societies.',
     content: `
@@ -73,7 +73,7 @@ export const editorialBlogs = [
     author: 'Engr. Bilal Tariq (PEC)',
     date: 'September 14, 2026',
     readTime: '9 min read',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80',
+    image: '/images/portfolio/V011.webp',
     keyword: 'DHA Lahore Building Bylaws 2026',
     excerpt: 'Official architectural breakdown of DHA Lahore compulsory open spaces (COS), height limits, basement rules, and drawing submission checklist for 5 Marla to 2 Kanal plots.',
     content: `
@@ -131,7 +131,7 @@ export const editorialBlogs = [
     author: 'Ar. Hamza Qureshi (PCATP)',
     date: 'September 10, 2026',
     readTime: '7 min read',
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80',
+    image: '/images/portfolio/ATTIBI.webp',
     keyword: '10 Marla House Floor Plan Design',
     excerpt: 'How to plan a 35x65 ft 10 Marla residential floor plan with 5 bedrooms, double-height lobby, dirty kitchen, and optional rental upper-portion privacy.',
     content: `
@@ -170,7 +170,7 @@ export const editorialBlogs = [
     author: 'Ar. Zainab Mansoor',
     date: 'September 6, 2026',
     readTime: '8 min read',
-    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80',
+    image: '/images/portfolio/D.webp',
     keyword: '1 Kanal Luxury Villa Design',
     excerpt: 'Comparing Modern Contemporary, Classical Spanish, and Neo-Classical 1 Kanal villa elevations in DHA & Bahria Town—covering facade materials, costs, and resale value.',
     content: `
@@ -209,7 +209,7 @@ export const editorialBlogs = [
     author: 'ID. Ayesha Siddiqui',
     date: 'September 2, 2026',
     readTime: '7 min read',
-    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80',
+    image: '/images/portfolio/interior_render_54.webp',
     keyword: 'Modern Kitchen Interior Design Pakistan',
     excerpt: 'Choosing between acrylic, UV, matte laminate, and solid wood cabinetry, plus quartz vs. granite countertops and dual show/dirty kitchen layouts.',
     content: `
@@ -246,7 +246,7 @@ export const editorialBlogs = [
     author: 'Engr. Bilal Tariq (PEC)',
     date: 'August 28, 2026',
     readTime: '8 min read',
-    image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80',
+    image: '/images/blog/grey-structure-quality-checklist.webp',
     keyword: 'Grey Structure Construction Checklist Pakistan',
     excerpt: 'Critical engineering checks during excavation, termite treatment, steel binding, concrete curing, and waterproofing that protect your home for 50+ years.',
     content: `
@@ -283,7 +283,7 @@ export const editorialBlogs = [
     author: 'Ar. Hamza Qureshi (PCATP)',
     date: 'August 24, 2026',
     readTime: '7 min read',
-    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    image: '/images/portfolio/NAHD.webp',
     keyword: 'Commercial Plaza Design Lahore',
     excerpt: 'Planning 4 Marla and 8 Marla commercial plazas in DHA and Gulberg: floor-area-ratio (FAR), elevator cores, glass curtain walls, and rental ROI optimization.',
     content: `
@@ -317,7 +317,7 @@ export const editorialBlogs = [
     author: 'Ar. Zainab Mansoor',
     date: 'August 19, 2026',
     readTime: '6 min read',
-    image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80',
+    image: '/images/portfolio/hero_landmark_building.webp',
     keyword: '3D Architectural Visualization Pakistan',
     excerpt: 'Why visualizing exterior elevations, interior lighting, and material palettes in 4K 3D before construction saves 10-20% in rework and material waste.',
     content: `
@@ -351,7 +351,7 @@ export const editorialBlogs = [
     author: 'ID. Ayesha Siddiqui',
     date: 'August 15, 2026',
     readTime: '6 min read',
-    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200&q=80',
+    image: '/images/portfolio/interior_render_04.webp',
     keyword: 'Master Bedroom Interior Design Lahore',
     excerpt: 'Design principles for calm, hotel-grade master bedroom suites: acoustic feature walls, layered lighting, walk-in wardrobes, and natural material palettes.',
     content: `
@@ -385,7 +385,7 @@ export const editorialBlogs = [
     author: 'Engr. Bilal Tariq (PEC)',
     date: 'August 10, 2026',
     readTime: '7 min read',
-    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80',
+    image: '/images/blog/house-renovation-remodeling.webp',
     keyword: 'House Renovation Services Lahore',
     excerpt: 'How to modernize 15-to-30-year-old homes in Model Town, Gulberg, and DHA Phases 1-4—structural assessment, plumbing upgrades, and front elevation makeovers.',
     content: `
@@ -419,7 +419,7 @@ export const editorialBlogs = [
     author: 'Engr. Bilal Tariq (PEC)',
     date: 'August 5, 2026',
     readTime: '6 min read',
-    image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1200&q=80',
+    image: '/images/blog/roof-heatproofing-thermal-insulation.webp',
     keyword: 'Roof Insulation Heatproofing Pakistan',
     excerpt: 'How XPS extruded polystyrene boards, bitumen waterproofing membranes, and solar-reflective roof tiles cut summer indoor temperatures by 6-8°C and lower AC bills.',
     content: `
@@ -452,7 +452,7 @@ export const editorialBlogs = [
     author: 'Ar. Hamza Qureshi (PCATP)',
     date: 'July 30, 2026',
     readTime: '7 min read',
-    image: 'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?w=1200&q=80',
+    image: '/images/portfolio/KHATABII.webp',
     keyword: 'Bahria Town Lahore Construction Bylaws',
     excerpt: 'Key architectural rules for building in Bahria Town Lahore Sectors A–F: drawing approvals, elevation aesthetics, setback margins, and utility connection steps.',
     content: `
@@ -486,7 +486,7 @@ export const editorialBlogs = [
     author: 'ID. Ayesha Siddiqui',
     date: 'July 24, 2026',
     readTime: '6 min read',
-    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80',
+    image: '/images/portfolio/interior_render_44.webp',
     keyword: 'Luxury Bathroom Interior Design Pakistan',
     excerpt: 'How to design spa-inspired wet/dry bathrooms with concealed cisterns, wall-hung vanities, large-format porcelain, and zero-leakage waterproofing.',
     content: `
@@ -517,7 +517,7 @@ export const editorialBlogs = [
     author: 'ID. Ayesha Siddiqui',
     date: 'July 18, 2026',
     readTime: '6 min read',
-    image: 'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=1200&q=80',
+    image: '/images/portfolio/interior_render_49.webp',
     keyword: 'Living Room Interior Design Lahore',
     excerpt: 'Creating dramatic first impressions with double-height foyers, statement chandeliers, media wall proportions, and balanced furniture layouts.',
     content: `
@@ -546,7 +546,7 @@ export const editorialBlogs = [
     author: 'Ar. Hamza Qureshi (PCATP)',
     date: 'July 12, 2026',
     readTime: '7 min read',
-    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&q=80',
+    image: '/images/blog/pcatp-architect-design-studio.webp',
     keyword: 'Best Architects in Lahore PCATP',
     excerpt: 'Why hiring a licensed PCATP architect for working drawings, BOQ tender documents, and site supervision saves far more than the design fee.',
     content: `

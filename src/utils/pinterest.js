@@ -4,6 +4,9 @@
 
 export const toPinterestVerticalImage = (url) => {
   if (!url) return 'https://www.hqdesignservices.com/logo.png'
+  if (url.startsWith('/')) {
+    return `https://www.hqdesignservices.com${url}`
+  }
   if (url.includes('images.unsplash.com')) {
     const base = url.split('?')[0]
     return `${base}?auto=format&fit=crop&w=1000&h=1500&q=85`

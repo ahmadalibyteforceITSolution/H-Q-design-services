@@ -4,28 +4,28 @@ import { propertiesData } from './propertiesData.js'
 import { highAuthorityContentBacklinks } from './citationsData.js'
 import { editorialBlogs } from './editorialBlogs.js'
 
-// Curated Architectural, Interior Design & Real Estate Imagery Pool
+// Curated Local Architectural, Interior Design & Real Estate Imagery Pool
 export const architectureImages = [
-  'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80', // Luxury Villa Facade
-  'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80', // Contemporary Home Exterior
-  'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80', // Modern Villa with Pool
-  'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=1200&q=80', // Luxury Interior Lounge
-  'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80', // Italian Kitchen Design
-  'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200&q=80', // Master Bedroom Suite
-  'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80', // Double-Height Foyer
-  'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80', // Commercial Glass Tower
-  'https://images.unsplash.com/photo-1577495508048-b635879837f1?w=1200&q=80', // Commercial Arcade Facade
-  'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80', // Minimalist Living Room
-  'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&q=80', // Japandi & Wood Interior
-  'https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?w=1200&q=80', // Luxury Dining Room
-  'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80', // Bathroom Spa Sanctuary
-  'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80', // Modern Spanish Villa
-  'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80', // Contemporary Glass Mansion
-  'https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1200&q=80', // Rooftop Terrace Lounge
-  'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1200&q=80', // Master Bathroom Vanity
-  'https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=1200&q=80', // Open Concept Kitchen
-  'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=1200&q=80', // Modern Spanish Balcony
-  'https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?w=1200&q=80'  // Luxury Outdoor Patio
+  '/images/portfolio/D.webp',                                   // Luxury Villa Facade
+  '/images/blog/5-marla-house-construction-cost.webp',          // Contemporary 5 Marla Home Exterior
+  '/images/portfolio/ATTIBI.webp',                              // Modern 10 Marla Villa
+  '/images/portfolio/interior_render_49.webp',                  // Double-Height Courtyard Foyer
+  '/images/portfolio/interior_render_54.webp',                  // Modern Chef Kitchen Design
+  '/images/portfolio/interior_render_04.webp',                  // Master Bedroom Suite
+  '/images/portfolio/interior_render_52.webp',                  // Double-Height Staircase Gallery
+  '/images/portfolio/NAHD.webp',                                // Commercial High-Rise Tower
+  '/images/portfolio/VA.webp',                                  // Commercial Arcade Facade
+  '/images/portfolio/interior_render_26.webp',                  // Minimalist Living Room
+  '/images/portfolio/interior_render_41.webp',                  // Chevron Wood & Marble Lounge
+  '/images/portfolio/interior_render_29.webp',                  // Luxury Dining Room
+  '/images/portfolio/interior_render_44.webp',                  // Bathroom Spa Sanctuary
+  '/images/portfolio/KHATABII.webp',                            // Grand Classical Villa
+  '/images/portfolio/hero_landmark_building.webp',              // Landmark Commercial Complex
+  '/images/portfolio/interior_render_50.webp',                  // Rooftop Terrace Lounge
+  '/images/portfolio/interior_render_17.webp',                  // Master Bathroom Vanity
+  '/images/portfolio/interior_render_21.webp',                  // Open Concept Kitchen
+  '/images/portfolio/V011.webp',                                // Contemporary DHA Villa
+  '/images/portfolio/masjid_elevation_night.webp'               // Contemporary Jamia Masjid Elevation
 ]
 
 // Determine category name for UI pills and schema

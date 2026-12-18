@@ -335,7 +335,9 @@ watchEffect(() => {
     const post = activePost.value
     const pageTitle = String(post.title || '').replace(/\s*\|\s*/g, ' - ').trim()
     const pageDesc = post.excerpt || `Comprehensive architectural design, floor plans, and 2026 construction cost analysis for ${post.title}.`
-    const pageImage = post.image
+    const pageImage = post.image && post.image.startsWith('/')
+      ? `https://www.hqdesignservices.com${post.image}`
+      : post.image
     const canonicalUrl = post.isMissingSlug
       ? 'https://www.hqdesignservices.com/blog'
       : `https://www.hqdesignservices.com/blog/${post.slug}`
@@ -432,7 +434,7 @@ watchEffect(() => {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": post.title,
-      "image": [post.image],
+      "image": [pageImage],
       "datePublished": "2026-08-01T08:00:00+05:00",
       "dateModified": new Date().toISOString(),
       "author": [{
