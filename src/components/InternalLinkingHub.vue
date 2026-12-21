@@ -70,6 +70,25 @@
           </p>
         </router-link>
       </div>
+
+      <!-- Zameen-Style High-Intent Blog & Guide Cross-Links -->
+      <div class="pt-4 border-t border-[#E2D8C5] dark:border-white/10">
+        <div class="text-[0.68rem] font-bold uppercase tracking-[0.2em] text-[#5E584F] dark:text-[#F9E6B3] mb-3">
+          Popular 2026 Construction, Bylaws &amp; Plot Guides
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <router-link to="/blog/5-marla-house-construction-cost-lahore-2026" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">5 Marla Cost 2026</router-link>
+          <router-link to="/blog/10-marla-house-construction-cost-lahore-2026" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">10 Marla Cost 2026</router-link>
+          <router-link to="/blog/1-kanal-house-construction-cost-pakistan-2026" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">1 Kanal Cost 2026</router-link>
+          <router-link to="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">Cement &amp; Steel Rates 2026</router-link>
+          <router-link to="/blog/marla-to-square-feet-plot-dimensions-guide-pakistan" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">Marla to Sq. Ft. Plot Guide</router-link>
+          <router-link to="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">DHA Lahore Bylaws</router-link>
+          <router-link to="/blog/lda-lahore-house-map-approval-guide-2026" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">LDA Map Approval</router-link>
+          <router-link to="/blog/park-view-city-lahore-house-design-construction-guide" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">Park View City Lahore</router-link>
+          <router-link to="/blog/overseas-pakistanis-remote-house-design-guide-2026" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">Overseas Remote Design</router-link>
+          <router-link to="/faqs" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">Architecture FAQs</router-link>
+        </div>
+      </div>
     </div>
   </section>
 </template>

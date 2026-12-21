@@ -769,5 +769,112 @@ export const editorialBlogs = [
         </p>
       </div>
     `
+  },
+  {
+    id: 22,
+    slug: 'building-material-rates-pakistan-2026-cement-steel-bricks',
+    title: 'Building Material Rates in Pakistan 2026: Cement & Steel',
+    category: '2026 Construction Rates & Costs',
+    author: 'Engr. Bilal Tariq (PEC)',
+    date: 'December 21, 2026',
+    readTime: '8 min read',
+    image: '/images/blog/5-marla-house-construction-cost.webp',
+    keyword: 'Building Material Rates Pakistan 2026',
+    excerpt: 'Updated 2026 market rates in Lahore and Pakistan for Grade 60 steel (saria), Portland cement bags, A-class clay bricks, Margalla crush, and Ravi/Chenab sand.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Tracking current <strong>building material rates in Pakistan (2026)</strong> is essential before signing a grey structure or turnkey contract. Cement, Grade 60 steel (saria), bricks, crush, and sand account for over 65% of your total grey structure budget.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. 2026 Grey Structure Material Benchmark Rates (Lahore)</h2>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-white/10">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-100 dark:bg-white/5 text-slate-900 dark:text-white font-bold">
+              <tr>
+                <th class="p-3.5">Material</th>
+                <th class="p-3.5">Recommended Brands / Grade</th>
+                <th class="p-3.5">2026 Rate Range (PKR)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+              <tr><td class="p-3.5 font-semibold">Portland Cement (50 kg Bag)</td><td class="p-3.5">Maple Leaf, DG, Bestway, Lucky</td><td class="p-3.5">1,350 – 1,480 / bag</td></tr>
+              <tr><td class="p-3.5 font-semibold">Grade 60 Steel / Saria (Per Ton)</td><td class="p-3.5">Mughal, Amreli, Ittehad, Kamran</td><td class="p-3.5">255,000 – 285,000 / ton</td></tr>
+              <tr><td class="p-3.5 font-semibold">Awal A-Class Clay Bricks</td><td class="p-3.5">Kiln-fired A-Grade (Per 1,000)</td><td class="p-3.5">18,500 – 21,000 / 1,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Margalla / Sargodha Crush</td><td class="p-3.5">3/4" Structural Concrete Aggregate</td><td class="p-3.5">145 – 175 / cu. ft.</td></tr>
+              <tr><td class="p-3.5 font-semibold">Chenab &amp; Ravi Sand</td><td class="p-3.5">Plaster &amp; Masonry Grade</td><td class="p-3.5">65 – 115 / cu. ft.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Estimate Your Total Plot Construction Cost</h2>
+        <p>
+          Use our interactive <a href="/tools" class="underline font-bold text-[#9C7A4C]">2026 Pakistan House Construction Cost Calculator</a> or review our itemized guides for <a href="/blog/5-marla-house-construction-cost-lahore-2026" class="underline font-semibold">5 Marla</a>, <a href="/blog/10-marla-house-construction-cost-lahore-2026" class="underline font-semibold">10 Marla</a>, and <a href="/blog/1-kanal-house-construction-cost-pakistan-2026" class="underline font-semibold">1 Kanal</a> homes to plan your full budget.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 23,
+    slug: 'marla-to-square-feet-plot-dimensions-guide-pakistan',
+    title: 'Marla to Sq. Ft. & Standard Plot Sizes Guide Pakistan',
+    category: 'House Sizes & Layout Plans',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 21, 2026',
+    readTime: '6 min read',
+    image: '/images/portfolio/ATTIBI.webp',
+    keyword: 'Marla to Square Feet Plot Size Pakistan',
+    excerpt: 'Understand the exact difference between 225 sq. ft. (DHA/LDA/Bahria) and 272.25 sq. ft. Marla sizes, standard 25x45, 35x65, and 50x90 plot dimensions in Pakistan.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          One of the most common points of confusion for homebuyers and overseas investors in Pakistan is how many square feet equal <strong>1 Marla</strong>. Depending on the city and housing authority, 1 Marla is measured as either <strong>225 sq. ft.</strong>, <strong>250 sq. ft.</strong>, or <strong>272.25 sq. ft.</strong>
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Standard Residential Plot Dimensions in Lahore &amp; Islamabad</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>5 Marla (225 sq. ft. / Marla):</strong> 1,125 sq. ft. — standard <strong>25' × 45'</strong> in DHA Lahore, Bahria Town, and LDA societies.</li>
+          <li><strong>10 Marla (225 sq. ft. / Marla):</strong> 2,250–2,275 sq. ft. — standard <strong>35' × 65'</strong> (see our <a href="/blog/10-marla-modern-house-floor-plan-design-guide" class="underline font-semibold">10 Marla Floor Plan Guide</a>).</li>
+          <li><strong>1 Kanal (20 Marlas):</strong> 4,500 sq. ft. — standard <strong>50' × 90'</strong> in DHA, Bahria Town, and CDA Islamabad (see <a href="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Building Bylaws</a>).</li>
+          <li><strong>2 Kanal (40 Marlas):</strong> 9,000 sq. ft. — standard <strong>75' × 120'</strong> luxury estate plots.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Convert Marla, Kanal &amp; Sq. Ft. Instantly</h2>
+        <p>
+          Try our free <a href="/tools" class="underline font-bold text-[#9C7A4C]">Area Unit Converter &amp; Cost Estimator</a> to convert Marla, Kanal, Sq. Yards, and Sq. Feet accurately before finalizing your architectural floor plan.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 24,
+    slug: 'park-view-city-lahore-house-design-construction-guide',
+    title: 'Park View City Lahore House Design & Bylaws Guide 2026',
+    category: 'Housing Societies & Bylaws',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 21, 2026',
+    readTime: '7 min read',
+    image: '/images/portfolio/V011.webp',
+    keyword: 'Park View City Lahore Architects & Bylaws',
+    excerpt: 'Architectural planning, LDA-compliant setbacks, map submission process, and 2026 construction costs for 5 Marla, 10 Marla, and 1 Kanal plots in Park View City Lahore.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          <strong>Park View City Lahore</strong> (Multan Road) has become one of Lahore's fastest-growing LDA-approved residential communities across Topaz, Jade, Tulip, Rose, Diamond, and Executive Blocks. Because H&amp;Q Design Services operates a dedicated studio right inside Topaz Block, Park View City, we handle map approvals and turnkey construction daily.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Possession, Demarcation &amp; Map Approval Steps</h2>
+        <ol class="list-decimal pl-6 space-y-2">
+          <li>Obtain your possession letter and plot demarcation from the Park View City site office.</li>
+          <li>Commission a PCATP-registered architect to prepare submission drawings compliant with <a href="/blog/lda-lahore-house-map-approval-guide-2026" class="underline font-semibold">LDA Lahore building bylaws</a> and society setback rules.</li>
+          <li>Submit architectural and structural drawings for society Building Control NOC and water/electricity connection approval.</li>
+        </ol>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Popular Home Designs in Park View City</h2>
+        <p>
+          Modern minimalist box elevations and contemporary Spanish facades lead homeowner preferences in Park View City. Visit our <a href="/portfolio" class="underline font-semibold">3D Portfolio</a>, read our <a href="/faqs" class="underline font-semibold">House Construction FAQs</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">book a studio visit</a> at Topaz Block to review sample blueprints in person.
+        </p>
+      </div>
+    `
   }
 ]
