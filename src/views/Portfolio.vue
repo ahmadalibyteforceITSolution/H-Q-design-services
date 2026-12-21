@@ -294,48 +294,6 @@ const projects = ref([
     description: 'Modern high-rise architectural blueprint featuring perforated gold mashrabiya solar screens, double-glazed energy-efficient curtain walls, high-speed lift shafts, and DHA/LDA municipal submission approval compliance.'
   },
   {
-    id: 202,
-    title: 'DHA Phase 8 Commercial Arcade & Hypermart Complex',
-    category: 'Commercial Plazas',
-    isCommercial: true,
-    location: 'DHA Phase 8 Commercial Broadway, Lahore',
-    plotSize: '24 Marla Commercial Complex',
-    price: 'PKR 9.8 Lac Design Package',
-    type: 'Hypermart & Retail Arcade Complex',
-    floors: 'Basement + Ground + Mezzanine + 1st',
-    parking: 'Front Dedicated Customer Parking Bay',
-    image: '/images/portfolio/VA.webp',
-    description: 'Monumental retail shopping arcade featuring arched double-height showroom glass facades, classical pilasters, integrated hypermart anchor store layout, and pedestrian colonnade walkway.'
-  },
-  {
-    id: 203,
-    title: 'Executive Arabesque Retail Strip Plaza & Showrooms',
-    category: 'Commercial Plazas',
-    isCommercial: true,
-    location: 'Bahria Town Main Boulevard, Lahore',
-    plotSize: '18 Marla Commercial (6 Showroom Bays)',
-    price: 'PKR 7.5 Lac Architectural Blueprint',
-    type: 'Multi-Unit Retail Strip Arcade',
-    floors: 'Ground + Mezzanine + Rooftop Terrace',
-    parking: 'Full Front Parking Paved Forecourt',
-    image: '/images/portfolio/0111.webp',
-    description: 'Linear commercial shopping arcade showcasing monumental Moorish archways, intricate laser-cut jaali screens, bronze LED signage pelmets, and high-visibility glass entrance doors.'
-  },
-  {
-    id: 204,
-    title: 'Dual-Bay Flagship Commercial Showroom Plaza',
-    category: 'Commercial Plazas',
-    isCommercial: true,
-    location: 'Canal Road Commercial Zone, Lahore',
-    plotSize: '8 Marla Commercial (4,500 sq.ft)',
-    price: 'PKR 5.8 Lac Architectural Blueprint',
-    type: 'Double-Height Commercial Showrooms',
-    floors: 'G + Mezzanine + First Floor',
-    parking: 'Dedicated 8-Car Customer Parking',
-    image: '/images/portfolio/A_FINAL.webp',
-    description: 'Symmetric double-bay retail plaza elevation with arched two-story glass entrance portals, decorative stone jaali panels, wood-slat rooftop privacy parapet, and integrated night illumination.'
-  },
-  {
     id: 205,
     title: 'Palatial Neoclassical 2 Kanal Royal Mansion Elevation',
     category: '1 Kanal Estates',
