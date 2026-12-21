@@ -3,6 +3,139 @@
 
 export const editorialBlogs = [
   {
+    id: 26,
+    slug: '10-marla-front-elevation-design-ideas-pakistan-2026',
+    title: '10 Marla Front Elevation Design Ideas in Pakistan (2026): 10 Luxury Concepts',
+    category: 'Architectural Styles & 3D',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 21, 2026',
+    readTime: '9 min read',
+    image: '/images/blog/10-marla-front-elevation/01-modern-contemporary-twilight.jpg',
+    keyword: '10 Marla Front Elevation Design Pakistan',
+    excerpt: 'Explore 10 bespoke 10 Marla (35x65 ft) front elevation designs for DHA Lahore, Bahria Town, and Islamabad—Modern, Spanish, Neo-Classical, Dark Concrete, Marble & Gold, and Tropical Biophilic facades.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          A standard <strong>10 Marla (35' × 65')</strong> plot in DHA Lahore, Bahria Town, Park View City, or Islamabad offers the ideal 35-foot frontage to create a memorable architectural statement. Below, our PCATP architects present <strong>10 distinct 10 Marla front elevation designs for 2026</strong>—complete with material palettes, lighting strategies, and DHA/LDA setback compliance notes.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Modern Contemporary Twilight (Travertine &amp; Teak)</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/01-modern-contemporary-twilight.jpg" alt="10 Marla Modern Contemporary Twilight Front Elevation Design in DHA Lahore with travertine cladding and teak wood louvers" loading="lazy" decoding="async" />
+          <figcaption>01 — Modern Contemporary 10 Marla facade with cantilevered off-white &amp; charcoal volumes, travertine stone, teak slats, and warm cove LED strips.</figcaption>
+        </figure>
+        <p>
+          Our most requested DHA Phase 6–8 elevation pairs crisp off-white and charcoal geometric volumes with honed travertine cladding and vertical teak louvers. Concealed warm 3000K LED strips under the cantilevered balcony slab turn the facade into a sculptural landmark after dusk.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Modern Minimalist White &amp; Oak (Daylight)</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/02-modern-minimalist-white-wood.jpg" alt="10 Marla Modern Minimalist White and Wood Front Elevation Design in Pakistan" loading="lazy" decoding="async" />
+          <figcaption>02 — Pure white smooth plaster massing balanced with warm vertical oak slats, matte-black aluminum glazing, and frameless glass terrace railings.</figcaption>
+        </figure>
+        <p>
+          Designed for homeowners who love clean, timeless proportions and lower exterior heat gain. Pure white weather-shield plaster reflects harsh Lahore summer sun, while natural oak-toned WPC louvers and black thermally broken windows add crisp contrast.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Spanish Luxury Villa</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/03-spanish-luxury-villa.jpg" alt="10 Marla Spanish Villa Front Elevation Design with terracotta roof tiles and arches in Pakistan" loading="lazy" decoding="async" />
+          <figcaption>03 — Classic Spanish Colonial Revival 10 Marla villa with textured cream stucco, terracotta barrel roof tiles, arched portico, and wrought-iron balconies.</figcaption>
+        </figure>
+        <p>
+          Spanish elevations remain a perennial resale favorite in Bahria Town and DHA Lahore. Authentic clay Khaprail/terracotta tiles, proportioned semicircular arches, carved GRC cornices, and black wrought-iron detailing deliver enduring warmth and curb appeal.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">4. Neo-Classical Grand Facade</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/04-neo-classical-grand.jpg" alt="10 Marla Neo-Classical Grand Front Elevation Design in ivory limestone for DHA Lahore and Islamabad" loading="lazy" decoding="async" />
+          <figcaption>04 — Symmetrical Neo-Classical 10 Marla facade in ivory limestone featuring fluted pilasters, tall French windows, Juliet balconies, and architectural uplighting.</figcaption>
+        </figure>
+        <p>
+          Ideal for families seeking a regal, European estate presence on a 35-foot frontage. Symmetrical fluted pilasters, a double-height arched entryway, stone pediments, and matte-black wrought-iron Juliet balconies create unmistakable prestige.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">5. Ultra-Modern Dark Charcoal &amp; Fair-Face Concrete</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/05-ultra-modern-dark-charcoal-concrete.jpg" alt="10 Marla Ultra-Modern Dark Charcoal and Fair-Face Concrete Front Elevation Design in DHA Lahore" loading="lazy" decoding="async" />
+          <figcaption>05 — Bold contemporary 10 Marla facade combining board-formed fair-face concrete, matte dark charcoal cladding, corner glass windows, and amber LED soffits.</figcaption>
+        </figure>
+        <p>
+          A bold, minimalist statement for contemporary buyers. Board-formed concrete texture paired with matte charcoal HPL/porcelain cladding and dramatic recessed amber lighting creates a gallery-like architectural profile that ages gracefully with minimal repainting.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">6. Modern Mediterranean</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/06-modern-mediterranean.jpg" alt="10 Marla Modern Mediterranean Front Elevation Design with beige limestone and cedar pergola" loading="lazy" decoding="async" />
+          <figcaption>06 — Modern Mediterranean 10 Marla home blending warm beige limestone, sandy stucco, an arched upper loggia, cedar terrace pergola, and bronze glazing.</figcaption>
+        </figure>
+        <p>
+          Bridging the gap between Modern and Spanish architecture, Modern Mediterranean replaces heavy ornamentation with soft sandy limestone, subtle arched upper loggias, and warm cedar wood pergolas—perfect for shaded evening seating.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">7. Contemporary Glass &amp; Honed Travertine</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/07-contemporary-glass-travertine.jpg" alt="10 Marla Contemporary Glass Atrium and Travertine Stone Front Elevation Design in DHA Lahore" loading="lazy" decoding="async" />
+          <figcaption>07 — Double-height floor-to-ceiling glass atrium facade framed by large-format honed Italian travertine slabs and floating white concrete louvers.</figcaption>
+        </figure>
+        <p>
+          Engineered around a dramatic double-height entrance lobby, this facade floods the interior with natural light. We specify double-glazed Low-E solar-control glass and deep cantilevered canopies to keep interiors cool during peak Pakistani summers.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">8. Modern Brick &amp; Timber</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/08-modern-brick-timber.jpg" alt="10 Marla Modern Exposed Brick and Timber Front Elevation Design in Lahore and Islamabad" loading="lazy" decoding="async" />
+          <figcaption>08 — Warm exposed kiln brick masonry contrasted with crisp off-white plaster, matte-black steel I-beam trims, cedar soffits, and grid-framed windows.</figcaption>
+        </figure>
+        <p>
+          Inspired by contemporary Lahore and Islamabad studio architecture, this design celebrates locally fired exposed brick paired with black steel accents and warm cedar timber screens—offering rich texture and exceptionally low long-term maintenance.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">9. White Veined Marble &amp; Brushed Gold Modern</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/09-white-marble-brushed-gold-modern.jpg" alt="10 Marla White Marble and Brushed Gold Modern Luxury Front Elevation Design in DHA Lahore" loading="lazy" decoding="async" />
+          <figcaption>09 — Opulent DHA luxury modern elevation clad in white veined marble and alabaster plaster with brushed champagne-gold trims and CNC screen accents.</figcaption>
+        </figure>
+        <p>
+          Tailored for high-end DHA and Gulberg residential plots, this opulent modern facade pairs large-format white veined marble slabs with subtle PVD brushed-gold vertical inlays, a sculptural entrance canopy, and warm architectural cove lighting.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">10. Tropical Modern Biophilic</h2>
+        <figure>
+          <img src="/images/blog/10-marla-front-elevation/10-tropical-modern-biophilic.jpg" alt="10 Marla Tropical Modern Biophilic Front Elevation Design with terrace planters and sandstone in Pakistan" loading="lazy" decoding="async" />
+          <figcaption>10 — Biophilic 10 Marla residence with warm sandstone cladding, teak wood louvers, breezy shaded balconies, and integrated multi-level green planter boxes.</figcaption>
+        </figure>
+        <p>
+          Integrating built-in waterproofed RCC planter boxes on both floors naturally cools the facade microclimate while providing privacy from the street. Warm sandstone, teak wood screens, and cascading greenery create a resort-like daily sanctuary.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">10 Marla Front Elevation Finishing Cost Guide (2026)</h2>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-white/10">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-100 dark:bg-white/5 text-slate-900 dark:text-white font-bold">
+              <tr>
+                <th class="p-3.5">Elevation Style</th>
+                <th class="p-3.5">Key Exterior Materials</th>
+                <th class="p-3.5">Estimated Facade Budget (PKR)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+              <tr><td class="p-3.5 font-semibold">Modern Minimalist / Brick &amp; Timber</td><td class="p-3.5">Weather-shield, exposed brick, WPC louvers</td><td class="p-3.5">1.4M – 2.2M</td></tr>
+              <tr><td class="p-3.5 font-semibold">Modern Contemporary / Tropical</td><td class="p-3.5">Travertine/sandstone cladding, teak slats, LED coves</td><td class="p-3.5">2.2M – 3.5M</td></tr>
+              <tr><td class="p-3.5 font-semibold">Spanish / Modern Mediterranean</td><td class="p-3.5">Clay Khaprail tiles, GRC moldings, wrought iron</td><td class="p-3.5">2.6M – 4.0M</td></tr>
+              <tr><td class="p-3.5 font-semibold">Neo-Classical / Marble &amp; Gold</td><td class="p-3.5">Carved stone/GRC, veined marble, PVD brass trims</td><td class="p-3.5">3.4M – 5.2M+</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">Plan Your 10 Marla Floor Plan &amp; Budget</h2>
+        <p>
+          Every elevation above can be customized to comply with <a href="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Lahore Bylaws</a> (10 ft front setback, 32 ft height cap) and <a href="/blog/lda-lahore-house-map-approval-guide-2026" class="underline font-semibold">LDA Lahore Regulations</a>. Explore our <a href="/blog/10-marla-modern-house-floor-plan-design-guide" class="underline font-semibold">10 Marla Floor Plan Guide</a>, check the itemized <a href="/blog/10-marla-house-construction-cost-lahore-2026" class="underline font-semibold">10 Marla Construction Cost (2026)</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom 4K 3D elevation</a> from our Lahore studio.
+        </p>
+      </div>
+    `
+  },
+  {
     id: 1,
     slug: '5-marla-house-construction-cost-lahore-2026',
     title: '5 Marla House Construction Cost in Lahore (2026)',

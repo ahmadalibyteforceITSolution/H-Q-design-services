@@ -635,4 +635,35 @@ const defaultContent = `
   padding: 0.75rem 0.5rem;
   text-align: left;
 }
+
+.prose-lux :deep(figure) {
+  margin: 1.75rem 0 2.25rem;
+}
+
+.prose-lux :deep(figure img) {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  background-color: #EFE7D9;
+  border: 1px solid rgba(226, 216, 197, 0.7);
+}
+
+.dark .prose-lux :deep(figure img) {
+  background-color: #2A2723;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.prose-lux :deep(figcaption) {
+  margin-top: 0.75rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: #6B655C;
+  letter-spacing: 0.01em;
+}
+
+.dark .prose-lux :deep(figcaption) {
+  color: #A49C8F;
+}
 </style>
