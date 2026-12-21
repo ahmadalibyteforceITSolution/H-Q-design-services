@@ -571,5 +571,203 @@ export const editorialBlogs = [
         </p>
       </div>
     `
+  },
+  {
+    id: 16,
+    slug: '10-marla-house-construction-cost-lahore-2026',
+    title: '10 Marla House Construction Cost in Lahore (2026)',
+    category: '2026 Construction Rates & Costs',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 21, 2026',
+    readTime: '8 min read',
+    image: '/images/portfolio/ATTIBI.webp',
+    keyword: '10 Marla House Construction Cost Lahore 2026',
+    excerpt: 'Complete 2026 grey structure and A+ turnkey construction cost breakdown for a 35x65 ft 10 Marla double-storey house in DHA, Bahria Town, and Park View City Lahore.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Constructing a 10 Marla (35' × 65', 2,275 sq. ft. plot) double-storey home in Lahore requires an average covered area of <strong>3,300 to 3,600 sq. ft.</strong> under DHA and LDA bylaws. Below is the verified 2026 itemized budget so you can plan your cash flow with zero guesswork.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. 10 Marla Grey Structure Cost (2026)</h2>
+        <p>
+          At 2026 Lahore rates of <strong>PKR 3,000 – PKR 3,400 per sq. ft.</strong>, a structural-grade 10 Marla grey structure totals <strong>PKR 10.2 Million – PKR 11.8 Million</strong>:
+        </p>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Awal Clay Bricks (~85,000–92,000 bricks):</strong> PKR 1.65M – 1.85M</li>
+          <li><strong>Grade 60 Steel (~6.5–7.2 Metric Tons):</strong> PKR 1.80M – 2.05M</li>
+          <li><strong>Cement (~1,050–1,150 Bags):</strong> PKR 1.45M – 1.65M</li>
+          <li><strong>Sand, Margalla Crush &amp; Backfilling:</strong> PKR 1.25M – 1.45M</li>
+          <li><strong>Concealed Plumbing, Electrical Conduits &amp; Termite Proofing:</strong> PKR 1.10M – 1.35M</li>
+          <li><strong>Labor, Shuttering &amp; Site Supervision:</strong> PKR 2.10M – 2.45M</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Turnkey Finishing Packages (Standard vs. A+ Luxury)</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>A-Category Turnkey (PKR 5,800 – 6,600 / sq. ft.):</strong> PKR 19.5M – 22.8M total (porcelain tiles, UV/acrylic kitchens, Master/Porta fittings, 1.6mm aluminum windows).</li>
+          <li><strong>A+ Designer Luxury Turnkey (PKR 7,500 – 9,200 / sq. ft.):</strong> PKR 25.5M – 31.5M total (Italian/Spanish large-format slabs, Grohe concealed diverters, solid ash woodwork, double-glazed thermal aluminum, smart lighting).</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. How to Control Budget Overruns</h2>
+        <p>
+          Lock in your complete 2D working drawings, 4K 3D elevation, and itemized BOQ before breaking ground. Clients who finalize tile, kitchen, and sanitary schedules upfront typically save 12–18% compared to ad-hoc site purchases.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 17,
+    slug: '1-kanal-house-construction-cost-pakistan-2026',
+    title: '1 Kanal House Construction Cost in Pakistan (2026)',
+    category: '2026 Construction Rates & Costs',
+    author: 'Engr. Bilal Tariq (PEC)',
+    date: 'December 21, 2026',
+    readTime: '9 min read',
+    image: '/images/portfolio/D.webp',
+    keyword: '1 Kanal House Construction Cost Pakistan 2026',
+    excerpt: 'Updated 2026 budget guide for building a 1 Kanal luxury villa in DHA Lahore, Bahria Town, or Islamabad—covering grey structure, optional basement, and designer turnkey finishing.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          A 1 Kanal (50' × 90', 4,500 sq. ft.) luxury villa in DHA Lahore, Bahria Town, or CDA Islamabad typically spans <strong>5,200 to 5,800 sq. ft.</strong> of covered area (excluding basement). Here is what homeowners and overseas investors should budget in 2026.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Grey Structure vs. Turnkey Budget Summary (2026)</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Grey Structure (Without Basement):</strong> PKR 17.5M – 20.5M (approx. PKR 3,200 – 3,600 / sq. ft. including soil test, Grade 60 steel, and RCC slab insulation).</li>
+          <li><strong>Optional Full/Half Basement Add-On:</strong> Add PKR 6.5M – 11.5M depending on retaining wall depth, crystalline waterproofing, and dewatering requirements.</li>
+          <li><strong>A-Category Turnkey Finishing:</strong> PKR 33M – 39M total.</li>
+          <li><strong>A+ Bespoke Luxury Villa Turnkey:</strong> PKR 44M – 58M+ total (imported stone cladding, home automation, double-height foyers, designer wardrobes, and landscaped lawns).</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Structural &amp; MEP Priorities on 1 Kanal Plots</h2>
+        <p>
+          Large cantilevered elevations and double-height lobbies demand PEC-certified structural engineering, proper thermal roof insulation, and zoned inverter HVAC ducting planned during the grey structure stage—not after plastering.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 18,
+    slug: 'overseas-pakistanis-remote-house-design-guide-2026',
+    title: 'Remote House Design Guide for Overseas Pakistanis',
+    category: 'Architectural Styles & 3D',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 21, 2026',
+    readTime: '7 min read',
+    image: '/images/portfolio/V011.webp',
+    keyword: 'Online Architects for Overseas Pakistanis',
+    excerpt: 'How overseas Pakistanis in the UAE, Saudi Arabia, UK, USA, and Canada design, approve, and build 5 Marla to 2 Kanal homes in Lahore remotely with transparent milestone reporting.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Building a home in Lahore, Islamabad, or Karachi while living in Dubai, Riyadh, London, New York, or Toronto no longer requires relying on informal word-of-mouth updates. With a structured remote architectural workflow, overseas homeowners maintain full control over design, approvals, and budget.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Remote Design &amp; 4K Visualization Workflow</h2>
+        <ol class="list-decimal pl-6 space-y-2">
+          <li><strong>Online Brief &amp; Plot Survey:</strong> Share your plot allotment letter, dimensions, and society name via WhatsApp or Zoom.</li>
+          <li><strong>2D Floor Plan Iterations:</strong> Review room dimensions, furniture layouts, and bylaw compliance via live screen-share sessions across your time zone.</li>
+          <li><strong>4K Photorealistic 3D Elevations &amp; Walkthroughs:</strong> Approve exact exterior stone, lighting, and interior color palettes before a single brick is laid.</li>
+          <li><strong>Stamped Submission Drawings &amp; BOQ:</strong> Receive DHA, LDA, or Bahria Town compliant blueprints plus a transparent Bill of Quantities so no contractor can overcharge you.</li>
+        </ol>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Transparent Site Supervision from Abroad</h2>
+        <p>
+          We provide weekly dated site photo/video logs, steel &amp; concrete pouring verification checklists, and milestone-linked payment verification so overseas clients enjoy peace of mind from excavation to key handover.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 19,
+    slug: '3d-front-elevation-design-ideas-pakistan-2026',
+    title: '3D Front Elevation Design Ideas in Pakistan (2026)',
+    category: 'Architectural Styles & 3D',
+    author: 'Ar. Zainab Mansoor',
+    date: 'December 21, 2026',
+    readTime: '7 min read',
+    image: '/images/portfolio/hero_landmark_building.webp',
+    keyword: '3D Front Elevation Design Pakistan 2026',
+    excerpt: 'Top 2026 front elevation styles for 5 Marla, 10 Marla, and 1 Kanal houses in Pakistan—covering Modern Minimalist, Spanish Villa, Neo-Classical, and weather-resistant facade cladding.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Your front elevation defines your home's street presence and resale value. In 2026, Pakistani homeowners are shifting away from overly busy concrete projections toward timeless proportions, warm exterior lighting, and low-maintenance facade materials.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Most Requested 2026 Elevation Styles</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Modern Contemporary Box:</strong> Floating RCC slabs, matte charcoal aluminum windows, fluted travertine stone, and warm WPC wood-grain louvers—ideal for 5 Marla and 10 Marla plots.</li>
+          <li><strong>Modern Spanish / Mediterranean:</strong> Warm sand-toned stucco, terracotta roof accents, subtle arches, and black wrought-iron balconies—evergreen in DHA and Bahria Town.</li>
+          <li><strong>Neo-Classical Symmetry:</strong> Balanced columns, clean GRC mouldings, and grand double-height entrances—best suited for 1 Kanal and 2 Kanal villas.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Climate-Proof Facade Materials for Pakistan</h2>
+        <p>
+          Always specify UV-resistant exterior weather-shield paints, natural travertine or exterior-grade porcelain cladding, and hidden rainwater drainage pipes so monsoon rains and 45°C summers never streak or peel your facade.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 20,
+    slug: 'turnkey-vs-grey-structure-construction-lahore-2026',
+    title: 'Turnkey vs. Grey Structure Cost in Lahore (2026)',
+    category: '2026 Construction Rates & Costs',
+    author: 'Engr. Bilal Tariq (PEC)',
+    date: 'December 21, 2026',
+    readTime: '6 min read',
+    image: '/images/portfolio/interior_render_54.webp',
+    keyword: 'Turnkey Construction Cost Lahore 2026',
+    excerpt: 'Should you hire a turnkey construction company or manage grey structure and finishing separately? Compare 2026 rates, timelines, quality control, and risk in Lahore.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Choosing between a <strong>Grey Structure + Labor Contract</strong> and a <strong>Full Turnkey Contract</strong> is one of the biggest decisions when building in Lahore. Both models work well—depending on how much time and technical experience you have to supervise vendors daily.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Grey Structure Contract (Best for Hands-On Owners)</h2>
+        <p>
+          You hire a contractor for excavation, brickwork, concrete, plaster, and concealed MEP rough-in, then purchase finishing materials (tiles, woodwork, fixtures) yourself. It offers flexibility in brand selection, but requires frequent site visits and market procurement time.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Full Turnkey Contract (Best for Busy Professionals &amp; Overseas Clients)</h2>
+        <p>
+          One architecture and construction firm handles design, approvals, materials, labor, and interior finishing under a fixed material specification sheet. When backed by a clear BOQ and brand schedule (e.g., Mughal Steel, Pakistan Cables, Grohe, Master Tiles), turnkey execution delivers faster timelines (10–14 months) and single-point accountability.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 21,
+    slug: 'lda-lahore-house-map-approval-guide-2026',
+    title: 'LDA Lahore House Map Approval & Bylaws Guide 2026',
+    category: 'Housing Societies & Bylaws',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 21, 2026',
+    readTime: '7 min read',
+    image: '/images/blog/pcatp-architect-design-studio.webp',
+    keyword: 'LDA Approved House Map Lahore 2026',
+    excerpt: 'Step-by-step guide to LDA Lahore residential building bylaws, compulsory setbacks, parking rules, required documents, and PCATP architect map submission in 2026.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          If your plot falls under the Lahore Development Authority (LDA)—including Johar Town, Model Town Extension, Sabzazar, Gulberg, or LDA-approved private housing societies—obtaining an official building plan sanction before excavation is legally mandatory.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Key LDA Residential Bylaws to Follow</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Front &amp; Rear Open Spaces:</strong> Mandatory setbacks scale with plot size (5 Marla, 10 Marla, 1 Kanal, and 2 Kanal) to preserve light, ventilation, and street alignment.</li>
+          <li><strong>Height &amp; Storey Limits:</strong> Standard residential homes permit Ground + First Floor + Second Floor/Mumty within the notified LDA maximum building height.</li>
+          <li><strong>Mandatory Rainwater Harvesting &amp; Septic Compliance:</strong> Modern LDA submissions require designated drainage and environmental compliance markings on the site plan.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Required Documents for LDA Map Submission</h2>
+        <p>
+          Prepare your ownership registry/allotment letter, CNIC copy, non-encumbrance/fard certificate, and architectural submission drawings stamped by an LDA-enlisted PCATP architect (plus structural drawings stamped by a PEC engineer for larger plots or basements).
+        </p>
+      </div>
+    `
   }
 ]

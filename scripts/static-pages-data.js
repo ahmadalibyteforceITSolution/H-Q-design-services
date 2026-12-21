@@ -263,5 +263,16 @@ export const staticPagesDetailed = [
         <p>Explore comprehensive guides on house planning, 3D elevation trends, interior woodwork, and material specifications authored by senior architects.</p>
       </div>
     `
+  },
+  {
+    route: 'faqs',
+    title: 'Architecture & House Construction FAQs - Lahore 2026',
+    desc: 'Answers from PCATP architects on 2026 house construction costs in Lahore, DHA & LDA bylaws, 3D elevation pricing, turnkey timelines, and remote overseas design.',
+    body: `
+      <div class="py-12 max-w-4xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architecture & House Construction FAQs</h1>
+        <p>Answers from H&amp;Q Design Services PCATP architects and PEC engineers on 2026 Lahore construction costs (5 Marla, 10 Marla, 1 Kanal), DHA and LDA building bylaws, 3D elevation packages, commercial interior fitouts, and remote design for overseas Pakistanis.</p>
+      </div>
+    `
   }
 ]

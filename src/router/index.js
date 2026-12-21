@@ -24,6 +24,7 @@ const Disclaimer = () => import('../views/Disclaimer.vue')
 const KeywordDetail = () => import('../views/KeywordDetail.vue')
 const EmbedCalculator = () => import('../views/EmbedCalculator.vue')
 const Reviews = () => import('../views/Reviews.vue')
+const Faqs = () => import('../views/Faqs.vue')
 const NotFound = () => import('../views/NotFound.vue')
 
 const routes = [
@@ -278,6 +279,16 @@ const routes = [
     }
   },
   {
+    path: '/faqs',
+    name: 'Faqs',
+    component: Faqs,
+    meta: {
+      title: 'Architecture & House Construction FAQs - Lahore 2026',
+      description: 'Answers from PCATP architects on 2026 house construction costs in Lahore, DHA & LDA bylaws, 3D elevation pricing, turnkey timelines, and remote overseas design.',
+      keywords: 'house construction FAQs Lahore, architect fees Pakistan, DHA Lahore bylaws FAQ, 3D elevation cost Pakistan, remote house design overseas Pakistanis'
+    }
+  },
+  {
     path: '/:pathMatch(.*)*',
     name: 'NotFound',
     component: NotFound,
@@ -458,6 +469,39 @@ router.afterEach(async (to) => {
       "name": to.meta?.title,
       "description": to.meta?.description,
       "url": canonicalUrl
+    }
+  } else if (to.path === '/faqs') {
+    schemaData = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "name": to.meta?.title,
+      "url": canonicalUrl,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the 2026 house construction cost in Lahore for 5 Marla, 10 Marla, and 1 Kanal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In 2026, grey structure rates in Lahore average PKR 2,900–3,400 per sq. ft., while A-category turnkey finishing ranges from PKR 5,500–6,600 per sq. ft. (A+ designer luxury: PKR 7,200–9,200 per sq. ft.)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle DHA Lahore, Bahria Town, and LDA building map approvals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our licensed PCATP architects and PEC-registered structural engineers prepare complete 2D submission drawings, structural stability sets, and MEP layouts compliant with DHA Lahore, Bahria Town, Park View City, and LDA bylaws."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can overseas Pakistanis work with H&Q Design Services remotely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We serve overseas clients in the UAE, Saudi Arabia, UK, USA, and Canada with live Zoom/WhatsApp design reviews, 4K 3D elevations, complete BOQs, and weekly dated site supervision reports."
+          }
+        }
+      ]
     }
   } else if (to.path === '/services') {
     schemaData = {

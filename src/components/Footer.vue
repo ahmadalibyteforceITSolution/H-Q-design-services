@@ -100,6 +100,9 @@
               <router-link to="/reviews" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Reviews</router-link>
             </li>
             <li>
+              <router-link to="/faqs" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">FAQs</router-link>
+            </li>
+            <li>
               <router-link to="/tools" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Cost Calculator</router-link>
             </li>
             <li>

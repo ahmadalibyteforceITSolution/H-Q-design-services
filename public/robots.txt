@@ -12,6 +12,7 @@ Allow: /case-studies
 Allow: /about
 Allow: /contact
 Allow: /reviews
+Allow: /faqs
 Disallow: /api/
 Disallow: /admin/
 Disallow: /private/

@@ -32,6 +32,7 @@ const staticPages = [
   { url: 'trends', changefreq: 'weekly', priority: '0.80' },
   { url: 'agents', changefreq: 'monthly', priority: '0.80' },
   { url: 'blog', changefreq: 'weekly', priority: '0.90' },
+  { url: 'faqs', changefreq: 'monthly', priority: '0.85' },
   { url: 'case-studies', changefreq: 'monthly', priority: '0.85' },
   { url: 'privacy-policy', changefreq: 'monthly', priority: '0.7' },
   { url: 'terms-of-service', changefreq: 'monthly', priority: '0.7' },
