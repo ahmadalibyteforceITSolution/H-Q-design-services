@@ -253,17 +253,17 @@ const selectedProject = ref(null)
 const projects = ref([
   {
     id: 200,
-    title: 'Contemporary Jamia Masjid Elevation (Night Illumination View)',
-    category: 'Mosques & Civic',
+    title: 'The Arch — Neo-Classical Limestone Commercial Arcade',
+    category: 'Commercial Plazas',
     isCommercial: true,
-    location: 'Lahore & Middle East',
-    plotSize: '2 Kanal Mosque Complex',
-    price: 'PKR 8.5 Lac Complete Architectural Package',
-    type: 'Contemporary Islamic Mosque Elevation',
-    floors: 'Ground + First Floor Prayer Hall + Minaret',
-    parking: 'Dedicated Street & Forecourt Parking',
-    image: '/images/portfolio/masjid_elevation_night.webp',
-    description: 'Evening architectural lighting visualization of a contemporary limestone Jamia Masjid featuring a slender illuminated minaret with crescent finial, tall arched mashrabiya jaali prayer-hall windows, crenulated Najdi-inspired parapet cornice, and warm bi-directional facade sconces.'
+    location: 'DHA & Gulberg Boulevard, Lahore',
+    plotSize: '2 Kanal Commercial Complex',
+    price: 'PKR 10.5 Lac Complete Architectural Package',
+    type: 'Luxury Retail & Corporate Commercial Plaza',
+    floors: 'Ground Retail Showrooms + First Floor Executive Studios',
+    parking: 'Dedicated Front Boulevard & Landscaped Plaza Parking',
+    image: '/images/portfolio/the_arch_commercial_plaza.jpg',
+    description: 'Bespoke neo-classical limestone commercial arcade featuring monumental double-height bronze-framed arched storefront glazing, a grand central arched entrance portal, decorative geometric parapet grilles, boutique retail showrooms, and landscaped olive-tree boulevard parking.'
   },
   {
     id: 199,
