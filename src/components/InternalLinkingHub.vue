@@ -86,6 +86,7 @@
           <router-link to="/blog/lda-lahore-house-map-approval-guide-2026" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">LDA Map Approval</router-link>
           <router-link to="/blog/park-view-city-lahore-house-design-construction-guide" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">Park View City Lahore</router-link>
           <router-link to="/blog/overseas-pakistanis-remote-house-design-guide-2026" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">Overseas Remote Design</router-link>
+          <router-link to="/blog/top-10-architects-interior-design-companies-lahore-2026" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">Top 10 Architects Lahore</router-link>
           <router-link to="/faqs" class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-[#2A2723] text-slate-700 dark:text-slate-200 hover:bg-[#20201D] hover:text-[#F9E6B3] transition-colors">Architecture FAQs</router-link>
         </div>
       </div>
