@@ -17,11 +17,6 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /draft/
 Disallow: /go/
-Disallow: /keywords/
-Disallow: /keywords-directory
-Disallow: /partners
-Disallow: /forum
-Disallow: /embed/
 
 User-agent: Googlebot
 Allow: /
@@ -30,11 +25,6 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /draft/
 Disallow: /go/
-Disallow: /keywords/
-Disallow: /keywords-directory
-Disallow: /partners
-Disallow: /forum
-Disallow: /embed/
 
 User-agent: Mediapartners-Google
 Allow: /
