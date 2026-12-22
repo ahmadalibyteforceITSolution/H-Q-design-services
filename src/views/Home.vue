@@ -114,9 +114,9 @@
                     <span class="w-2 h-2 rounded-full bg-[#F9E6B3] animate-ping"></span>
                     <span>Direct Architect Desk</span>
                   </div>
-                  <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight leading-snug">
+                  <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight leading-snug">
                     Get Free Design Quote &amp; Plan
-                  </h3>
+                  </h2>
                   <p class="text-xs sm:text-sm text-slate-300 mt-1">
                     Talk directly with our Principal Architect. Fast reply within 15 mins.
                   </p>
@@ -132,7 +132,7 @@
                 <div class="w-16 h-16 rounded-full bg-[#20201D]/20 text-[#F9E6B3] flex items-center justify-center mx-auto text-3xl ring-4 ring-[#E5CD8E]/20 animate-bounce">
                   <i class="fa-solid fa-check"></i>
                 </div>
-                <h4 class="text-xl font-black text-white">Inquiry Received!</h4>
+                <h3 class="text-xl font-black text-white">Inquiry Received!</h3>
                 <p class="text-sm text-slate-300 max-w-xs mx-auto leading-relaxed">
                   Thank you, <strong class="text-white">{{ heroQueryForm.name }}</strong>! We have forwarded your project details to our chief architect on WhatsApp (<strong class="text-[#F9E6B3]">+92 341 688 7454</strong>).
                 </p>
@@ -160,33 +160,35 @@
                 <!-- Name & Phone -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   <div>
-                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                    <label for="hero-query-name" class="block text-xs font-bold uppercase tracking-wider text-slate-200 mb-1.5">
                       Your Name <span class="text-rose-400">*</span>
                     </label>
                     <div class="relative">
-                      <i class="fa-solid fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                      <i class="fa-solid fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-300 text-sm" aria-hidden="true"></i>
                       <input 
+                        id="hero-query-name"
                         v-model="heroQueryForm.name"
                         type="text" 
                         required 
                         placeholder="Your Full Name"
-                        class="w-full pl-9 pr-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:border-[#F9E6B3] focus:ring-1 focus:ring-[#F9E6B3] transition-all font-medium"
+                        class="w-full pl-9 pr-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-300 focus:outline-none focus:border-[#F9E6B3] focus:ring-1 focus:ring-[#F9E6B3] transition-all font-medium"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                    <label for="hero-query-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-200 mb-1.5">
                       Phone / WhatsApp <span class="text-rose-400">*</span>
                     </label>
                     <div class="relative">
-                      <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                      <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-300 text-sm" aria-hidden="true"></i>
                       <input 
+                        id="hero-query-phone"
                         v-model="heroQueryForm.phone"
                         type="tel" 
                         required 
                         placeholder="+92 341 688 7454"
-                        class="w-full pl-9 pr-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:border-[#F9E6B3] focus:ring-1 focus:ring-[#F9E6B3] transition-all font-medium"
+                        class="w-full pl-9 pr-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-300 focus:outline-none focus:border-[#F9E6B3] focus:ring-1 focus:ring-[#F9E6B3] transition-all font-medium"
                       />
                     </div>
                   </div>
@@ -195,11 +197,12 @@
                 <!-- Service & Plot Size / Society -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                   <div>
-                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                    <label for="hero-query-service" class="block text-xs font-bold uppercase tracking-wider text-slate-200 mb-1.5">
                       Required Service
                     </label>
                     <div class="relative">
                       <select 
+                        id="hero-query-service"
                         v-model="heroQueryForm.service"
                         class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-[#141A29] border border-white/20 text-slate-100 focus:outline-none focus:border-[#F9E6B3] focus:ring-1 focus:ring-[#F9E6B3] cursor-pointer font-medium"
                       >
@@ -214,11 +217,12 @@
                   </div>
 
                   <div>
-                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                    <label for="hero-query-scale" class="block text-xs font-bold uppercase tracking-wider text-slate-200 mb-1.5">
                       Plot Scale / Location
                     </label>
                     <div class="relative">
                       <select 
+                        id="hero-query-scale"
                         v-model="heroQueryForm.scale"
                         class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-[#141A29] border border-white/20 text-slate-100 focus:outline-none focus:border-[#F9E6B3] focus:ring-1 focus:ring-[#F9E6B3] cursor-pointer font-medium"
                       >
@@ -235,14 +239,15 @@
 
                 <!-- Message / Specific Requirement -->
                 <div>
-                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                  <label for="hero-query-message" class="block text-xs font-bold uppercase tracking-wider text-slate-200 mb-1.5">
                     Your Requirements / Society (e.g. DHA, Bahria)
                   </label>
                   <textarea 
+                    id="hero-query-message"
                     v-model="heroQueryForm.message"
                     rows="2"
                     placeholder="e.g. DHA Phase 6 plot, looking for Modern Spanish interior & floor plan..."
-                    class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:border-[#F9E6B3] focus:ring-1 focus:ring-[#F9E6B3] transition-all resize-none font-medium"
+                    class="w-full px-3.5 py-2.5 text-sm rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-300 focus:outline-none focus:border-[#F9E6B3] focus:ring-1 focus:ring-[#F9E6B3] transition-all resize-none font-medium"
                   ></textarea>
                 </div>
 
@@ -289,6 +294,8 @@
             <button 
               v-for="(slide, idx) in heroSlides" 
               :key="'tab-' + slide.id"
+              type="button"
+              :aria-label="'Slide ' + (idx + 1) + ': ' + slide.shortName"
               @click="goToSlide(idx)"
               :class="[
                 'group flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-full transition-all text-[11px] xl:text-xs cursor-pointer border whitespace-nowrap shrink-0',
@@ -348,11 +355,11 @@
         
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#E2D8C5] dark:border-white/10 pb-4">
           <div class="space-y-1">
-            <span class="tecture-tag text-[#F9E6B3] text-xs">INSTANT DESIGN INQUIRY</span>
-            <h3 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">Request an Architectural &amp; Interior Design Proposal</h3>
+            <span class="tecture-tag text-[#7A5C32] dark:text-[#F9E6B3] text-xs">INSTANT DESIGN INQUIRY</span>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">Request an Architectural &amp; Interior Design Proposal</h2>
           </div>
           <div class="text-xs sm:text-sm font-bold text-[#5E584F] dark:text-[#F9E6B3] flex items-center gap-1.5">
-            <i class="fa-solid fa-certificate text-[#F9E6B3]"></i>
+            <i class="fa-solid fa-certificate text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true"></i>
             <span>Guaranteed Fixed Consultation Rate &amp; BOQ</span>
           </div>
         </div>
@@ -362,19 +369,20 @@
           
           <!-- Phone / WhatsApp -->
           <div class="space-y-1.5">
-            <label class="tecture-tag text-slate-700 dark:text-slate-400 block text-xs">Phone / WhatsApp</label>
+            <label for="quick-inquiry-phone" class="tecture-tag text-slate-700 dark:text-slate-300 block text-xs">Phone / WhatsApp</label>
             <input
+              id="quick-inquiry-phone"
               v-model="quickPhone"
               type="tel"
               placeholder="e.g. +92 341 688 7454"
-              class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/15 focus:outline-none focus:border-[#F9E6B3] shadow-inner font-semibold text-sm placeholder:text-slate-400"
+              class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/15 focus:outline-none focus:border-[#F9E6B3] shadow-inner font-semibold text-sm placeholder:text-slate-500"
             />
           </div>
 
           <!-- Service Type -->
           <div class="space-y-1.5">
-            <label class="tecture-tag text-slate-700 dark:text-slate-400 block text-xs">Service Needed</label>
-            <select v-model="quickServiceType" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/15 focus:outline-none focus:border-[#F9E6B3] shadow-inner font-semibold cursor-pointer text-sm">
+            <label for="quick-inquiry-service" class="tecture-tag text-slate-700 dark:text-slate-300 block text-xs">Service Needed</label>
+            <select id="quick-inquiry-service" v-model="quickServiceType" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/15 focus:outline-none focus:border-[#F9E6B3] shadow-inner font-semibold cursor-pointer text-sm">
               <option value="Architectural Design & Floor Plans">Architectural Floor Plans &amp; Blueprints</option>
               <option value="Luxury Interior Design">Luxury Interior Architecture &amp; Styling</option>
               <option value="4K 3D Exterior Elevation">4K 3D Exterior Elevation &amp; VR</option>
@@ -385,8 +393,8 @@
 
           <!-- Plot Dimension -->
           <div class="space-y-1.5">
-            <label class="tecture-tag text-slate-700 dark:text-slate-400 block text-xs">Plot Dimension</label>
-            <select v-model="quickPlotSize" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/15 focus:outline-none focus:border-[#F9E6B3] shadow-inner font-semibold cursor-pointer text-sm">
+            <label for="quick-inquiry-plot" class="tecture-tag text-slate-700 dark:text-slate-300 block text-xs">Plot Dimension</label>
+            <select id="quick-inquiry-plot" v-model="quickPlotSize" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/15 focus:outline-none focus:border-[#F9E6B3] shadow-inner font-semibold cursor-pointer text-sm">
               <option value="5 Marla (25x45)">5 Marla (25x45)</option>
               <option value="10 Marla (35x70)">10 Marla (35x70)</option>
               <option value="1 Kanal (50x90)">1 Kanal (50x90)</option>
@@ -397,8 +405,8 @@
 
           <!-- Society / Location -->
           <div class="space-y-1.5">
-            <label class="tecture-tag text-slate-700 dark:text-slate-400 block text-xs">Location / Society</label>
-            <select v-model="quickLocation" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/15 focus:outline-none focus:border-[#F9E6B3] shadow-inner font-semibold cursor-pointer text-sm">
+            <label for="quick-inquiry-location" class="tecture-tag text-slate-700 dark:text-slate-300 block text-xs">Location / Society</label>
+            <select id="quick-inquiry-location" v-model="quickLocation" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-[#20201D] text-slate-900 dark:text-white border border-[#E2D8C5] dark:border-white/15 focus:outline-none focus:border-[#F9E6B3] shadow-inner font-semibold cursor-pointer text-sm">
               <option value="DHA Lahore">DHA Lahore (Phase 1-9)</option>
               <option value="Bahria Town Lahore">Bahria Town Lahore</option>
               <option value="Gulberg Lahore">Gulberg III, Lahore</option>
@@ -430,35 +438,35 @@
       <div class="flex w-max animate-marquee space-x-10">
         <div class="flex items-center gap-10 font-display text-base sm:text-lg tracking-wide shrink-0">
           <span class="flex items-center gap-2">Licensed PCATP &amp; PEC Architects</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">Studio Lahore, Pakistan</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">2D Blueprints &amp; Municipal Drawings</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">Luxury Interior Architecture</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">4K 3D Photorealistic Renders</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">Turnkey Construction Engineering</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">Direct Studio Desk: +92 341 688 7454</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
         </div>
         <div class="flex items-center gap-10 font-display text-base sm:text-lg tracking-wide shrink-0 pr-10">
           <span class="flex items-center gap-2">Licensed PCATP &amp; PEC Architects</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">Studio Lahore, Pakistan</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">2D Blueprints &amp; Municipal Drawings</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">Luxury Interior Architecture</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">4K 3D Photorealistic Renders</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">Turnkey Construction Engineering</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
           <span class="flex items-center gap-2">Direct Studio Desk: +92 341 688 7454</span>
-          <span class="text-[#F9E6B3]">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
         </div>
       </div>
     </section>
@@ -499,8 +507,8 @@
         <!-- Right: Studio Services Philosophy -->
         <div class="lg:col-span-6 space-y-5 lg:pl-4">
           <div class="space-y-2">
-            <span class="tecture-tag text-[#F9E6B3] flex items-center gap-2">
-              <span class="w-6 h-px bg-[#F9E6B3]"></span>
+            <span class="tecture-tag text-[#7A5C32] dark:text-[#F9E6B3] flex items-center gap-2">
+              <span class="w-6 h-px bg-[#7A5C32] dark:bg-[#F9E6B3]"></span>
               <span>ABOUT OUR STUDIO</span>
             </span>
             <h2 class="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white tracking-tight leading-tight">
@@ -518,7 +526,7 @@
               <div class="w-7 h-7 rounded-lg bg-[#F9E6B3]/20 text-[#5E584F] dark:text-[#F9E6B3] flex items-center justify-center text-xs font-black">
                 <i class="fa-solid fa-stamp"></i>
               </div>
-              <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">100% LDA &amp; DHA Approval</h4>
+              <h3 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">100% LDA &amp; DHA Approval</h3>
               <p class="text-[11px] text-slate-600 dark:text-slate-400">Complete municipal drawings conforming strictly to <router-link to="/blog/dha-lahore-building-bylaws-2026" class="underline hover:text-[#F9E6B3]">DHA</router-link> and <router-link to="/blog/lda-map-approval-process-guide" class="underline hover:text-[#F9E6B3]">LDA bylaws</router-link>.</p>
             </div>
 
@@ -526,7 +534,7 @@
               <div class="w-7 h-7 rounded-lg bg-[#F9E6B3]/20 text-[#5E584F] dark:text-[#F9E6B3] flex items-center justify-center text-xs font-black">
                 <i class="fa-solid fa-cube"></i>
               </div>
-              <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">4K 3D Photorealism</h4>
+              <h3 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">4K 3D Photorealism</h3>
               <p class="text-[11px] text-slate-600 dark:text-slate-400">Lumion and 3ds Max <router-link to="/keywords/4k-photorealistic-renders" class="underline hover:text-[#F9E6B3]">VR renders</router-link> showing exact exterior and interior textures.</p>
             </div>
 
@@ -534,7 +542,7 @@
               <div class="w-7 h-7 rounded-lg bg-[#F9E6B3]/20 text-[#5E584F] dark:text-[#F9E6B3] flex items-center justify-center text-xs font-black">
                 <i class="fa-solid fa-calculator"></i>
               </div>
-              <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">Turnkey Estimation</h4>
+              <h3 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">Turnkey Estimation</h3>
               <p class="text-[11px] text-slate-600 dark:text-slate-400">Accurate bill of quantities with realistic Pakistan 2026 <router-link to="/tools?tab=cost-calc" class="underline hover:text-[#F9E6B3]">material costs</router-link> and <router-link to="/keywords/house-construction-cost-in-pakistan" class="underline hover:text-[#F9E6B3]">construction rates</router-link>.</p>
             </div>
 
@@ -542,7 +550,7 @@
               <div class="w-7 h-7 rounded-lg bg-[#F9E6B3]/20 text-[#5E584F] dark:text-[#F9E6B3] flex items-center justify-center text-xs font-black">
                 <i class="fa-solid fa-comments"></i>
               </div>
-              <h4 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">Lead Architect Direct Desk</h4>
+              <h3 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">Lead Architect Direct Desk</h3>
               <p class="text-[11px] text-slate-600 dark:text-slate-400">1-on-1 consultations directly with <router-link to="/agents" class="underline hover:text-[#F9E6B3]">licensed PCATP chief engineers</router-link>.</p>
             </div>
           </div>
@@ -575,15 +583,15 @@
       
       <div class="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-3 border-b border-white/10 pb-4">
         <div class="space-y-1">
-          <span class="tecture-tag text-[#F9E6B3] flex items-center gap-2">
-            <span class="w-6 h-px bg-[#F9E6B3]"></span>
+          <span class="tecture-tag text-[#7A5C32] dark:text-[#F9E6B3] flex items-center gap-2">
+            <span class="w-6 h-px bg-[#7A5C32] dark:bg-[#F9E6B3]"></span>
             <span>SPECIALIZED SERVICES</span>
           </span>
           <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
             Our Architectural &amp; Interior Design Capabilities
           </h2>
         </div>
-        <router-link to="/services" class="text-xs font-bold text-[#F9E6B3] hover:underline flex items-center gap-1.5 shrink-0">
+        <router-link to="/services" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1.5 shrink-0">
           <span>View Detailed Deliverables &amp; Pricing</span>
           <i class="fa-solid fa-arrow-right text-[10px]"></i>
         </router-link>
@@ -779,7 +787,7 @@
             <div class="w-12 h-12 rounded-2xl bg-[#F6F2EA] dark:bg-white/5 group-hover:bg-[#F9E6B3] text-[#5E584F] dark:text-[#F9E6B3] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
               <i class="fa-solid fa-comments"></i>
             </div>
-            <h4 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Consultation &amp; Brief</h4>
+            <h3 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Consultation &amp; Brief</h3>
             <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">In-depth discussion on plot orientation, family space requirements, aesthetic preference, and budget targets. Book a <router-link to="/contact" class="underline hover:text-[#F9E6B3] font-semibold">design consultation</router-link>.</p>
           </div>
 
@@ -787,7 +795,7 @@
             <div class="w-12 h-12 rounded-2xl bg-[#F6F2EA] dark:bg-white/5 group-hover:bg-[#F9E6B3] text-[#5E584F] dark:text-[#F9E6B3] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
               <i class="fa-solid fa-compass-drafting"></i>
             </div>
-            <h4 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">2D Planning &amp; 3D Elevation</h4>
+            <h3 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">2D Planning &amp; 3D Elevation</h3>
             <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">Developing optimized 2D floor plans, spatial zoning, and photorealistic <router-link to="/portfolio" class="underline hover:text-[#F9E6B3] font-semibold">4K 3D exterior &amp; interior renderings</router-link>.</p>
           </div>
 
@@ -795,7 +803,7 @@
             <div class="w-12 h-12 rounded-2xl bg-[#F6F2EA] dark:bg-white/5 group-hover:bg-[#F9E6B3] text-[#5E584F] dark:text-[#F9E6B3] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
               <i class="fa-solid fa-file-signature"></i>
             </div>
-            <h4 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Municipal Approvals &amp; BOQ</h4>
+            <h3 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Municipal Approvals &amp; BOQ</h3>
             <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">Filing complete structural blueprints with <router-link to="/blog/lda-map-approval-process-guide" class="underline hover:text-[#F9E6B3] font-semibold">LDA</router-link>, <router-link to="/blog/cda-approved-societies-islamabad-2026" class="underline hover:text-[#F9E6B3] font-semibold">CDA</router-link>, or <router-link to="/blog/dha-lahore-building-bylaws-2026" class="underline hover:text-[#F9E6B3] font-semibold">DHA</router-link> authorities along with itemized <router-link to="/tools?tab=cost-calc" class="underline hover:text-[#F9E6B3] font-semibold">material cost breakdown</router-link>.</p>
           </div>
 
@@ -803,7 +811,7 @@
             <div class="w-12 h-12 rounded-2xl bg-[#F6F2EA] dark:bg-white/5 group-hover:bg-[#F9E6B3] text-[#5E584F] dark:text-[#F9E6B3] group-hover:text-[#20201D] flex items-center justify-center text-xl transition-all">
               <i class="fa-solid fa-key"></i>
             </div>
-            <h4 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Execution &amp; Handover</h4>
+            <h3 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Execution &amp; Handover</h3>
             <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">Rigorous <router-link to="/services" class="underline hover:text-[#F9E6B3] font-semibold">turnkey construction execution</router-link> with daily engineer supervision and milestone-based transparent delivery.</p>
           </div>
 
@@ -817,13 +825,13 @@
         
         <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 border-b border-[#E2D8C5] dark:border-white/10 pb-6">
           <div class="space-y-1.5">
-            <span class="tecture-tag text-[#F9E6B3] flex items-center gap-2">
-              <span class="w-6 h-px bg-[#F9E6B3]"></span>
+            <span class="tecture-tag text-[#7A5C32] dark:text-[#F9E6B3] flex items-center gap-2">
+              <span class="w-6 h-px bg-[#7A5C32] dark:bg-[#F9E6B3]"></span>
               <span>ESTIMATION SUITE</span>
             </span>
-            <h3 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
               Instant 2026 Architectural &amp; Construction Cost Estimator
-            </h3>
+            </h2>
             <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
               Calculate realistic Lahore &amp; Pakistan construction budgets based on 2026 market material rates. Check <router-link to="/blog/steel-rate-in-pakistan-today-2026" class="underline hover:text-[#F9E6B3]">steel rates</router-link>, <router-link to="/blog/cement-bag-price-in-pakistan-today" class="underline hover:text-[#F9E6B3]">cement prices</router-link>, and <router-link to="/blog/red-bricks-rate-lahore-2026" class="underline hover:text-[#F9E6B3]">brick prices</router-link>.
             </p>
@@ -843,7 +851,7 @@
           
           <!-- Step 1: Select Plot Dimension -->
           <div class="space-y-3 p-5 rounded-2xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10">
-            <label class="tecture-tag text-slate-800 dark:text-slate-300 block font-black">1. Select Plot Dimension</label>
+            <p class="tecture-tag text-slate-800 dark:text-slate-300 block font-black">1. Select Plot Dimension</p>
             <div class="grid grid-cols-2 gap-2 text-xs font-bold">
               <button 
                 v-for="size in ['5 Marla', '10 Marla', '1 Kanal', '2 Kanal']" 
@@ -863,7 +871,7 @@
 
           <!-- Step 2: Quality Finish Package -->
           <div class="space-y-3 p-5 rounded-2xl bg-slate-50 dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10">
-            <label class="tecture-tag text-slate-800 dark:text-slate-300 block font-black">2. Construction Package</label>
+            <p class="tecture-tag text-slate-800 dark:text-slate-300 block font-black">2. Construction Package</p>
             <div class="grid grid-cols-2 gap-2 text-xs font-bold">
               <button 
                 @click="estimatorType = 'Grey'"
@@ -949,7 +957,7 @@
                 Residential Architecture
               </p>
             </div>
-            <span class="shrink-0 text-right text-xs text-[#A49C8F] dark:text-[#F6F2EA]/55 whitespace-nowrap">
+            <span class="shrink-0 text-right text-xs text-[#5E584F] dark:text-[#C8C0B4] whitespace-nowrap">
               DHA Phase 7 · 10 Marla
             </span>
           </div>
@@ -968,7 +976,7 @@
                 Executive Interior
               </p>
             </div>
-            <span class="shrink-0 text-right text-xs text-[#A49C8F] dark:text-[#F6F2EA]/55 whitespace-nowrap">
+            <span class="shrink-0 text-right text-xs text-[#5E584F] dark:text-[#C8C0B4] whitespace-nowrap">
               DHA Phase 6 · Lahore
             </span>
           </div>
@@ -987,7 +995,7 @@
                 Residential Interior
               </p>
             </div>
-            <span class="shrink-0 text-right text-xs text-[#A49C8F] dark:text-[#F6F2EA]/55 whitespace-nowrap">
+            <span class="shrink-0 text-right text-xs text-[#5E584F] dark:text-[#C8C0B4] whitespace-nowrap">
               DHA Phase 6 · 1 Kanal
             </span>
           </div>
@@ -1002,27 +1010,27 @@
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 p-10 rounded-xl tecture-card text-center">
         <div class="space-y-1.5">
           <div class="font-display text-4xl sm:text-5xl text-[#20201D] dark:text-[#F6F2EA]">
-            {{ statNumbers.projects }}<span class="text-[#F9E6B3]">+</span>
+            {{ statNumbers.projects }}<span class="text-[#7A5C32] dark:text-[#F9E6B3]">+</span>
           </div>
-          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#6B655C] dark:text-[#F6F2EA]/70">Villas Completed</p>
+          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#5E584F] dark:text-[#F6F2EA]/75">Villas Completed</p>
         </div>
         <div class="space-y-1.5">
           <div class="font-display text-4xl sm:text-5xl text-[#20201D] dark:text-[#F6F2EA]">
-            {{ statNumbers.years }}<span class="text-[#F9E6B3]">+</span>
+            {{ statNumbers.years }}<span class="text-[#7A5C32] dark:text-[#F9E6B3]">+</span>
           </div>
-          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#6B655C] dark:text-[#F6F2EA]/70">Years Leadership</p>
+          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#5E584F] dark:text-[#F6F2EA]/75">Years Leadership</p>
         </div>
         <div class="space-y-1.5">
           <div class="font-display text-4xl sm:text-5xl text-[#20201D] dark:text-[#F6F2EA]">
-            {{ statNumbers.clients }}<span class="text-[#F9E6B3]">+</span>
+            {{ statNumbers.clients }}<span class="text-[#7A5C32] dark:text-[#F9E6B3]">+</span>
           </div>
-          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#6B655C] dark:text-[#F6F2EA]/70">Happy Homeowners</p>
+          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#5E584F] dark:text-[#F6F2EA]/75">Happy Homeowners</p>
         </div>
         <div class="space-y-1.5">
           <div class="font-display text-4xl sm:text-5xl text-[#20201D] dark:text-[#F6F2EA]">
-            {{ statNumbers.approval }}<span class="text-[#F9E6B3]">%</span>
+            {{ statNumbers.approval }}<span class="text-[#7A5C32] dark:text-[#F9E6B3]">%</span>
           </div>
-          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#6B655C] dark:text-[#F6F2EA]/70">Approval Rate</p>
+          <p class="text-xs uppercase tracking-[0.16em] font-semibold text-[#5E584F] dark:text-[#F6F2EA]/75">Approval Rate</p>
         </div>
       </div>
     </section>
@@ -1031,9 +1039,9 @@
     <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       <div class="p-8 sm:p-14 rounded-2xl bg-[#38291F] border border-[#E2D8C5]/20 text-center space-y-6 shadow-2xl relative overflow-hidden">
         <span class="tecture-tag text-[#F9E6B3] block text-xs">BEGIN YOUR PROJECT</span>
-        <h3 class="font-display font-normal text-3xl sm:text-5xl text-[#F6F2EA]">
+        <h2 class="font-display font-normal text-3xl sm:text-5xl text-[#F6F2EA]">
           Ready to Craft Your Architectural Masterpiece?
-        </h3>
+        </h2>
         <p class="text-[#F6F2EA]/80 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
           Book an in-person design consultation with our Chief Architects in Lahore. Bring your plot dimensions or preliminary sketches, and let's craft a timeless living space. We serve clients across <router-link to="/area-guides?society=dha-lahore" class="underline hover:text-[#F9E6B3]">DHA Lahore</router-link>, <router-link to="/area-guides?society=bahria-town-lahore" class="underline hover:text-[#F9E6B3]">Bahria Town</router-link>, <router-link to="/properties?society=Gulberg+Lahore" class="underline hover:text-[#F9E6B3]">Gulberg</router-link>, and <router-link to="/properties?city=Islamabad" class="underline hover:text-[#F9E6B3]">Islamabad</router-link>.
         </p>

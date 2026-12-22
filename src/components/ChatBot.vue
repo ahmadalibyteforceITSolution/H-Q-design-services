@@ -22,10 +22,12 @@
             </div>
           </div>
           <button 
+            type="button"
             @click="isOpen = false"
-            class="text-slate-400 hover:text-white transition-colors w-7 h-7 rounded-full flex items-center justify-center bg-slate-800/50"
+            aria-label="Close chat window"
+            class="text-slate-300 hover:text-white transition-colors w-7 h-7 rounded-full flex items-center justify-center bg-slate-800/50"
           >
-            <i class="fa-solid fa-xmark"></i>
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
           </button>
         </div>
 
@@ -79,14 +81,16 @@
           <input 
             v-model="inputQuery" 
             type="text" 
+            aria-label="Ask about floor plans, 3D renders, DHA Lahore"
             placeholder="Ask about floor plans, 3D renders, DHA Lahore..."
             class="flex-1 px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white text-xs border border-transparent focus:border-[#E5CD8E] focus:outline-none"
           />
           <button 
             type="submit"
+            aria-label="Send message"
             class="px-3.5 py-2 bg-[#F9E6B3] hover:bg-[#F2D99B] text-[#20201D] rounded-xl font-semibold text-xs transition-colors shrink-0 flex items-center gap-1"
           >
-            <i class="fa-solid fa-paper-plane text-xs"></i>
+            <i class="fa-solid fa-paper-plane text-xs" aria-hidden="true"></i>
           </button>
         </form>
 

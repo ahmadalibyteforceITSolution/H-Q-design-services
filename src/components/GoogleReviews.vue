@@ -63,7 +63,7 @@
         </button>
       </div>
 
-      <span class="hidden lg:inline-block text-[0.68rem] uppercase tracking-[0.2em] text-[#A49C8F] whitespace-nowrap">
+      <span class="hidden lg:inline-block text-[0.68rem] uppercase tracking-[0.2em] text-[#5E584F] dark:text-[#B8B0A4] whitespace-nowrap">
         Hover to pause
       </span>
     </div>

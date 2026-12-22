@@ -65,7 +65,7 @@
 
         <!-- Col 2: EXPLORE -->
         <div class="md:col-span-2 md:col-start-6">
-          <span class="mb-5 block text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#A49C8F]">
+          <span class="mb-5 block text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#5E584F] dark:text-[#B8B0A4]">
             Explore
           </span>
           <ul class="space-y-3 text-sm text-[#20201D] dark:text-[#F6F2EA]">
@@ -92,7 +92,7 @@
 
         <!-- Col 3: COMPANY -->
         <div class="md:col-span-2">
-          <span class="mb-5 block text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#A49C8F]">
+          <span class="mb-5 block text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#5E584F] dark:text-[#B8B0A4]">
             Company
           </span>
           <ul class="space-y-3 text-sm text-[#20201D] dark:text-[#F6F2EA]">
@@ -119,7 +119,7 @@
 
         <!-- Col 4: STUDIO -->
         <div class="md:col-span-3">
-          <span class="mb-5 block text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#A49C8F]">
+          <span class="mb-5 block text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#5E584F] dark:text-[#B8B0A4]">
             Studio
           </span>
           <ul class="space-y-3 text-sm text-[#20201D] dark:text-[#F6F2EA]">
@@ -138,7 +138,7 @@
             <li class="pt-1 text-xs text-[#6B655C] dark:text-[#A49C8F]">
               Mon – Sat · 10:00 – 19:00
             </li>
-            <li class="text-xs text-[#A49C8F]">
+            <li class="text-xs text-[#5E584F] dark:text-[#B8B0A4]">
               Lahore · PKT · Est. 2011
             </li>
           </ul>
@@ -149,7 +149,7 @@
       <!-- Areas We Serve Inline Strip -->
       <div class="mt-14 border-t border-[#E2D8C5] dark:border-white/10 pt-8">
         <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#6B655C] dark:text-[#A49C8F]">
-          <span class="text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#A49C8F]">
+          <span class="text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#5E584F] dark:text-[#B8B0A4]">
             Areas We Serve
           </span>
           <router-link to="/area-guides?society=dha-lahore" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">DHA Lahore</router-link>

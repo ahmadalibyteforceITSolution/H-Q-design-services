@@ -32,20 +32,22 @@
             <!-- Mobile Call Button -->
             <a 
               href="tel:+923416887454" 
+              aria-label="Call Studio Lahore"
               class="bg-[#F6F2EA] dark:bg-white/5 hover:bg-[#F9E6B3] text-[#20201D] dark:text-[#F9E6B3] w-8 h-8 rounded-lg text-xs border border-[#E2D8C5] dark:border-white/10 flex items-center justify-center cursor-pointer transition-colors"
               title="Call Studio Lahore"
             >
-              <i class="fa-solid fa-phone text-xs"></i>
+              <i class="fa-solid fa-phone text-xs" aria-hidden="true"></i>
             </a>
 
             <!-- Mobile WhatsApp Button -->
             <button 
               type="button" 
               @click="openWhatsApp('923416887454')" 
+              aria-label="WhatsApp Studio Desk"
               class="bg-[#F6F2EA] dark:bg-white/5 hover:bg-[#F9E6B3] text-[#20201D] dark:text-[#F9E6B3] w-8 h-8 rounded-lg text-xs border border-[#E2D8C5] dark:border-white/10 flex items-center justify-center cursor-pointer transition-colors"
               title="WhatsApp +92 341 688 7454"
             >
-              <i class="fa-brands fa-whatsapp text-sm"></i>
+              <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i>
             </button>
 
             <!-- Mobile Hamburger Toggle -->
