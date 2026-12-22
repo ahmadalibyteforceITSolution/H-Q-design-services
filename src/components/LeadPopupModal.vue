@@ -17,7 +17,7 @@
             <!-- Top Animated Step Progress Bar -->
             <div class="h-1.5 w-full bg-[#EFE8D8] dark:bg-white/10 shrink-0">
               <div
-                class="h-full bg-gradient-to-r from-[#16A34A] via-[#22C55E] to-[#D4AF37] transition-all duration-300 ease-out"
+                class="h-full bg-gradient-to-r from-[#20201D] via-[#9A7B3E] to-[#E5CD8E] transition-all duration-300 ease-out"
                 :style="{ width: submitted ? '100%' : step === 1 ? '50%' : '92%' }"
               ></div>
             </div>
@@ -28,19 +28,19 @@
                 <img
                   :src="logoImg"
                   alt="H&Q Design Services"
-                  class="h-8 w-8 object-contain rounded-lg bg-[#191815] p-1 shrink-0"
+                  class="h-8 w-8 object-contain rounded-lg bg-[#20201D] p-1 shrink-0"
                 />
                 <div class="flex items-center gap-2">
                   <span
                     v-if="!submitted"
-                    class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-500/20"
+                    class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#F9E6B3]/45 dark:bg-[#F9E6B3]/15 text-[#5E491F] dark:text-[#F9E6B3] border border-[#E5CD8E]/80 dark:border-[#F9E6B3]/25"
                   >
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#9A7B3E] dark:bg-[#F9E6B3] animate-pulse"></span>
                     Step {{ step }} of 2
                   </span>
                   <span
                     v-else
-                    class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
+                    class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#F9E6B3]/45 dark:bg-[#F9E6B3]/15 text-[#5E491F] dark:text-[#F9E6B3]"
                   >
                     <i class="fa-solid fa-check text-[10px]"></i>
                     Confirmed
@@ -62,7 +62,7 @@
             <div class="px-5 pb-5 pt-2 overflow-y-auto flex-1">
               <!-- STEP 3: SUCCESS STATE -->
               <div v-if="submitted" class="text-center py-4 space-y-4">
-                <div class="w-16 h-16 rounded-2xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto">
+                <div class="w-16 h-16 rounded-2xl bg-[#F9E6B3]/45 dark:bg-[#F9E6B3]/15 text-[#20201D] dark:text-[#F9E6B3] flex items-center justify-center mx-auto border border-[#E5CD8E]/60">
                   <i class="fa-solid fa-circle-check text-3xl"></i>
                 </div>
 
@@ -87,7 +87,7 @@
                   </div>
                   <div class="flex justify-between gap-2">
                     <span class="text-slate-500 dark:text-slate-400">Status</span>
-                    <span class="font-bold text-emerald-700 dark:text-emerald-400 text-right">Sent to Studio Desk</span>
+                    <span class="font-bold text-[#8A6B2F] dark:text-[#F9E6B3] text-right">Sent to Studio Desk</span>
                   </div>
                 </div>
 
@@ -96,9 +96,9 @@
                     :href="whatsappUrl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="w-full py-3.5 px-4 rounded-2xl bg-[#16A34A] hover:bg-[#15803D] text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/25 transition-all"
+                    class="w-full py-3.5 px-4 rounded-2xl bg-[#20201D] hover:bg-[#38291F] dark:bg-[#F9E6B3] dark:hover:bg-[#F2D99B] text-white dark:text-[#20201D] font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-[#20201D]/20 transition-all border border-[#E5CD8E]/30"
                   >
-                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <i class="fa-brands fa-whatsapp text-lg text-[#F9E6B3] dark:text-[#20201D]"></i>
                     <span>Chat on WhatsApp Now</span>
                   </a>
 
@@ -143,13 +143,13 @@
                     :class="[
                       'relative p-3 rounded-2xl border-2 text-left transition-all cursor-pointer flex flex-col gap-1.5',
                       form.serviceType === srv.label
-                        ? 'bg-[#FBF6E8] dark:bg-[#2A261B] border-[#16A34A] shadow-sm'
+                        ? 'bg-[#FBF6E8] dark:bg-[#2A261B] border-[#20201D] dark:border-[#F9E6B3] shadow-sm'
                         : 'bg-white dark:bg-white/5 border-[#ECE5D5] dark:border-white/10 hover:border-[#D4C5A3]'
                     ]"
                   >
                     <span
                       v-if="form.serviceType === srv.label"
-                      class="absolute top-2.5 right-2.5 w-4 h-4 rounded-full bg-[#16A34A] text-white flex items-center justify-center text-[9px]"
+                      class="absolute top-2.5 right-2.5 w-4 h-4 rounded-full bg-[#20201D] dark:bg-[#F9E6B3] text-[#F9E6B3] dark:text-[#20201D] flex items-center justify-center text-[9px]"
                     >
                       <i class="fa-solid fa-check"></i>
                     </span>
@@ -157,7 +157,7 @@
                       :class="[
                         'w-8 h-8 rounded-xl flex items-center justify-center text-sm',
                         form.serviceType === srv.label
-                          ? 'bg-[#16A34A] text-white'
+                          ? 'bg-[#20201D] dark:bg-[#F9E6B3] text-[#F9E6B3] dark:text-[#20201D]'
                           : 'bg-[#F3EDE0] dark:bg-white/10 text-slate-700 dark:text-[#F9E6B3]'
                       ]"
                     >
@@ -210,7 +210,7 @@
 
                   <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 px-1">
                     <a href="tel:+923416887454" class="hover:text-slate-900 dark:hover:text-white font-semibold flex items-center gap-1">
-                      <i class="fa-solid fa-phone text-emerald-600"></i> +92 341 688 7454
+                      <i class="fa-solid fa-phone text-[#9A7B3E] dark:text-[#F9E6B3]"></i> +92 341 688 7454
                     </a>
                     <button
                       type="button"
@@ -230,12 +230,12 @@
                     Where should we send your quote?
                   </h3>
                   <!-- Selected Summary Pill -->
-                  <div class="mt-2 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F4EFE3] dark:bg-white/10 text-xs font-bold text-slate-800 dark:text-slate-200">
+                  <div class="mt-2 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F4EFE3] dark:bg-white/10 text-xs font-bold text-slate-800 dark:text-slate-200 border border-[#E7DEC8] dark:border-white/10">
                     <span>{{ form.plotSize }} • {{ form.serviceType }}</span>
                     <button
                       type="button"
                       @click="step = 1"
-                      class="text-emerald-700 dark:text-[#F9E6B3] underline underline-offset-2 text-[11px] cursor-pointer"
+                      class="text-[#8A6B2F] dark:text-[#F9E6B3] underline underline-offset-2 text-[11px] cursor-pointer"
                     >
                       Edit
                     </button>
@@ -246,10 +246,10 @@
                 <div>
                   <label for="lead-phone" class="flex items-center justify-between text-xs font-extrabold text-slate-800 dark:text-slate-200 mb-1.5">
                     <span>Your WhatsApp / Phone Number <span class="text-rose-500">*</span></span>
-                    <span class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">Free Reply</span>
+                    <span class="text-[11px] font-semibold text-[#8A6B2F] dark:text-[#F9E6B3]">Free Reply</span>
                   </label>
                   <div class="relative">
-                    <i class="fa-brands fa-whatsapp absolute left-3.5 top-1/2 -translate-y-1/2 text-base text-emerald-600"></i>
+                    <i class="fa-brands fa-whatsapp absolute left-3.5 top-1/2 -translate-y-1/2 text-base text-[#8A6B2F] dark:text-[#F9E6B3]"></i>
                     <input
                       ref="phoneInputRef"
                       id="lead-phone"
@@ -264,7 +264,7 @@
                         'w-full pl-10 pr-4 py-3.5 rounded-2xl bg-white dark:bg-[#24221E] border-2 text-slate-900 dark:text-white placeholder:text-slate-400 text-sm sm:text-base font-bold focus:outline-none transition-all',
                         errorMsg
                           ? 'border-rose-500 focus:border-rose-500'
-                          : 'border-[#E2D9C4] dark:border-white/15 focus:border-[#16A34A]'
+                          : 'border-[#E2D9C4] dark:border-white/15 focus:border-[#20201D] dark:focus:border-[#F9E6B3]'
                       ]"
                     />
                   </div>
@@ -286,7 +286,7 @@
                       type="text"
                       autocomplete="name"
                       placeholder="e.g. Usman"
-                      class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-[#24221E] border border-[#E2D9C4] dark:border-white/15 text-slate-900 dark:text-white placeholder:text-slate-400 text-xs sm:text-sm font-medium focus:outline-none focus:border-[#16A34A]"
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-[#24221E] border border-[#E2D9C4] dark:border-white/15 text-slate-900 dark:text-white placeholder:text-slate-400 text-xs sm:text-sm font-medium focus:outline-none focus:border-[#20201D] dark:focus:border-[#F9E6B3]"
                     />
                   </div>
 
@@ -297,7 +297,7 @@
                     <select
                       id="lead-location"
                       v-model="form.location"
-                      class="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-[#24221E] border border-[#E2D9C4] dark:border-white/15 text-slate-900 dark:text-white text-xs sm:text-sm font-semibold focus:outline-none focus:border-[#16A34A] cursor-pointer"
+                      class="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-[#24221E] border border-[#E2D9C4] dark:border-white/15 text-slate-900 dark:text-white text-xs sm:text-sm font-semibold focus:outline-none focus:border-[#20201D] dark:focus:border-[#F9E6B3] cursor-pointer"
                     >
                       <option value="DHA Lahore">DHA Lahore</option>
                       <option value="Bahria Town Lahore">Bahria Town Lahore</option>
@@ -318,7 +318,7 @@
                     v-model="form.message"
                     type="text"
                     placeholder="Optional note: e.g. Spanish elevation, basement..."
-                    class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-[#24221E] border border-[#E2D9C4] dark:border-white/15 text-slate-900 dark:text-white placeholder:text-slate-400 text-xs focus:outline-none focus:border-[#16A34A]"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-[#24221E] border border-[#E2D9C4] dark:border-white/15 text-slate-900 dark:text-white placeholder:text-slate-400 text-xs focus:outline-none focus:border-[#20201D] dark:focus:border-[#F9E6B3]"
                   />
                 </div>
 
@@ -327,10 +327,10 @@
                   <button
                     type="submit"
                     :disabled="loading"
-                    class="w-full py-3.5 px-4 rounded-2xl bg-[#16A34A] hover:bg-[#15803D] active:scale-[0.99] text-white font-extrabold text-sm transition-all shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
+                    class="w-full py-3.5 px-4 rounded-2xl bg-[#20201D] hover:bg-[#38291F] dark:bg-[#F9E6B3] dark:hover:bg-[#F2D99B] active:scale-[0.99] text-white dark:text-[#20201D] font-extrabold text-sm transition-all shadow-lg shadow-[#20201D]/20 border border-[#E5CD8E]/30 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
                   >
                     <span v-if="loading && submitMode === 'whatsapp'" class="inline-block animate-spin">⟳</span>
-                    <i v-else class="fa-brands fa-whatsapp text-lg"></i>
+                    <i v-else class="fa-brands fa-whatsapp text-lg text-[#F9E6B3] dark:text-[#20201D]"></i>
                     <span>{{ loading && submitMode === 'whatsapp' ? 'Sending Query...' : 'Send & Get Quote on WhatsApp' }}</span>
                   </button>
 
@@ -338,10 +338,10 @@
                     type="button"
                     :disabled="loading"
                     @click="submitQuery('callback')"
-                    class="w-full py-2.5 px-4 rounded-xl bg-[#F4EFE3] hover:bg-[#EAE1CE] dark:bg-white/5 dark:hover:bg-white/10 text-slate-800 dark:text-slate-200 font-bold text-xs transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
+                    class="w-full py-2.5 px-4 rounded-xl bg-[#F4EFE3] hover:bg-[#EAE1CE] dark:bg-white/5 dark:hover:bg-white/10 text-[#20201D] dark:text-slate-200 font-bold text-xs border border-[#E2D8C5] dark:border-white/10 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
                   >
                     <span v-if="loading && submitMode === 'callback'" class="inline-block animate-spin">⟳</span>
-                    <i v-else class="fa-solid fa-phone-volume text-[11px] text-emerald-700 dark:text-[#F9E6B3]"></i>
+                    <i v-else class="fa-solid fa-phone-volume text-[11px] text-[#8A6B2F] dark:text-[#F9E6B3]"></i>
                     <span>{{ loading && submitMode === 'callback' ? 'Submitting...' : 'Submit Query Only (Call Me Back)' }}</span>
                   </button>
                 </div>
@@ -355,7 +355,7 @@
                     <i class="fa-solid fa-arrow-left text-[10px]"></i> Back
                   </button>
                   <span class="flex items-center gap-1">
-                    <i class="fa-solid fa-lock text-emerald-600 text-[10px]"></i> 100% Private
+                    <i class="fa-solid fa-lock text-[#8A6B2F] dark:text-[#F9E6B3] text-[10px]"></i> 100% Private
                   </span>
                 </div>
               </form>
@@ -377,8 +377,8 @@
         title="Get Free Architectural Consultation &amp; Quote"
       >
         <span class="relative flex h-2.5 w-2.5">
-          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#F9E6B3] opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#F9E6B3]"></span>
         </span>
         <i class="fa-solid fa-pen-to-square text-xs text-[#F9E6B3] group-hover:rotate-12 transition-transform"></i>
         <span class="text-xs font-bold tracking-wide text-slate-100">Free Design Quote</span>
