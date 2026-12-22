@@ -108,8 +108,10 @@ export const buildWhatsAppQueryMessage = (payload = {}) => {
 /**
  * Send structured inquiry to Gmail via FormSubmit (table template)
  * and log to /api/contact for database persistence.
+ * Uses keepalive: true so requests complete reliably even if the user
+ * switches immediately to the WhatsApp app on mobile or desktop.
  */
-export const sendInquiryToGmail = (payload = {}) => {
+export const sendInquiryToGmail = async (payload = {}) => {
   const { pageTitle, currentUrl } = getPageContext()
   const source = cleanValue(payload.source) || 'Website Inquiry'
   const name = cleanValue(payload.name)
@@ -153,38 +155,58 @@ export const sendInquiryToGmail = (payload = {}) => {
     formSubmitBody._replyto = email
   }
 
-  try {
-    fetch(FORMSUBMIT_ENDPOINT, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
-      },
-      body: JSON.stringify(formSubmitBody)
-    }).catch((err) => console.warn('Email dispatch warning:', err))
-  } catch (err) {
-    console.warn('Email dispatch error:', err)
-  }
-
   const digitsOnly = cleanValue(payload.phone).replace(/[^0-9]/g, '')
   const fallbackEmail = digitsOnly
     ? `${digitsOnly}@lead.hqdesignservices.com`
     : 'lead@hqdesignservices.com'
 
-  try {
-    fetch('/api/contact', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        name: name || (formattedPhone !== 'Not provided' ? `Website Client (${formattedPhone})` : 'Website Client'),
-        email: email || fallbackEmail,
-        phone: formattedPhone,
-        service: `${service} - ${plotSize}`,
-        location,
-        message: `Source: ${source} | Plot: ${plotSize} | Service: ${service} | Location: ${location}${budget ? ` | Budget: ${budget}` : ''}${preferredTime ? ` | Preferred Time: ${preferredTime}` : ''} | Notes: ${notes}`
-      })
-    }).catch((err) => console.warn('Database logging warning:', err))
-  } catch (err) {
-    console.warn('API logging error:', err)
+  const fetchWithTimeout = (url, options, timeoutMs = 4500) => {
+    const controller = typeof AbortController !== 'undefined' ? new AbortController() : null
+    const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : null
+    return fetch(url, {
+      ...options,
+      keepalive: true,
+      ...(controller ? { signal: controller.signal } : {})
+    }).finally(() => {
+      if (timer) clearTimeout(timer)
+    })
+  }
+
+  const emailPromise = fetchWithTimeout(FORMSUBMIT_ENDPOINT, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'Accept': 'application/json'
+    },
+    body: JSON.stringify(formSubmitBody)
+  })
+    .then((res) => res.ok)
+    .catch((err) => {
+      console.warn('Email dispatch warning:', err)
+      return false
+    })
+
+  const dbPromise = fetchWithTimeout('/api/contact', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      name: name || (formattedPhone !== 'Not provided' ? `Website Client (${formattedPhone})` : 'Website Client'),
+      email: email || fallbackEmail,
+      phone: formattedPhone,
+      service: `${service} - ${plotSize}`,
+      location,
+      message: `Source: ${source} | Plot: ${plotSize} | Service: ${service} | Location: ${location}${budget ? ` | Budget: ${budget}` : ''}${preferredTime ? ` | Preferred Time: ${preferredTime}` : ''} | Notes: ${notes}`
+    })
+  })
+    .then((res) => res.ok)
+    .catch((err) => {
+      console.warn('Database logging warning:', err)
+      return false
+    })
+
+  const [emailRes, dbRes] = await Promise.allSettled([emailPromise, dbPromise])
+  return {
+    emailSent: emailRes.status === 'fulfilled' && Boolean(emailRes.value),
+    dbSaved: dbRes.status === 'fulfilled' && Boolean(dbRes.value)
   }
 }
