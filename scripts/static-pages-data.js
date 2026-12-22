@@ -101,13 +101,24 @@ export const staticPagesDetailed = [
   },
   {
     route: 'tools',
-    title: 'House Construction Cost Calculator 2026 - Pakistan',
-    desc: 'Calculate 2026 grey structure and turnkey house construction costs in Pakistan with our plot finder, Marla to Sqft converter, and mortgage EMI.',
+    title: 'Construction Cost Calculator & Marla Converter 2026',
+    desc: 'Free 2026 Pakistan house construction cost calculator (5 Marla, 10 Marla, 1 Kanal), Marla to Sqft area unit converter, plot finder & home loan EMI.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Construction Cost Calculator & Tools</h1>
-        <p class="text-lg font-medium text-[#20201D]">Accurate 2026 Material Rates & Turnkey Estimation Calculators for Pakistan.</p>
-        <p>Estimate the grey structure and turnkey construction cost of your 5 Marla, 10 Marla, or 1 Kanal home with itemized rates for cement, steel rebar, bricks, and finishing.</p>
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">House Construction Cost Calculator &amp; Area Unit Converter (Pakistan 2026)</h1>
+        <p class="text-lg font-medium text-[#20201D]">Estimate 2026 grey structure and turnkey house construction costs in Lahore, Islamabad, and Karachi, convert Marla and Kanal to square feet, and calculate monthly home loan installments.</p>
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">2026 House Construction Cost Summary (Lahore &amp; Pakistan)</h2>
+        <p>Compare updated per-square-foot construction rates for 3 Marla, 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal residential plots across DHA, Bahria Town, Park View City, and LDA societies:</p>
+        <ul class="list-disc pl-6 space-y-1.5">
+          <li><strong>5 Marla House Construction Cost (1,950 sq. ft. covered):</strong> Grey structure PKR 2,400–2,750/sq.ft. | A+ Turnkey PKR 4,800–5,600/sq.ft.</li>
+          <li><strong>10 Marla House Construction Cost (3,300 sq. ft. covered):</strong> Grey structure PKR 2,450–2,800/sq.ft. | A+ Turnkey PKR 5,000–5,900/sq.ft.</li>
+          <li><strong>1 Kanal House Construction Cost (5,900 sq. ft. covered):</strong> Grey structure PKR 2,500–2,900/sq.ft. | Luxury Turnkey PKR 5,500–6,800/sq.ft.</li>
+        </ul>
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Pakistan Area Unit Converter (Marla to Square Feet &amp; Kanal)</h2>
+        <p>Convert land measurements instantly between 225 sq. ft. Marla (DHA Lahore, Bahria Town, LDA) and 272.25 sq. ft. standard Marla, Kanal (20 Marlas), Square Yards (Gaj), Square Meters, and Acres.</p>
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Plot Finder &amp; Home Loan Mortgage Calculator</h2>
+        <p>Check standard residential plot dimensions (25x45 ft for 5 Marla, 35x65 ft for 10 Marla, 50x90 ft for 1 Kanal) and estimate bank home financing EMIs before starting construction.</p>
+        <p>Explore detailed guides: <a href="/blog/5-marla-house-construction-cost-lahore-2026" class="underline font-bold">5 Marla Cost Guide</a> · <a href="/blog/10-marla-house-construction-cost-lahore-2026" class="underline font-bold">10 Marla Cost Guide</a> · <a href="/blog/1-kanal-house-construction-cost-pakistan-2026" class="underline font-bold">1 Kanal Cost Guide</a> · <a href="/blog/marla-to-square-feet-plot-dimensions-guide-pakistan" class="underline font-bold">Marla to Sq. Ft. Guide</a> · <a href="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline font-bold">2026 Cement &amp; Steel Rates</a>.</p>
       </div>
     `
   },
@@ -178,45 +189,59 @@ export const staticPagesDetailed = [
   },
   {
     route: 'properties',
-    title: 'Properties & Houses for Sale in Pakistan (2026)',
-    desc: 'Browse 32+ verified 5 Marla, 10 Marla & 1 Kanal houses, plots, and commercial properties in Lahore, Islamabad, Rawalpindi & Karachi with approved bylaws.',
+    title: 'Houses & Plots for Sale in Lahore, Islamabad & Karachi',
+    desc: 'Browse verified 5 Marla, 10 Marla & 1 Kanal designer houses, residential plots & commercial properties in DHA Lahore, Bahria Town & Park View City.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Properties for Sale in Pakistan</h1>
-        <p>Explore 32+ verified houses, residential plots, commercial plazas, and luxury apartments for sale with architectural blueprints across Lahore, Islamabad, Rawalpindi, and Karachi.</p>
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Houses, Plots &amp; Commercial Properties for Sale in Pakistan (2026)</h1>
+        <p>Explore verified 5 Marla, 10 Marla, and 1 Kanal brand-new designer houses, residential plots, and commercial plazas for sale across DHA Lahore Phases 1–9, Bahria Town Lahore, Lake City, Park View City, Islamabad, and Karachi.</p>
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Architect-Verified Construction &amp; Bylaws Check</h2>
+        <p>Unlike generic property portals, every listing and custom build advisory includes PCATP architectural review, LDA/DHA/CDA building bylaws verification, and transparent grey-structure and finishing quality inspection.</p>
+        <p>Compare <a href="/area-guides" class="underline font-bold">Lahore Society Area Guides</a>, check the <a href="/trends" class="underline font-bold">2026 Property Price Index</a>, or estimate your build budget with our <a href="/tools" class="underline font-bold">House Construction Cost Calculator</a>.</p>
       </div>
     `
   },
   {
     route: 'projects',
     title: 'New Housing Projects & Installment Plans 2026 Pakistan',
-    desc: 'Explore LDA, CDA, and SBCA approved housing societies, corporate high-rises, and luxury apartments on installments in Lahore, Islamabad & Karachi.',
+    desc: 'Explore LDA, CDA & SBCA approved new housing projects, high-rise apartments & commercial plazas on installments in Lahore, Islamabad & Karachi.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">New Housing Projects & Master Communities</h1>
-        <p>Review LDA, CDA, and SBCA approved housing projects, corporate high-rises, and luxury off-plan apartments with flexible installment plans in Pakistan.</p>
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">New Housing Projects &amp; High-Rise Developments in Pakistan (2026)</h1>
+        <p>Review LDA, CDA, and SBCA approved residential societies, luxury apartment towers, and commercial plazas offering flexible monthly installment plans in Lahore, Islamabad, Rawalpindi, and Karachi.</p>
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Society NOC Verification &amp; Architectural Planning</h2>
+        <p>Verify NOC approval status, possession timelines, plot dimensions, and map submission rules before investing. See our <a href="/blog/lda-lahore-house-map-approval-guide-2026" class="underline font-bold">LDA Map Approval Guide</a> and <a href="/blog/park-view-city-lahore-house-design-construction-guide" class="underline font-bold">Park View City Lahore Guide</a>.</p>
       </div>
     `
   },
   {
     route: 'area-guides',
-    title: 'DHA Lahore & Parkview City Area Guides - Building Bylaws',
-    desc: 'In-depth society area guides, block maps, average plot prices, possession status, and LDA/DHA building bylaws for DHA Lahore, Bahria Town & Gulberg.',
+    title: 'Lahore Area Guides: DHA, Bahria Town & Park View City',
+    desc: 'Complete 2026 Pakistan area guides covering plot prices, sector maps, possession status & building bylaws for DHA Lahore, Bahria Town & Lake City.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Pakistan Real Estate Area Guides</h1>
-        <p>Comprehensive neighborhood reviews, plot price trends, school and hospital proximity, and building bylaws for DHA Lahore Phases 1 to 13, Bahria Town, and Lake City.</p>
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Pakistan Real Estate Area Guides &amp; Building Bylaws (2026)</h1>
+        <p>In-depth society guides for homeowners and investors comparing 5 Marla, 10 Marla, and 1 Kanal plot prices, development status, schools, hospitals, and municipal building bylaws across Pakistan.</p>
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Top Housing Societies Covered</h2>
+        <ul class="list-disc pl-6 space-y-1.5">
+          <li><strong>DHA Lahore (Phases 1 to 9 Prism &amp; Phase 13):</strong> Setback rules, basement bylaws, and 5 Marla to 2 Kanal elevation guidelines.</li>
+          <li><strong>Bahria Town Lahore &amp; Bahria Orchard:</strong> Sector A–F plot rates, possession status, and map approval checklist.</li>
+          <li><strong>Park View City, Lake City &amp; Gulberg Lahore:</strong> LDA-compliant floor plans, commercial FAR limits, and 2026 turnkey construction rates.</li>
+        </ul>
+        <p>Read society-specific bylaw guides: <a href="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-bold">DHA Lahore Bylaws 2026</a> · <a href="/blog/bahria-town-lahore-construction-rules-bylaws" class="underline font-bold">Bahria Town Rules</a> · <a href="/blog/park-view-city-lahore-house-design-construction-guide" class="underline font-bold">Park View City Guide</a>.</p>
       </div>
     `
   },
   {
     route: 'trends',
-    title: 'Pakistan Property Price Index & Market Trends 2026',
-    desc: 'Explore 2026 Pakistan property price index charts, plot price trends, rental yields, and construction material rate forecasts in Lahore and Islamabad.',
+    title: 'Pakistan Property Price Index & Material Rates 2026',
+    desc: 'Track 2026 Pakistan property price index, Lahore & Islamabad plot price trends, rental yields, and today cement, steel saria & brick rates.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Real Estate Price Index & Market Trends 2026</h1>
-        <p>Historical price growth charts, commercial rental yields, and inflation-indexed construction material rate forecasts across Lahore, Islamabad, and Karachi.</p>
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Pakistan Property Price Index &amp; Construction Material Trends (2026)</h1>
+        <p>Track residential plot price indices, rental ROI, and live 2026 building material trends—including Grade 60 steel (saria) rate per ton, Portland cement bag prices, A-class bricks, Margalla crush, and finishing costs across Lahore, Islamabad, and Karachi.</p>
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Compare Construction vs. Ready House Buying</h2>
+        <p>Use our <a href="/tools" class="underline font-bold">2026 Construction Cost Calculator</a> and <a href="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline font-bold">Building Material Rates Guide</a> to benchmark grey structure and turnkey budgets before buying or building.</p>
       </div>
     `
   },
