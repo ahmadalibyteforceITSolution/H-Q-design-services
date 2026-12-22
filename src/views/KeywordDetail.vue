@@ -507,14 +507,29 @@ watchEffect(() => {
   const kw = activeKeyword.value
   const slug = slugifyKeyword(kw)
   const canonicalUrl = `https://www.hqdesignservices.com/keywords/${slug}`
-  let pageTitle = `${kw} - Plans & Cost Guide`
-  if (pageTitle.length > 60) pageTitle = `${kw} - Design Guide`
-  if (pageTitle.length > 60) pageTitle = kw.length <= 60 ? kw : kw.slice(0, 57).replace(/\s+\S*$/, '') + '...'
-  const pageDesc = `Comprehensive 2026 architectural designs, 3D elevations, floor plans, and construction cost estimates for ${kw} in Pakistan. Consult H&Q Senior Architects.`
+  const cleanKw = kw.replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, 'Studio').replace(/\s+/g, ' ').trim()
+  let pageTitle = `${cleanKw} - Plans & Cost Guide`
+  if (pageTitle.length > 60) pageTitle = `${cleanKw} - Design Guide`
+  if (pageTitle.length > 60) {
+    pageTitle = cleanKw.length <= 60
+      ? cleanKw
+      : cleanKw.slice(0, 60).replace(/\s+\S*$/, '').replace(/[\s,:\-–—]+$/g, '').trim()
+  }
+  const fullDesc = `Explore 2026 floor plans, 3D elevations, and construction cost guides for ${cleanKw} in Pakistan.`
+  const pageDesc = fullDesc.length <= 160
+    ? fullDesc
+    : `2026 architectural plans, 3D elevations, and cost estimates for ${cleanKw}.`
   const pageImage = keywordImage.value
 
-  // Update Page Title
+  // Update Page Title & Meta Title
   document.title = pageTitle
+  let titleMeta = document.querySelector('meta[name="title"]')
+  if (!titleMeta) {
+    titleMeta = document.createElement('meta')
+    titleMeta.setAttribute('name', 'title')
+    document.head.appendChild(titleMeta)
+  }
+  titleMeta.setAttribute('content', pageTitle)
 
   // Canonical Tag
   let canonicalLinks = document.querySelectorAll('link[rel="canonical"]')
@@ -557,7 +572,7 @@ watchEffect(() => {
   setMetaProp('og:url', canonicalUrl)
   setMetaProp('og:type', 'article')
 
-  // Twitter Tags
+  // Twitter Tags (update existing property="twitter:*" or name="twitter:*" tags)
   const setMetaName = (name, content) => {
     let tag = document.querySelector(`meta[name="${name}"]`)
     if (!tag) {
@@ -567,15 +582,26 @@ watchEffect(() => {
     }
     tag.setAttribute('content', content)
   }
+  const setTwitterMeta = (name, content) => {
+    const existing = document.querySelectorAll(`meta[property="${name}"], meta[name="${name}"]`)
+    if (existing.length > 0) {
+      existing.forEach(tag => tag.setAttribute('content', content))
+    } else {
+      const tag = document.createElement('meta')
+      tag.setAttribute('property', name)
+      tag.setAttribute('content', content)
+      document.head.appendChild(tag)
+    }
+  }
 
   // Set robots meta to noindex, follow for keyword programmatic pages to guarantee AdSense quality compliance
   setMetaName('robots', 'noindex, follow')
 
-  setMetaName('twitter:title', pageTitle)
-  setMetaName('twitter:description', pageDesc)
-  setMetaName('twitter:image', pageImage)
-  setMetaName('twitter:url', canonicalUrl)
-  setMetaName('twitter:card', 'summary_large_image')
+  setTwitterMeta('twitter:title', pageTitle)
+  setTwitterMeta('twitter:description', pageDesc)
+  setTwitterMeta('twitter:image', pageImage)
+  setTwitterMeta('twitter:url', canonicalUrl)
+  setTwitterMeta('twitter:card', 'summary_large_image')
 
   // Schema.org WebPage & Service
   const pageSchemaId = 'keyword-page-schema'

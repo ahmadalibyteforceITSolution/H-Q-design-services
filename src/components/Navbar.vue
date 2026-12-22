@@ -258,29 +258,115 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
+    <!-- Mobile Navigation Drawer (Strictly mirrors Desktop Nav) -->
     <div 
       v-if="mobileMenuOpen"
-      class="lg:hidden border-t border-white/10 bg-white dark:bg-[#20201D] text-slate-800 dark:text-slate-200 px-4 pt-4 pb-6 space-y-2 shadow-2xl border-t border-[#E2D8C5] dark:border-white/10 max-h-[85vh] overflow-y-auto"
+      class="lg:hidden bg-white dark:bg-[#20201D] text-[#20201D] dark:text-[#F6F2EA] px-4 pt-4 pb-6 space-y-1.5 shadow-2xl border-t border-[#E2D8C5] dark:border-white/10 max-h-[85vh] overflow-y-auto"
     >
-      <div class="pb-3 border-b border-[#E2D8C5] dark:border-white/10 flex items-center justify-between">
-        <div class="flex items-center gap-2">
-          <img :src="logoImg" alt="H&Q Logo" width="31" height="32" decoding="async" class="h-8 w-auto object-contain" />
-          <span class="text-xs font-black tracking-wider text-slate-900 dark:text-white">H&amp;Q DESIGN SERVICES</span>
+      <router-link 
+        to="/portfolio"
+        @click="closeMobileMenu"
+        class="flex items-center justify-between px-4 py-3 rounded-xl text-xs font-semibold uppercase tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA] hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors"
+        active-class="bg-[#F9E6B3] dark:bg-white/10 text-[#20201D] dark:text-[#F9E6B3] font-bold"
+      >
+        <span>WORK</span>
+        <i class="fa-solid fa-arrow-right text-[10px] opacity-50"></i>
+      </router-link>
+
+      <!-- SERVICES with expandable sub-links -->
+      <div>
+        <div class="flex items-center justify-between rounded-xl hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
+          <router-link 
+            to="/services"
+            @click="closeMobileMenu"
+            class="flex-1 px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA]"
+            active-class="text-[#9C7A4C] dark:text-[#F9E6B3] font-bold"
+          >
+            SERVICES
+          </router-link>
+          <button
+            type="button"
+            @click="mobileServicesOpen = !mobileServicesOpen"
+            class="px-4 py-3 text-xs text-[#9C7A4C] dark:text-[#F9E6B3] cursor-pointer focus:outline-none"
+            aria-label="Toggle Services Submenu"
+          >
+            <i class="fa-solid" :class="mobileServicesOpen ? 'fa-minus' : 'fa-plus'"></i>
+          </button>
         </div>
-        <span class="text-[10px] text-[#5E584F] dark:text-[#F9E6B3] font-bold">ARCHITECTURE STUDIO</span>
+        <div v-if="mobileServicesOpen" class="mt-1 ml-4 pl-3 border-l border-[#E2D8C5] dark:border-white/10 space-y-1">
+          <router-link
+            v-for="sub in mobileServiceSubLinks"
+            :key="sub.path"
+            :to="sub.path"
+            @click="closeMobileMenu"
+            class="block px-3 py-2 rounded-lg text-xs font-medium text-[#6B655C] dark:text-[#F6F2EA]/80 hover:text-[#20201D] dark:hover:text-[#F9E6B3] hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors"
+          >
+            {{ sub.name }}
+          </router-link>
+        </div>
+      </div>
+
+      <!-- WORK WITH US with expandable sub-links -->
+      <div>
+        <div class="flex items-center justify-between rounded-xl hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
+          <router-link 
+            to="/work-with-us/full-service"
+            @click="closeMobileMenu"
+            class="flex-1 px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA]"
+            active-class="text-[#9C7A4C] dark:text-[#F9E6B3] font-bold"
+          >
+            WORK WITH US
+          </router-link>
+          <button
+            type="button"
+            @click="mobileWorkWithUsOpen = !mobileWorkWithUsOpen"
+            class="px-4 py-3 text-xs text-[#9C7A4C] dark:text-[#F9E6B3] cursor-pointer focus:outline-none"
+            aria-label="Toggle Work With Us Submenu"
+          >
+            <i class="fa-solid" :class="mobileWorkWithUsOpen ? 'fa-minus' : 'fa-plus'"></i>
+          </button>
+        </div>
+        <div v-if="mobileWorkWithUsOpen" class="mt-1 ml-4 pl-3 border-l border-[#E2D8C5] dark:border-white/10 space-y-1">
+          <router-link
+            v-for="sub in mobileWorkWithUsSubLinks"
+            :key="sub.path"
+            :to="sub.path"
+            @click="closeMobileMenu"
+            class="block px-3 py-2 rounded-lg text-xs font-medium text-[#6B655C] dark:text-[#F6F2EA]/80 hover:text-[#20201D] dark:hover:text-[#F9E6B3] hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors"
+          >
+            {{ sub.name }}
+          </router-link>
+        </div>
       </div>
 
       <router-link 
-        v-for="item in mobileNavLinks" 
-        :key="item.path" 
-        :to="item.path"
-        @click="mobileMenuOpen = false"
-        class="block px-4 py-2.5 rounded-xl text-xs font-bold text-[#20201D] dark:text-[#F6F2EA] hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors flex items-center gap-3"
-        active-class="bg-[#F9E6B3] dark:bg-white/10 text-[#20201D] dark:text-[#F9E6B3] font-black border border-[#E5CD8E] dark:border-white/20"
+        to="/about"
+        @click="closeMobileMenu"
+        class="flex items-center justify-between px-4 py-3 rounded-xl text-xs font-semibold uppercase tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA] hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors"
+        active-class="bg-[#F9E6B3] dark:bg-white/10 text-[#20201D] dark:text-[#F9E6B3] font-bold"
       >
-        <i :class="item.iconClass + ' text-[#5E584F] dark:text-[#F9E6B3] w-5 text-center'"></i>
-        <span>{{ item.name }}</span>
+        <span>STUDIO</span>
+        <i class="fa-solid fa-arrow-right text-[10px] opacity-50"></i>
+      </router-link>
+
+      <router-link 
+        to="/blog"
+        @click="closeMobileMenu"
+        class="flex items-center justify-between px-4 py-3 rounded-xl text-xs font-semibold uppercase tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA] hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors"
+        active-class="bg-[#F9E6B3] dark:bg-white/10 text-[#20201D] dark:text-[#F9E6B3] font-bold"
+      >
+        <span>JOURNAL</span>
+        <i class="fa-solid fa-arrow-right text-[10px] opacity-50"></i>
+      </router-link>
+
+      <router-link 
+        to="/contact"
+        @click="closeMobileMenu"
+        class="flex items-center justify-between px-4 py-3 rounded-xl text-xs font-semibold uppercase tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA] hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors"
+        active-class="bg-[#F9E6B3] dark:bg-white/10 text-[#20201D] dark:text-[#F9E6B3] font-bold"
+      >
+        <span>CONTACT</span>
+        <i class="fa-solid fa-arrow-right text-[10px] opacity-50"></i>
       </router-link>
 
       <div class="pt-4 border-t border-[#E2D8C5] dark:border-white/10 space-y-3">
@@ -289,16 +375,16 @@
           class="w-full py-3 rounded-full tecture-btn-gold text-xs text-center flex items-center justify-center gap-2 cursor-pointer shadow-sm"
         >
           <i class="fa-solid fa-calendar-check text-xs"></i>
-          <span>Book Architectural Consultation</span>
+          <span>Book Consultation</span>
         </button>
 
-        <div class="flex flex-wrap justify-between items-center gap-3 pt-2 border-t border-[#E2D8C5] dark:border-white/10 text-xs font-bold text-[#6B655C] dark:text-[#F9E6B3]/80">
+        <div class="flex items-center justify-between gap-3 pt-2 border-t border-[#E2D8C5] dark:border-white/10 text-xs font-bold text-[#6B655C] dark:text-[#F9E6B3]/80">
           <div class="flex items-center gap-2">
-            <button @click="selectLang('EN')" :class="currentLang === 'EN' ? 'text-[#20201D] dark:text-[#F9E6B3] font-black' : 'hover:text-[#20201D] dark:hover:text-white'">GB English</button>
+            <button @click="selectLang('EN')" :class="currentLang === 'EN' ? 'text-[#20201D] dark:text-[#F9E6B3] font-black' : 'hover:text-[#20201D] dark:hover:text-white'">EN</button>
             <span>|</span>
-            <button @click="selectLang('UR')" :class="currentLang === 'UR' ? 'text-[#20201D] dark:text-[#F9E6B3] font-black' : 'hover:text-[#20201D] dark:hover:text-white'">PK اردو</button>
+            <button @click="selectLang('UR')" :class="currentLang === 'UR' ? 'text-[#20201D] dark:text-[#F9E6B3] font-black' : 'hover:text-[#20201D] dark:hover:text-white'">اردو</button>
             <span>|</span>
-            <button @click="selectLang('AR')" :class="currentLang === 'AR' ? 'text-[#20201D] dark:text-[#F9E6B3] font-black' : 'hover:text-[#20201D] dark:hover:text-white'">SA العربية</button>
+            <button @click="selectLang('AR')" :class="currentLang === 'AR' ? 'text-[#20201D] dark:text-[#F9E6B3] font-black' : 'hover:text-[#20201D] dark:hover:text-white'">العربية</button>
           </div>
           <button @click="toggleTheme" class="px-3 py-1.5 rounded-full bg-[#F6F2EA] dark:bg-white/10 border border-[#E2D8C5] dark:border-white/15 text-xs text-[#20201D] dark:text-[#F9E6B3] flex items-center gap-1.5 cursor-pointer">
             <i v-if="isDark" class="fa-solid fa-sun"></i>
@@ -313,18 +399,32 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted, onUnmounted } from 'vue'
+import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
+import { useRoute } from 'vue-router'
 import { useI18n } from '../composables/useI18n.js'
 import { openWhatsApp } from '../utils/whatsapp.js'
 import logoImg from '../assets/logo.png'
 
 const emit = defineEmits(['open-start-project', 'open-add-property'])
+const route = useRoute()
 
 const { currentLang, setLanguage, initI18n } = useI18n()
 
 const mobileMenuOpen = ref(false)
+const mobileServicesOpen = ref(false)
+const mobileWorkWithUsOpen = ref(false)
 const isDark = ref(false)
 const isScrolled = ref(false)
+
+const closeMobileMenu = () => {
+  mobileMenuOpen.value = false
+  mobileServicesOpen.value = false
+  mobileWorkWithUsOpen.value = false
+}
+
+watch(() => route.fullPath, () => {
+  closeMobileMenu()
+})
 
 const handleScroll = () => {
   isScrolled.value = typeof window !== 'undefined' && window.scrollY > 24
@@ -355,24 +455,20 @@ const selectLang = (langCode) => {
   langHovered.value = false
 }
 
-const mobileNavLinks = [
-  { name: 'WORK WITH US (FULL-SERVICE)', path: '/work-with-us/full-service', iconClass: 'fa-solid fa-gem' },
-  { name: 'ARCHITECTURAL & INTERIOR SERVICES', path: '/services', iconClass: 'fa-solid fa-compass-drafting' },
-  { name: 'FEATURED 3D PORTFOLIO & ELEVATIONS', path: '/portfolio', iconClass: 'fa-solid fa-cubes' },
-  { name: '2026 CONSTRUCTION COST ESTIMATOR', path: '/tools?tab=cost-calc', iconClass: 'fa-solid fa-calculator' },
-  { name: 'ABOUT OUR ARCHITECTURAL STUDIO', path: '/about', iconClass: 'fa-solid fa-building-user' },
-  { name: 'COMPLETED CASE STUDIES', path: '/case-studies', iconClass: 'fa-solid fa-file-invoice' },
-  { name: 'GOOGLE CLIENT REVIEWS (5.0 ★)', path: '/reviews', iconClass: 'fa-solid fa-star' },
-  { name: 'CONTACT & STUDIO LOCATION', path: '/contact', iconClass: 'fa-solid fa-headset' },
-  { name: 'PROPERTIES & HOUSING PORTAL', path: '/properties', iconClass: 'fa-solid fa-house' },
-  { name: 'NEW MEGA PROJECTS', path: '/projects', iconClass: 'fa-solid fa-city' },
-  { name: 'AREA BYLAW GUIDES', path: '/area-guides', iconClass: 'fa-solid fa-location-dot' },
-  { name: 'PRICE TRENDS & MARKET INDEX', path: '/trends', iconClass: 'fa-solid fa-arrow-trend-up' },
-  { name: 'CERTIFIED CONSULTANTS & DEALERS', path: '/agents', iconClass: 'fa-solid fa-users' },
-  { name: 'FORUM Q&A', path: '/forum', iconClass: 'fa-solid fa-comments' },
-  { name: 'BLOG GUIDES', path: '/blog', iconClass: 'fa-solid fa-newspaper' },
-  { name: 'PARTNERS & MATERIAL NETWORK', path: '/partners', iconClass: 'fa-solid fa-link' },
-  { name: 'KEYWORDS DIRECTORY', path: '/keywords-directory', iconClass: 'fa-solid fa-tags' }
+const mobileServiceSubLinks = [
+  { name: 'Architectural Floor Planning', path: '/services#arch' },
+  { name: 'Luxury Interior Architecture', path: '/services#interior' },
+  { name: 'Commercial & Office Design', path: '/services#commercial' },
+  { name: '4K 3D Elevations & VR', path: '/services#3d-render' },
+  { name: 'Complete House Renovation', path: '/services#renovation' }
+]
+
+const mobileWorkWithUsSubLinks = [
+  { name: 'Full-Service Design', path: '/work-with-us/full-service' },
+  { name: 'Construction & Cost Tools', path: '/tools' },
+  { name: 'Area & Bylaw Guides', path: '/area-guides' },
+  { name: 'Verified Properties', path: '/properties' },
+  { name: 'Completed Case Studies', path: '/case-studies' }
 ]
 
 const toggleTheme = () => {

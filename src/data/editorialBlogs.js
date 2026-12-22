@@ -6,13 +6,14 @@ export const editorialBlogs = [
     id: 26,
     slug: '10-marla-front-elevation-design-ideas-pakistan-2026',
     title: '10 Marla Front Elevation Design Ideas in Pakistan (2026): 10 Luxury Concepts',
+    metaTitle: '10 Marla Front Elevation Design Ideas Pakistan (2026)',
     category: 'Architectural Styles & 3D',
     author: 'Ar. Hamza Qureshi (PCATP)',
     date: 'December 21, 2026',
     readTime: '9 min read',
     image: '/images/blog/10-marla-front-elevation/01-modern-contemporary-twilight.jpg',
     keyword: '10 Marla Front Elevation Design Pakistan',
-    excerpt: 'Explore 10 bespoke 10 Marla (35x65 ft) front elevation designs for DHA Lahore, Bahria Town, and Islamabad—Modern, Spanish, Neo-Classical, Dark Concrete, Marble & Gold, and Tropical Biophilic facades.',
+    excerpt: 'Explore 10 luxury 10 Marla (35x65 ft) front elevation designs for DHA Lahore, Bahria Town, and Islamabad, from Modern Minimalist to Spanish and Marble.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -208,7 +209,7 @@ export const editorialBlogs = [
     readTime: '9 min read',
     image: '/images/portfolio/V011.webp',
     keyword: 'DHA Lahore Building Bylaws 2026',
-    excerpt: 'Official architectural breakdown of DHA Lahore compulsory open spaces (COS), height limits, basement rules, and drawing submission checklist for 5 Marla to 2 Kanal plots.',
+    excerpt: 'Official 2026 breakdown of DHA Lahore compulsory open spaces (COS), height limits, basement rules, and map submission steps for 5 Marla to 2 Kanal.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -305,7 +306,7 @@ export const editorialBlogs = [
     readTime: '8 min read',
     image: '/images/portfolio/D.webp',
     keyword: '1 Kanal Luxury Villa Design',
-    excerpt: 'Comparing Modern Contemporary, Classical Spanish, and Neo-Classical 1 Kanal villa elevations in DHA & Bahria Town—covering facade materials, costs, and resale value.',
+    excerpt: 'Compare Modern Contemporary, Classical Spanish, and Neo-Classical 1 Kanal villa elevations in DHA and Bahria Town across facade materials and costs.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -554,7 +555,7 @@ export const editorialBlogs = [
     readTime: '6 min read',
     image: '/images/blog/roof-heatproofing-thermal-insulation.webp',
     keyword: 'Roof Insulation Heatproofing Pakistan',
-    excerpt: 'How XPS extruded polystyrene boards, bitumen waterproofing membranes, and solar-reflective roof tiles cut summer indoor temperatures by 6-8°C and lower AC bills.',
+    excerpt: 'Learn how XPS insulation boards, bitumen waterproofing membranes, and solar-reflective roof tiles cut summer indoor heat by 6-8°C and lower AC bills.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -715,7 +716,7 @@ export const editorialBlogs = [
     readTime: '8 min read',
     image: '/images/portfolio/ATTIBI.webp',
     keyword: '10 Marla House Construction Cost Lahore 2026',
-    excerpt: 'Complete 2026 grey structure and A+ turnkey construction cost breakdown for a 35x65 ft 10 Marla double-storey house in DHA, Bahria Town, and Park View City Lahore.',
+    excerpt: 'Complete 2026 grey structure and A+ turnkey construction cost breakdown for a 35x65 ft 10 Marla house in DHA Lahore, Bahria Town, and Park View City.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -758,7 +759,7 @@ export const editorialBlogs = [
     readTime: '9 min read',
     image: '/images/portfolio/D.webp',
     keyword: '1 Kanal House Construction Cost Pakistan 2026',
-    excerpt: 'Updated 2026 budget guide for building a 1 Kanal luxury villa in DHA Lahore, Bahria Town, or Islamabad—covering grey structure, optional basement, and designer turnkey finishing.',
+    excerpt: 'Updated 2026 budget guide for building a 1 Kanal luxury villa in DHA Lahore, Bahria Town, or Islamabad, covering grey structure, basement, and turnkey.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -790,7 +791,7 @@ export const editorialBlogs = [
     readTime: '7 min read',
     image: '/images/portfolio/V011.webp',
     keyword: 'Online Architects for Overseas Pakistanis',
-    excerpt: 'How overseas Pakistanis in the UAE, Saudi Arabia, UK, USA, and Canada design, approve, and build 5 Marla to 2 Kanal homes in Lahore remotely with transparent milestone reporting.',
+    excerpt: 'How overseas Pakistanis in the UAE, Saudi Arabia, UK, USA, and Canada design, approve, and build 5 Marla to 2 Kanal homes in Lahore with full updates.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -822,7 +823,7 @@ export const editorialBlogs = [
     readTime: '7 min read',
     image: '/images/portfolio/hero_landmark_building.webp',
     keyword: '3D Front Elevation Design Pakistan 2026',
-    excerpt: 'Top 2026 front elevation styles for 5 Marla, 10 Marla, and 1 Kanal houses in Pakistan—covering Modern Minimalist, Spanish Villa, Neo-Classical, and weather-resistant facade cladding.',
+    excerpt: 'Top 2026 front elevation styles for 5 Marla, 10 Marla, and 1 Kanal houses in Pakistan, covering Modern, Spanish, Neo-Classical, and durable cladding.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -853,7 +854,7 @@ export const editorialBlogs = [
     readTime: '6 min read',
     image: '/images/portfolio/interior_render_54.webp',
     keyword: 'Turnkey Construction Cost Lahore 2026',
-    excerpt: 'Should you hire a turnkey construction company or manage grey structure and finishing separately? Compare 2026 rates, timelines, quality control, and risk in Lahore.',
+    excerpt: 'Should you hire a turnkey builder or manage grey structure and finishing separately? Compare 2026 rates, timelines, quality control, and risk in Lahore.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -882,7 +883,7 @@ export const editorialBlogs = [
     readTime: '7 min read',
     image: '/images/blog/pcatp-architect-design-studio.webp',
     keyword: 'LDA Approved House Map Lahore 2026',
-    excerpt: 'Step-by-step guide to LDA Lahore residential building bylaws, compulsory setbacks, parking rules, required documents, and PCATP architect map submission in 2026.',
+    excerpt: 'Step-by-step 2026 guide to LDA Lahore residential building bylaws, compulsory setbacks, parking rules, required documents, and PCATP map submissions.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -957,7 +958,7 @@ export const editorialBlogs = [
     readTime: '6 min read',
     image: '/images/portfolio/ATTIBI.webp',
     keyword: 'Marla to Square Feet Plot Size Pakistan',
-    excerpt: 'Understand the exact difference between 225 sq. ft. (DHA/LDA/Bahria) and 272.25 sq. ft. Marla sizes, standard 25x45, 35x65, and 50x90 plot dimensions in Pakistan.',
+    excerpt: 'Understand the exact difference between 225 sq. ft. (DHA, LDA, Bahria) and 272.25 sq. ft. Marla sizes plus standard 25x45, 35x65, and 50x90 plot sizes.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -989,7 +990,7 @@ export const editorialBlogs = [
     readTime: '7 min read',
     image: '/images/portfolio/V011.webp',
     keyword: 'Park View City Lahore Architects & Bylaws',
-    excerpt: 'Architectural planning, LDA-compliant setbacks, map submission process, and 2026 construction costs for 5 Marla, 10 Marla, and 1 Kanal plots in Park View City Lahore.',
+    excerpt: 'Architectural planning, LDA-compliant setbacks, map submission steps, and 2026 construction costs for 5 Marla, 10 Marla, and 1 Kanal in Park View City.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -1020,7 +1021,7 @@ export const editorialBlogs = [
     readTime: '8 min read',
     image: '/images/portfolio/hero_landmark_building.webp',
     keyword: 'Top 10 Architects in Lahore 2026',
-    excerpt: 'How to evaluate the top 10 architecture, interior design, and turnkey construction companies in Lahore and Pakistan in 2026—PCATP licensing, BOQ transparency, 4K 3D quality, and verified reviews.',
+    excerpt: 'How to evaluate the top 10 architecture, interior design, and turnkey construction firms in Lahore in 2026 by PCATP licensing, BOQ clarity, and reviews.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">

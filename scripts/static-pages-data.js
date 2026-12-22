@@ -19,7 +19,7 @@ export const staticPagesDetailed = [
   {
     route: 'privacy-policy',
     title: 'Privacy Policy - Data Protection & AdSense Disclosure',
-    desc: 'Official Privacy Policy for H&Q Design Services. Details on Google AdSense, cookies, DoubleClick DART cookies, analytics, and data protection rights.',
+    desc: 'Learn how H&Q Design Services collects, uses, and protects visitor data, including Google AdSense, DoubleClick cookies, analytics, and user rights.',
     body: `
       <div class="py-12 max-w-4xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white">Privacy Policy</h1>
@@ -37,7 +37,7 @@ export const staticPagesDetailed = [
   {
     route: 'terms-of-service',
     title: 'Terms of Service - Architectural Drawings & Estimates',
-    desc: 'Terms and conditions governing architectural designs, 3D elevation renders, turnkey estimations, and website usage for H&Q Design Services.',
+    desc: 'Terms and conditions governing architectural drawings, 3D elevation modeling, turnkey cost estimates, and website usage for H&Q Design Services.',
     body: `
       <div class="py-12 max-w-4xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white">Terms of Service</h1>
@@ -51,7 +51,7 @@ export const staticPagesDetailed = [
   {
     route: 'disclaimer',
     title: 'Website Disclaimer - Construction Cost & Bylaws Guide',
-    desc: 'Official disclaimers regarding construction cost calculations, material volatility, municipal approvals, and property listings.',
+    desc: 'Official disclaimers covering house construction cost estimates, material price fluctuations, municipal building approvals, and property listings.',
     body: `
       <div class="py-12 max-w-4xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white">Website & Architectural Disclaimer</h1>
@@ -65,7 +65,7 @@ export const staticPagesDetailed = [
   {
     route: 'about',
     title: 'About Our Architecture & Interior Design Studio Lahore',
-    desc: 'Learn about HANDQ (H&Q Design Services), PCATP registered architecture and interior design studio in Lahore, Pakistan.',
+    desc: 'Learn about H&Q Design Services, a licensed PCATP architecture and luxury interior design studio in Lahore with PEC-registered structural engineers.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">About H&Q Design Services</h1>
@@ -78,7 +78,7 @@ export const staticPagesDetailed = [
   {
     route: 'services',
     title: 'Architectural, 3D Elevation & Interior Design Services',
-    desc: 'Turnkey architectural planning, 4K 3D elevation renders, municipal map approvals, and luxury interior design in Lahore, Pakistan.',
+    desc: 'Full-scope architectural planning, 4K 3D front elevations, municipal map approvals, luxury interior design, and turnkey house renovation in Lahore.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architectural & Engineering Services</h1>
@@ -90,7 +90,7 @@ export const staticPagesDetailed = [
   {
     route: 'portfolio',
     title: '3D House Design & Front Elevation Portfolio - Lahore',
-    desc: 'Explore 500+ completed luxury villa elevations, modern interiors, and commercial plaza designs in Lahore, Islamabad & Karachi.',
+    desc: 'Browse completed 5 Marla, 10 Marla, and 1 Kanal luxury villas, modern front elevations, 3D interior renders, and commercial plazas across Pakistan.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architectural Portfolio & 3D Elevations</h1>
@@ -102,7 +102,7 @@ export const staticPagesDetailed = [
   {
     route: 'tools',
     title: 'House Construction Cost Calculator 2026 - Pakistan',
-    desc: 'Calculate 2026 house construction costs in Pakistan, plot finder maps, Marla to Sqft unit converter, and mortgage EMI calculator.',
+    desc: 'Calculate 2026 grey structure and turnkey house construction costs in Pakistan with our plot finder, Marla to Sqft converter, and mortgage EMI.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Construction Cost Calculator & Tools</h1>
@@ -114,7 +114,7 @@ export const staticPagesDetailed = [
   {
     route: 'partners',
     title: 'Engineering Partners & Building Material Collaborations',
-    desc: 'Verified architectural engineering partners, building material manufacturers (Mughal, Amreli Steel, DG Cement), and sanitary brands.',
+    desc: 'Explore verified architectural engineering partners, Grade 60 steel and cement manufacturers, luxury sanitary brands, and real estate associates.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Industry Partners & Strategic Collaborations</h1>
@@ -143,7 +143,7 @@ export const staticPagesDetailed = [
   {
     route: 'reviews',
     title: 'Verified 5.0-Star Client Reviews - Architects in Lahore',
-    desc: 'Read authentic, verified 5.0-star Google customer reviews for H&Q Design Services Lahore. Top architectural planning, 3D elevations, and turnkey house construction.',
+    desc: 'Read verified 5.0-star Google client reviews for H&Q Design Services Lahore, praising our 3D front elevations, house floor plans, and turnkey building.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Google Reviews & Client Ratings</h1>
@@ -155,7 +155,7 @@ export const staticPagesDetailed = [
   {
     route: 'keywords-directory',
     title: 'Architecture & House Construction Glossary - Pakistan',
-    desc: 'Comprehensive architectural glossary and spatial planning resource covering 3 Marla to 4 Kanal layouts, 3D elevations, and bylaws.',
+    desc: 'Comprehensive architectural glossary and planning directory covering 3 Marla to 4 Kanal layouts, 3D elevations, structural engineering, and 2026 costs.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architecture & Construction Knowledge Index</h1>
@@ -167,7 +167,7 @@ export const staticPagesDetailed = [
   {
     route: 'contact',
     title: 'Contact Architects in Lahore - Free Design Consultation',
-    desc: 'Connect with senior architects in Lahore, Pakistan. Call 0341-6887454 or WhatsApp for instant 3D design quotes and plot consultations.',
+    desc: 'Book a consultation or request a design quote from top architects and interior designers in Lahore. Call or WhatsApp +92 341 688 7454 for studio fees.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Contact H&Q Design Services</h1>
@@ -190,7 +190,7 @@ export const staticPagesDetailed = [
   {
     route: 'projects',
     title: 'New Housing Projects & Installment Plans 2026 Pakistan',
-    desc: 'Discover new residential and commercial housing projects on installments across Lahore, Islamabad, and Karachi.',
+    desc: 'Explore LDA, CDA, and SBCA approved housing societies, corporate high-rises, and luxury apartments on installments in Lahore, Islamabad & Karachi.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">New Housing Projects & Master Communities</h1>
@@ -201,7 +201,7 @@ export const staticPagesDetailed = [
   {
     route: 'area-guides',
     title: 'DHA Lahore & Parkview City Area Guides - Building Bylaws',
-    desc: 'In-depth society guides, block maps, possession details, and LDA/DHA bylaws for Parkview City, DHA Lahore, and Gulberg.',
+    desc: 'In-depth society area guides, block maps, average plot prices, possession status, and LDA/DHA building bylaws for DHA Lahore, Bahria Town & Gulberg.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Pakistan Real Estate Area Guides</h1>
@@ -212,7 +212,7 @@ export const staticPagesDetailed = [
   {
     route: 'trends',
     title: 'Pakistan Property Price Index & Market Trends 2026',
-    desc: 'Real-time property market trends, plot price analysis, and construction material rate forecasts in Pakistan.',
+    desc: 'Explore 2026 Pakistan property price index charts, plot price trends, rental yields, and construction material rate forecasts in Lahore and Islamabad.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Real Estate Price Index & Market Trends 2026</h1>
@@ -223,7 +223,7 @@ export const staticPagesDetailed = [
   {
     route: 'agents',
     title: 'Top Architects & Real Estate Consultants in Lahore',
-    desc: 'Meet our PCATP registered chief architects and verified property consultants at Parkview City Studio Lahore.',
+    desc: 'Connect directly with licensed PCATP architects, PEC structural engineers, luxury interior designers, and verified DHA & Bahria Town consultants.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Meet Our Architects & Advisors</h1>
@@ -234,7 +234,7 @@ export const staticPagesDetailed = [
   {
     route: 'forum',
     title: 'Real Estate & Construction Q&A Forum - Pakistan',
-    desc: 'Ask questions about LDA bylaws, DHA submission maps, grey structure costs, and interior design recommendations.',
+    desc: 'Ask questions about plot prices, construction material rates, LDA and DHA building bylaws, and architectural floor plans answered by architects.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Construction & Architecture Forum Q&A</h1>
@@ -245,7 +245,7 @@ export const staticPagesDetailed = [
   {
     route: 'case-studies',
     title: 'Architectural Case Studies & Villa Blueprints - Lahore',
-    desc: 'Detailed architectural case studies of 5 Marla, 10 Marla, and 1 Kanal modern & Spanish villas designed by H&Q.',
+    desc: 'In-depth architectural case studies of 5 Marla, 10 Marla, and 1 Kanal modern and Spanish villas covering structural compliance and cost optimization.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architectural Case Studies & Performance Metrics</h1>
@@ -256,7 +256,7 @@ export const staticPagesDetailed = [
   {
     route: 'blog',
     title: 'Architecture, Floor Plans & Interior Design Guides',
-    desc: 'Pakistan\'s largest architectural library. In-depth guides on floor plans, DHA bylaws, 3D renders, and construction costs.',
+    desc: 'Explore expert architectural guides on 5 Marla to 1 Kanal floor plans, DHA and LDA bylaws, 3D front elevations, interior design, and 2026 costs.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architectural Guides & Technical Library</h1>
@@ -267,11 +267,23 @@ export const staticPagesDetailed = [
   {
     route: 'faqs',
     title: 'Architecture & House Construction FAQs - Lahore 2026',
-    desc: 'Answers from PCATP architects on 2026 house construction costs in Lahore, DHA & LDA bylaws, 3D elevation pricing, turnkey timelines, and remote overseas design.',
+    desc: 'Answers from PCATP architects on 2026 Lahore house construction costs, DHA and LDA building bylaws, 3D elevation pricing, turnkey timelines, and remote work.',
     body: `
       <div class="py-12 max-w-4xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architecture & House Construction FAQs</h1>
         <p>Answers from H&amp;Q Design Services PCATP architects and PEC engineers on 2026 Lahore construction costs (5 Marla, 10 Marla, 1 Kanal), DHA and LDA building bylaws, 3D elevation packages, commercial interior fitouts, and remote design for overseas Pakistanis.</p>
+      </div>
+    `
+  },
+  {
+    route: 'work-with-us/full-service',
+    title: 'Full-Service Architectural & Interior Design - Lahore',
+    desc: 'End-to-end architectural planning, luxury interior design, 4K 3D visualization, and turnkey construction delivery handled by one studio in Lahore.',
+    body: `
+      <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Full-Service Architectural &amp; Interior Design</h1>
+        <p class="text-lg font-medium text-[#20201D]">End-to-End Architectural Planning, 4K 3D Visualization &amp; Turnkey Delivery in Lahore.</p>
+        <p>Work directly with licensed PCATP architects and PEC structural engineers from initial spatial programming and municipal bylaw approvals through 4K interior visualization and turnkey project completion.</p>
       </div>
     `
   }

@@ -12,7 +12,11 @@ let waLinksFound = 0
 let nofollowLinksFound = 0
 let goLinksFound = 0
 let titlesOver60 = 0
+let titlesWithBrand = 0
+let titlesTruncated = 0
+let descriptionsInvalid = 0
 let sampleOver60Titles = []
+let sampleDescIssues = []
 let canonicalIssues = []
 let missingCanonical = 0
 let multipleCanonicals = 0
@@ -140,15 +144,39 @@ function scanDirectory(dir) {
         }
       }
 
-      // Check title length
+      // Check title length, brand word, and truncation
       const titleMatch = html.match(/<title>(.*?)<\/title>/is)
       if (titleMatch && !relPath.includes('404.html')) {
         const titleText = titleMatch[1].trim()
-        if (titleText.length > 60) {
+        const decodedTitle = titleText.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#039;/g, "'")
+        if (decodedTitle.length > 60) {
           titlesOver60++
           if (sampleOver60Titles.length < 5) {
-            sampleOver60Titles.push({ file: fullPath.replace(distDir, ''), title: titleText, len: titleText.length })
+            sampleOver60Titles.push({ file: relPath, title: decodedTitle, len: decodedTitle.length })
           }
+        }
+        if (/\b(h&q|h\s*&\s*q|handq)\b/i.test(decodedTitle)) {
+          titlesWithBrand++
+          if (sampleOver60Titles.length < 5) {
+            sampleOver60Titles.push({ file: relPath, title: decodedTitle, reason: 'Contains H&Q/HANDQ' })
+          }
+        }
+        if (decodedTitle.includes('...')) {
+          titlesTruncated++
+          if (sampleOver60Titles.length < 5) {
+            sampleOver60Titles.push({ file: relPath, title: decodedTitle, reason: 'Truncated with ...' })
+          }
+        }
+      }
+
+      // Check meta description completeness and length (<= 160 chars, non-empty, no ellipsis)
+      const descMatch = html.match(/<meta\s+name=["']description["']\s+content=["']([^"']*)["']/i)
+      const rawDesc = descMatch ? descMatch[1].trim() : ''
+      const decodedDesc = rawDesc.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#039;/g, "'")
+      if (!decodedDesc || decodedDesc.length > 160 || decodedDesc.includes('...')) {
+        descriptionsInvalid++
+        if (sampleDescIssues.length < 5) {
+          sampleDescIssues.push({ file: relPath, len: decodedDesc.length, desc: decodedDesc.slice(0, 80) })
         }
       }
     }
@@ -165,15 +193,21 @@ console.log(`Raw wa.me <a> links found: ${waLinksFound} (Must be 0)`)
 console.log(`Nofollow <a> links found: ${nofollowLinksFound} (Must be 0)`)
 console.log(`/go/ <a> links found: ${goLinksFound} (Must be 0)`)
 console.log(`Titles over 60 characters: ${titlesOver60} (Must be 0)`)
+console.log(`Titles containing H&Q/HANDQ: ${titlesWithBrand} (Must be 0)`)
+console.log(`Titles truncated with ellipsis: ${titlesTruncated} (Must be 0)`)
+console.log(`Meta descriptions missing / >160 chars / truncated: ${descriptionsInvalid} (Must be 0)`)
 if (sampleOver60Titles.length > 0) {
-  console.log('Sample titles over 60:', sampleOver60Titles)
+  console.log('Sample title issues:', sampleOver60Titles)
+}
+if (sampleDescIssues.length > 0) {
+  console.log('Sample description issues:', sampleDescIssues)
 }
 if (canonicalIssues.length > 0) {
   console.log('Sample canonical issues:', canonicalIssues)
 }
 
-if (missingCanonical === 0 && multipleCanonicals === 0 && duplicateCanonicals === 0 && waLinksFound === 0 && nofollowLinksFound === 0 && goLinksFound === 0 && titlesOver60 === 0 && canonicalIssues.length === 0) {
-  console.log('✅ ALL CHECKS PASSED: 100% Unique & Valid Canonical Tags, 0 Repeated URLs, 0 Broken External WhatsApp Links, 0 Nofollow Links, 0 Internal /go/ Links, & 0 Title Tags > 60 chars!')
+if (missingCanonical === 0 && multipleCanonicals === 0 && duplicateCanonicals === 0 && waLinksFound === 0 && nofollowLinksFound === 0 && goLinksFound === 0 && titlesOver60 === 0 && titlesWithBrand === 0 && titlesTruncated === 0 && descriptionsInvalid === 0 && canonicalIssues.length === 0) {
+  console.log('✅ ALL CHECKS PASSED: 100% Unique & Valid Canonical Tags, 0 Repeated URLs, 0 Broken External WhatsApp Links, 0 Nofollow Links, 0 Internal /go/ Links, 0 Title Issues, & 0 Meta Description Issues!')
 } else {
   console.error('❌ ISSUES REMAINING!')
   process.exit(1)

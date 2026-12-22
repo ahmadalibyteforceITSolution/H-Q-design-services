@@ -1,6 +1,6 @@
 export const homePageData = {
   title: 'Best Architects in Lahore - Interior & 3D House Design',
-  desc: 'H&Q Design services offers the best interior designers in Lahore, providing home, office, commercial interior design, architecture and construction solutions.',
+  desc: 'Top architects and interior designers in Lahore offering 3D front elevations, 5 & 10 Marla and 1 Kanal house plans, luxury interiors, and turnkey building.',
   body: `
     <header class="bg-slate-900 text-white border-b border-slate-800 py-4 px-6">
       <div class="max-w-7xl mx-auto flex items-center justify-between">

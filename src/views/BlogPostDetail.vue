@@ -333,8 +333,16 @@ const relatedPosts = computed(() => {
 watchEffect(() => {
   if (activePost.value && typeof document !== 'undefined') {
     const post = activePost.value
-    const pageTitle = String(post.title || '').replace(/\s*\|\s*/g, ' - ').trim()
-    const pageDesc = post.excerpt || `Comprehensive architectural design, floor plans, and 2026 construction cost analysis for ${post.title}.`
+    let pageTitle = String(post.metaTitle || post.title || '')
+      .replace(/\s*\|\s*/g, ' - ')
+      .replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, '')
+      .replace(/\s*[-–—:]\s*$/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+    if (pageTitle.length > 60) {
+      pageTitle = pageTitle.slice(0, 60).replace(/\s+\S*$/, '').replace(/[\s,:\-–—]+$/g, '').trim()
+    }
+    const pageDesc = post.metaDescription || post.excerpt || `Detailed architectural plans, 3D front elevations, and 2026 cost guide for ${pageTitle}.`
     const pageImage = post.image && post.image.startsWith('/')
       ? `https://www.hqdesignservices.com${post.image}`
       : post.image
@@ -356,8 +364,15 @@ watchEffect(() => {
         : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
     )
 
-    // Document Title
+    // Document Title & Meta Title
     document.title = pageTitle
+    let titleMeta = document.querySelector('meta[name="title"]')
+    if (!titleMeta) {
+      titleMeta = document.createElement('meta')
+      titleMeta.setAttribute('name', 'title')
+      document.head.appendChild(titleMeta)
+    }
+    titleMeta.setAttribute('content', pageTitle)
 
     // Canonical Tag
     let canonicalLinks = document.querySelectorAll('link[rel="canonical"]')
@@ -403,22 +418,24 @@ watchEffect(() => {
     setMetaProp('article:section', post.category || 'Architecture')
     setMetaProp('article:published_time', '2026-08-01T08:00:00+05:00')
 
-    // Twitter Card Tags
-    const setMetaName = (name, content) => {
-      let tag = document.querySelector(`meta[name="${name}"]`)
-      if (!tag) {
-        tag = document.createElement('meta')
-        tag.setAttribute('name', name)
+    // Twitter Card Tags (reuse existing property="twitter:*" or name="twitter:*" tags)
+    const setTwitterMeta = (name, content) => {
+      const existing = document.querySelectorAll(`meta[property="${name}"], meta[name="${name}"]`)
+      if (existing.length > 0) {
+        existing.forEach(tag => tag.setAttribute('content', content))
+      } else {
+        const tag = document.createElement('meta')
+        tag.setAttribute('property', name)
+        tag.setAttribute('content', content)
         document.head.appendChild(tag)
       }
-      tag.setAttribute('content', content)
     }
 
-    setMetaName('twitter:title', pageTitle)
-    setMetaName('twitter:description', pageDesc)
-    setMetaName('twitter:image', pageImage)
-    setMetaName('twitter:url', canonicalUrl)
-    setMetaName('twitter:card', 'summary_large_image')
+    setTwitterMeta('twitter:title', pageTitle)
+    setTwitterMeta('twitter:description', pageDesc)
+    setTwitterMeta('twitter:image', pageImage)
+    setTwitterMeta('twitter:url', canonicalUrl)
+    setTwitterMeta('twitter:card', 'summary_large_image')
 
     // 1. Dynamic Schema.org JSON-LD (BlogPosting / Article)
     const blogSchemaId = 'blog-post-schema'

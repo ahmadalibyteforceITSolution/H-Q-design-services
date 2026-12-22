@@ -31,17 +31,22 @@ const escapeXml = (str) => {
 }
 
 const optimizeTitle = (rawTitle, max = 60) => {
-  let clean = String(rawTitle || '').replace(/\s*\|\s*/g, ' - ').replace(/\s+/g, ' ').trim()
+  let clean = String(rawTitle || '')
+    .replace(/\s*\|\s*/g, ' - ')
+    .replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, '')
+    .replace(/\s*[-–—:]\s*$/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
   if (escapeXml(clean).length <= max) return clean
 
-  let cut = clean.slice(0, max - 3)
-  while (cut.length > 5 && escapeXml(`${cut}...`).length > max) {
+  let cut = clean.slice(0, max)
+  while (cut.length > 5 && escapeXml(cut).length > max) {
     cut = cut.replace(/\s+\S*$/, '')
-    if (cut.length >= max - 3) {
-      cut = cut.slice(0, cut.length - 2)
+    if (cut.length >= max) {
+      cut = cut.slice(0, cut.length - 1)
     }
   }
-  return `${cut}...`
+  return cut.replace(/[\s,:\-–—]+$/g, '').trim()
 }
 
 console.log('Starting comprehensive pre-rendering for Google AdSense compliance & high-value content...')
@@ -506,8 +511,8 @@ const renderSingleBlog = (b, slugOverride = null) => {
 
   const routePath = `blog/${targetSlug}`
   const canonicalUrl = `https://www.hqdesignservices.com/blog/${targetSlug}`
-  const pageTitle = optimizeTitle(b.title, 60)
-  const pageDesc = b.excerpt || `Detailed architectural design, floor plans, and 2026 construction cost analysis for ${b.title}.`
+  const pageTitle = optimizeTitle(b.metaTitle || b.title, 60)
+  const pageDesc = b.metaDescription || b.excerpt || `Detailed architectural design, floor plans, and 2026 construction cost analysis for ${b.title}.`
 
   const blogPostingSchema = {
     "@context": "https://schema.org",
@@ -643,7 +648,17 @@ let renderedKeywordCount = 0
 
 // 5. Generate dist/404.html as a full SPA fallback so Vercel can never show a generic 404 error
 const fallback404Path = path.join(distDir, '404.html')
-const fallbackHtml = baseTemplate.replace(/<title>.*?<\/title>/s, '<title>Page Not Found (404) - Architecture &amp; Design Studio</title>')
+const fallback404Title = 'Page Not Found (404) - Architecture & Design Studio'
+const fallback404Desc = 'The requested page could not be found. Browse our architectural portfolio, 3D house design services, cost calculator, and blog guides.'
+const fallbackHtml = baseTemplate
+  .replace(/<title>.*?<\/title>/s, `<title>${escapeXml(fallback404Title)}</title>`)
+  .replace(/<meta name="title" content=".*?"\s*\/?>/i, `<meta name="title" content="${escapeXml(fallback404Title)}">`)
+  .replace(/<meta name="description" content=".*?"\s*\/?>/i, `<meta name="description" content="${escapeXml(fallback404Desc)}">`)
+  .replace(/<meta name="robots" content=".*?"\s*\/?>/i, '<meta name="robots" content="noindex, follow">')
+  .replace(/<meta property="og:title" content=".*?"\s*\/?>/i, `<meta property="og:title" content="${escapeXml(fallback404Title)}">`)
+  .replace(/<meta property="og:description" content=".*?"\s*\/?>/i, `<meta property="og:description" content="${escapeXml(fallback404Desc)}">`)
+  .replace(/<meta property="twitter:title" content=".*?"\s*\/?>/i, `<meta property="twitter:title" content="${escapeXml(fallback404Title)}">`)
+  .replace(/<meta property="twitter:description" content=".*?"\s*\/?>/i, `<meta property="twitter:description" content="${escapeXml(fallback404Desc)}">`)
 fs.writeFileSync(fallback404Path, fallbackHtml, 'utf8')
 console.log('Successfully generated dist/404.html SPA fallback.')
 
