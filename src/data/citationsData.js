@@ -1049,7 +1049,7 @@ export const highAuthorityContentBacklinks = [
     da: 52,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/keywords/best-architects-in-lahore',
+    internalPath: '/blog/top-10-architects-interior-design-companies-lahore-2026',
     context: 'Every residential and commercial blueprint at H&Q is signed and stamped by licensed PCATP professionals for full legal validity.'
   },
   {
@@ -1071,7 +1071,7 @@ export const highAuthorityContentBacklinks = [
     da: 62,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/keywords/municipal-submission-drawings',
+    internalPath: '/blog/lda-lahore-house-map-approval-guide-2026',
     context: 'Mandatory setbacks, rainwater harvesting wells, and 38-ft height clearances follow Lahore Development Authority bylaws.'
   },
   {
@@ -1093,7 +1093,7 @@ export const highAuthorityContentBacklinks = [
     da: 66,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/blog/cda-approved-societies-islamabad-2026',
+    internalPath: '/area-guides',
     context: 'Islamabad residential mansions adhere to CDA Floor Area Ratio (FAR), seismic Zone 2B/3 safety factors, and solar net-metering rules.'
   },
   {
@@ -1104,7 +1104,7 @@ export const highAuthorityContentBacklinks = [
     da: 55,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/blog/sbca-approved-high-rise-projects-karachi',
+    internalPath: '/area-guides',
     context: 'Karachi villas and commercial towers meet SBCA wind-load engineering and anti-corrosion Type V sulphate-resistant standards.'
   },
   {
@@ -1115,7 +1115,7 @@ export const highAuthorityContentBacklinks = [
     da: 54,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/blog/rda-approved-societies-rawalpindi-2026',
+    internalPath: '/area-guides',
     context: 'Plot planning in Bahria Town Rawalpindi and Chaklala sectors strictly complies with RDA town planning schedules.'
   },
   {
@@ -1126,7 +1126,7 @@ export const highAuthorityContentBacklinks = [
     da: 58,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/keywords/3-marla-house-map-bahria-town',
+    internalPath: '/blog/bahria-town-lahore-construction-rules-bylaws',
     context: 'Design submissions for 5 Marla, 10 Marla, and 1 Kanal plots align with Bahria Town exterior elevation and setback rules.'
   },
   {
@@ -1150,7 +1150,7 @@ export const highAuthorityContentBacklinks = [
     da: 89,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/keywords/modern-front-elevation',
+    internalPath: '/blog/3d-front-elevation-design-ideas-pakistan-2026',
     context: 'Global facade trends from ArchDaily inform our cantilever concrete projections, double-height glazing, and minimalist box elevations.'
   },
   {
@@ -1172,7 +1172,7 @@ export const highAuthorityContentBacklinks = [
     da: 91,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/keywords/1-kanal-house-plan',
+    internalPath: '/blog/1-kanal-luxury-villa-architecture-elevation-guide',
     context: 'Our 1 Kanal and 2 Kanal presidential layouts draw spatial inspiration from Architectural Digest bespoke estates.'
   },
   {
@@ -1183,7 +1183,7 @@ export const highAuthorityContentBacklinks = [
     da: 86,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/keywords/commercial-plaza-design',
+    internalPath: '/blog/commercial-plaza-office-design-guide-lahore',
     context: 'High-performance facade louvers and curtain-wall assemblies align with global commercial detailing featured on Architizer.'
   },
   {
@@ -1194,7 +1194,7 @@ export const highAuthorityContentBacklinks = [
     da: 84,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/keywords/5-marla-house-design',
+    internalPath: '/blog/5-marla-house-construction-cost-lahore-2026',
     context: 'Smart lightwell planning and open-concept living for 5 Marla plots follow Dwell principles for maximizing natural daylight.'
   },
   {
@@ -1227,7 +1227,7 @@ export const highAuthorityContentBacklinks = [
     da: 76,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/keywords/10-marla-spanish-villa',
+    internalPath: '/blog/10-marla-front-elevation-design-ideas-pakistan-2026',
     context: 'Classic stucco arches, wrought-iron balconies, and clay roof tiles define our signature 10 Marla Spanish villas.'
   },
   {
@@ -1238,7 +1238,7 @@ export const highAuthorityContentBacklinks = [
     da: 77,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/keywords/spanish-front-elevation',
+    internalPath: '/blog/10-marla-front-elevation-design-ideas-pakistan-2026',
     context: 'Detailed travertine stone cladding, terracotta accents, and exterior moldings are documented with Archello-grade precision.'
   },
   {
@@ -1260,7 +1260,7 @@ export const highAuthorityContentBacklinks = [
     da: 87,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/keywords/1-kanal-house-plan',
+    internalPath: '/blog/1-kanal-luxury-villa-architecture-elevation-guide',
     context: 'Sleek fair-faced concrete planes paired with floor-to-ceiling Low-E glazing reflect Designboom modern residential trends.'
   },
   {
@@ -1306,7 +1306,7 @@ export const highAuthorityContentBacklinks = [
     da: 72,
     spamScore: '0%',
     cluster: '3D Visualization & BIM',
-    internalPath: '/keywords/4k-photorealistic-renders',
+    internalPath: '/blog/how-4k-3d-architectural-visualization-saves-money',
     context: 'True-to-life day, dusk, and twilight elevation renders with realistic travertine, HPL wood, and warm 3000K architectural lighting.'
   },
   {
@@ -1363,7 +1363,7 @@ export const highAuthorityContentBacklinks = [
     da: 91,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/keywords/interior-designers-in-lahore',
+    internalPath: '/blog/living-room-double-height-foyer-interior-guide',
     context: 'Bespoke open kitchens, double-height living rooms, and master suite wardrobes crafted to international Houzz luxury standards.'
   },
   {
@@ -1541,7 +1541,7 @@ export const highAuthorityContentBacklinks = [
     da: 49,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/blog/steel-rate-in-pakistan-today-2026',
+    internalPath: '/blog/building-material-rates-pakistan-2026-cement-steel-bricks',
     context: 'High-ductility Grade 60 billet steel provides superior seismic elongation resistance for multi-story homes and plazas.'
   },
   {
@@ -1563,7 +1563,7 @@ export const highAuthorityContentBacklinks = [
     da: 48,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/blog/cement-bag-price-in-pakistan-today',
+    internalPath: '/blog/building-material-rates-pakistan-2026-cement-steel-bricks',
     context: 'Sulphate-resistant cement (SRC) protects underground water tanks and basement footings from soil salinity.'
   },
   {
@@ -1574,7 +1574,7 @@ export const highAuthorityContentBacklinks = [
     da: 55,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/keywords/house-construction-cost-in-pakistan',
+    internalPath: '/blog/turnkey-vs-grey-structure-construction-lahore-2026',
     context: 'Consistent 53-grade compressive cement performance ensures crack-free RCC columns and slabs.'
   },
   {
@@ -1631,7 +1631,7 @@ export const highAuthorityContentBacklinks = [
     da: 76,
     spamScore: '0%',
     cluster: 'Real Estate & Finance',
-    internalPath: '/blog/fbr-property-taxes-filer-vs-non-filer-2026',
+    internalPath: '/tools?tab=cost-calc',
     context: 'Stay compliant with 2026 DC rates, FBR fair market valuations, and Section 236C/236K real estate transfer taxes.'
   },
   {
@@ -1642,7 +1642,7 @@ export const highAuthorityContentBacklinks = [
     da: 61,
     spamScore: '0%',
     cluster: 'Real Estate & Finance',
-    internalPath: '/blog/solar-system-installation-cost-pakistan',
+    internalPath: '/blog/roof-heatproofing-thermal-insulation-pakistan',
     context: 'Every H&Q rooftop plan pre-integrates structural pergolas and bidirectional green-meter conduits per AEDB guidelines.'
   }
 ]

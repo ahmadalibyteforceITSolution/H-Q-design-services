@@ -54,7 +54,7 @@ console.log('Starting comprehensive pre-rendering for Google AdSense compliance 
 const seenCanonicals = new Map()
 
 // Helper to write html file into target directory or root
-const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pageContentHtml, extraHeadHtml = '') => {
+const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pageContentHtml, extraHeadHtml = '', pageKeywords = '') => {
   if (seenCanonicals.has(canonicalUrl)) {
     console.warn(`[SEO WARNING] Duplicate canonical URL detected: "${canonicalUrl}" used by "${routePath}" and already used by "${seenCanonicals.get(canonicalUrl)}"`)
   } else {
@@ -72,6 +72,16 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
 
   // Replace Meta Description
   html = html.replace(/<meta name="description" content=".*?"\s*\/?>/i, `<meta name="description" content="${escapeXml(pageDesc)}">`)
+
+  // Replace Meta Keywords if provided
+  if (pageKeywords) {
+    const keywordsTag = `<meta name="keywords" content="${escapeXml(pageKeywords)}">`
+    if (/<meta name="keywords" content=".*?"\s*\/?>/i.test(html)) {
+      html = html.replace(/<meta name="keywords" content=".*?"\s*\/?>/i, keywordsTag)
+    } else {
+      html = html.replace('</head>', `  ${keywordsTag}\n</head>`)
+    }
+  }
 
   // Inject Canonical Tag
   const canonicalTag = `<link rel="canonical" href="${escapeXml(canonicalUrl)}">`
@@ -635,7 +645,8 @@ const renderSingleBlog = (b, slugOverride = null) => {
     </footer>
   `
 
-  renderPage(routePath, pageTitle, pageDesc, canonicalUrl, b.image, bodyHtml, schemasHtml)
+  const pageKeywords = [b.keyword, b.category, 'Architecture Lahore', 'Pakistan'].filter(Boolean).join(', ')
+  renderPage(routePath, pageTitle, pageDesc, canonicalUrl, b.image, bodyHtml, schemasHtml, pageKeywords)
   renderedBlogCount++
 }
 

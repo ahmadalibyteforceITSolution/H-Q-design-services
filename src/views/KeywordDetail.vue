@@ -161,7 +161,7 @@
               <div class="space-y-1">
                 <div class="font-extrabold text-slate-900 dark:text-white">Municipal Submission &amp; NOC Guarantee</div>
                 <p class="text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
-                  All blueprints for <em>{{ activeKeyword }}</em> are drafted by <router-link to="/agents" class="underline text-[#F9E6B3]">licensed PCATP architects</router-link> in strict alignment with <router-link to="/area-guides?society=dha-lahore" class="underline text-[#F9E6B3]">DHA Lahore</router-link>, <router-link to="/blog/lda-map-approval-process-guide" class="underline text-[#F9E6B3]">LDA</router-link>, <router-link to="/blog/cda-approved-societies-islamabad-2026" class="underline text-[#F9E6B3]">CDA</router-link>, <router-link to="/blog/sbca-approved-high-rise-projects-karachi" class="underline text-[#F9E6B3]">SBCA</router-link>, and <router-link to="/area-guides?society=bahria-town-lahore" class="underline text-[#F9E6B3]">Bahria Town</router-link> town-planning bylaws to ensure immediate sanctioning.
+                  All blueprints for <em>{{ activeKeyword }}</em> are drafted by <router-link to="/agents" class="underline text-[#F9E6B3]">licensed PCATP architects</router-link> in strict alignment with <router-link to="/area-guides?society=dha-lahore" class="underline text-[#F9E6B3]">DHA Lahore</router-link>, <router-link to="/blog/lda-lahore-house-map-approval-guide-2026" class="underline text-[#F9E6B3]">LDA</router-link>, <router-link to="/area-guides" class="underline text-[#F9E6B3]">CDA</router-link>, <router-link to="/area-guides" class="underline text-[#F9E6B3]">SBCA</router-link>, and <router-link to="/area-guides?society=bahria-town-lahore" class="underline text-[#F9E6B3]">Bahria Town</router-link> town-planning bylaws to ensure immediate sanctioning.
                 </p>
               </div>
             </div>
@@ -254,7 +254,7 @@
                   <span>Can I request turnkey construction cost estimates with material brand specifications?</span>
                 </h4>
                 <p class="text-slate-600 dark:text-slate-300 leading-relaxed pl-6 font-medium">
-                  Certainly. We provide comprehensive <router-link to="/tools?tab=cost-calc" class="underline text-[#F9E6B3] font-semibold">Bill of Quantities (BOQ)</router-link> with transparent line-item pricing covering <router-link to="/blog/steel-rate-in-pakistan-today-2026" class="underline text-[#F9E6B3]">Mughal/Amreli Grade 60 steel</router-link>, <router-link to="/blog/cement-bag-price-in-pakistan-today" class="underline text-[#F9E6B3]">Bestway cement</router-link>, imported porcelain tiles, Chawla aluminum, and Grohe/Kohler bathroom fittings.
+                  Certainly. We provide comprehensive <router-link to="/tools?tab=cost-calc" class="underline text-[#F9E6B3] font-semibold">Bill of Quantities (BOQ)</router-link> with transparent line-item pricing covering <router-link to="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline text-[#F9E6B3]">Mughal/Amreli Grade 60 steel</router-link>, <router-link to="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline text-[#F9E6B3]">Bestway cement</router-link>, imported porcelain tiles, Chawla aluminum, and Grohe/Kohler bathroom fittings.
                 </p>
               </div>
             </div>

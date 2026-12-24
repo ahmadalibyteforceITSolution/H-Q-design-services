@@ -354,6 +354,7 @@ router.afterEach(async (to) => {
 
   let resolvedTitle = to.meta?.title ? sanitizeMetaTitle(to.meta.title, 60) : 'Best Architects in Lahore - Interior & 3D House Design'
   let resolvedDesc = to.meta?.description || ''
+  let resolvedKeywords = to.meta?.keywords || ''
 
   // Dynamic Blog Detail metadata resolution (loaded on demand)
   if (to.name === 'BlogPostDetail' && to.params.slug) {
@@ -364,6 +365,7 @@ router.afterEach(async (to) => {
     if (matchedPost) {
       resolvedTitle = sanitizeMetaTitle(matchedPost.metaTitle || matchedPost.title, 60)
       resolvedDesc = matchedPost.metaDescription || matchedPost.excerpt || resolvedDesc
+      resolvedKeywords = [matchedPost.keyword, matchedPost.category, 'Architecture Lahore', 'Pakistan'].filter(Boolean).join(', ')
       canonicalUrl = `${baseUrl}/blog/${matchedPost.slug}`
     } else {
       robotsMeta.setAttribute('content', 'noindex, follow')
@@ -414,11 +416,14 @@ router.afterEach(async (to) => {
   }
 
   // Update Meta Keywords
-  if (to.meta && to.meta.keywords) {
+  if (resolvedKeywords) {
     let keywordsMeta = document.querySelector('meta[name="keywords"]')
-    if (keywordsMeta) {
-      keywordsMeta.setAttribute('content', to.meta.keywords)
+    if (!keywordsMeta) {
+      keywordsMeta = document.createElement('meta')
+      keywordsMeta.setAttribute('name', 'keywords')
+      document.head.appendChild(keywordsMeta)
     }
+    keywordsMeta.setAttribute('content', resolvedKeywords)
   }
 
   // Update OpenGraph & Twitter tags (handles both property="twitter:*" and name="twitter:*")

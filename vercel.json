@@ -22,6 +22,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/article-:slug",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

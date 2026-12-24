@@ -398,6 +398,18 @@ watchEffect(() => {
     }
     descMeta.setAttribute('content', pageDesc)
 
+    // Meta Keywords (per-post SEO keyword targeting)
+    const pageKeywords = [post.keyword, post.category, 'Architecture Lahore', 'Pakistan']
+      .filter(Boolean)
+      .join(', ')
+    let keywordsMeta = document.querySelector('meta[name="keywords"]')
+    if (!keywordsMeta) {
+      keywordsMeta = document.createElement('meta')
+      keywordsMeta.setAttribute('name', 'keywords')
+      document.head.appendChild(keywordsMeta)
+    }
+    keywordsMeta.setAttribute('content', pageKeywords)
+
     // Open Graph Tags
     const setMetaProp = (prop, content) => {
       let tag = document.querySelector(`meta[property="${prop}"]`)
