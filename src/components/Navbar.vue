@@ -216,7 +216,7 @@
             </router-link>
 
             <router-link 
-              to="/blog" 
+              to="/interior-design-blog-lahore" 
               class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
             >
@@ -352,7 +352,7 @@
       </router-link>
 
       <router-link 
-        to="/blog"
+        to="/interior-design-blog-lahore"
         @click="closeMobileMenu"
         class="flex items-center justify-between px-4 py-3 rounded-xl text-xs font-semibold uppercase tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA] hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors"
         active-class="bg-[#F9E6B3] dark:bg-white/10 text-[#20201D] dark:text-[#F9E6B3] font-bold"

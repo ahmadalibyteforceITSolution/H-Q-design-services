@@ -207,7 +207,7 @@ const sharedInternalLinkingHtml = `
         <a href="/services" style="color:#F9E6B3;text-decoration:none;">Services</a> ·
         <a href="/portfolio" style="color:#F9E6B3;text-decoration:none;">3D Portfolio</a> ·
         <a href="/tools" style="color:#F9E6B3;text-decoration:none;">Cost Calculator</a> ·
-        <a href="/blog" style="color:#F9E6B3;text-decoration:none;">Editorial Guides</a> ·
+        <a href="/interior-design-blog-lahore" style="color:#F9E6B3;text-decoration:none;">Editorial Guides</a> ·
         <a href="/contact" style="color:#5E584F;text-decoration:none;">Book Consultation</a>
       </div>
     </div>
@@ -480,7 +480,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
           <a href="/area-guides" class="hover:text-[#F9E6B3]">Area Guides</a>
           <a href="/properties" class="hover:text-[#F9E6B3]">Properties</a>
           <a href="/reviews" class="hover:text-amber-400 font-bold text-amber-300">Reviews (5.0 ★)</a>
-          <a href="/blog" class="hover:text-[#F9E6B3]">Guides</a>
+          <a href="/interior-design-blog-lahore" class="hover:text-[#F9E6B3]">Guides</a>
           <a href="/contact" class="hover:text-[#F9E6B3]">Contact</a>
         </nav>
       </div>
@@ -499,7 +499,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
         <a href="/tools">Cost Calculator</a> ·
         <a href="/area-guides">Society Bylaws</a> ·
         <a href="/reviews">Google Reviews (5.0 ★)</a> ·
-        <a href="/blog">Editorial Guides</a> ·
+        <a href="/interior-design-blog-lahore">Editorial Guides</a> ·
         <a href="/contact">Contact</a> ·
         <a href="/privacy-policy">Privacy Policy</a> ·
         <a href="/terms-of-service">Terms</a> ·
@@ -556,7 +556,7 @@ const renderSingleBlog = (b, slugOverride = null) => {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.hqdesignservices.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Architectural Guides", "item": "https://www.hqdesignservices.com/blog" },
+      { "@type": "ListItem", "position": 2, "name": "Architectural Guides", "item": "https://www.hqdesignservices.com/interior-design-blog-lahore" },
       { "@type": "ListItem", "position": 3, "name": b.title, "item": canonicalUrl }
     ]
   }
@@ -581,7 +581,7 @@ const renderSingleBlog = (b, slugOverride = null) => {
           <a href="/area-guides" class="hover:text-[#F9E6B3]">Area Guides</a>
           <a href="/properties" class="hover:text-[#F9E6B3]">Properties</a>
           <a href="/reviews" class="hover:text-amber-400 font-bold text-amber-300">Reviews (5.0 ★)</a>
-          <a href="/blog" class="hover:text-[#F9E6B3]">Guides</a>
+          <a href="/interior-design-blog-lahore" class="hover:text-[#F9E6B3]">Guides</a>
           <a href="/contact" class="hover:text-[#F9E6B3]">Contact</a>
         </nav>
       </div>
@@ -591,7 +591,7 @@ const renderSingleBlog = (b, slugOverride = null) => {
       <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500">
         <a href="/" class="hover:text-[#20201D]">Home</a>
         <span>/</span>
-        <a href="/blog" class="hover:text-[#20201D]">Architectural Guides</a>
+        <a href="/interior-design-blog-lahore" class="hover:text-[#20201D]">Architectural Guides</a>
         <span>/</span>
         <span class="text-slate-900 dark:text-white font-semibold truncate">${escapeXml(b.title)}</span>
       </nav>
@@ -636,7 +636,7 @@ const renderSingleBlog = (b, slugOverride = null) => {
         <a href="/tools">Cost Calculator</a> ·
         <a href="/area-guides">Society Bylaws</a> ·
         <a href="/reviews">Google Reviews (5.0 ★)</a> ·
-        <a href="/blog">Editorial Guides</a> ·
+        <a href="/interior-design-blog-lahore">Editorial Guides</a> ·
         <a href="/contact">Contact</a> ·
         <a href="/privacy-policy">Privacy Policy</a> ·
         <a href="/terms-of-service">Terms</a> ·

@@ -125,7 +125,7 @@ let pinXml = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
   <title>${escapeXml('3D Elevations, House Plans & Luxury Interiors - Lahore')}</title>
-  <link>${baseUrl}/blog</link>
+  <link>${baseUrl}/interior-design-blog-lahore</link>
   <description>${escapeXml('Daily 3D front elevations, 5 Marla, 10 Marla & 1 Kanal house plans, and luxury interior architecture by H&Q Design Services Lahore (0341-6887454).')}</description>
   <language>en</language>
   <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>

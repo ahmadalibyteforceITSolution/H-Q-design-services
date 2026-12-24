@@ -162,7 +162,7 @@ const routes = [
     }
   },
   {
-    path: '/blog',
+    path: '/interior-design-blog-lahore',
     name: 'Blog',
     component: Blog,
     meta: {
@@ -172,8 +172,12 @@ const routes = [
     }
   },
   {
+    path: '/blog',
+    redirect: '/interior-design-blog-lahore'
+  },
+  {
     path: '/blog/article-:slug',
-    redirect: '/blog'
+    redirect: '/interior-design-blog-lahore'
   },
   {
     path: '/blog/:slug',

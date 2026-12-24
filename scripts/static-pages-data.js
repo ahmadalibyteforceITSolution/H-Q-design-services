@@ -279,7 +279,7 @@ export const staticPagesDetailed = [
     `
   },
   {
-    route: 'blog',
+    route: 'interior-design-blog-lahore',
     title: 'Architecture, Floor Plans & Interior Design Guides',
     desc: 'Explore expert architectural guides on 5 Marla to 1 Kanal floor plans, DHA and LDA bylaws, 3D front elevations, interior design, and 2026 costs.',
     body: `

@@ -12,7 +12,7 @@ export const homePageData = {
           <a href="/tools">Cost Calculator</a>
           <a href="/keywords-directory">Design Directory</a>
           <a href="/properties">Properties</a>
-          <a href="/blog">Guides</a>
+          <a href="/interior-design-blog-lahore">Guides</a>
           <a href="/partners">Partners & Backlinks</a>
           <a href="/contact">Contact</a>
         </nav>
@@ -146,7 +146,7 @@ export const homePageData = {
             <h4 class="font-bold text-[#20201D] uppercase text-xs">Knowledge & Community</h4>
             <ul class="space-y-2 text-slate-300">
               <li><a href="/keywords-directory" class="hover:text-white font-semibold text-[#F4F1E9]">• 10-Cluster Keywords Glossary</a></li>
-              <li><a href="/blog" class="hover:text-white">• Architecture Guides (3,100+)</a></li>
+              <li><a href="/interior-design-blog-lahore" class="hover:text-white">• Architecture Guides (3,100+)</a></li>
               <li><a href="/forum" class="hover:text-white">• Home Builders Q&A Community</a></li>
               <li><a href="/partners" class="hover:text-white">• Industry Partners & Backlinks</a></li>
               <li><a href="/contact" class="hover:text-white">• Studio Address & Consultation</a></li>
@@ -172,7 +172,7 @@ export const homePageData = {
         <a href="/projects" class="hover:text-[#20201D]">Projects</a> ·
         <a href="/agents" class="hover:text-[#20201D]">Engineers & Architects</a> ·
         <a href="/forum" class="hover:text-[#20201D]">Community Forum</a> ·
-        <a href="/blog" class="hover:text-[#20201D]">Guides & Articles</a> ·
+        <a href="/interior-design-blog-lahore" class="hover:text-[#20201D]">Guides & Articles</a> ·
         <a href="/keywords-directory" class="hover:text-[#20201D]">Keywords Glossary</a> ·
         <a href="/partners" class="hover:text-[#20201D]">Partners</a> ·
         <a href="/contact" class="hover:text-[#20201D]">Contact</a> ·

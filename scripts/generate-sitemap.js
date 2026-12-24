@@ -32,7 +32,7 @@ const staticPages = [
   { url: 'projects', changefreq: 'weekly', priority: '0.85' },
   { url: 'trends', changefreq: 'weekly', priority: '0.80' },
   { url: 'agents', changefreq: 'monthly', priority: '0.80' },
-  { url: 'blog', changefreq: 'weekly', priority: '0.90' },
+  { url: 'interior-design-blog-lahore', changefreq: 'weekly', priority: '0.90' },
   { url: 'faqs', changefreq: 'monthly', priority: '0.85' },
   { url: 'case-studies', changefreq: 'monthly', priority: '0.85' },
   { url: 'privacy-policy', changefreq: 'monthly', priority: '0.7' },

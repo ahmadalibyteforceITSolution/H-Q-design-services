@@ -22,8 +22,13 @@
       "permanent": true
     },
     {
+      "source": "/blog",
+      "destination": "/interior-design-blog-lahore",
+      "permanent": true
+    },
+    {
       "source": "/blog/article-:slug",
-      "destination": "/blog",
+      "destination": "/interior-design-blog-lahore",
       "permanent": true
     },
     {

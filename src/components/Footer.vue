@@ -82,7 +82,7 @@
               <router-link to="/about" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Studio</router-link>
             </li>
             <li>
-              <router-link to="/blog" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Journal</router-link>
+              <router-link to="/interior-design-blog-lahore" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Journal</router-link>
             </li>
             <li>
               <router-link to="/contact" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Contact</router-link>

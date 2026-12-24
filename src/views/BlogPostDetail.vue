@@ -4,7 +4,7 @@
     <!-- Centered Editorial Article Header (sadesigns.com.pk/blog/<slug> style) -->
     <header class="mx-auto max-w-3xl px-4 sm:px-6 pt-16 md:pt-24 pb-10 text-center">
       <router-link
-        to="/blog"
+        to="/interior-design-blog-lahore"
         class="mb-8 inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.2em] text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
       >
         <i class="fa-solid fa-arrow-left text-[10px]"></i>
@@ -171,7 +171,7 @@
         </div>
 
         <router-link
-          to="/blog"
+          to="/interior-design-blog-lahore"
           class="inline-flex items-center gap-2 border-b border-transparent pb-0.5 text-xs font-medium uppercase tracking-[0.18em] text-[#20201D] dark:text-[#F6F2EA] transition-colors hover:border-[#20201D] dark:hover:border-[#F9E6B3]"
         >
           <span>← All articles</span>
@@ -188,7 +188,7 @@
             Keep reading
           </h2>
           <router-link
-            to="/blog"
+            to="/interior-design-blog-lahore"
             class="border-b border-[#20201D] dark:border-[#F9E6B3] pb-1 text-xs font-medium uppercase tracking-[0.18em] text-[#20201D] dark:text-[#F6F2EA] transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]"
           >
             All articles →

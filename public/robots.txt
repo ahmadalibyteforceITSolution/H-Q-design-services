@@ -3,7 +3,7 @@
 
 User-agent: *
 Allow: /
-Allow: /blog/
+Allow: /interior-design-blog-lahore
 Allow: /services
 Allow: /portfolio
 Allow: /area-guides

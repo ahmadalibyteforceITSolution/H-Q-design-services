@@ -29,7 +29,7 @@
           Our Services
         </router-link>
         <router-link
-          to="/blog"
+          to="/interior-design-blog-lahore"
           class="px-5 py-3 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 border border-[#E2D8C5] dark:border-white/10 text-xs font-bold uppercase tracking-wider transition-colors"
         >
           Editorial Guides
