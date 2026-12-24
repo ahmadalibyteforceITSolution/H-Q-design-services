@@ -19,7 +19,7 @@
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
         <router-link
-          to="/services"
+          to="/design-services"
           class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5]/80 dark:border-white/10 hover:border-[#F9E6B3] transition-all space-y-2 group"
         >
           <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]">
@@ -32,7 +32,7 @@
         </router-link>
 
         <router-link
-          to="/portfolio"
+          to="/design-services-portfolio"
           class="p-5 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5]/80 dark:border-white/10 hover:border-[#F9E6B3] transition-all space-y-2 group"
         >
           <div class="flex items-center gap-2.5 font-extrabold text-slate-900 dark:text-white group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]">

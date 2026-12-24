@@ -103,7 +103,7 @@
 
         <div class="flex flex-wrap items-center gap-3 shrink-0">
           <router-link
-            to="/portfolio"
+            to="/design-services-portfolio"
             class="tecture-btn-gold inline-flex items-center gap-2 rounded-full px-6 py-3 text-xs"
           >
             <span>Explore portfolio</span>

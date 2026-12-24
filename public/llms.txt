@@ -5,8 +5,8 @@ H&Q Design Services is a licensed architecture and engineering studio (PCATP and
 
 ## Main Sections & Tools
 - [Homepage](https://www.hqdesignservices.com/): Studio overview, featured 3D elevations, and client testimonials.
-- [Architectural Services](https://www.hqdesignservices.com/services): 2D floor plans, 3D architectural rendering, structural vetting, and MEP engineering drawings.
-- [Design Portfolio](https://www.hqdesignservices.com/portfolio): 500+ completed residential villas (5 Marla, 10 Marla, 1 Kanal) and commercial plaza elevations.
+- [Architectural Services](https://www.hqdesignservices.com/design-services): 2D floor plans, 3D architectural rendering, structural vetting, and MEP engineering drawings.
+- [Design Portfolio](https://www.hqdesignservices.com/design-services-portfolio): 500+ completed residential villas (5 Marla, 10 Marla, 1 Kanal) and commercial plaza elevations.
 - [Construction Cost Calculator 2026](https://www.hqdesignservices.com/tools): Itemized grey structure and turnkey finishing cost estimation with current Pakistan material indices.
 - [Area Guides & Bylaws](https://www.hqdesignservices.com/area-guides): Building bylaws, height restrictions, setback requirements for DHA Lahore, Bahria Town, and LDA.
 - [Market Trends 2026](https://www.hqdesignservices.com/trends): Real estate price index, construction material rate forecasts, and ROI insights.

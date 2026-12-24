@@ -93,7 +93,7 @@
           <span>·</span>
           <router-link to="/about" class="text-[#20201D] hover:underline">About Studio</router-link>
           <span>·</span>
-          <router-link to="/services" class="text-[#20201D] hover:underline">Design Services</router-link>
+          <router-link to="/design-services" class="text-[#20201D] hover:underline">Design Services</router-link>
           <span>·</span>
           <router-link to="/contact" class="text-[#20201D] hover:underline">Contact Desk</router-link>
         </div>

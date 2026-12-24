@@ -75,7 +75,7 @@
               Inquire Service →
             </button>
             <router-link
-              to="/portfolio"
+              to="/design-services-portfolio"
               class="border-b border-transparent pb-1 text-xs font-medium uppercase tracking-[0.18em] text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#6B655C] hover:text-[#20201D] dark:hover:text-[#F6F2EA]"
             >
               View portfolio →
@@ -185,7 +185,7 @@ const fullServices = ref([
     title: 'Architectural Planning & Municipal Approvals',
     icon: 'fa-solid fa-compass-drafting',
     image: '/images/portfolio/NAHD.webp',
-    desc: 'Complete architectural layout design for <a href="/5-marla-house-construction-cost-lahore-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">5 Marla</a>, <a href="/10-marla-modern-house-floor-plan-design-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">10 Marla</a>, <a href="/1-kanal-luxury-villa-architecture-elevation-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">1 Kanal</a>, and <a href="/portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">2 Kanal</a> villas, including submission drawings compliant with <a href="/area-guides?society=dha-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">DHA Lahore</a>, <a href="/lda-lahore-house-map-approval-guide-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">LDA</a>, and <a href="/area-guides?society=bahria-town-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">Bahria Town</a> bylaws.',
+    desc: 'Complete architectural layout design for <a href="/5-marla-house-construction-cost-lahore-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">5 Marla</a>, <a href="/10-marla-modern-house-floor-plan-design-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">10 Marla</a>, <a href="/1-kanal-luxury-villa-architecture-elevation-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">1 Kanal</a>, and <a href="/design-services-portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">2 Kanal</a> villas, including submission drawings compliant with <a href="/area-guides?society=dha-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">DHA Lahore</a>, <a href="/lda-lahore-house-map-approval-guide-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">LDA</a>, and <a href="/area-guides?society=bahria-town-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">Bahria Town</a> bylaws.',
     timeframe: '2-3 Weeks',
     deliverables: ['2D Floor Plans & Sections', 'Front Elevation Design', 'Structural Calculations', 'DHA Submission Files']
   },
@@ -194,7 +194,7 @@ const fullServices = ref([
     title: 'Luxury Residential Interior Design',
     icon: 'fa-solid fa-couch',
     image: '/images/portfolio/interior_render_04.webp',
-    desc: 'Custom interior design concepts for living rooms, master bedrooms, kitchens, and dining spaces with curated lighting schemes, Italian marble selections, and bespoke joinery. Explore our <a href="/living-room-double-height-foyer-interior-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">interior designer services</a> and <a href="/portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">portfolio</a>.',
+    desc: 'Custom interior design concepts for living rooms, master bedrooms, kitchens, and dining spaces with curated lighting schemes, Italian marble selections, and bespoke joinery. Explore our <a href="/living-room-double-height-foyer-interior-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">interior designer services</a> and <a href="/design-services-portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">portfolio</a>.',
     timeframe: '3-4 Weeks',
     deliverables: ['3D Interior Renderings', 'Lighting & Ceiling Layout', 'Custom Wall Paneling', 'Furniture Specification']
   },

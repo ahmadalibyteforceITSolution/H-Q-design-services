@@ -133,8 +133,8 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
           <a href="/" class="hq-brand">H&amp;Q Design &amp; Studio</a>
           <nav class="hq-nav">
             <a href="/">Home</a>
-            <a href="/services">Services</a>
-            <a href="/portfolio">Portfolio</a>
+            <a href="/design-services">Services</a>
+            <a href="/design-services-portfolio">Portfolio</a>
             <a href="/tools">Calculator</a>
             <a href="/properties">Properties</a>
             <a href="/contact">Contact</a>
@@ -159,7 +159,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
               Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver visionary architectural design, luxury interior design, and 3D house design for 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal villas with LDA and DHA approved submission drawings.
             </p>
             <div class="hq-hero-ctas">
-              <a href="/portfolio" class="hq-btn-primary">Explore Our Work</a>
+              <a href="/design-services-portfolio" class="hq-btn-primary">Explore Our Work</a>
               <a href="/contact" class="hq-btn-ghost">Book Free Consultation</a>
             </div>
           </div>
@@ -200,9 +200,9 @@ const sharedInternalLinkingHtml = `
 <p>H&amp;Q Design Services (HANDQ) is a PCATP-registered architectural studio and PEC-affiliated structural engineering firm serving homeowners, real estate investors, and commercial developers across DHA Lahore, Bahria Town Lahore, Park View City, Gulberg, Model Town, Islamabad, and overseas Pakistani clients in the UAE, Saudi Arabia, UK, USA, and Canada.</p>
 <p>Our full-scope residential and commercial packages cover 5 Marla (25x45), 10 Marla (35x65), 1 Kanal (50x90), and 2 Kanal luxury house floor plans, 4K photorealistic 3D front elevations, DHA and LDA municipal submission drawings, structural framing and MEP working sets, bespoke residential and corporate interior design, and transparent turnkey construction management with itemized Bills of Quantities (BOQ).</p>
 <nav aria-label="Studio Resources">
-<a href="/services">Architectural &amp; Interior Services</a> ·
+<a href="/design-services">Architectural &amp; Interior Services</a> ·
 <a href="/work-with-us/full-service">Full-Service Architecture</a> ·
-<a href="/portfolio">3D Front Elevation &amp; Villa Portfolio</a> ·
+<a href="/design-services-portfolio">3D Front Elevation &amp; Villa Portfolio</a> ·
 <a href="/case-studies">Villa Case Studies</a> ·
 <a href="/tools">2026 House Construction Cost Calculator</a> ·
 <a href="/interior-design-blog-lahore">Lahore Interior &amp; Architecture Blog</a> ·
@@ -232,7 +232,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
       "telephone": ["+923416887454"]
     }
     extraHeadHtml = `<script type="application/ld+json">${JSON.stringify(reviewsSchema)}</script>`
-  } else if (p.route === 'services') {
+  } else if (p.route === 'design-services') {
     const servicesSchema = {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -480,8 +480,8 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
         <a href="/" class="text-xl font-extrabold text-[#20201D]">H&Q Design Services</a>
         <nav class="flex flex-wrap gap-4 text-xs font-semibold">
           <a href="/about" class="hover:text-[#F9E6B3]">About</a>
-          <a href="/services" class="hover:text-[#F9E6B3]">Services</a>
-          <a href="/portfolio" class="hover:text-[#F9E6B3]">Portfolio</a>
+          <a href="/design-services" class="hover:text-[#F9E6B3]">Services</a>
+          <a href="/design-services-portfolio" class="hover:text-[#F9E6B3]">Portfolio</a>
           <a href="/tools" class="hover:text-[#F9E6B3]">Cost Calculator</a>
           <a href="/area-guides" class="hover:text-[#F9E6B3]">Area Guides</a>
           <a href="/properties" class="hover:text-[#F9E6B3]">Properties</a>
@@ -500,8 +500,8 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
       <div class="flex justify-center gap-4 text-slate-300 flex-wrap">
         <a href="/">Home</a> ·
         <a href="/about">About Studio</a> ·
-        <a href="/services">Services</a> ·
-        <a href="/portfolio">3D Portfolio</a> ·
+        <a href="/design-services">Services</a> ·
+        <a href="/design-services-portfolio">3D Portfolio</a> ·
         <a href="/tools">Cost Calculator</a> ·
         <a href="/area-guides">Society Bylaws</a> ·
         <a href="/reviews">Google Reviews (5.0 ★)</a> ·
@@ -589,8 +589,8 @@ const renderSingleBlog = (b, slugOverride = null) => {
         <a href="/" class="text-xl font-extrabold text-[#20201D]">H&Q Design Services</a>
         <nav class="flex flex-wrap gap-4 text-xs font-semibold">
           <a href="/about" class="hover:text-[#F9E6B3]">About</a>
-          <a href="/services" class="hover:text-[#F9E6B3]">Services</a>
-          <a href="/portfolio" class="hover:text-[#F9E6B3]">Portfolio</a>
+          <a href="/design-services" class="hover:text-[#F9E6B3]">Services</a>
+          <a href="/design-services-portfolio" class="hover:text-[#F9E6B3]">Portfolio</a>
           <a href="/tools" class="hover:text-[#F9E6B3]">Cost Calculator</a>
           <a href="/area-guides" class="hover:text-[#F9E6B3]">Area Guides</a>
           <a href="/properties" class="hover:text-[#F9E6B3]">Properties</a>
@@ -646,8 +646,8 @@ const renderSingleBlog = (b, slugOverride = null) => {
       <div class="flex justify-center gap-4 text-slate-300 flex-wrap">
         <a href="/">Home</a> ·
         <a href="/about">About Studio</a> ·
-        <a href="/services">Services</a> ·
-        <a href="/portfolio">3D Portfolio</a> ·
+        <a href="/design-services">Services</a> ·
+        <a href="/design-services-portfolio">3D Portfolio</a> ·
         <a href="/tools">Cost Calculator</a> ·
         <a href="/area-guides">Society Bylaws</a> ·
         <a href="/reviews">Google Reviews (5.0 ★)</a> ·

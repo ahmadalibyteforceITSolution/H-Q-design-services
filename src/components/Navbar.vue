@@ -100,7 +100,7 @@
           <nav class="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-8 text-[11px] xl:text-xs font-medium text-[#20201D] dark:text-[#F6F2EA] uppercase tracking-[0.16em] shrink-0 whitespace-nowrap">
             
             <router-link 
-              to="/portfolio" 
+              to="/design-services-portfolio" 
               class="hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors py-2 relative group whitespace-nowrap"
               active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
             >
@@ -111,7 +111,7 @@
             <!-- SERVICES DROPDOWN -->
             <div class="relative group py-2 whitespace-nowrap">
               <router-link 
-                to="/services" 
+                to="/design-services" 
                 class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors uppercase cursor-pointer whitespace-nowrap"
                 active-class="text-[#20201D] dark:text-[#F9E6B3] font-bold"
               >
@@ -119,35 +119,35 @@
               </router-link>
 
               <div class="absolute left-0 top-full hidden group-hover:block w-72 bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] rounded-2xl shadow-2xl py-3 border border-[#E2D8C5] dark:border-white/10 z-50 text-xs normal-case tracking-normal">
-                <router-link to="/services#arch" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
+                <router-link to="/design-services#arch" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-compass-drafting text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
                   <div>
                     <span class="block">Architectural Floor Planning</span>
                     <span class="text-[10px] text-[#6B655C] dark:text-[#F6F2EA]/70 block font-normal">2D Blueprints, Sections, DHA Submissions</span>
                   </div>
                 </router-link>
-                <router-link to="/services#interior" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
+                <router-link to="/design-services#interior" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-couch text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
                   <div>
                     <span class="block">Luxury Interior Architecture</span>
                     <span class="text-[10px] text-[#6B655C] dark:text-[#F6F2EA]/70 block font-normal">Italian Marble, False Ceilings, Bespoke Woodwork</span>
                   </div>
                 </router-link>
-                <router-link to="/services#commercial" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
+                <router-link to="/design-services#commercial" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-building text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
                   <div>
                     <span class="block">Commercial &amp; Office Design</span>
                     <span class="text-[10px] text-[#6B655C] dark:text-[#F6F2EA]/70 block font-normal">Glass Plazas, Retail Showrooms, Fitouts</span>
                   </div>
                 </router-link>
-                <router-link to="/services#3d-render" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
+                <router-link to="/design-services#3d-render" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-cube text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
                   <div>
                     <span class="block">4K 3D Elevations &amp; VR</span>
                     <span class="text-[10px] text-[#6B655C] dark:text-[#F6F2EA]/70 block font-normal">Photorealistic Lumion Exteriors &amp; Walkthroughs</span>
                   </div>
                 </router-link>
-                <router-link to="/services#renovation" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
+                <router-link to="/design-services#renovation" class="block px-4 py-2.5 hover:bg-[#F9E6B3] dark:hover:bg-white/5 hover:text-[#20201D] dark:hover:text-[#F9E6B3] font-bold flex items-center gap-3">
                   <i class="fa-solid fa-hammer text-[#5E584F] dark:text-[#F9E6B3] w-4 text-center"></i>
                   <div>
                     <span class="block">Complete House Renovation</span>
@@ -266,7 +266,7 @@
       class="lg:hidden bg-white dark:bg-[#20201D] text-[#20201D] dark:text-[#F6F2EA] px-4 pt-4 pb-6 space-y-1.5 shadow-2xl border-t border-[#E2D8C5] dark:border-white/10 max-h-[85vh] overflow-y-auto"
     >
       <router-link 
-        to="/portfolio"
+        to="/design-services-portfolio"
         @click="closeMobileMenu"
         class="flex items-center justify-between px-4 py-3 rounded-xl text-xs font-semibold uppercase tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA] hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors"
         active-class="bg-[#F9E6B3] dark:bg-white/10 text-[#20201D] dark:text-[#F9E6B3] font-bold"
@@ -279,7 +279,7 @@
       <div>
         <div class="flex items-center justify-between rounded-xl hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
           <router-link 
-            to="/services"
+            to="/design-services"
             @click="closeMobileMenu"
             class="flex-1 px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#20201D] dark:text-[#F6F2EA]"
             active-class="text-[#9C7A4C] dark:text-[#F9E6B3] font-bold"
@@ -458,11 +458,11 @@ const selectLang = (langCode) => {
 }
 
 const mobileServiceSubLinks = [
-  { name: 'Architectural Floor Planning', path: '/services#arch' },
-  { name: 'Luxury Interior Architecture', path: '/services#interior' },
-  { name: 'Commercial & Office Design', path: '/services#commercial' },
-  { name: '4K 3D Elevations & VR', path: '/services#3d-render' },
-  { name: 'Complete House Renovation', path: '/services#renovation' }
+  { name: 'Architectural Floor Planning', path: '/design-services#arch' },
+  { name: 'Luxury Interior Architecture', path: '/design-services#interior' },
+  { name: 'Commercial & Office Design', path: '/design-services#commercial' },
+  { name: '4K 3D Elevations & VR', path: '/design-services#3d-render' },
+  { name: 'Complete House Renovation', path: '/design-services#renovation' }
 ]
 
 const mobileWorkWithUsSubLinks = [

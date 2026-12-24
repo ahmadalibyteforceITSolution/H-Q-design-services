@@ -79,7 +79,7 @@
             <!-- Minimal Editorial Hero CTA + Inline Google Rating -->
             <div class="gsap-hero-ctas flex flex-wrap items-center gap-6 pt-3">
               <router-link
-                to="/portfolio"
+                to="/design-services-portfolio"
                 class="px-8 py-4 rounded-full bg-[#F6F2EA] hover:bg-[#F9E6B3] text-[#20201D] text-xs font-medium tracking-[0.16em] uppercase transition-all duration-300 shadow-lg hover:-translate-y-0.5 whitespace-nowrap"
               >
                 EXPLORE OUR WORK
@@ -517,7 +517,7 @@
           </div>
 
           <p class="text-slate-700 dark:text-slate-300 text-xs sm:text-sm leading-relaxed">
-            <strong class="text-slate-900 dark:text-white"><router-link to="/about" class="underline hover:text-[#F9E6B3]">H&amp;Q Design Services (HANDQ)</router-link></strong> is an award-winning <router-link to="/services" class="underline font-semibold hover:text-[#F9E6B3]">architecture and luxury interior design firm</router-link> headquartered in Lahore, Pakistan. We guide private clients, developers, and corporate institutions through full-scope architectural design, <router-link to="/area-guides?society=dha-lahore" class="underline font-semibold hover:text-[#F9E6B3]">municipal drawing approvals</router-link>, photorealistic <router-link to="/portfolio" class="underline font-semibold hover:text-[#F9E6B3]">4K 3D visualization</router-link>, and <router-link to="/tools?tab=cost-calc" class="underline font-semibold hover:text-[#F9E6B3]">turnkey construction management</router-link>.
+            <strong class="text-slate-900 dark:text-white"><router-link to="/about" class="underline hover:text-[#F9E6B3]">H&amp;Q Design Services (HANDQ)</router-link></strong> is an award-winning <router-link to="/design-services" class="underline font-semibold hover:text-[#F9E6B3]">architecture and luxury interior design firm</router-link> headquartered in Lahore, Pakistan. We guide private clients, developers, and corporate institutions through full-scope architectural design, <router-link to="/area-guides?society=dha-lahore" class="underline font-semibold hover:text-[#F9E6B3]">municipal drawing approvals</router-link>, photorealistic <router-link to="/design-services-portfolio" class="underline font-semibold hover:text-[#F9E6B3]">4K 3D visualization</router-link>, and <router-link to="/tools?tab=cost-calc" class="underline font-semibold hover:text-[#F9E6B3]">turnkey construction management</router-link>.
           </p>
 
           <!-- 4 Pillars of Our Service Excellence -->
@@ -591,7 +591,7 @@
             Our Architectural &amp; Interior Design Capabilities
           </h2>
         </div>
-        <router-link to="/services" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1.5 shrink-0">
+        <router-link to="/design-services" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1.5 shrink-0">
           <span>View Detailed Deliverables &amp; Pricing</span>
           <i class="fa-solid fa-arrow-right text-[10px]"></i>
         </router-link>
@@ -612,7 +612,7 @@
               Architectural Floor Planning
             </h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Complete layout planning for <router-link to="/5-marla-house-construction-cost-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">5 Marla</router-link>, <router-link to="/10-marla-modern-house-floor-plan-design-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">10 Marla</router-link>, <router-link to="/1-kanal-luxury-villa-architecture-elevation-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">1 Kanal</router-link>, and <router-link to="/portfolio" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">2 Kanal</router-link> residences. Includes 2D working floor plans, structural framing calculations, cross-sections, and certified submission files for <router-link to="/area-guides?society=dha-lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">DHA</router-link>, <router-link to="/lda-lahore-house-map-approval-guide-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">LDA</router-link>, and <router-link to="/area-guides?society=bahria-town-lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">Bahria Town</router-link> approvals.
+              Complete layout planning for <router-link to="/5-marla-house-construction-cost-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">5 Marla</router-link>, <router-link to="/10-marla-modern-house-floor-plan-design-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">10 Marla</router-link>, <router-link to="/1-kanal-luxury-villa-architecture-elevation-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">1 Kanal</router-link>, and <router-link to="/design-services-portfolio" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">2 Kanal</router-link> residences. Includes 2D working floor plans, structural framing calculations, cross-sections, and certified submission files for <router-link to="/area-guides?society=dha-lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">DHA</router-link>, <router-link to="/lda-lahore-house-map-approval-guide-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">LDA</router-link>, and <router-link to="/area-guides?society=bahria-town-lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">Bahria Town</router-link> approvals.
             </p>
             <div class="space-y-1.5 pt-1 text-xs text-slate-700 dark:text-slate-300">
               <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#F9E6B3]"></i> 2D Blueprints &amp; Section Cuts</div>
@@ -640,7 +640,7 @@
               Luxury Interior Architecture
             </h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Bespoke <router-link to="/living-room-double-height-foyer-interior-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">luxury interior architecture</router-link> for living lounges, executive drawing rooms, master bed suites, and kitchens. Curated Italian bookmatched Calacatta marble, fluted timber acoustic wall panels, false ceiling lighting layouts, and custom joinery showcased in our <router-link to="/portfolio" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">portfolio</router-link>.
+              Bespoke <router-link to="/living-room-double-height-foyer-interior-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">luxury interior architecture</router-link> for living lounges, executive drawing rooms, master bed suites, and kitchens. Curated Italian bookmatched Calacatta marble, fluted timber acoustic wall panels, false ceiling lighting layouts, and custom joinery showcased in our <router-link to="/design-services-portfolio" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">portfolio</router-link>.
             </p>
             <div class="space-y-1.5 pt-1 text-xs text-slate-700 dark:text-slate-300">
               <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#F9E6B3]"></i> 3D Photorealistic Interior Views</div>
@@ -796,7 +796,7 @@
               <i class="fa-solid fa-compass-drafting"></i>
             </div>
             <h3 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">2D Planning &amp; 3D Elevation</h3>
-            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">Developing optimized 2D floor plans, spatial zoning, and photorealistic <router-link to="/portfolio" class="underline hover:text-[#F9E6B3] font-semibold">4K 3D exterior &amp; interior renderings</router-link>.</p>
+            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">Developing optimized 2D floor plans, spatial zoning, and photorealistic <router-link to="/design-services-portfolio" class="underline hover:text-[#F9E6B3] font-semibold">4K 3D exterior &amp; interior renderings</router-link>.</p>
           </div>
 
           <div class="gsap-workflow-step p-6 sm:p-7 rounded-xl tecture-card space-y-3 group">
@@ -812,7 +812,7 @@
               <i class="fa-solid fa-key"></i>
             </div>
             <h3 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Execution &amp; Handover</h3>
-            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">Rigorous <router-link to="/services" class="underline hover:text-[#F9E6B3] font-semibold">turnkey construction execution</router-link> with daily engineer supervision and milestone-based transparent delivery.</p>
+            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">Rigorous <router-link to="/design-services" class="underline hover:text-[#F9E6B3] font-semibold">turnkey construction execution</router-link> with daily engineer supervision and milestone-based transparent delivery.</p>
           </div>
 
         </div>
@@ -935,7 +935,7 @@
             Featured Architectural Landmarks &amp; Luxury Interiors
           </h2>
         </div>
-        <router-link to="/portfolio" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1.5 shrink-0">
+        <router-link to="/design-services-portfolio" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1.5 shrink-0">
           <span>View All Completed Works</span>
           <i class="fa-solid fa-arrow-right text-[10px]"></i>
         </router-link>
@@ -944,7 +944,7 @@
       <!-- Portfolio Grid (Borderless Editorial Gallery) -->
       <div class="grid grid-cols-1 gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
         
-        <router-link to="/portfolio" class="group block cursor-pointer sa-portfolio-card">
+        <router-link to="/design-services-portfolio" class="group block cursor-pointer sa-portfolio-card">
           <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
             <img src="/images/portfolio/ATTIBI.webp" alt="Modern 10 Marla Luxury Villa Elevation" width="1400" height="998" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
@@ -963,7 +963,7 @@
           </div>
         </router-link>
 
-        <router-link to="/portfolio" class="group block cursor-pointer sa-portfolio-card">
+        <router-link to="/design-services-portfolio" class="group block cursor-pointer sa-portfolio-card">
           <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
             <img src="/images/portfolio/interior_render_08.webp" alt="Executive Club Lounge & Cigar Salon" width="1000" height="645" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
@@ -982,7 +982,7 @@
           </div>
         </router-link>
 
-        <router-link to="/portfolio" class="group block cursor-pointer sa-portfolio-card">
+        <router-link to="/design-services-portfolio" class="group block cursor-pointer sa-portfolio-card">
           <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
             <img src="/images/portfolio/interior_render_04.webp" alt="Grand Master Bedroom Suite" width="1400" height="881" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>

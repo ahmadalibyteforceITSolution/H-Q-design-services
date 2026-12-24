@@ -324,7 +324,7 @@ export const keywordClusterMap = [
     name: 'Interior Design',
     icon: 'fa-solid fa-couch',
     intent: 'Commercial / Transactional',
-    targetPage: '/services',
+    targetPage: '/design-services',
     targetPageLabel: 'Interior Design Services',
     description: 'Bespoke residential, luxury, and commercial interior styling across Lahore & Pakistan.',
     keywords: [
@@ -344,7 +344,7 @@ export const keywordClusterMap = [
     name: 'Architecture & Planning',
     icon: 'fa-solid fa-landmark',
     intent: 'Commercial / High Intent',
-    targetPage: '/services',
+    targetPage: '/design-services',
     targetPageLabel: 'Architectural Planning',
     description: 'PCATP & PEC compliant architectural blueprints, building bylaws, and structural consultancy.',
     keywords: [
@@ -362,7 +362,7 @@ export const keywordClusterMap = [
     name: 'House & Home Design',
     icon: 'fa-solid fa-house-chimney',
     intent: 'Commercial / Informational',
-    targetPage: '/portfolio',
+    targetPage: '/design-services-portfolio',
     targetPageLabel: 'Villa Elevations & Plans',
     description: 'Floor plans, elevations, and layout designs tailored for 5 Marla, 10 Marla, and 1 Kanal homes.',
     keywords: [
@@ -379,7 +379,7 @@ export const keywordClusterMap = [
     name: '3D Visualization & VR',
     icon: 'fa-solid fa-cube',
     intent: 'Commercial / Design Intent',
-    targetPage: '/portfolio',
+    targetPage: '/design-services-portfolio',
     targetPageLabel: '3D Renderings & Walkthroughs',
     description: '4K photorealistic architectural 3D elevations, interior renderings, and Lumion video walkthroughs.',
     keywords: [
@@ -395,7 +395,7 @@ export const keywordClusterMap = [
     name: 'Commercial Architecture & Interiors',
     icon: 'fa-solid fa-building',
     intent: 'B2B / Commercial',
-    targetPage: '/services',
+    targetPage: '/design-services',
     targetPageLabel: 'Commercial Fitouts',
     description: 'Corporate office architecture, retail shops, showrooms, cafes, and restaurant spaces.',
     keywords: [
@@ -411,7 +411,7 @@ export const keywordClusterMap = [
     name: 'Renovation & Remodeling',
     icon: 'fa-solid fa-hammer',
     intent: 'High Intent / Renovation',
-    targetPage: '/services',
+    targetPage: '/design-services',
     targetPageLabel: 'Turnkey Renovation',
     description: 'Complete home remodeling, facade modernization, kitchen and bathroom renovations.',
     keywords: [

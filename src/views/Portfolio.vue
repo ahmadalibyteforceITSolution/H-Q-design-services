@@ -134,7 +134,7 @@
             <i class="fa-solid fa-calculator"></i>
             <span>Calculate Cost</span>
           </router-link>
-          <router-link to="/services" class="px-5 py-3 rounded-full tecture-btn-outline flex items-center gap-2">
+          <router-link to="/design-services" class="px-5 py-3 rounded-full tecture-btn-outline flex items-center gap-2">
             <i class="fa-solid fa-compass-drafting text-[#F9E6B3]"></i>
             <span>All Services</span>
           </router-link>

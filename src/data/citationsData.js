@@ -1060,7 +1060,7 @@ export const highAuthorityContentBacklinks = [
     da: 64,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/services#arch',
+    internalPath: '/design-services#arch',
     context: 'Reinforced concrete foundations and seismic Zone 2B frame calculations are vetted under PEC structural engineering codes.'
   },
   {
@@ -1137,7 +1137,7 @@ export const highAuthorityContentBacklinks = [
     da: 82,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/services#commercial',
+    internalPath: '/design-services#commercial',
     context: 'Multi-story commercial plazas and corporate offices incorporate IBC fire-rated stairwells and emergency egress engineering.'
   },
 
@@ -1161,7 +1161,7 @@ export const highAuthorityContentBacklinks = [
     da: 88,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/portfolio',
+    internalPath: '/design-services-portfolio',
     context: 'Clean geometric proportions and indoor-outdoor courtyard transitions echo international benchmarks curated by Dezeen.'
   },
   {
@@ -1216,7 +1216,7 @@ export const highAuthorityContentBacklinks = [
     da: 85,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/services',
+    internalPath: '/design-services',
     context: 'Passive solar orientation and heat-deflecting facade shading reduce summer cooling loads across Punjab residences.'
   },
   {
@@ -1284,7 +1284,7 @@ export const highAuthorityContentBacklinks = [
     da: 94,
     spamScore: '0%',
     cluster: '3D Visualization & BIM',
-    internalPath: '/services#arch',
+    internalPath: '/design-services#arch',
     context: 'All working drawings, electrical/plumbing MEP sheets, and clash-free structural schedules are engineered in Autodesk CAD & BIM.'
   },
   {
@@ -1295,7 +1295,7 @@ export const highAuthorityContentBacklinks = [
     da: 85,
     spamScore: '0%',
     cluster: '3D Visualization & BIM',
-    internalPath: '/portfolio',
+    internalPath: '/design-services-portfolio',
     context: 'Millimeter-accurate 3D massing models allow clients to inspect room proportions and sightlines before construction begins.'
   },
   {
@@ -1317,7 +1317,7 @@ export const highAuthorityContentBacklinks = [
     da: 76,
     spamScore: '0%',
     cluster: '3D Visualization & BIM',
-    internalPath: '/services#3d-render',
+    internalPath: '/design-services#3d-render',
     context: 'Physically accurate raytraced reflections on Italian Statuario marble, fluted wall panels, and warm cove ceilings.'
   },
   {
@@ -1328,7 +1328,7 @@ export const highAuthorityContentBacklinks = [
     da: 91,
     spamScore: '0%',
     cluster: '3D Visualization & BIM',
-    internalPath: '/services#3d-render',
+    internalPath: '/design-services#3d-render',
     context: 'Overseas Pakistani clients walk through every bedroom, double-height lounge, and rooftop terrace in interactive real-time VR.'
   },
   {
@@ -1339,7 +1339,7 @@ export const highAuthorityContentBacklinks = [
     da: 93,
     spamScore: '0%',
     cluster: '3D Visualization & BIM',
-    internalPath: '/portfolio',
+    internalPath: '/design-services-portfolio',
     context: 'Curated 4K architectural visualization case studies demonstrating day-to-night material accuracy.'
   },
   {
@@ -1350,7 +1350,7 @@ export const highAuthorityContentBacklinks = [
     da: 92,
     spamScore: '0%',
     cluster: '3D Visualization & BIM',
-    internalPath: '/services#interior',
+    internalPath: '/design-services#interior',
     context: 'Modern minimalist palettes, recessed magnetic tracks, and warm wood textures benchmarked against top design showcases.'
   },
 
@@ -1374,7 +1374,7 @@ export const highAuthorityContentBacklinks = [
     da: 86,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#interior',
+    internalPath: '/design-services#interior',
     context: 'Curated Italian marble book-matching, brass inlay trims, and designer soft furnishings for DHA & Gulberg villas.'
   },
   {
@@ -1385,7 +1385,7 @@ export const highAuthorityContentBacklinks = [
     da: 85,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#commercial',
+    internalPath: '/design-services#commercial',
     context: 'Executive boardrooms, boutique retail showrooms, and modern cafe fitouts across Gulberg and MM Alam Road.'
   },
   {
@@ -1396,7 +1396,7 @@ export const highAuthorityContentBacklinks = [
     da: 71,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#commercial',
+    internalPath: '/design-services#commercial',
     context: 'High-impact customer flow planning, acoustic baffles, and brand-aligned retail environments.'
   },
   {
@@ -1418,7 +1418,7 @@ export const highAuthorityContentBacklinks = [
     da: 83,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#interior',
+    internalPath: '/design-services#interior',
     context: 'Wall-hung rimless water closets, quartz countertops, and brushed gold brassware elevate residential resale value.'
   },
   {
@@ -1429,7 +1429,7 @@ export const highAuthorityContentBacklinks = [
     da: 72,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#interior',
+    internalPath: '/design-services#interior',
     context: 'Ergonomic sanitary ergonomics and matte ceramic finishes ideal for contemporary 5 Marla and 10 Marla homes.'
   },
   {
@@ -1440,7 +1440,7 @@ export const highAuthorityContentBacklinks = [
     da: 92,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#interior',
+    internalPath: '/design-services#interior',
     context: 'Glare-free 3000K-4000K CRI-90+ magnetic track lights and architectural facade uplighters enhance interior depth.'
   },
   {
@@ -1451,7 +1451,7 @@ export const highAuthorityContentBacklinks = [
     da: 90,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#interior',
+    internalPath: '/design-services#interior',
     context: 'App-controlled mood lighting, smart DB breakers, and motorized curtains integrated into modern DHA smart homes.'
   },
   {
@@ -1462,7 +1462,7 @@ export const highAuthorityContentBacklinks = [
     da: 80,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#commercial',
+    internalPath: '/design-services#commercial',
     context: 'Insulated Low-E double glazing blocks up to 65% of Lahore summer solar heat while silencing urban road noise.'
   },
   {
@@ -1473,7 +1473,7 @@ export const highAuthorityContentBacklinks = [
     da: 70,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#interior',
+    internalPath: '/design-services#interior',
     context: 'Italian show kitchens feature high-moisture HDF carcasses fitted with lifetime-rated Blum hinges and tandem box channels.'
   },
   {
@@ -1484,7 +1484,7 @@ export const highAuthorityContentBacklinks = [
     da: 74,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/services#interior',
+    internalPath: '/design-services#interior',
     context: 'Seamless 80x160cm and 120x240cm porcelain slabs create expansive, grout-minimal luxury living rooms and foyers.'
   },
 
@@ -1508,7 +1508,7 @@ export const highAuthorityContentBacklinks = [
     da: 76,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/services#arch',
+    internalPath: '/design-services#arch',
     context: 'Basement retaining walls, cantilevered balconies, and 4,000 PSI raft foundations follow ACI 318 structural detailing.'
   },
   {
@@ -1519,7 +1519,7 @@ export const highAuthorityContentBacklinks = [
     da: 89,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/services',
+    internalPath: '/design-services',
     context: 'Roof EPS thermal insulation, cross-ventilation shafts, and low-VOC finishes lower annual electricity bills.'
   },
   {
@@ -1530,7 +1530,7 @@ export const highAuthorityContentBacklinks = [
     da: 81,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/services#commercial',
+    internalPath: '/design-services#commercial',
     context: 'Inverter VRF ducting and fresh-air exchange rates for basements and plazas are sized per ASHRAE standards.'
   },
   {
@@ -1596,7 +1596,7 @@ export const highAuthorityContentBacklinks = [
     da: 56,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/services#renovation',
+    internalPath: '/design-services#renovation',
     context: 'Anti-fungal elastomeric exterior paints protect modern and Spanish elevations against UV fading and monsoon dampness.'
   },
 

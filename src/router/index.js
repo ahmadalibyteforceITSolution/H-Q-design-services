@@ -121,7 +121,7 @@ const routes = [
     }
   },
   {
-    path: '/services',
+    path: '/design-services',
     name: 'Services',
     component: Services,
     meta: {
@@ -129,6 +129,10 @@ const routes = [
       description: 'Full-scope architectural planning, 4K 3D front elevations, municipal map approvals, luxury interior design, and turnkey house renovation in Lahore.',
       keywords: 'Architectural Design Services, Interior Design Services, Best Interior Designer in Lahore, Commercial Interior Design Lahore, Renovation Services Lahore, 3D Rendering Services, Office Interior Design Lahore, Retail Interior Design, Villa Interior Design'
     }
+  },
+  {
+    path: '/services',
+    redirect: '/design-services'
   },
   {
     path: '/work-with-us/full-service',
@@ -142,7 +146,7 @@ const routes = [
     }
   },
   {
-    path: '/portfolio',
+    path: '/design-services-portfolio',
     name: 'Portfolio',
     component: Portfolio,
     meta: {
@@ -150,6 +154,10 @@ const routes = [
       description: 'Browse completed 5 Marla, 10 Marla, and 1 Kanal luxury villas, modern front elevations, 3D interior renders, and commercial plazas across Pakistan.',
       keywords: '3D House Design, Front Elevation Design, 3D Architectural Visualization, 5 Marla House Design, 10 Marla House Design, 1 Kanal House Design, Luxury Villa Design, Realistic Architectural Rendering, House Elevation Design'
     }
+  },
+  {
+    path: '/portfolio',
+    redirect: '/design-services-portfolio'
   },
   {
     path: '/case-studies',
@@ -559,7 +567,7 @@ router.afterEach(async (to) => {
         }
       ]
     }
-  } else if (to.path === '/services') {
+  } else if (to.path === '/design-services') {
     schemaData = {
       "@context": "https://schema.org",
       "@type": "Service",

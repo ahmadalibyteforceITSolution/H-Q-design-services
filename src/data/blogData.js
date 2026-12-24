@@ -353,7 +353,7 @@ export const generateArticleContent = (topic, category, id) => {
           </span>
         </div>
         <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-          Planning and executing premium <a href="/services" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">architectural design and turnkey construction</a> in Pakistan requires a synthesis of structural safety, climate-responsive ergonomics, and <a href="/area-guides" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">municipal bylaw compliance</a>. At <a href="/about" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]"><strong>H&amp;Q Design Services</strong></a> (Lahore, Pakistan), our team of <a href="/agents" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">licensed PCATP architects</a> and structural engineers delivers tailor-made architectural blueprints, <a href="/portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">4K 3D elevations</a>, and complete turnkey execution for <em>${topic}</em>.
+          Planning and executing premium <a href="/design-services" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">architectural design and turnkey construction</a> in Pakistan requires a synthesis of structural safety, climate-responsive ergonomics, and <a href="/area-guides" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">municipal bylaw compliance</a>. At <a href="/about" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]"><strong>H&amp;Q Design Services</strong></a> (Lahore, Pakistan), our team of <a href="/agents" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">licensed PCATP architects</a> and structural engineers delivers tailor-made architectural blueprints, <a href="/design-services-portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">4K 3D elevations</a>, and complete turnkey execution for <em>${topic}</em>.
         </p>
         
         <!-- Technical Specifications Grid -->
@@ -383,7 +383,7 @@ export const generateArticleContent = (topic, category, id) => {
           <span class="text-[#20201D]">1.</span> Spatial Layout &amp; Blueprint Architecture
         </h3>
         <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-          When designing around <strong>${topic}</strong>, architectural excellence begins with maximizing usable square footage without compromising natural cross-ventilation or privacy. Explore our <a href="/case-studies" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">completed villa case studies</a> and verified <a href="/portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">3D elevation portfolio</a> to inspect how we eliminate dark, cramped passageways by incorporating double-height lightwells, open transitional foyers, and smart acoustic separation between guest reception areas and private family suites.
+          When designing around <strong>${topic}</strong>, architectural excellence begins with maximizing usable square footage without compromising natural cross-ventilation or privacy. Explore our <a href="/case-studies" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">completed villa case studies</a> and verified <a href="/design-services-portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">3D elevation portfolio</a> to inspect how we eliminate dark, cramped passageways by incorporating double-height lightwells, open transitional foyers, and smart acoustic separation between guest reception areas and private family suites.
         </p>
         <div class="p-5 rounded-2xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-3">
           <h4 class="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
@@ -420,7 +420,7 @@ export const generateArticleContent = (topic, category, id) => {
               <i class="fa-solid fa-shield-halved"></i> Seismic Code Compliance
             </h4>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Engineered according to Uniform Building Code (UBC-97) and Building Code of Pakistan (BCP-2021) for Zone 2B seismic acceleration, preventing structural hair-cracking across all our <a href="/services" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">turnkey construction packages</a>.
+              Engineered according to Uniform Building Code (UBC-97) and Building Code of Pakistan (BCP-2021) for Zone 2B seismic acceleration, preventing structural hair-cracking across all our <a href="/design-services" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">turnkey construction packages</a>.
             </p>
           </div>
         </div>
@@ -432,7 +432,7 @@ export const generateArticleContent = (topic, category, id) => {
           <span class="text-[#20201D]">3.</span> 4K Photorealistic Visualizations &amp; Facade Materials
         </h3>
         <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-          Before breaking ground on <strong>${topic}</strong>, our <a href="/portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">3D visualization studio</a> produces photorealistic <a href="/how-4k-3d-architectural-visualization-saves-money" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">4K day and dusk architectural perspectives</a>. This allows clients to inspect facade materials, lighting angles, and texture contrasts:
+          Before breaking ground on <strong>${topic}</strong>, our <a href="/design-services-portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">3D visualization studio</a> produces photorealistic <a href="/how-4k-3d-architectural-visualization-saves-money" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">4K day and dusk architectural perspectives</a>. This allows clients to inspect facade materials, lighting angles, and texture contrasts:
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
@@ -556,7 +556,7 @@ export const generateArticleContent = (topic, category, id) => {
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5 shadow-sm">
             <h4 class="font-extrabold text-slate-900 dark:text-white">How long does it take to complete architectural drawings for ${topic}?</h4>
             <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
-              Standard 2D architectural blueprints and submission drawings take 7 to 10 working days. A complete turnkey package with 4K 3D elevations, structural vetting, and MEP layouts takes approximately 2 to 3 weeks. Browse our <a href="/portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">completed 3D design portfolio</a> or schedule a meeting at our <a href="/contact" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">DHA Lahore architectural studio</a>.
+              Standard 2D architectural blueprints and submission drawings take 7 to 10 working days. A complete turnkey package with 4K 3D elevations, structural vetting, and MEP layouts takes approximately 2 to 3 weeks. Browse our <a href="/design-services-portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">completed 3D design portfolio</a> or schedule a meeting at our <a href="/contact" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">DHA Lahore architectural studio</a>.
             </p>
           </div>
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5 shadow-sm">

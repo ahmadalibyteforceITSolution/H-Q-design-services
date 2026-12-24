@@ -118,7 +118,7 @@
           </div>
 
           <router-link
-            to="/portfolio"
+            to="/design-services-portfolio"
             class="hidden items-center gap-2 border-b border-[#20201D] dark:border-[#F9E6B3] pb-1 text-xs font-medium uppercase tracking-[0.2em] text-[#20201D] dark:text-[#F6F2EA] hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3] sm:inline-flex transition-colors"
           >
             <span>All work</span>
@@ -130,7 +130,7 @@
           <router-link
             v-for="project in featuredProjects"
             :key="project.title"
-            to="/portfolio"
+            to="/design-services-portfolio"
             class="group block"
           >
             <div class="aspect-[4/5] w-full overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723]">

@@ -52,7 +52,7 @@
           </h1>
 
           <p class="text-slate-300 text-sm sm:text-base font-medium leading-relaxed max-w-3xl">
-            Complete 2026 <router-link to="/services" class="underline text-[#F9E6B3] hover:text-amber-300 font-semibold transition-colors">architectural blueprints</router-link>, <router-link to="/portfolio" class="underline text-[#F9E6B3] hover:text-amber-300 font-semibold transition-colors">4K 3D elevation renderings</router-link>, spatial floor planning, and <router-link to="/tools?tab=cost-calc" class="underline text-[#F9E6B3] hover:text-amber-300 font-semibold transition-colors">turnkey construction cost benchmarks</router-link> for <strong class="text-white">{{ activeKeyword }}</strong> in <router-link to="/properties?city=Lahore" class="underline text-[#F9E6B3] hover:text-amber-300 transition-colors">Lahore</router-link>, <router-link to="/properties?city=Islamabad" class="underline text-[#F9E6B3] hover:text-amber-300 transition-colors">Islamabad</router-link>, and nationwide.
+            Complete 2026 <router-link to="/design-services" class="underline text-[#F9E6B3] hover:text-amber-300 font-semibold transition-colors">architectural blueprints</router-link>, <router-link to="/design-services-portfolio" class="underline text-[#F9E6B3] hover:text-amber-300 font-semibold transition-colors">4K 3D elevation renderings</router-link>, spatial floor planning, and <router-link to="/tools?tab=cost-calc" class="underline text-[#F9E6B3] hover:text-amber-300 font-semibold transition-colors">turnkey construction cost benchmarks</router-link> for <strong class="text-white">{{ activeKeyword }}</strong> in <router-link to="/properties?city=Lahore" class="underline text-[#F9E6B3] hover:text-amber-300 transition-colors">Lahore</router-link>, <router-link to="/properties?city=Islamabad" class="underline text-[#F9E6B3] hover:text-amber-300 transition-colors">Islamabad</router-link>, and nationwide.
           </p>
 
           <!-- Quick Consultation Action Bar -->
@@ -234,7 +234,7 @@
                   <span>How long does it take to prepare 2D floor plans and 3D elevations for {{ activeKeyword }}?</span>
                 </h4>
                 <p class="text-slate-600 dark:text-slate-300 leading-relaxed pl-6 font-medium">
-                  Standard 2D architectural drawings and municipal submission blueprints take 7 to 10 working days. A complete design package including 4K photorealistic 3D elevations, MEP engineering layouts, and structural vetting takes approximately 2 to 3 weeks. Browse our <router-link to="/portfolio" class="underline text-[#F9E6B3] font-semibold">completed 3D elevations</router-link> or calculate costs on our <router-link to="/tools?tab=cost-calc" class="underline text-[#F9E6B3] font-semibold">construction calculator</router-link>.
+                  Standard 2D architectural drawings and municipal submission blueprints take 7 to 10 working days. A complete design package including 4K photorealistic 3D elevations, MEP engineering layouts, and structural vetting takes approximately 2 to 3 weeks. Browse our <router-link to="/design-services-portfolio" class="underline text-[#F9E6B3] font-semibold">completed 3D elevations</router-link> or calculate costs on our <router-link to="/tools?tab=cost-calc" class="underline text-[#F9E6B3] font-semibold">construction calculator</router-link>.
                 </p>
               </div>
 
@@ -353,7 +353,7 @@
               </router-link>
 
               <router-link 
-                to="/portfolio" 
+                to="/design-services-portfolio" 
                 class="p-3 rounded-2xl bg-slate-50 dark:bg-[#2A2723] hover:border-[#F9E6B3] border border-[#E2D8C5] dark:border-white/10 flex items-center justify-between group transition-colors"
               >
                 <span class="text-slate-800 dark:text-slate-200 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3]">3D Elevation Portfolio</span>

@@ -20,9 +20,9 @@ const getBaseUrl = () => {
 const baseUrl = getBaseUrl()
 const staticPages = [
   { url: '', changefreq: 'daily', priority: '1.0' },
-  { url: 'services', changefreq: 'weekly', priority: '0.95' },
+  { url: 'design-services', changefreq: 'weekly', priority: '0.95' },
   { url: 'work-with-us/full-service', changefreq: 'monthly', priority: '0.90' },
-  { url: 'portfolio', changefreq: 'weekly', priority: '0.95' },
+  { url: 'design-services-portfolio', changefreq: 'weekly', priority: '0.95' },
   { url: 'reviews', changefreq: 'weekly', priority: '0.90' },
   { url: 'tools', changefreq: 'weekly', priority: '0.90' },
   { url: 'contact', changefreq: 'monthly', priority: '0.90' },

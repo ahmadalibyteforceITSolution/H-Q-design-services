@@ -22,6 +22,16 @@
       "permanent": true
     },
     {
+      "source": "/services",
+      "destination": "/design-services",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/design-services-portfolio",
+      "permanent": true
+    },
+    {
       "source": "/blog",
       "destination": "/interior-design-blog-lahore",
       "permanent": true

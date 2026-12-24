@@ -76,7 +76,7 @@ export const staticPagesDetailed = [
     `
   },
   {
-    route: 'services',
+    route: 'design-services',
     title: 'Architectural, 3D Elevation & Interior Design Services',
     desc: 'Full-scope architectural planning, 4K 3D front elevations, municipal map approvals, luxury interior design, and turnkey house renovation in Lahore.',
     body: `
@@ -88,7 +88,7 @@ export const staticPagesDetailed = [
     `
   },
   {
-    route: 'portfolio',
+    route: 'design-services-portfolio',
     title: '3D House Design & Front Elevation Portfolio - Lahore',
     desc: 'Browse completed 5 Marla, 10 Marla, and 1 Kanal luxury villas, modern front elevations, 3D interior renders, and commercial plazas across Pakistan.',
     body: `

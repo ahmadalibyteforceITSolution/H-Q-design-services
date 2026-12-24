@@ -55,7 +55,7 @@ const buildWhatsAppLink = (post) => {
 const buildFirstComment = (post) => {
   const url = `${SITE_URL}/blog/${post.slug}`;
   const waUrl = buildWhatsAppLink(post);
-  return `Looking for ${post.keyword || post.title} floor plans, 4K 3D front elevations, or 2026 turnkey construction rates?\n\n• Read Full Guide: ${url}\n• 2026 Cost Calculator: ${SITE_URL}/tools?tab=cost-calc\n• 3D Portfolio: ${SITE_URL}/portfolio\n• WhatsApp Direct Consultation: ${waUrl}\n• Call Studio Lahore (DHA & Park View City): 0341-6887454`;
+  return `Looking for ${post.keyword || post.title} floor plans, 4K 3D front elevations, or 2026 turnkey construction rates?\n\n• Read Full Guide: ${url}\n• 2026 Cost Calculator: ${SITE_URL}/tools?tab=cost-calc\n• 3D Portfolio: ${SITE_URL}/design-services-portfolio\n• WhatsApp Direct Consultation: ${waUrl}\n• Call Studio Lahore (DHA & Park View City): 0341-6887454`;
 };
 
 const publishFacebookComment = async (postId, post, pageToken) => {

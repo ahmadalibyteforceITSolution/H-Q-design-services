@@ -70,10 +70,10 @@
           </span>
           <ul class="space-y-3 text-sm text-[#20201D] dark:text-[#F6F2EA]">
             <li>
-              <router-link to="/portfolio" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Work</router-link>
+              <router-link to="/design-services-portfolio" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Work</router-link>
             </li>
             <li>
-              <router-link to="/services" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Services</router-link>
+              <router-link to="/design-services" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Services</router-link>
             </li>
             <li>
               <router-link to="/work-with-us/full-service" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">Work With Us</router-link>
@@ -158,8 +158,8 @@
           <router-link to="/properties?city=Lahore" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Model Town Lahore</router-link>
           <router-link to="/properties?society=Park+View+City" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Park View City</router-link>
           <router-link to="/properties?city=Lahore" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Lake City Lahore</router-link>
-          <router-link to="/portfolio" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Multan</router-link>
-          <router-link to="/portfolio" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Faisalabad</router-link>
+          <router-link to="/design-services-portfolio" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Multan</router-link>
+          <router-link to="/design-services-portfolio" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Faisalabad</router-link>
           <router-link to="/properties" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Islamabad &amp; Rawalpindi</router-link>
           <router-link to="/contact" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">International Clients</router-link>
         </div>

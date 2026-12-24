@@ -16,7 +16,7 @@ export const homePageData = {
         <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
           <a href="tel:03416887454" class="px-5 py-3 rounded-xl bg-[#20201D] text-white font-bold text-sm shadow-lg">Call Studio Desk: 0341-6887454</a>
           <a href="/tools" class="px-5 py-3 rounded-xl bg-slate-800 text-white font-bold text-sm border border-slate-700">Estimate 2026 Build Cost</a>
-          <a href="/portfolio" class="px-5 py-3 rounded-xl bg-[#2A2723]/60 text-[#F4F1E9] font-bold text-sm border border-[#D9D2C3]">Explore 3D Villa Portfolio</a>
+          <a href="/design-services-portfolio" class="px-5 py-3 rounded-xl bg-[#2A2723]/60 text-[#F4F1E9] font-bold text-sm border border-[#D9D2C3]">Explore 3D Villa Portfolio</a>
         </div>
       </section>
 
@@ -120,7 +120,7 @@ export const homePageData = {
           <div class="space-y-3">
             <h4 class="font-bold text-[#20201D] uppercase text-xs">Architecture &amp; Design</h4>
             <ul class="space-y-2 text-slate-300">
-              <li><a href="/services" class="hover:text-white">Architecture &amp; Interior Services</a></li>
+              <li><a href="/design-services" class="hover:text-white">Architecture &amp; Interior Services</a></li>
               <li><a href="/work-with-us/full-service" class="hover:text-white">Full-Service Design Packages</a></li>
               <li><a href="/case-studies" class="hover:text-white">Completed Villa Case Studies</a></li>
               <li><a href="/reviews" class="hover:text-white font-semibold text-amber-400">Verified Client Reviews (5.0 ★)</a></li>

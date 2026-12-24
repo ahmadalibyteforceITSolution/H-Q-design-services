@@ -10,7 +10,7 @@
         Let’s start a conversation.
       </h1>
       <p class="mt-6 max-w-2xl text-base md:text-lg leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
-        Tell us a little about your project and we’ll be in touch — usually within one business day. Explore our <router-link to="/portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">selected work</router-link>, <router-link to="/services" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">studio disciplines</router-link>, or <router-link to="/tools?tab=cost-calc" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">cost estimator</router-link> before we meet.
+        Tell us a little about your project and we’ll be in touch — usually within one business day. Explore our <router-link to="/design-services-portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">selected work</router-link>, <router-link to="/design-services" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">studio disciplines</router-link>, or <router-link to="/tools?tab=cost-calc" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">cost estimator</router-link> before we meet.
       </p>
     </section>
 

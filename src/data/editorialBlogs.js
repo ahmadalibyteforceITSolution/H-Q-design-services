@@ -1006,7 +1006,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Popular Home Designs in Park View City</h2>
         <p>
-          Modern minimalist box elevations and contemporary Spanish facades lead homeowner preferences in Park View City. Visit our <a href="/portfolio" class="underline font-semibold">3D Portfolio</a>, read our <a href="/faqs" class="underline font-semibold">House Construction FAQs</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">book a studio visit</a> at Topaz Block to review sample blueprints in person.
+          Modern minimalist box elevations and contemporary Spanish facades lead homeowner preferences in Park View City. Visit our <a href="/design-services-portfolio" class="underline font-semibold">3D Portfolio</a>, read our <a href="/faqs" class="underline font-semibold">House Construction FAQs</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">book a studio visit</a> at Topaz Block to review sample blueprints in person.
         </p>
       </div>
     `
@@ -1039,7 +1039,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Why Homeowners &amp; Developers Choose H&amp;Q Design Services</h2>
         <p>
-          With studios serving DHA Lahore, Park View City, Bahria Town, Gulberg, and international clients worldwide, <strong>H&amp;Q Design Services (HANDQ)</strong> combines PCATP architecture, PEC structural engineering, 4K 3D visualization, luxury interiors, and turnkey construction under one roof. Explore our <a href="/portfolio" class="underline font-semibold">3D Portfolio</a>, read <a href="/reviews" class="underline font-semibold">Verified Client Reviews</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a free project quote</a>.
+          With studios serving DHA Lahore, Park View City, Bahria Town, Gulberg, and international clients worldwide, <strong>H&amp;Q Design Services (HANDQ)</strong> combines PCATP architecture, PEC structural engineering, 4K 3D visualization, luxury interiors, and turnkey construction under one roof. Explore our <a href="/design-services-portfolio" class="underline font-semibold">3D Portfolio</a>, read <a href="/reviews" class="underline font-semibold">Verified Client Reviews</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a free project quote</a>.
         </p>
       </div>
     `
@@ -1079,7 +1079,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Why Good Architecture Saves More Than It Costs</h2>
         <p>
-          A well-engineered drawing set routinely saves <strong>10% to 15%</strong> in steel wastage, concrete over-ordering, and mid-construction demolition. Estimate your full project budget with our <a href="/tools" class="underline font-bold text-[#9C7A4C]">2026 House Construction Cost Calculator</a>, review our <a href="/services" class="underline font-semibold">Architectural Services</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom fee quote</a> for your plot size.
+          A well-engineered drawing set routinely saves <strong>10% to 15%</strong> in steel wastage, concrete over-ordering, and mid-construction demolition. Estimate your full project budget with our <a href="/tools" class="underline font-bold text-[#9C7A4C]">2026 House Construction Cost Calculator</a>, review our <a href="/design-services" class="underline font-semibold">Architectural Services</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom fee quote</a> for your plot size.
         </p>
       </div>
     `
@@ -1118,7 +1118,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Get a Transparent Room-by-Room BOQ</h2>
         <p>
-          Before hiring any firm, insist on an itemized Bill of Quantities (BOQ) specifying exact brands and dimensions. Explore our <a href="/portfolio" class="underline font-semibold">Luxury Interior Portfolio</a>, read our <a href="/residential-interior-design-lahore-guide" class="underline font-semibold">Residential Interior Design Guide</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">book a free interior consultation</a>.
+          Before hiring any firm, insist on an itemized Bill of Quantities (BOQ) specifying exact brands and dimensions. Explore our <a href="/design-services-portfolio" class="underline font-semibold">Luxury Interior Portfolio</a>, read our <a href="/residential-interior-design-lahore-guide" class="underline font-semibold">Residential Interior Design Guide</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">book a free interior consultation</a>.
         </p>
       </div>
     `
@@ -1185,7 +1185,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Material &amp; Lighting Tips for Lahore Homes</h2>
         <p>
-          Choose warm neutral palettes (limestone, travertine, oak, and matte champagne) paired with 3000K warm-white architectural lighting rather than harsh cool-white tube lights. Check our <a href="/interior-designer-cost-in-lahore-2026" class="underline font-semibold">2026 Interior Designer Cost Guide</a>, view our <a href="/portfolio" class="underline font-semibold">3D Interior Portfolio</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">start your interior project</a> today.
+          Choose warm neutral palettes (limestone, travertine, oak, and matte champagne) paired with 3000K warm-white architectural lighting rather than harsh cool-white tube lights. Check our <a href="/interior-designer-cost-in-lahore-2026" class="underline font-semibold">2026 Interior Designer Cost Guide</a>, view our <a href="/design-services-portfolio" class="underline font-semibold">3D Interior Portfolio</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">start your interior project</a> today.
         </p>
       </div>
     `
@@ -1218,7 +1218,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Practical Engineering Details That Matter</h2>
         <p>
-          Always pre-plan concealed PVC conduits inside the wall for HDMI/power cables, reinforce gypsum partitions with plywood backing for 65–85 inch TVs, and maintain a comfortable 40–44 inch eye-level mounting height. Browse more ideas in our <a href="/residential-interior-design-lahore-guide" class="underline font-semibold">Residential Interior Design Guide</a>, view our <a href="/portfolio" class="underline font-semibold">3D Portfolio</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom 3D media wall design</a>.
+          Always pre-plan concealed PVC conduits inside the wall for HDMI/power cables, reinforce gypsum partitions with plywood backing for 65–85 inch TVs, and maintain a comfortable 40–44 inch eye-level mounting height. Browse more ideas in our <a href="/residential-interior-design-lahore-guide" class="underline font-semibold">Residential Interior Design Guide</a>, view our <a href="/design-services-portfolio" class="underline font-semibold">3D Portfolio</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom 3D media wall design</a>.
         </p>
       </div>
     `

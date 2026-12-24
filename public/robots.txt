@@ -4,8 +4,8 @@
 User-agent: *
 Allow: /
 Allow: /interior-design-blog-lahore
-Allow: /services
-Allow: /portfolio
+Allow: /design-services
+Allow: /design-services-portfolio
 Allow: /area-guides
 Allow: /tools
 Allow: /case-studies

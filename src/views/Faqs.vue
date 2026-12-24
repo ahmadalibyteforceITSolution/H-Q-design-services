@@ -243,14 +243,14 @@ const faqs = [
     category: '3D & Interior Design',
     q: 'What is included in your complete architectural & interior design package?',
     a: 'A full design package includes conceptual 2D floor plans, municipal submission drawings, 4K 3D exterior front elevations, detailed structural framing drawings, electrical/plumbing/HVAC (MEP) drawings, interior 3D renders, woodwork/cabinetry schedules, and an itemized Bill of Quantities (BOQ).',
-    linkTo: '/services',
+    linkTo: '/design-services',
     linkLabel: 'View Full Architectural Services'
   },
   {
     category: '3D & Interior Design',
     q: 'How long does it take to design a house and get 4K 3D elevations ready?',
     a: 'Initial 2D floor plan concepts are typically delivered within 5–7 working days. Once the layout is finalized, 4K 3D exterior elevations take 7–10 working days, and complete working, structural, and MEP construction drawings are delivered within 2–3 weeks.',
-    linkTo: '/portfolio',
+    linkTo: '/design-services-portfolio',
     linkLabel: 'Browse 4K 3D Elevation Portfolio'
   },
   {
