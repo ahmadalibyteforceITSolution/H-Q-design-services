@@ -127,17 +127,11 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
   // Inject Pre-rendered Shell into #app (pixel-matching Tecture hero for '/', empty for subpages)
   // and place full semantic SEO HTML inside <noscript> so users never see unstyled default content onload.
   const homeHeroShell = `
-    <div class="min-h-screen flex flex-col bg-[#20201D] text-slate-100 font-sans">
-      <header class="sticky top-0 left-0 right-0 z-50 bg-[#20201D]/95 border-b border-white/10 shadow-2xl">
-        <div class="bg-[#20201D] text-slate-300 py-2 px-3 sm:px-6 text-[11px] border-b border-white/5">
-          <div class="max-w-[1440px] mx-auto flex items-center justify-between gap-2">
-            <span class="font-extrabold text-white text-xs tracking-wider">H&amp;Q DESIGN SERVICES <span class="text-[#F9E6B3] ml-1.5 font-semibold">ARCHITECTURE</span></span>
-            <span class="hidden sm:inline-flex text-[#F9E6B3] font-bold">Direct WhatsApp Desk: 0341-6887454</span>
-          </div>
-        </div>
-        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-          <span class="text-sm font-black tracking-wider text-white">H&amp;Q STUDIO</span>
-          <nav class="hidden lg:flex items-center gap-6 text-xs font-bold text-slate-200 uppercase tracking-wider">
+    <div class="hq-shell">
+      <header class="hq-header">
+        <div class="hq-header-inner">
+          <a href="/" class="hq-brand">H&amp;Q Design &amp; Studio</a>
+          <nav class="hq-nav">
             <a href="/">Home</a>
             <a href="/services">Services</a>
             <a href="/portfolio">Portfolio</a>
@@ -147,35 +141,30 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
           </nav>
         </div>
       </header>
-      <main class="flex-1 w-full bg-[#20201D]">
-        <section class="w-full relative min-h-screen flex flex-col justify-between border-b border-white/10 overflow-hidden bg-[#20201D]">
-          <div class="absolute inset-0 z-0">
-            <img src="/images/portfolio/hero_landmark_building.webp" alt="Best Architects in Lahore - Interior &amp; 3D House Design" width="1920" height="1080" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center" />
-            <div class="absolute inset-0 bg-gradient-to-r from-[#20201D]/95 via-[#20201D]/80 to-[#20201D]/50 pointer-events-none"></div>
-            <div class="absolute inset-0 bg-gradient-to-t from-[#20201D] via-transparent to-[#20201D]/70 pointer-events-none"></div>
+      <main class="hq-main">
+        <section class="hq-hero">
+          <div class="hq-hero-bg">
+            <img src="/images/portfolio/hero_landmark_building.webp" alt="Best Architects in Lahore - Interior &amp; 3D House Design" width="1920" height="1080" fetchpriority="high" decoding="async" class="hq-hero-img" />
+            <div class="hq-hero-scrim"></div>
           </div>
-          <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 sm:pt-8 relative z-10">
-            <span class="tecture-tag text-[#F9E6B3] inline-flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10">
-              <span>ARCHITECTURAL DESIGN &amp; BLUEPRINTS</span>
-            </span>
+          <div class="hq-hero-top">
+            <span class="hq-hero-tag">ARCHITECTURAL DESIGN &amp; BLUEPRINTS</span>
           </div>
-          <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 py-6 sm:py-8 my-auto">
-            <div class="max-w-3xl space-y-4 sm:space-y-6">
-              <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-black tracking-tight text-white leading-[1.1]">
-                <span class="block">Visionary Architectural</span>
-                <span class="block text-[#F9E6B3]">Design &amp; Engineering Services</span>
-              </h1>
-              <p class="text-slate-200 text-base sm:text-lg lg:text-xl font-medium leading-relaxed max-w-2xl">
-                Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver visionary architectural design, luxury interior design, and 3D house design for 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal villas with LDA and DHA approved submission drawings.
-              </p>
-              <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
-                <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#F9E6B3] text-[#20201D] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
-                <a href="/services" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full border border-[#F9E6B3]/60 text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-black/30">Explore All Services</a>
-              </div>
+          <div class="hq-hero-body">
+            <h1 class="hq-hero-h1">
+              <span>Visionary Architectural</span>
+              <span class="hq-hero-gold">Design &amp; Engineering Services</span>
+            </h1>
+            <p class="hq-hero-p">
+              Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver visionary architectural design, luxury interior design, and 3D house design for 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal villas with LDA and DHA approved submission drawings.
+            </p>
+            <div class="hq-hero-ctas">
+              <a href="/portfolio" class="hq-btn-primary">Explore Our Work</a>
+              <a href="/contact" class="hq-btn-ghost">Book Free Consultation</a>
             </div>
           </div>
         </section>
-        ${pageContentHtml}
+        <div class="hq-seo-below">${pageContentHtml}</div>
       </main>
     </div>
   `
@@ -374,10 +363,10 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
           "name": item.title,
           "description": item.description,
           "url": `https://www.hqdesignservices.com/properties`,
-          "image": item.images && item.images.length > 0 ? item.images[0] : "https://www.hqdesignservices.com/logo.png",
+          "image": item.image ? `https://www.hqdesignservices.com${item.image}` : "https://www.hqdesignservices.com/logo.png",
           "offers": {
             "@type": "Offer",
-            "price": item.numericPrice || 0,
+            "price": item.price || 0,
             "priceCurrency": "PKR",
             "availability": "https://schema.org/InStock"
           },
@@ -404,10 +393,10 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
     const propertiesCardsHtml = propertiesData.map(item => `
       <article class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden flex flex-col transition-all hover:shadow-md">
         <div class="relative h-48 w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
-          <img src="${item.images && item.images[0] ? item.images[0] : 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80'}" alt="${escapeXml(item.title)}" loading="lazy" class="w-full h-full object-cover" />
+          <img src="${item.image || '/images/portfolio/ATTIBI.webp'}" alt="${escapeXml(item.title)}" loading="lazy" class="w-full h-full object-cover" />
           <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
             <span class="bg-[#20201D] text-white text-[10px] font-black uppercase px-2.5 py-1 rounded-md shadow-sm">
-              ${item.featured ? '★ Featured' : 'Verified'}
+              ${item.isSuperHot ? '★ Featured' : 'Verified'}
             </span>
             <span class="bg-slate-900/80 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-1 rounded-md">
               ${escapeXml(item.type)}
@@ -419,7 +408,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
         </div>
         <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
           <div>
-            <div class="text-xl font-black text-[#20201D]">${escapeXml(item.price)}</div>
+            <div class="text-xl font-black text-[#20201D]">${escapeXml(item.priceFormatted || item.price)}</div>
             <h2 class="text-base font-bold text-slate-900 dark:text-white line-clamp-1 mt-1">${escapeXml(item.title)}</h2>
             <div class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1 mt-1">
               <span>📍</span> <span>${escapeXml(item.location)}</span>
@@ -429,7 +418,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
           <div class="flex items-center gap-4 text-xs font-semibold text-slate-700 dark:text-slate-300 py-2 border-y border-slate-100 dark:border-slate-700/60">
             ${item.bedrooms ? `<span>🛏️ ${item.bedrooms} Beds</span>` : ''}
             ${item.bathrooms ? `<span>🚿 ${item.bathrooms} Baths</span>` : ''}
-            <span>📐 ${escapeXml(item.area)}</span>
+            <span>📐 ${escapeXml(item.size || '')}</span>
           </div>
 
           <div class="bg-slate-50 dark:bg-slate-900/60 p-2.5 rounded-lg border border-slate-100 dark:border-slate-800 text-[11px] text-slate-600 dark:text-slate-400 space-y-1">

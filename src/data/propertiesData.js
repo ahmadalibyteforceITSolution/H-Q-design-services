@@ -25,14 +25,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Titanium Listing',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/05-ultra-modern-dark-charcoal-concrete.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80',
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80',
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/05-ultra-modern-dark-charcoal-concrete.jpg',
+      '/images/portfolio/interior_render_01.webp',
+      '/images/portfolio/interior_render_02.webp',
+      '/images/portfolio/interior_render_03.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'H&Q Design Services architected 5 Marla Spanish-Modern fusion villa situated in the prime block of DHA Lahore. Built with A+ turnkey grade materials, imported Turkish fittings, Italian kitchen appliances, and complete DHA/LDA municipal bylaw clearance.',
     bylawCompliance: '100% DHA Lahore Bylaws Approved',
     possessionStatus: 'Ready for Possession',
@@ -90,13 +90,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Exclusive Luxury Mansion',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/03-spanish-luxury-villa.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80',
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80',
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/03-spanish-luxury-villa.jpg',
+      '/images/portfolio/interior_render_04.webp',
+      '/images/portfolio/interior_render_05.webp',
+      '/images/portfolio/interior_render_06.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Custom-designed 10 Marla classical Spanish masterpiece in DHA Phase 6 Lahore featuring double-height ceiling lobby, Spanish roof tiles, tempered glass railings, heated plunge pool in basement, and Grohe Germany sanitary fittings.',
     bylawCompliance: 'DHA Phase 6 Vetted & Approved',
     possessionStatus: 'Ready for Immediate Move-in',
@@ -150,12 +151,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Architectural Trophy Property',
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/07-contemporary-glass-travertine.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/07-contemporary-glass-travertine.jpg',
+      '/images/portfolio/interior_render_07.webp',
+      '/images/portfolio/interior_render_08.webp',
+      '/images/portfolio/interior_render_09.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Magnificent 1 Kanal contemporary luxury residence in DHA Phase 7 Lahore. Designed with steel glass facade, cantilevered balconies, private landscaped courtyard, solar 20kW grid-tied system, and complete home automation.',
     bylawCompliance: '100% DHA Bylaws Certified',
     possessionStatus: 'Ready for Possession',
@@ -208,11 +211,12 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'Prime Location Plot',
-    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80',
+    image: '/images/properties/plot-dha-prism.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80'
+      '/images/properties/plot-dha-prism.jpg',
+      '/images/blog/10-marla-front-elevation/01-modern-contemporary-twilight.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Direct on-ground 1 Kanal residential plot in DHA Phase 9 Prism Sector D. Clear title, 50-ft wide boulevard front, near 100-ft commercial corridor and central theme park. Free H&Q 3D elevation and municipal floor plan included upon plot purchase.',
     bylawCompliance: 'DHA Phase 9 Prism Master Plan Clear',
     possessionStatus: 'Possession Available / Ready for Construction',
@@ -263,11 +267,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Hot Deal',
-    image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/08-modern-brick-timber.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/08-modern-brick-timber.jpg',
+      '/images/portfolio/interior_render_10.webp',
+      '/images/portfolio/interior_render_11.webp',
+      '/images/portfolio/interior_render_12.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Immaculately constructed 5 Marla double story home in Bahria Town Lahore Sector C. Uninterrupted Bahria electricity grid, Spanish flooring, modern UV kitchen cabinets, and glass shower cabins.',
     bylawCompliance: '100% Bahria Town Bylaws Approved',
     possessionStatus: 'Ready to Move In',
@@ -318,11 +325,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Golf Course Living',
-    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/02-modern-minimalist-white-wood.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/02-modern-minimalist-white-wood.jpg',
+      '/images/portfolio/interior_render_13.webp',
+      '/images/portfolio/interior_render_14.webp',
+      '/images/portfolio/interior_render_15.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Chic 10 Marla modern minimalist villa overlooking PGA-standard 18-hole golf course in Lake City Lahore. Direct Ring Road access, underground utilities, and serene lakeside surroundings.',
     bylawCompliance: 'Lake City Management Approved',
     possessionStatus: 'Ready for Possession',
@@ -372,11 +382,12 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'High ROI Commercial Plaza',
-    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    image: '/images/portfolio/the_arch_commercial_plaza.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80'
+      '/images/portfolio/the_arch_commercial_plaza.jpg',
+      '/images/portfolio/NAHD.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Basement + Ground + 4 Storey brand-new corporate commercial plaza on Main Boulevard Gulberg III Lahore. High-speed passenger elevator, dedicated transformer, 8.5% guaranteed annual rental yield from corporate multinational tenant.',
     bylawCompliance: '100% LDA Commercial Bylaws Cleared',
     possessionStatus: 'Ready for Immediate Commercial Lease',
@@ -425,12 +436,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: false,
     tag: 'Executive Rental Villa',
-    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/01-modern-contemporary-twilight.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/01-modern-contemporary-twilight.jpg',
+      '/images/portfolio/interior_render_16.webp',
+      '/images/portfolio/interior_render_17.webp',
+      '/images/portfolio/interior_render_18.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Immaculate 10 Marla residential villa for rent in DHA Phase 5 Lahore. Features solar system, inverter air conditioners, luxury sanitary fittings, and servant quarters.',
     bylawCompliance: 'DHA Phase 5 Registered',
     possessionStatus: 'Ready for Immediate Move-in',
@@ -480,11 +493,12 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'LDA Approved Plot',
-    image: 'https://images.unsplash.com/photo-1524813686514-a57563d77d66?w=1200&q=80',
+    image: '/images/properties/plot-housing-society.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1524813686514-a57563d77d66?w=1200&q=80'
+      '/images/properties/plot-housing-society.jpg',
+      '/images/blog/10-marla-front-elevation/02-modern-minimalist-white-wood.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: '100% LDA approved on-ground 5 Marla residential plot in Park View City Lahore Crystal Block. Gated community with dancing fountains, IMAX cinema, 24/7 security and underground electrification.',
     bylawCompliance: '100% LDA Approved NOC',
     possessionStatus: 'Possession Ready / Construction Permitted',
@@ -533,11 +547,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Model Town Heritage Villa',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80',
+    image: '/images/portfolio/KHATABII.webp',
     gallery: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80'
+      '/images/portfolio/KHATABII.webp',
+      '/images/portfolio/interior_render_19.webp',
+      '/images/portfolio/interior_render_20.webp',
+      '/images/portfolio/interior_render_21.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Bespoke 1 Kanal Spanish Colonial bungalow in prestigious Model Town Lahore. High ceilings, teak woodwork, marble flooring, lush manicured lawn, and servant quarter block.',
     bylawCompliance: 'Model Town Society & LDA Approved',
     possessionStatus: 'Ready for Move-In',
@@ -586,11 +603,13 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Affordable Smart Home',
-    image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80',
+    image: '/images/portfolio/ALBLA.webp',
     gallery: [
-      'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80'
+      '/images/portfolio/ALBLA.webp',
+      '/images/portfolio/interior_render_22.webp',
+      '/images/portfolio/interior_render_23.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Compact 3 Marla double storey smart house designed for modern small families. Efficient space utilization by H&Q architects, 3 bedrooms with attached baths, drawing room, rooftop terrace, and solar inverter setup.',
     bylawCompliance: '100% LDA Approved Society',
     possessionStatus: 'Ready for Possession',
@@ -639,11 +658,13 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: false,
     tag: 'Family Rental Home',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80',
+    image: '/images/portfolio/ATTIBI.webp',
     gallery: [
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80'
+      '/images/portfolio/ATTIBI.webp',
+      '/images/portfolio/interior_render_24.webp',
+      '/images/portfolio/interior_render_25.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Well-maintained 10 Marla family residence for rent in Bahria Town Lahore Sector B. Near Safari Zoo, commercial market, and hospital. Fully furnished kitchen and split ACs fitted.',
     bylawCompliance: 'Bahria Town Approved',
     possessionStatus: 'Ready for Rent',
@@ -692,11 +713,12 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'LDA Approved Society',
-    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80',
+    image: '/images/properties/plot-housing-society.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80'
+      '/images/properties/plot-housing-society.jpg',
+      '/images/properties/plot-dha-prism.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Fully developed 10 Marla on-ground plot in Central Park Housing Society Lahore Block B. Possession available, sewerage and electricity ready, hospital and medical college inside society.',
     bylawCompliance: '100% LDA Approved Society',
     possessionStatus: 'Possession Handed Over',
@@ -744,11 +766,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Ultra-Luxury Presidential Estate',
-    image: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&q=80',
+    image: '/images/properties/mansion-2-kanal-dha.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&q=80'
+      '/images/properties/mansion-2-kanal-dha.jpg',
+      '/images/portfolio/interior_render_26.webp',
+      '/images/portfolio/interior_render_27.webp',
+      '/images/portfolio/interior_render_28.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Flagship 2 Kanal modern architectural marvel opposite Lahore International Airport in DHA Phase 8. Features private indoor infinity swimming pool, hydraulic elevator, Italian kitchen with Miele appliances, Finnish sauna, and guard room.',
     bylawCompliance: '100% DHA Phase 8 Bylaws Cleared',
     possessionStatus: 'Ready for Immediate Possession',
@@ -803,11 +828,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Capital Luxury Villa',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/09-white-marble-brushed-gold-modern.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/09-white-marble-brushed-gold-modern.jpg',
+      '/images/portfolio/interior_render_29.webp',
+      '/images/portfolio/interior_render_30.webp',
+      '/images/portfolio/interior_render_31.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Signature 1 Kanal architectural home in DHA Islamabad Phase 2. Prime location near Giga Mall and GT Road / Islamabad Expressway. Fully air conditioned, solid ash woodwork, designer bathrooms with Jacuzzi tubs, and servant quarter.',
     bylawCompliance: 'DHA Islamabad Vetted & Approved',
     possessionStatus: 'Ready for Possession',
@@ -857,11 +885,13 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Margalla Foothill Living',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80',
+    image: '/images/portfolio/V011.webp',
     gallery: [
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80'
+      '/images/portfolio/V011.webp',
+      '/images/portfolio/interior_render_32.webp',
+      '/images/portfolio/interior_render_33.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Scenic 5 Marla modern home nestled in Margalla hills foothills in Bahria Enclave Islamabad Sector C. Modern elevation, 3 bedrooms, designer chandeliers, imported tiles, and CDA bylaw compliant structure.',
     bylawCompliance: '100% CDA & Bahria Approved',
     possessionStatus: 'Ready for Move-In',
@@ -910,11 +940,12 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'Smart City Verified Plot',
-    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80',
+    image: '/images/properties/plot-dha-prism.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80'
+      '/images/properties/plot-dha-prism.jpg',
+      '/images/properties/plot-housing-society.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'On-ground 10 Marla plot in Pakistan first designated smart eco-city, Capital Smart City Islamabad. Dedicated interchange on M-2 Motorway, smart traffic controls, 18-hole golf club, and high-speed FTTH internet.',
     bylawCompliance: 'RDA Approved NOC Society',
     possessionStatus: 'Possession Announced / Ready for Construction',
@@ -962,11 +993,12 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'Executive Farmhouse Plot',
-    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80',
+    image: '/images/properties/plot-gulberg-farmhouse.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80'
+      '/images/properties/plot-gulberg-farmhouse.jpg',
+      '/images/blog/10-marla-front-elevation/10-tropical-modern-biophilic.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Exclusive 4 Kanal agricultural farmhouse land in CDA approved Gulberg Greens Islamabad. Perfect for luxury estate villa, private swimming pool, and equestrian stables.',
     bylawCompliance: '100% CDA Approved Farmhouse Scheme',
     possessionStatus: 'Ready for Immediate Construction',
@@ -1013,11 +1045,11 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'RDA Approved Budget Plot',
-    image: 'https://images.unsplash.com/photo-1524813686514-a57563d77d66?w=1200&q=80',
+    image: '/images/properties/plot-housing-society.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1524813686514-a57563d77d66?w=1200&q=80'
+      '/images/properties/plot-housing-society.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'On-ground 5 Marla plot in Faisal Hills Executive Block facing Margalla Hills. RDA approved, paved roads, water tanks installed, and houses under fast construction.',
     bylawCompliance: '100% RDA Approved Society',
     possessionStatus: 'Possession Ready',
@@ -1064,11 +1096,13 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'DHA Expressway Living',
-    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80',
+    image: '/images/portfolio/V011_UMER.webp',
     gallery: [
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80'
+      '/images/portfolio/V011_UMER.webp',
+      '/images/portfolio/interior_render_34.webp',
+      '/images/portfolio/interior_render_35.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Immaculate 10 Marla double unit house in DHA Phase 5 Islamabad directly on Islamabad Expressway. High-end finishes, double glazed windows, inverter AC conduits, and solid oak woodwork.',
     bylawCompliance: 'DHA Islamabad Phase 5 Vetted',
     possessionStatus: 'Ready for Immediate Move-in',
@@ -1121,11 +1155,13 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'River View Villa',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80',
+    image: '/images/portfolio/NADI.webp',
     gallery: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80'
+      '/images/portfolio/NADI.webp',
+      '/images/portfolio/interior_render_36.webp',
+      '/images/portfolio/interior_render_37.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Stunning 10 Marla contemporary villa in Bahria Town Rawalpindi Phase 7 near Clock Tower commercial. Beautiful river views, imported Spanish tiles, double height ceiling, and separate servant quarter.',
     bylawCompliance: '100% Bahria Town Bylaws Approved',
     possessionStatus: 'Ready for Move-In',
@@ -1174,11 +1210,13 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Bahria Phase 8 Hot Deal',
-    image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80',
+    image: '/images/portfolio/A_FINAL.webp',
     gallery: [
-      'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80'
+      '/images/portfolio/A_FINAL.webp',
+      '/images/portfolio/interior_render_38.webp',
+      '/images/portfolio/interior_render_39.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Chic 5 Marla double story home in Bahria Town Phase 8 Sector F. Ready for immediate move-in, complete with imported sanitaries, false ceilings with LED cove lighting, and spacious garage.',
     bylawCompliance: 'Bahria Town Approved',
     possessionStatus: 'Ready for Immediate Move-in',
@@ -1226,11 +1264,13 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'DHA Elite Estate',
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/04-neo-classical-grand.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/04-neo-classical-grand.jpg',
+      '/images/portfolio/interior_render_40.webp',
+      '/images/portfolio/interior_render_41.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Palatial 1 Kanal residence in the established community of DHA Phase 1 Rawalpindi. Easy access to GT Road, Morgah, and Saddar. Features 6 king-size bedrooms, home theater room, and heated plunge jacuzzi.',
     bylawCompliance: 'DHA Rawalpindi Vetted',
     possessionStatus: 'Ready for Possession',
@@ -1278,11 +1318,11 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'Airport Vicinity Plot',
-    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80',
+    image: '/images/properties/plot-dha-prism.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80'
+      '/images/properties/plot-dha-prism.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'On-ground 10 Marla plot situated next to the Srinagar Highway and Metro Bus Station near New Islamabad Airport. RDA approved, ready for building construction.',
     bylawCompliance: '100% RDA Approved Society',
     possessionStatus: 'Possession Handed Over',
@@ -1329,11 +1369,12 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'High Footfall Commercial Shop',
-    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    image: '/images/portfolio/VA.webp',
     gallery: [
-      'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80'
+      '/images/portfolio/VA.webp',
+      '/images/properties/commercial-dha-broadway.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Ground floor corner retail commercial shop in high-footfall Civic Center Bahria Town Phase 4. Rented to national retail brand generating PKR 220,000 monthly rental income.',
     bylawCompliance: 'Bahria Civic Center Approved',
     possessionStatus: 'Leased with Active Income',
@@ -1384,11 +1425,13 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Precinct 1 Signature Villa',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/06-modern-mediterranean.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/06-modern-mediterranean.jpg',
+      '/images/portfolio/interior_render_42.webp',
+      '/images/portfolio/interior_render_43.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Luxurious 250 Sq. Yards (10 Marla) custom-built villa located at the premier entrance Precinct 1 of Bahria Town Karachi. Zero load shedding, 24/7 security, lush surroundings, and Danzoo nearby.',
     bylawCompliance: '100% Bahria Town Karachi Approved',
     possessionStatus: 'Ready for Move-In',
@@ -1436,11 +1479,13 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Precinct 10A Hot Deal',
-    image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80',
+    image: '/images/scene1_villa.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&q=80'
+      '/images/scene1_villa.jpg',
+      '/images/portfolio/interior_render_44.webp',
+      '/images/portfolio/interior_render_45.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Charming 125 Sq. Yards villa in prime populated Precinct 10A Bahria Town Karachi. 3 bedrooms with attached baths, drawing room, rooftop terrace, and walking distance to central mosque and park.',
     bylawCompliance: 'Bahria Town Karachi Bylaws Cleared',
     possessionStatus: 'Ready for Immediate Possession',
@@ -1488,11 +1533,13 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'DHA Coastal Luxury',
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/03-spanish-luxury-villa.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/03-spanish-luxury-villa.jpg',
+      '/images/portfolio/interior_render_46.webp',
+      '/images/portfolio/interior_render_47.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Stunning 500 Sq. Yds custom designed Spanish home on Khayaban-e-Seher DHA Karachi Phase 6. Proximity to sea breeze, imported Turkish sanitaries, dirty kitchen, and servant quarters.',
     bylawCompliance: '100% DHA Karachi Bylaws Approved',
     possessionStatus: 'Ready for Move-In',
@@ -1540,11 +1587,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Direct Arabian Sea View Flat',
-    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80',
+    image: '/images/properties/apartment-clifton-seaview.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80'
+      '/images/properties/apartment-clifton-seaview.jpg',
+      '/images/portfolio/interior_render_48.webp',
+      '/images/portfolio/interior_render_49.webp',
+      '/images/portfolio/interior_render_50.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'High-floor 3 Bed luxury apartment in high-rise condominium in Clifton Block 4 Karachi. Panoramic uninterrupted Arabian Sea views, standby generators, high-speed capsule elevators, and designated underground parking.',
     bylawCompliance: '100% SBCA Approved Tower',
     possessionStatus: 'Ready for Possession',
@@ -1592,11 +1642,11 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'Budget Karachi Plot',
-    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80',
+    image: '/images/properties/plot-housing-society.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80'
+      '/images/properties/plot-housing-society.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'On-ground 120 Sq. Yards (approx 5 Marla) residential plot in Scheme 33 Karachi. Clear KDA transfer title, water and electricity connected, rapid residential construction ongoing.',
     bylawCompliance: '100% KDA / SBCA Cleared',
     possessionStatus: 'Possession Ready',
@@ -1643,11 +1693,14 @@ export const propertiesData = [
     hasVideoTour: true,
     isDirectFromBuilder: true,
     tag: 'Presidential Seafront Mansion',
-    image: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&q=80',
+    image: '/images/blog/10-marla-front-elevation/10-tropical-modern-biophilic.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&q=80'
+      '/images/blog/10-marla-front-elevation/10-tropical-modern-biophilic.jpg',
+      '/images/properties/mansion-2-kanal-dha.jpg',
+      '/images/portfolio/interior_render_51.webp',
+      '/images/portfolio/interior_render_52.webp'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Prestige 1,000 Sq. Yards (2 Kanal) beachfront palace overlooking the Arabian Sea on Marine Drive DHA Phase 8 Karachi. Private swimming pool, glass elevator, rooftop helipad-ready deck, and German smart home system.',
     bylawCompliance: '100% DHA Karachi Approved',
     possessionStatus: 'Ready for Possession',
@@ -1695,11 +1748,12 @@ export const propertiesData = [
     hasVideoTour: false,
     isDirectFromBuilder: true,
     tag: 'Prime Broadway Commercial',
-    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    image: '/images/properties/commercial-dha-broadway.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80'
+      '/images/properties/commercial-dha-broadway.jpg',
+      '/images/portfolio/the_arch_commercial_plaza.jpg'
     ],
-    floorPlanImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1000&q=80',
+    floorPlanImage: '/images/scene7_3d.jpg',
     description: 'Ground floor prime retail commercial space on 150-ft Main Broadway Commercial DHA Phase 6 Lahore. High commercial footfall, ample customer parking, and high rental return potential.',
     bylawCompliance: '100% DHA Lahore Commercial Cleared',
     possessionStatus: 'Ready for Handover',

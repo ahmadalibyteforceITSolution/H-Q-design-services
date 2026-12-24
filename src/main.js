@@ -17,4 +17,22 @@ window.addEventListener('vite:preloadError', () => {
 
 app.use(router)
 app.use(head)
-app.mount('#app')
+
+const mountApp = () => {
+  if (window.__hqMounted) return
+  window.__hqMounted = true
+  app.mount('#app')
+}
+
+const cssLink = document.querySelector('link[data-hq-css]')
+if (cssLink && cssLink.rel !== 'stylesheet') {
+  const finish = () => {
+    cssLink.rel = 'stylesheet'
+    mountApp()
+  }
+  cssLink.addEventListener('load', finish, { once: true })
+  cssLink.addEventListener('error', mountApp, { once: true })
+  setTimeout(mountApp, 1500)
+} else {
+  mountApp()
+}

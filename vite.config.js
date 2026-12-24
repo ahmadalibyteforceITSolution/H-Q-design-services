@@ -12,7 +12,7 @@ function nonBlockingCssPlugin() {
         /<link rel="stylesheet"([^>]*href="\/assets\/[^"]+\.css"[^>]*)>/gi,
         (match, attrs) => {
           noscriptLinks.push(match)
-          return `<link rel="preload" as="style"${attrs} onload="this.onload=null;this.rel='stylesheet'">`
+          return `<link rel="preload" as="style" data-hq-css${attrs} onload="this.onload=null;this.rel='stylesheet'">`
         }
       )
       if (!noscriptLinks.length) return transformed
