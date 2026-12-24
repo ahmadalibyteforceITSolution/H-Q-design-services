@@ -2,35 +2,20 @@ export const homePageData = {
   title: 'Best Architects in Lahore - Interior & 3D House Design',
   desc: 'Top architects and interior designers in Lahore offering 3D front elevations, 5 & 10 Marla and 1 Kanal house plans, luxury interiors, and turnkey building.',
   body: `
-    <header class="bg-slate-900 text-white border-b border-slate-800 py-4 px-6">
-      <div class="max-w-7xl mx-auto flex items-center justify-between">
-        <span class="text-xl font-extrabold text-[#20201D]">H&Q Design Services</span>
-        <nav class="flex flex-wrap gap-4 text-xs font-semibold">
-          <a href="/about">About</a>
-          <a href="/services">Services</a>
-          <a href="/portfolio">Portfolio</a>
-          <a href="/tools">Cost Calculator</a>
-          <a href="/properties">Properties</a>
-          <a href="/interior-design-blog-lahore">Guides</a>
-          <a href="/contact">Contact</a>
-        </nav>
-      </div>
-    </header>
-
-    <main class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+    <div class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
       <section class="text-center max-w-4xl mx-auto space-y-6">
         <span class="px-4 py-1.5 rounded-full text-xs font-black bg-[#20201D]/10 text-[#20201D] border border-[#20201D]/30 uppercase tracking-widest">
-          Premier Architecture & Interior Design Studio · Lahore, Pakistan
+          Premier Architecture &amp; Interior Design Studio · Lahore, Pakistan
         </span>
         <h2 class="text-4xl sm:text-6xl font-black text-slate-900 dark:text-white leading-tight">
-          Mastering Architectural Excellence & <span class="text-[#20201D]">Luxury Villa Design</span>
+          Mastering Architectural Excellence &amp; <span class="text-[#20201D]">Luxury Villa Design</span>
         </h2>
         <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl mx-auto">
-          Welcome to <strong>H&Q Design Services (HANDQ)</strong>, Pakistan's leading architectural studio based in Lahore. Specializing in bespoke 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal modern and Spanish villas, 4K photorealistic 3D front elevations, structural engineering, and turnkey construction management across DHA Lahore, Gulberg, Bahria Town, and Islamabad.
+          Welcome to <strong>H&amp;Q Design Services (HANDQ)</strong>, a full-service architectural and luxury interior design studio based in Lahore. We specialize in bespoke 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal modern and Spanish villas, 4K photorealistic 3D front elevations, structural engineering, and turnkey construction management across DHA Lahore, Gulberg, Bahria Town, Park View City, and Islamabad.
         </p>
         <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-          <a href="tel:03416887454" class="px-5 py-3 rounded-xl bg-[#20201D] text-white font-bold text-sm shadow-lg">Call: 0341-6887454</a>
-          <a href="/tools" class="px-5 py-3 rounded-xl bg-slate-800 text-white font-bold text-sm border border-slate-700">2026 Construction Calculator</a>
+          <a href="tel:03416887454" class="px-5 py-3 rounded-xl bg-[#20201D] text-white font-bold text-sm shadow-lg">Call Studio Desk: 0341-6887454</a>
+          <a href="/tools" class="px-5 py-3 rounded-xl bg-slate-800 text-white font-bold text-sm border border-slate-700">Estimate 2026 Build Cost</a>
           <a href="/portfolio" class="px-5 py-3 rounded-xl bg-[#2A2723]/60 text-[#F4F1E9] font-bold text-sm border border-[#D9D2C3]">Explore 3D Villa Portfolio</a>
         </div>
       </section>
@@ -89,21 +74,43 @@ export const homePageData = {
       </section>
 
       <section class="p-8 rounded-3xl bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
-        <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">Why Pakistani Homeowners & Overseas Clients Choose H&Q</h2>
+        <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">Why Pakistani Homeowners &amp; Overseas Clients Choose Our Studio</h2>
         <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-          With over 500 completed luxury projects across Pakistan and Saudi Arabia, H&Q Design Services guarantees 100% municipal approval rates with DHA Lahore, LDA, and Bahria Town. We provide transparent Bill of Quantities (BOQ) with zero hidden contractor margins, empowering overseas Pakistanis to construct dream homes with real-time digital milestones and verified quality benchmarks.
+          With over 500 completed residential and commercial projects across Lahore, Islamabad, and Saudi Arabia, our studio delivers compliant drawings for DHA Lahore, LDA, and Bahria Town. Every project is led by architects registered with the <a href="https://www.pcatp.org.pk/" target="_blank" rel="noopener noreferrer" class="underline font-semibold">Pakistan Council of Architects and Town Planners (PCATP)</a> and structural engineers affiliated with the <a href="https://www.pec.org.pk/" target="_blank" rel="noopener noreferrer" class="underline font-semibold">Pakistan Engineering Council (PEC)</a>.
+        </p>
+        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          We prepare itemized Bills of Quantities (BOQ) so homeowners know exact grey structure and finishing budgets before excavation begins. Overseas Pakistanis in the UAE, Saudi Arabia, United Kingdom, United States, and Canada rely on our remote architectural workflow with structured milestone approvals, 3D walkthrough previews, and weekly site progress reports.
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 dark:text-white pt-2">Our Four-Stage Design &amp; Build Process</h3>
+        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          Stage one begins with plot dimension analysis, sun-path orientation, and functional 2D floor planning tailored to your family routine. We carefully position double-height lounges, show kitchens, dirty kitchens, prayer alcoves, and ensuite bedrooms to maximize natural daylight and cross-ventilation throughout Lahore's hot summer months.
+        </p>
+        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          Stage two develops photorealistic 4K 3D front elevations in modern minimalist, contemporary travertine, Spanish revival, or neo-classical styles. Clients review material palettes, exterior cladding textures, thermal-break aluminum glazing, and warm evening facade lighting before final approval.
+        </p>
+        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          Stage three delivers complete municipal submission drawings and engineering working sets covering foundation details, Grade 60 steel bar bending schedules, plumbing, electrical load balancing, and HVAC ducting. Stage four covers luxury interior styling, custom woodwork joinery, modular kitchens, media walls, and turnkey site execution under direct engineering supervision.
+        </p>
+        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          Whether you are planning a 5 Marla starter residence, a 10 Marla modern family home, a 1 Kanal signature villa, or a commercial corporate office in Gulberg or DHA, our Lahore design desk provides transparent fee structures and end-to-end technical clarity. Follow our latest completed builds on <a href="https://www.instagram.com/hq_design_services/" target="_blank" rel="noopener noreferrer" class="underline font-semibold">Instagram</a>, <a href="https://www.linkedin.com/company/h-q-design-services/" target="_blank" rel="noopener noreferrer" class="underline font-semibold">LinkedIn</a>, and <a href="https://www.youtube.com/@hqdesignservices" target="_blank" rel="noopener noreferrer" class="underline font-semibold">YouTube</a>.
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 dark:text-white pt-2">Plot Sizes &amp; Lahore Housing Societies We Serve</h3>
+        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          Every housing society in Lahore enforces distinct setback margins, maximum building heights, basement permissions, and porch coverage rules. Our team prepares authority-compliant architectural drawings for 5 Marla (25x45 ft), 10 Marla (35x65 ft), 1 Kanal (50x90 ft), and 2 Kanal residential plots across DHA Lahore Phases 1 through 9, Bahria Town Lahore, Park View City, Lake City, Johar Town, Model Town, and Gulberg.
+        </p>
+        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+          For commercial investors, we design high-yield retail plazas, corporate headquarters, clinics, and hospitality spaces with space-efficient floor plates, fire-safety egress compliance, modern curtain-wall elevations, and MEP coordination. From initial feasibility and soil testing to final interior handover, every drawing is engineered for structural durability, thermal comfort, and long-term property value.
         </p>
       </section>
-    </main>
 
       <!-- Comprehensive Internal Linking Directory Section -->
       <section class="p-8 rounded-3xl bg-slate-900 text-white border border-slate-800 space-y-6">
         <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-slate-800 pb-4">
           <div>
             <span class="px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider bg-[#20201D]/20 text-[#20201D] border border-[#20201D]/30">
-              Site Navigation & Architectural Network
+              Site Navigation &amp; Architectural Network
             </span>
-            <h3 class="text-xl font-bold mt-2">Explore H&Q Design Portals & Resources</h3>
+            <h3 class="text-xl font-bold mt-2">Explore Studio Portals &amp; Resources</h3>
           </div>
           <a href="/contact" class="px-5 py-2.5 rounded-xl bg-[#20201D] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#067367]">
             Schedule Consultation →
@@ -111,70 +118,50 @@ export const homePageData = {
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-xs">
           <div class="space-y-3">
-            <h4 class="font-bold text-[#20201D] uppercase text-xs">Architecture & Design</h4>
+            <h4 class="font-bold text-[#20201D] uppercase text-xs">Architecture &amp; Design</h4>
             <ul class="space-y-2 text-slate-300">
-              <li><a href="/services" class="hover:text-white">• Architecture & Interior Services</a></li>
-              <li><a href="/portfolio" class="hover:text-white">• 3D Elevations & Villa Portfolio</a></li>
-              <li><a href="/case-studies" class="hover:text-white">• Completed Case Studies</a></li>
-              <li><a href="/reviews" class="hover:text-white font-semibold text-amber-400">• Client Reviews (5.0 ★)</a></li>
-              <li><a href="/about" class="hover:text-white">• About H&Q Design Studio</a></li>
+              <li><a href="/services" class="hover:text-white">Architecture &amp; Interior Services</a></li>
+              <li><a href="/work-with-us/full-service" class="hover:text-white">Full-Service Design Packages</a></li>
+              <li><a href="/case-studies" class="hover:text-white">Completed Villa Case Studies</a></li>
+              <li><a href="/reviews" class="hover:text-white font-semibold text-amber-400">Verified Client Reviews (5.0 ★)</a></li>
+              <li><a href="/about" class="hover:text-white">About Our Lahore Studio</a></li>
             </ul>
           </div>
           <div class="space-y-3">
             <h4 class="font-bold text-[#20201D] uppercase text-xs">Interactive Tools</h4>
             <ul class="space-y-2 text-slate-300">
-              <li><a href="/tools" class="hover:text-white">• 2026 Construction Cost Calculator</a></li>
-              <li><a href="/tools" class="hover:text-white">• Society Plot Map Viewer</a></li>
-              <li><a href="/tools" class="hover:text-white">• Marla to SqFt Unit Converter</a></li>
-              <li><a href="/tools" class="hover:text-white">• Home Construction Mortgage EMI</a></li>
+              <li><a href="/tools" class="hover:text-white">2026 Construction Cost Calculator</a></li>
+              <li><a href="/area-guides" class="hover:text-white">DHA Lahore &amp; Society Area Guides</a></li>
+              <li><a href="/trends" class="hover:text-white">Lahore Real Estate Price Trends</a></li>
+              <li><a href="/projects" class="hover:text-white">Upcoming Housing Projects 2026</a></li>
+              <li><a href="/agents" class="hover:text-white">Approved Architects &amp; Engineers</a></li>
             </ul>
           </div>
           <div class="space-y-3">
-            <h4 class="font-bold text-[#20201D] uppercase text-xs">Societies & Bylaws</h4>
+            <h4 class="font-bold text-[#20201D] uppercase text-xs">Cost &amp; Interior Guides</h4>
             <ul class="space-y-2 text-slate-300">
-              <li><a href="/area-guides" class="hover:text-white">• DHA Lahore & Society Bylaws</a></li>
-              <li><a href="/trends" class="hover:text-white">• Lahore Real Estate Price Trends</a></li>
-              <li><a href="/properties" class="hover:text-white">• Verified Residential Plots</a></li>
-              <li><a href="/projects" class="hover:text-white">• Upcoming Housing Projects 2026</a></li>
-              <li><a href="/agents" class="hover:text-white">• Approved Architects & Engineers</a></li>
+              <li><a href="/interior-design-blog-lahore" class="hover:text-white">Interior &amp; Architecture Blog</a></li>
+              <li><a href="/how-much-does-an-architect-cost-in-lahore" class="hover:text-white">Architect Cost in Lahore (2026)</a></li>
+              <li><a href="/interior-designer-cost-in-lahore-2026" class="hover:text-white">Interior Designer Cost Guide</a></li>
+              <li><a href="/residential-interior-design-lahore-guide" class="hover:text-white">Residential Interior Design Guide</a></li>
+              <li><a href="/home-decor-media-wall-design-pakistan" class="hover:text-white">Modern Media Wall Ideas Pakistan</a></li>
             </ul>
           </div>
           <div class="space-y-3">
-            <h4 class="font-bold text-[#20201D] uppercase text-xs">Knowledge & Community</h4>
+            <h4 class="font-bold text-[#20201D] uppercase text-xs">Legal &amp; Support</h4>
             <ul class="space-y-2 text-slate-300">
-              <li><a href="/interior-design-blog-lahore" class="hover:text-white">• Interior &amp; Architecture Blog</a></li>
-              <li><a href="/how-much-does-an-architect-cost-in-lahore" class="hover:text-white">• Architect Cost in Lahore (2026)</a></li>
-              <li><a href="/interior-designer-cost-in-lahore-2026" class="hover:text-white">• Interior Designer Cost in Lahore</a></li>
-              <li><a href="/faqs" class="hover:text-white">• Architecture &amp; Construction FAQs</a></li>
-              <li><a href="/contact" class="hover:text-white">• Studio Address &amp; Consultation</a></li>
+              <li><a href="/faqs" class="hover:text-white">Architecture &amp; Construction FAQs</a></li>
+              <li><a href="/privacy-policy" class="hover:text-white">Privacy Policy &amp; Data Protection</a></li>
+              <li><a href="/terms-of-service" class="hover:text-white">Terms of Service</a></li>
+              <li><a href="/disclaimer" class="hover:text-white">Editorial &amp; Cost Disclaimer</a></li>
             </ul>
           </div>
         </div>
       </section>
-    </main>
+    </div>
 
-    <footer class="bg-slate-950 text-slate-400 py-8 px-6 text-xs text-center border-t border-slate-800 space-y-3">
-      <p>© 2026 H&Q Design Services (HANDQ). All rights reserved. DHA Lahore & Parkview City, Lahore, Pakistan.</p>
-      <div class="flex justify-center gap-3 text-slate-300 flex-wrap max-w-5xl mx-auto leading-relaxed">
-        <a href="/" class="hover:text-[#20201D]">Home</a> ·
-        <a href="/about" class="hover:text-[#20201D]">About Studio</a> ·
-        <a href="/services" class="hover:text-[#20201D]">Design Services</a> ·
-        <a href="/portfolio" class="hover:text-[#20201D]">Portfolio</a> ·
-        <a href="/case-studies" class="hover:text-[#20201D]">Case Studies</a> ·
-        <a href="/reviews" class="hover:text-amber-400 font-bold text-amber-300">Reviews (5.0 ★)</a> ·
-        <a href="/tools" class="hover:text-[#20201D]">Cost Calculator</a> ·
-        <a href="/area-guides" class="hover:text-[#20201D]">Area Guides</a> ·
-        <a href="/trends" class="hover:text-[#20201D]">Market Trends</a> ·
-        <a href="/properties" class="hover:text-[#20201D]">Properties</a> ·
-        <a href="/projects" class="hover:text-[#20201D]">Projects</a> ·
-        <a href="/agents" class="hover:text-[#20201D]">Engineers & Architects</a> ·
-        <a href="/interior-design-blog-lahore" class="hover:text-[#20201D]">Guides & Articles</a> ·
-        <a href="/faqs" class="hover:text-[#20201D]">FAQs</a> ·
-        <a href="/contact" class="hover:text-[#20201D]">Contact</a> ·
-        <a href="/privacy-policy" class="hover:text-[#20201D]">Privacy Policy</a> ·
-        <a href="/terms-of-service" class="hover:text-[#20201D]">Terms</a> ·
-        <a href="/disclaimer" class="hover:text-[#20201D]">Disclaimer</a>
-      </div>
+    <footer class="bg-slate-950 text-slate-400 py-6 px-6 text-xs text-center border-t border-slate-800">
+      <p>© 2026 H&amp;Q Design Services (HANDQ). All rights reserved. Topaz Block, Park View City &amp; DHA Lahore Studio, Pakistan.</p>
     </footer>
   `
 }
