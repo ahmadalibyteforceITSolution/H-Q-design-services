@@ -131,7 +131,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">Plan Your 10 Marla Floor Plan &amp; Budget</h2>
         <p>
-          Every elevation above can be customized to comply with <a href="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Lahore Bylaws</a> (10 ft front setback, 32 ft height cap) and <a href="/blog/lda-lahore-house-map-approval-guide-2026" class="underline font-semibold">LDA Lahore Regulations</a>. Explore our <a href="/blog/10-marla-modern-house-floor-plan-design-guide" class="underline font-semibold">10 Marla Floor Plan Guide</a>, check the itemized <a href="/blog/10-marla-house-construction-cost-lahore-2026" class="underline font-semibold">10 Marla Construction Cost (2026)</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom 4K 3D elevation</a> from our Lahore studio.
+          Every elevation above can be customized to comply with <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Lahore Bylaws</a> (10 ft front setback, 32 ft height cap) and <a href="/lda-lahore-house-map-approval-guide-2026" class="underline font-semibold">LDA Lahore Regulations</a>. Explore our <a href="/10-marla-modern-house-floor-plan-design-guide" class="underline font-semibold">10 Marla Floor Plan Guide</a>, check the itemized <a href="/10-marla-house-construction-cost-lahore-2026" class="underline font-semibold">10 Marla Construction Cost (2026)</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom 4K 3D elevation</a> from our Lahore studio.
         </p>
       </div>
     `
@@ -943,7 +943,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Estimate Your Total Plot Construction Cost</h2>
         <p>
-          Use our interactive <a href="/tools" class="underline font-bold text-[#9C7A4C]">2026 Pakistan House Construction Cost Calculator</a> or review our itemized guides for <a href="/blog/5-marla-house-construction-cost-lahore-2026" class="underline font-semibold">5 Marla</a>, <a href="/blog/10-marla-house-construction-cost-lahore-2026" class="underline font-semibold">10 Marla</a>, and <a href="/blog/1-kanal-house-construction-cost-pakistan-2026" class="underline font-semibold">1 Kanal</a> homes to plan your full budget.
+          Use our interactive <a href="/tools" class="underline font-bold text-[#9C7A4C]">2026 Pakistan House Construction Cost Calculator</a> or review our itemized guides for <a href="/5-marla-house-construction-cost-lahore-2026" class="underline font-semibold">5 Marla</a>, <a href="/10-marla-house-construction-cost-lahore-2026" class="underline font-semibold">10 Marla</a>, and <a href="/1-kanal-house-construction-cost-pakistan-2026" class="underline font-semibold">1 Kanal</a> homes to plan your full budget.
         </p>
       </div>
     `
@@ -968,8 +968,8 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Standard Residential Plot Dimensions in Lahore &amp; Islamabad</h2>
         <ul class="list-disc pl-6 space-y-2">
           <li><strong>5 Marla (225 sq. ft. / Marla):</strong> 1,125 sq. ft. — standard <strong>25' × 45'</strong> in DHA Lahore, Bahria Town, and LDA societies.</li>
-          <li><strong>10 Marla (225 sq. ft. / Marla):</strong> 2,250–2,275 sq. ft. — standard <strong>35' × 65'</strong> (see our <a href="/blog/10-marla-modern-house-floor-plan-design-guide" class="underline font-semibold">10 Marla Floor Plan Guide</a>).</li>
-          <li><strong>1 Kanal (20 Marlas):</strong> 4,500 sq. ft. — standard <strong>50' × 90'</strong> in DHA, Bahria Town, and CDA Islamabad (see <a href="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Building Bylaws</a>).</li>
+          <li><strong>10 Marla (225 sq. ft. / Marla):</strong> 2,250–2,275 sq. ft. — standard <strong>35' × 65'</strong> (see our <a href="/10-marla-modern-house-floor-plan-design-guide" class="underline font-semibold">10 Marla Floor Plan Guide</a>).</li>
+          <li><strong>1 Kanal (20 Marlas):</strong> 4,500 sq. ft. — standard <strong>50' × 90'</strong> in DHA, Bahria Town, and CDA Islamabad (see <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Building Bylaws</a>).</li>
           <li><strong>2 Kanal (40 Marlas):</strong> 9,000 sq. ft. — standard <strong>75' × 120'</strong> luxury estate plots.</li>
         </ul>
 
@@ -1000,7 +1000,7 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Possession, Demarcation &amp; Map Approval Steps</h2>
         <ol class="list-decimal pl-6 space-y-2">
           <li>Obtain your possession letter and plot demarcation from the Park View City site office.</li>
-          <li>Commission a PCATP-registered architect to prepare submission drawings compliant with <a href="/blog/lda-lahore-house-map-approval-guide-2026" class="underline font-semibold">LDA Lahore building bylaws</a> and society setback rules.</li>
+          <li>Commission a PCATP-registered architect to prepare submission drawings compliant with <a href="/lda-lahore-house-map-approval-guide-2026" class="underline font-semibold">LDA Lahore building bylaws</a> and society setback rules.</li>
           <li>Submit architectural and structural drawings for society Building Control NOC and water/electricity connection approval.</li>
         </ol>
 

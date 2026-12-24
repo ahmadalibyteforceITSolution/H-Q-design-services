@@ -27,6 +27,21 @@
       "permanent": true
     },
     {
+      "source": "/blog/:slug",
+      "destination": "/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/keywords/:slug",
+      "destination": "/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/keyword/:slug",
+      "destination": "/:slug",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {

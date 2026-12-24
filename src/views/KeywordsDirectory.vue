@@ -100,7 +100,7 @@
                   <router-link 
                     v-for="kw in cluster.keywords.slice(0, 5)" 
                     :key="kw"
-                    :to="'/keywords/' + slugifyKeyword(kw)"
+                    :to="'/' + slugifyKeyword(kw)"
                     class="px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-[#F9E6B3] text-slate-800 dark:text-slate-300 hover:text-[#20201D] text-[11px] font-bold border border-[#E2D8C5] dark:border-white/10 transition-all"
                   >
                     {{ kw }}
@@ -281,7 +281,7 @@ const filteredCategories = computed(() => {
 })
 
 const getKeywordTargetLink = (kw) => {
-  return `/keywords/${slugifyKeyword(kw)}`
+  return `/${slugifyKeyword(kw)}`
 }
 
 const filterByCluster = (cluster) => {

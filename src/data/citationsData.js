@@ -1049,7 +1049,7 @@ export const highAuthorityContentBacklinks = [
     da: 52,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/blog/top-10-architects-interior-design-companies-lahore-2026',
+    internalPath: '/top-10-architects-interior-design-companies-lahore-2026',
     context: 'Every residential and commercial blueprint at H&Q is signed and stamped by licensed PCATP professionals for full legal validity.'
   },
   {
@@ -1071,7 +1071,7 @@ export const highAuthorityContentBacklinks = [
     da: 62,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/blog/lda-lahore-house-map-approval-guide-2026',
+    internalPath: '/lda-lahore-house-map-approval-guide-2026',
     context: 'Mandatory setbacks, rainwater harvesting wells, and 38-ft height clearances follow Lahore Development Authority bylaws.'
   },
   {
@@ -1126,7 +1126,7 @@ export const highAuthorityContentBacklinks = [
     da: 58,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/blog/bahria-town-lahore-construction-rules-bylaws',
+    internalPath: '/bahria-town-lahore-construction-rules-bylaws',
     context: 'Design submissions for 5 Marla, 10 Marla, and 1 Kanal plots align with Bahria Town exterior elevation and setback rules.'
   },
   {
@@ -1150,7 +1150,7 @@ export const highAuthorityContentBacklinks = [
     da: 89,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/blog/3d-front-elevation-design-ideas-pakistan-2026',
+    internalPath: '/3d-front-elevation-design-ideas-pakistan-2026',
     context: 'Global facade trends from ArchDaily inform our cantilever concrete projections, double-height glazing, and minimalist box elevations.'
   },
   {
@@ -1172,7 +1172,7 @@ export const highAuthorityContentBacklinks = [
     da: 91,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/blog/1-kanal-luxury-villa-architecture-elevation-guide',
+    internalPath: '/1-kanal-luxury-villa-architecture-elevation-guide',
     context: 'Our 1 Kanal and 2 Kanal presidential layouts draw spatial inspiration from Architectural Digest bespoke estates.'
   },
   {
@@ -1183,7 +1183,7 @@ export const highAuthorityContentBacklinks = [
     da: 86,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/blog/commercial-plaza-office-design-guide-lahore',
+    internalPath: '/commercial-plaza-office-design-guide-lahore',
     context: 'High-performance facade louvers and curtain-wall assemblies align with global commercial detailing featured on Architizer.'
   },
   {
@@ -1194,7 +1194,7 @@ export const highAuthorityContentBacklinks = [
     da: 84,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/blog/5-marla-house-construction-cost-lahore-2026',
+    internalPath: '/5-marla-house-construction-cost-lahore-2026',
     context: 'Smart lightwell planning and open-concept living for 5 Marla plots follow Dwell principles for maximizing natural daylight.'
   },
   {
@@ -1227,7 +1227,7 @@ export const highAuthorityContentBacklinks = [
     da: 76,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/blog/10-marla-front-elevation-design-ideas-pakistan-2026',
+    internalPath: '/10-marla-front-elevation-design-ideas-pakistan-2026',
     context: 'Classic stucco arches, wrought-iron balconies, and clay roof tiles define our signature 10 Marla Spanish villas.'
   },
   {
@@ -1238,7 +1238,7 @@ export const highAuthorityContentBacklinks = [
     da: 77,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/blog/10-marla-front-elevation-design-ideas-pakistan-2026',
+    internalPath: '/10-marla-front-elevation-design-ideas-pakistan-2026',
     context: 'Detailed travertine stone cladding, terracotta accents, and exterior moldings are documented with Archello-grade precision.'
   },
   {
@@ -1260,7 +1260,7 @@ export const highAuthorityContentBacklinks = [
     da: 87,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/blog/1-kanal-luxury-villa-architecture-elevation-guide',
+    internalPath: '/1-kanal-luxury-villa-architecture-elevation-guide',
     context: 'Sleek fair-faced concrete planes paired with floor-to-ceiling Low-E glazing reflect Designboom modern residential trends.'
   },
   {
@@ -1306,7 +1306,7 @@ export const highAuthorityContentBacklinks = [
     da: 72,
     spamScore: '0%',
     cluster: '3D Visualization & BIM',
-    internalPath: '/blog/how-4k-3d-architectural-visualization-saves-money',
+    internalPath: '/how-4k-3d-architectural-visualization-saves-money',
     context: 'True-to-life day, dusk, and twilight elevation renders with realistic travertine, HPL wood, and warm 3000K architectural lighting.'
   },
   {
@@ -1363,7 +1363,7 @@ export const highAuthorityContentBacklinks = [
     da: 91,
     spamScore: '0%',
     cluster: 'Luxury Interiors & Brands',
-    internalPath: '/blog/living-room-double-height-foyer-interior-guide',
+    internalPath: '/living-room-double-height-foyer-interior-guide',
     context: 'Bespoke open kitchens, double-height living rooms, and master suite wardrobes crafted to international Houzz luxury standards.'
   },
   {
@@ -1541,7 +1541,7 @@ export const highAuthorityContentBacklinks = [
     da: 49,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/blog/building-material-rates-pakistan-2026-cement-steel-bricks',
+    internalPath: '/building-material-rates-pakistan-2026-cement-steel-bricks',
     context: 'High-ductility Grade 60 billet steel provides superior seismic elongation resistance for multi-story homes and plazas.'
   },
   {
@@ -1563,7 +1563,7 @@ export const highAuthorityContentBacklinks = [
     da: 48,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/blog/building-material-rates-pakistan-2026-cement-steel-bricks',
+    internalPath: '/building-material-rates-pakistan-2026-cement-steel-bricks',
     context: 'Sulphate-resistant cement (SRC) protects underground water tanks and basement footings from soil salinity.'
   },
   {
@@ -1574,7 +1574,7 @@ export const highAuthorityContentBacklinks = [
     da: 55,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/blog/turnkey-vs-grey-structure-construction-lahore-2026',
+    internalPath: '/turnkey-vs-grey-structure-construction-lahore-2026',
     context: 'Consistent 53-grade compressive cement performance ensures crack-free RCC columns and slabs.'
   },
   {
@@ -1642,7 +1642,7 @@ export const highAuthorityContentBacklinks = [
     da: 61,
     spamScore: '0%',
     cluster: 'Real Estate & Finance',
-    internalPath: '/blog/roof-heatproofing-thermal-insulation-pakistan',
+    internalPath: '/roof-heatproofing-thermal-insulation-pakistan',
     context: 'Every H&Q rooftop plan pre-integrates structural pergolas and bidirectional green-meter conduits per AEDB guidelines.'
   }
 ]

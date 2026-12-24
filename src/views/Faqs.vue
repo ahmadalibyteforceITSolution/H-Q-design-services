@@ -229,14 +229,14 @@ const faqs = [
     category: 'Bylaws & Approvals',
     q: 'Do you handle DHA Lahore, Bahria Town, and LDA building map approvals?',
     a: 'Yes. Our licensed PCATP architects and PEC-registered structural engineers prepare complete 2D submission drawings, structural stability sets, and MEP layouts compliant with DHA Lahore, Bahria Town, Park View City, and LDA bylaws.',
-    linkTo: '/blog/dha-lahore-building-bylaws-2026-complete-guide',
+    linkTo: '/dha-lahore-building-bylaws-2026-complete-guide',
     linkLabel: 'Read 2026 DHA Building Bylaws Guide'
   },
   {
     category: 'Overseas & Remote',
     q: 'Can overseas Pakistanis (UAE, Saudi Arabia, UK, USA, Canada) work with H&Q Design Services remotely?',
     a: 'Absolutely. Over half of our residential villa clients live abroad. We conduct live Zoom/WhatsApp floor-plan reviews across your time zone, deliver 4K photorealistic 3D elevations and interior renders, provide complete BOQ tender documents, and send weekly dated site supervision reports.',
-    linkTo: '/blog/overseas-pakistanis-remote-house-design-guide-2026',
+    linkTo: '/overseas-pakistanis-remote-house-design-guide-2026',
     linkLabel: 'Explore Our Overseas Remote Design Workflow'
   },
   {
@@ -257,21 +257,21 @@ const faqs = [
     category: 'Commercial Projects',
     q: 'Do you also design commercial plazas, corporate offices, cafes, and retail showrooms?',
     a: 'Yes. We provide B2B commercial architectural planning, workplace strategy, corporate office interior fitouts, retail brand showrooms, hospitality/cafe interiors, and turnkey commercial execution across Lahore, Islamabad, and Karachi.',
-    linkTo: '/blog/commercial-plaza-office-design-guide-lahore',
+    linkTo: '/commercial-plaza-office-design-guide-lahore',
     linkLabel: 'Read Commercial & Office Design Guide'
   },
   {
     category: 'Costs & Budgets',
     q: 'Should I choose a Turnkey contract or Grey Structure + Labor contract?',
     a: 'A Grey Structure contract works well if you live in Lahore and can personally manage tile, woodwork, and fixture procurement daily. A Full Turnkey contract backed by a fixed material specification sheet and BOQ is ideal for busy professionals and overseas clients seeking single-point accountability.',
-    linkTo: '/blog/turnkey-vs-grey-structure-construction-lahore-2026',
+    linkTo: '/turnkey-vs-grey-structure-construction-lahore-2026',
     linkLabel: 'Compare Turnkey vs. Grey Structure (2026)'
   },
   {
     category: 'Bylaws & Approvals',
     q: 'Why should I hire a PCATP architect instead of going straight to a local contractor?',
     a: 'An architect fee is typically only 2–4% of your total construction budget, yet complete working drawings and a BOQ prevent costly on-site demolition rework, maximize usable room space, guarantee DHA/LDA bylaw approval, and significantly increase your home’s resale value.',
-    linkTo: '/blog/hiring-pcatp-architect-vs-contractor-pakistan',
+    linkTo: '/hiring-pcatp-architect-vs-contractor-pakistan',
     linkLabel: 'Read PCATP Architect vs. Contractor Guide'
   }
 ]

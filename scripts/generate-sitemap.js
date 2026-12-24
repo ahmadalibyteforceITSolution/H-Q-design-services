@@ -74,7 +74,7 @@ staticPages.forEach(p => {
 const curatedBlogs = allBlogs.slice(0, 60)
 curatedBlogs.forEach(b => {
   if (b.slug) {
-    addSitemapUrl(`${baseUrl}/blog/${b.slug}`, 'weekly', '0.85')
+    addSitemapUrl(`${baseUrl}/${b.slug}`, 'weekly', '0.85')
   }
 })
 

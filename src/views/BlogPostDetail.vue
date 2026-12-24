@@ -199,7 +199,7 @@
           <router-link
             v-for="rel in relatedPosts"
             :key="rel.id"
-            :to="'/blog/' + rel.slug"
+            :to="'/' + rel.slug"
             class="group block"
           >
             <div class="aspect-[16/11] w-full overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723]">
@@ -271,7 +271,7 @@ const selectedProperty = ref(null)
 
 const currentUrl = computed(() => {
   const slug = route.params.slug || ''
-  return `https://www.hqdesignservices.com/blog/${slug}`
+  return `https://www.hqdesignservices.com/${slug}`
 })
 
 const copyLink = () => {
@@ -348,7 +348,7 @@ watchEffect(() => {
       : post.image
     const canonicalUrl = post.isMissingSlug
       ? 'https://www.hqdesignservices.com/blog'
-      : `https://www.hqdesignservices.com/blog/${post.slug}`
+      : `https://www.hqdesignservices.com/${post.slug}`
 
     // Robots meta: ensure missing/legacy slugs are never indexed as soft-404 thin pages
     let robotsMeta = document.querySelector('meta[name="robots"]')

@@ -392,8 +392,8 @@ export const generateArticleContent = (topic, category, id) => {
           <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 pl-2">
             <li><strong>Sun-Path Solar Orientation:</strong> Primary living zones positioned to capture morning easterly daylight while deflecting severe southwest thermal solar gain.</li>
             <li><strong>Compulsory Open Space (COS):</strong> Mandatory setbacks (${setbacks}) strictly observed under <a href="/area-guides" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">housing society bylaws</a> to ensure legal authority clearance without demolition liabilities.</li>
-            <li><strong>Dual Kitchen Concept:</strong> Seamless transitional show kitchen paired with a fully equipped dirty grease kitchen with direct high-CFM exterior ducting, customized by our <a href="/blog/luxury-kitchen-interior-design-materials-pakistan" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">luxury interior design specialists</a>.</li>
-            <li><strong>Smart Home Conduits:</strong> Pre-planned concealed shafts for inverter solar cabling (<a href="/blog/roof-heatproofing-thermal-insulation-pakistan" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">roof insulation &amp; energy guide</a>), VRF air conditioning lines, and CAT-6 high-speed automation wiring.</li>
+            <li><strong>Dual Kitchen Concept:</strong> Seamless transitional show kitchen paired with a fully equipped dirty grease kitchen with direct high-CFM exterior ducting, customized by our <a href="/luxury-kitchen-interior-design-materials-pakistan" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">luxury interior design specialists</a>.</li>
+            <li><strong>Smart Home Conduits:</strong> Pre-planned concealed shafts for inverter solar cabling (<a href="/roof-heatproofing-thermal-insulation-pakistan" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">roof insulation &amp; energy guide</a>), VRF air conditioning lines, and CAT-6 high-speed automation wiring.</li>
           </ul>
         </div>
       </div>
@@ -412,7 +412,7 @@ export const generateArticleContent = (topic, category, id) => {
               <i class="fa-solid fa-cubes-stacked"></i> Concrete &amp; Rebar Specs
             </h4>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              ${concreteSpec} Verify current rates via our <a href="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">Grade 60 steel price index</a> and <a href="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">cement rate updates</a>.
+              ${concreteSpec} Verify current rates via our <a href="/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">Grade 60 steel price index</a> and <a href="/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">cement rate updates</a>.
             </p>
           </div>
           <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-1.5">
@@ -432,12 +432,12 @@ export const generateArticleContent = (topic, category, id) => {
           <span class="text-[#20201D]">3.</span> 4K Photorealistic Visualizations &amp; Facade Materials
         </h3>
         <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-          Before breaking ground on <strong>${topic}</strong>, our <a href="/portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">3D visualization studio</a> produces photorealistic <a href="/blog/how-4k-3d-architectural-visualization-saves-money" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">4K day and dusk architectural perspectives</a>. This allows clients to inspect facade materials, lighting angles, and texture contrasts:
+          Before breaking ground on <strong>${topic}</strong>, our <a href="/portfolio" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">3D visualization studio</a> produces photorealistic <a href="/how-4k-3d-architectural-visualization-saves-money" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">4K day and dusk architectural perspectives</a>. This allows clients to inspect facade materials, lighting angles, and texture contrasts:
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
             <h4 class="text-xs font-bold uppercase text-[#20201D] mb-1">Stone Cladding</h4>
-            <p class="text-xs text-slate-600 dark:text-slate-400">Imported Travertine, Silver Sandstone, and CNC-cut marble panels seen on our <a href="/blog/3d-front-elevation-design-ideas-pakistan-2026" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">modern front elevations</a> and <a href="/blog/10-marla-front-elevation-design-ideas-pakistan-2026" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">Spanish elevations</a>.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400">Imported Travertine, Silver Sandstone, and CNC-cut marble panels seen on our <a href="/3d-front-elevation-design-ideas-pakistan-2026" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">modern front elevations</a> and <a href="/10-marla-front-elevation-design-ideas-pakistan-2026" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">Spanish elevations</a>.</p>
           </div>
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
             <h4 class="text-xs font-bold uppercase text-[#20201D] mb-1">Glazing &amp; Aluminum</h4>
@@ -445,7 +445,7 @@ export const generateArticleContent = (topic, category, id) => {
           </div>
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
             <h4 class="text-xs font-bold uppercase text-[#20201D] mb-1">Accents &amp; Louvers</h4>
-            <p class="text-xs text-slate-600 dark:text-slate-400">UV-resistant High-Pressure Laminate (HPL) panels, powder-coated aluminum louvers, and warm 3000K facade beam spotlights styled with <a href="/blog/living-room-double-height-foyer-interior-guide" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">luxury interior design coordination</a>.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400">UV-resistant High-Pressure Laminate (HPL) panels, powder-coated aluminum louvers, and warm 3000K facade beam spotlights styled with <a href="/living-room-double-height-foyer-interior-guide" class="text-[#20201D] dark:text-[#F9E6B3] underline hover:text-[#F9E6B3]">luxury interior design coordination</a>.</p>
           </div>
         </div>
       </div>
@@ -456,7 +456,7 @@ export const generateArticleContent = (topic, category, id) => {
           <span class="text-[#20201D]">4.</span> 2026 Construction &amp; Turnkey Cost Estimates (BOQ)
         </h3>
         <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-          Transparent budgeting prevents unexpected expenses during construction. For projects centered on <strong>${topic}</strong> (${sizeType}), our quantity surveyors provide accurate milestone rates calculated through our <a href="/tools?tab=cost-calc" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">2026 Construction Cost Calculator</a> and <a href="/blog/turnkey-vs-grey-structure-construction-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">Pakistan house construction cost index</a>:
+          Transparent budgeting prevents unexpected expenses during construction. For projects centered on <strong>${topic}</strong> (${sizeType}), our quantity surveyors provide accurate milestone rates calculated through our <a href="/tools?tab=cost-calc" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">2026 Construction Cost Calculator</a> and <a href="/turnkey-vs-grey-structure-construction-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">Pakistan house construction cost index</a>:
         </p>
         <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
           <table class="min-w-full text-xs sm:text-sm text-left">
@@ -497,7 +497,7 @@ export const generateArticleContent = (topic, category, id) => {
           </table>
         </div>
         <p class="text-xs text-slate-500 dark:text-slate-400 italic">
-          * Use our free <a href="/tools?tab=cost-calc" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">Online Construction Cost Calculator</a>, check <a href="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">Awal red clay brick rates</a>, or calculate <a href="/tools?tab=mortgage-calc" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">bank Islamic mortgage EMIs</a> for instant customization.
+          * Use our free <a href="/tools?tab=cost-calc" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">Online Construction Cost Calculator</a>, check <a href="/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">Awal red clay brick rates</a>, or calculate <a href="/tools?tab=mortgage-calc" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">bank Islamic mortgage EMIs</a> for instant customization.
         </p>
       </div>
 
@@ -507,7 +507,7 @@ export const generateArticleContent = (topic, category, id) => {
           <span class="text-[#20201D]">5.</span> Building Approvals &amp; Bylaws: ${societyName}
         </h3>
         <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-          Constructing without vetted municipal drawings risks construction halts and demolition penalties. For <strong>${topic}</strong>, our architectural drawings comply 100% with ${societyName} regulations. Review our comprehensive <a href="/area-guides" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">Pakistan society bylaws &amp; area guides</a>, <a href="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">DHA Lahore 2026 bylaws</a>, or <a href="/blog/lda-lahore-house-map-approval-guide-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">LDA map approval procedures</a>:
+          Constructing without vetted municipal drawings risks construction halts and demolition penalties. For <strong>${topic}</strong>, our architectural drawings comply 100% with ${societyName} regulations. Review our comprehensive <a href="/area-guides" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">Pakistan society bylaws &amp; area guides</a>, <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">DHA Lahore 2026 bylaws</a>, or <a href="/lda-lahore-house-map-approval-guide-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">LDA map approval procedures</a>:
         </p>
         <div class="p-5 rounded-2xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-2.5 text-xs sm:text-sm">
           <div class="flex items-start gap-2">
@@ -580,7 +580,7 @@ export const generateArticleContent = (topic, category, id) => {
           <i class="fa-solid fa-shield-check text-[#20201D]"></i> Authoritative Standards &amp; High-DA References for ${topic}
         </h3>
         <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          All architectural blueprints, <a href="/blog/top-10-architects-interior-design-companies-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline">Lahore architectural floor plans</a>, and <a href="/blog/turnkey-vs-grey-structure-construction-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline">2026 Pakistan construction cost estimates</a> at <a href="/about" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline">H&amp;Q Architecture Studio</a> adhere to audited statutory, structural, and global architectural benchmarks:
+          All architectural blueprints, <a href="/top-10-architects-interior-design-companies-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline">Lahore architectural floor plans</a>, and <a href="/turnkey-vs-grey-structure-construction-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline">2026 Pakistan construction cost estimates</a> at <a href="/about" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline">H&amp;Q Architecture Studio</a> adhere to audited statutory, structural, and global architectural benchmarks:
         </p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           ${authorityLinksHtml}

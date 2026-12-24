@@ -10,7 +10,7 @@
         One studio, from first line to final key.
       </h1>
       <p class="mt-6 max-w-2xl text-base md:text-lg leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
-        From preliminary spatial planning to <router-link to="/case-studies" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">turnkey interior execution</router-link>, explore our architectural and interior disciplines for <router-link to="/blog/5-marla-house-construction-cost-lahore-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">luxury residences</router-link> and <router-link to="/blog/commercial-plaza-office-design-guide-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">commercial landmarks</router-link> across <router-link to="/properties?city=Lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">Lahore</router-link>.
+        From preliminary spatial planning to <router-link to="/case-studies" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">turnkey interior execution</router-link>, explore our architectural and interior disciplines for <router-link to="/5-marla-house-construction-cost-lahore-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">luxury residences</router-link> and <router-link to="/commercial-plaza-office-design-guide-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">commercial landmarks</router-link> across <router-link to="/properties?city=Lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">Lahore</router-link>.
       </p>
     </section>
 
@@ -185,7 +185,7 @@ const fullServices = ref([
     title: 'Architectural Planning & Municipal Approvals',
     icon: 'fa-solid fa-compass-drafting',
     image: '/images/portfolio/NAHD.webp',
-    desc: 'Complete architectural layout design for <a href="/blog/5-marla-house-construction-cost-lahore-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">5 Marla</a>, <a href="/blog/10-marla-modern-house-floor-plan-design-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">10 Marla</a>, <a href="/blog/1-kanal-luxury-villa-architecture-elevation-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">1 Kanal</a>, and <a href="/portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">2 Kanal</a> villas, including submission drawings compliant with <a href="/area-guides?society=dha-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">DHA Lahore</a>, <a href="/blog/lda-lahore-house-map-approval-guide-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">LDA</a>, and <a href="/area-guides?society=bahria-town-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">Bahria Town</a> bylaws.',
+    desc: 'Complete architectural layout design for <a href="/5-marla-house-construction-cost-lahore-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">5 Marla</a>, <a href="/10-marla-modern-house-floor-plan-design-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">10 Marla</a>, <a href="/1-kanal-luxury-villa-architecture-elevation-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">1 Kanal</a>, and <a href="/portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">2 Kanal</a> villas, including submission drawings compliant with <a href="/area-guides?society=dha-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">DHA Lahore</a>, <a href="/lda-lahore-house-map-approval-guide-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">LDA</a>, and <a href="/area-guides?society=bahria-town-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">Bahria Town</a> bylaws.',
     timeframe: '2-3 Weeks',
     deliverables: ['2D Floor Plans & Sections', 'Front Elevation Design', 'Structural Calculations', 'DHA Submission Files']
   },
@@ -194,7 +194,7 @@ const fullServices = ref([
     title: 'Luxury Residential Interior Design',
     icon: 'fa-solid fa-couch',
     image: '/images/portfolio/interior_render_04.webp',
-    desc: 'Custom interior design concepts for living rooms, master bedrooms, kitchens, and dining spaces with curated lighting schemes, Italian marble selections, and bespoke joinery. Explore our <a href="/blog/living-room-double-height-foyer-interior-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">interior designer services</a> and <a href="/portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">portfolio</a>.',
+    desc: 'Custom interior design concepts for living rooms, master bedrooms, kitchens, and dining spaces with curated lighting schemes, Italian marble selections, and bespoke joinery. Explore our <a href="/living-room-double-height-foyer-interior-guide" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">interior designer services</a> and <a href="/portfolio" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">portfolio</a>.',
     timeframe: '3-4 Weeks',
     deliverables: ['3D Interior Renderings', 'Lighting & Ceiling Layout', 'Custom Wall Paneling', 'Furniture Specification']
   },
@@ -203,7 +203,7 @@ const fullServices = ref([
     title: 'Commercial & Office Interior Architecture',
     icon: 'fa-solid fa-building',
     image: '/images/portfolio/VA.webp',
-    desc: 'Corporate office architecture, retail shop fitouts, executive showrooms, and restaurant interiors engineered for brand presence, ergonomic workflow, and lasting materials. See our <a href="/blog/commercial-plaza-office-design-guide-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">commercial plaza plans</a> in <a href="/properties?society=Gulberg+Lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">Gulberg Lahore</a>.',
+    desc: 'Corporate office architecture, retail shop fitouts, executive showrooms, and restaurant interiors engineered for brand presence, ergonomic workflow, and lasting materials. See our <a href="/commercial-plaza-office-design-guide-lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">commercial plaza plans</a> in <a href="/properties?society=Gulberg+Lahore" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">Gulberg Lahore</a>.',
     timeframe: '3-5 Weeks',
     deliverables: ['Corporate Workspace Layouts', 'Acoustic Wall Treatment', 'Retail Glass Facade & Display', 'Brand Themed Fitout']
   },
@@ -212,7 +212,7 @@ const fullServices = ref([
     title: 'Photorealistic 4K Visualization & Walkthroughs',
     icon: 'fa-solid fa-cube',
     image: '/images/portfolio/ATTIBI.webp',
-    desc: 'Ultra HD 4K architectural visualizations and spatial walkthroughs crafted to preview daylighting, evening illumination, natural stone textures, and proportions prior to construction. Inspect our <a href="/blog/how-4k-3d-architectural-visualization-saves-money" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">4K render visualizations</a>.',
+    desc: 'Ultra HD 4K architectural visualizations and spatial walkthroughs crafted to preview daylighting, evening illumination, natural stone textures, and proportions prior to construction. Inspect our <a href="/how-4k-3d-architectural-visualization-saves-money" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">4K render visualizations</a>.',
     timeframe: '1-2 Weeks',
     deliverables: ['4K HD Rendered Views', '360° Panorama Views', 'Animation Walkthrough Video', 'Material Sample Palette']
   },
@@ -221,7 +221,7 @@ const fullServices = ref([
     title: 'Complete House Renovation & Remodeling',
     icon: 'fa-solid fa-hammer',
     image: '/images/portfolio/interior_render_08.webp',
-    desc: 'Turnkey residential and commercial renovation in Lahore. Transform existing homes with <a href="/blog/3d-front-elevation-design-ideas-pakistan-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">modern front elevations</a>, kitchen and bath overhauls, and structural retrofitting. Estimate your budget on our <a href="/tools?tab=cost-calc" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">cost calculator</a>.',
+    desc: 'Turnkey residential and commercial renovation in Lahore. Transform existing homes with <a href="/3d-front-elevation-design-ideas-pakistan-2026" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">modern front elevations</a>, kitchen and bath overhauls, and structural retrofitting. Estimate your budget on our <a href="/tools?tab=cost-calc" class="underline decoration-[#9C7A4C]/50 text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors">cost calculator</a>.',
     timeframe: '4-8 Weeks',
     deliverables: ['Demolition & Civil Retrofit', 'Kitchen & Bath Remodeling', 'Front Elevation Redesign', 'Turnkey Handover']
   },

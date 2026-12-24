@@ -66,7 +66,7 @@ const toAbsoluteImg = (img) => {
 const addedFeedUrls = new Set()
 
 feedBlogs.forEach(b => {
-  const itemLink = `${baseUrl}/blog/${b.slug}`
+  const itemLink = `${baseUrl}/${b.slug}`
   if (addedFeedUrls.has(itemLink)) return
   addedFeedUrls.add(itemLink)
   const pubDate = formatRfc822(b.date)
@@ -88,7 +88,7 @@ feedBlogs.forEach(b => {
 const todayRfc = new Date().toUTCString()
 feedKeywords.forEach((kw, idx) => {
   const slug = slugifyKeyword(kw)
-  const itemLink = `${baseUrl}/keywords/${slug}`
+  const itemLink = `${baseUrl}/${slug}`
   if (addedFeedUrls.has(itemLink)) return
   addedFeedUrls.add(itemLink)
   const cat = getCategoryForKeyword(kw)
@@ -134,7 +134,7 @@ let pinXml = `<?xml version="1.0" encoding="UTF-8" ?>
 
 const addedPinUrls = new Set()
 allBlogs.slice(0, 500).forEach(b => {
-  const itemLink = `${baseUrl}/blog/${b.slug}`
+  const itemLink = `${baseUrl}/${b.slug}`
   if (addedPinUrls.has(itemLink)) return
   addedPinUrls.add(itemLink)
 

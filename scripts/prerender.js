@@ -94,7 +94,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
   }
 
   // Replace Open Graph Tags (Facebook & Pinterest Rich Pins)
-  const ogType = routePath && (routePath.startsWith('blog/') || routePath.startsWith('keywords/')) ? 'article' : 'website'
+  const ogType = routePath && allBlogs.some(b => b.slug === routePath) ? 'article' : 'website'
   html = html.replace(/<meta property="og:type" content=".*?"\s*\/?>/i, `<meta property="og:type" content="${ogType}">`)
   html = html.replace(/<meta property="og:title" content=".*?"\s*\/?>/i, `<meta property="og:title" content="${escapeXml(pageTitle)}">`)
   html = html.replace(/<meta property="og:description" content=".*?"\s*\/?>/i, `<meta property="og:description" content="${escapeXml(pageDesc)}">`)
@@ -519,8 +519,8 @@ const renderSingleBlog = (b, slugOverride = null) => {
   if (renderedSlugs.has(targetSlug)) return
   renderedSlugs.add(targetSlug)
 
-  const routePath = `blog/${targetSlug}`
-  const canonicalUrl = `https://www.hqdesignservices.com/blog/${targetSlug}`
+  const routePath = `${targetSlug}`
+  const canonicalUrl = `https://www.hqdesignservices.com/${targetSlug}`
   const pageTitle = optimizeTitle(b.metaTitle || b.title, 60)
   const pageDesc = b.metaDescription || b.excerpt || `Detailed architectural design, floor plans, and 2026 construction cost analysis for ${b.title}.`
 

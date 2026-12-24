@@ -55,7 +55,7 @@
             v-for="(post, idx) in paginatedPosts"
             :key="post.id"
           >
-            <router-link :to="`/blog/${post.slug}`" class="group block">
+            <router-link :to="`/${post.slug}`" class="group block">
               <div class="relative aspect-[16/11] overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723]">
                 <img
                   :src="post.image"

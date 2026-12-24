@@ -44,19 +44,19 @@ export const homePageData = {
           <p class="text-xs text-slate-500">Explore comprehensive 2026 drawings, municipal bylaws, and cost estimates across top categories.</p>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-bold">
-          <a href="/blog/5-marla-house-construction-cost-lahore-2026" class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-[#20201D] transition-all">
+          <a href="/5-marla-house-construction-cost-lahore-2026" class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-[#20201D] transition-all">
             <span class="text-[#20201D] block text-[10px] uppercase">Villa Plans</span>
             <span class="text-slate-900 dark:text-white">5 Marla House Design</span>
           </a>
-          <a href="/blog/10-marla-front-elevation-design-ideas-pakistan-2026" class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-[#20201D] transition-all">
+          <a href="/10-marla-front-elevation-design-ideas-pakistan-2026" class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-[#20201D] transition-all">
             <span class="text-[#20201D] block text-[10px] uppercase">Spanish Facade</span>
             <span class="text-slate-900 dark:text-white">10 Marla Spanish Villa</span>
           </a>
-          <a href="/blog/1-kanal-luxury-villa-architecture-elevation-guide" class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-[#20201D] transition-all">
+          <a href="/1-kanal-luxury-villa-architecture-elevation-guide" class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-[#20201D] transition-all">
             <span class="text-[#20201D] block text-[10px] uppercase">Luxury Mansion</span>
             <span class="text-slate-900 dark:text-white">1 Kanal Modern House Plan</span>
           </a>
-          <a href="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-[#20201D] transition-all">
+          <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-[#20201D] transition-all">
             <span class="text-[#20201D] block text-[10px] uppercase">Legal & Bylaws</span>
             <span class="text-slate-900 dark:text-white">DHA Lahore Building Bylaws</span>
           </a>

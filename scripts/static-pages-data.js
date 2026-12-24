@@ -118,7 +118,7 @@ export const staticPagesDetailed = [
         <p>Convert land measurements instantly between 225 sq. ft. Marla (DHA Lahore, Bahria Town, LDA) and 272.25 sq. ft. standard Marla, Kanal (20 Marlas), Square Yards (Gaj), Square Meters, and Acres.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Plot Finder &amp; Home Loan Mortgage Calculator</h2>
         <p>Check standard residential plot dimensions (25x45 ft for 5 Marla, 35x65 ft for 10 Marla, 50x90 ft for 1 Kanal) and estimate bank home financing EMIs before starting construction.</p>
-        <p>Explore detailed guides: <a href="/blog/5-marla-house-construction-cost-lahore-2026" class="underline font-bold">5 Marla Cost Guide</a> · <a href="/blog/10-marla-house-construction-cost-lahore-2026" class="underline font-bold">10 Marla Cost Guide</a> · <a href="/blog/1-kanal-house-construction-cost-pakistan-2026" class="underline font-bold">1 Kanal Cost Guide</a> · <a href="/blog/marla-to-square-feet-plot-dimensions-guide-pakistan" class="underline font-bold">Marla to Sq. Ft. Guide</a> · <a href="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline font-bold">2026 Cement &amp; Steel Rates</a>.</p>
+        <p>Explore detailed guides: <a href="/5-marla-house-construction-cost-lahore-2026" class="underline font-bold">5 Marla Cost Guide</a> · <a href="/10-marla-house-construction-cost-lahore-2026" class="underline font-bold">10 Marla Cost Guide</a> · <a href="/1-kanal-house-construction-cost-pakistan-2026" class="underline font-bold">1 Kanal Cost Guide</a> · <a href="/marla-to-square-feet-plot-dimensions-guide-pakistan" class="underline font-bold">Marla to Sq. Ft. Guide</a> · <a href="/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline font-bold">2026 Cement &amp; Steel Rates</a>.</p>
       </div>
     `
   },
@@ -210,7 +210,7 @@ export const staticPagesDetailed = [
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">New Housing Projects &amp; High-Rise Developments in Pakistan (2026)</h1>
         <p>Review LDA, CDA, and SBCA approved residential societies, luxury apartment towers, and commercial plazas offering flexible monthly installment plans in Lahore, Islamabad, Rawalpindi, and Karachi.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Society NOC Verification &amp; Architectural Planning</h2>
-        <p>Verify NOC approval status, possession timelines, plot dimensions, and map submission rules before investing. See our <a href="/blog/lda-lahore-house-map-approval-guide-2026" class="underline font-bold">LDA Map Approval Guide</a> and <a href="/blog/park-view-city-lahore-house-design-construction-guide" class="underline font-bold">Park View City Lahore Guide</a>.</p>
+        <p>Verify NOC approval status, possession timelines, plot dimensions, and map submission rules before investing. See our <a href="/lda-lahore-house-map-approval-guide-2026" class="underline font-bold">LDA Map Approval Guide</a> and <a href="/park-view-city-lahore-house-design-construction-guide" class="underline font-bold">Park View City Lahore Guide</a>.</p>
       </div>
     `
   },
@@ -228,7 +228,7 @@ export const staticPagesDetailed = [
           <li><strong>Bahria Town Lahore &amp; Bahria Orchard:</strong> Sector A–F plot rates, possession status, and map approval checklist.</li>
           <li><strong>Park View City, Lake City &amp; Gulberg Lahore:</strong> LDA-compliant floor plans, commercial FAR limits, and 2026 turnkey construction rates.</li>
         </ul>
-        <p>Read society-specific bylaw guides: <a href="/blog/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-bold">DHA Lahore Bylaws 2026</a> · <a href="/blog/bahria-town-lahore-construction-rules-bylaws" class="underline font-bold">Bahria Town Rules</a> · <a href="/blog/park-view-city-lahore-house-design-construction-guide" class="underline font-bold">Park View City Guide</a>.</p>
+        <p>Read society-specific bylaw guides: <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-bold">DHA Lahore Bylaws 2026</a> · <a href="/bahria-town-lahore-construction-rules-bylaws" class="underline font-bold">Bahria Town Rules</a> · <a href="/park-view-city-lahore-house-design-construction-guide" class="underline font-bold">Park View City Guide</a>.</p>
       </div>
     `
   },
@@ -241,7 +241,7 @@ export const staticPagesDetailed = [
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Pakistan Property Price Index &amp; Construction Material Trends (2026)</h1>
         <p>Track residential plot price indices, rental ROI, and live 2026 building material trends—including Grade 60 steel (saria) rate per ton, Portland cement bag prices, A-class bricks, Margalla crush, and finishing costs across Lahore, Islamabad, and Karachi.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Compare Construction vs. Ready House Buying</h2>
-        <p>Use our <a href="/tools" class="underline font-bold">2026 Construction Cost Calculator</a> and <a href="/blog/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline font-bold">Building Material Rates Guide</a> to benchmark grey structure and turnkey budgets before buying or building.</p>
+        <p>Use our <a href="/tools" class="underline font-bold">2026 Construction Cost Calculator</a> and <a href="/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline font-bold">Building Material Rates Guide</a> to benchmark grey structure and turnkey budgets before buying or building.</p>
       </div>
     `
   },

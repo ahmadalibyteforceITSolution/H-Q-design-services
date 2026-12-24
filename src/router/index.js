@@ -26,6 +26,7 @@ const EmbedCalculator = () => import('../views/EmbedCalculator.vue')
 const Reviews = () => import('../views/Reviews.vue')
 const Faqs = () => import('../views/Faqs.vue')
 const NotFound = () => import('../views/NotFound.vue')
+const SlugResolver = () => import('../views/SlugResolver.vue')
 
 const routes = [
   {
@@ -171,14 +172,12 @@ const routes = [
     }
   },
   {
+    path: '/blog/article-:slug',
+    redirect: '/blog'
+  },
+  {
     path: '/blog/:slug',
-    name: 'BlogPostDetail',
-    component: BlogPostDetail,
-    meta: {
-      title: 'Architectural Design & House Construction Guide',
-      description: 'Detailed architectural analysis, 3D elevation tips, and house layout recommendations from senior PCATP architects in Lahore, Pakistan.',
-      keywords: 'Architectural design advice, house construction guide, Pakistan real estate layouts'
-    }
+    redirect: to => `/${String(to.params.slug || '').replace(/^article-\d+-/i, '').replace(/^article-/i, '')}`
   },
   {
     path: '/contact',
@@ -214,18 +213,11 @@ const routes = [
   },
   {
     path: '/keywords/:slug',
-    name: 'KeywordDetail',
-    component: KeywordDetail,
-    meta: {
-      title: 'Architectural Design Plans & Cost Guide - Pakistan',
-      description: 'Explore 2026 architectural designs, 3D front elevations, floor plans, and turnkey house construction cost estimates across Pakistan.',
-      keywords: 'architectural design, 3D elevation Lahore, turnkey construction Pakistan',
-      noindex: true
-    }
+    redirect: to => `/${String(to.params.slug || '').replace(/^article-\d+-/i, '').replace(/^article-/i, '')}`
   },
   {
     path: '/keyword/:slug',
-    redirect: to => `/keywords/${to.params.slug}`
+    redirect: to => `/${String(to.params.slug || '').replace(/^article-\d+-/i, '').replace(/^article-/i, '')}`
   },
   {
     path: '/privacy-policy',
@@ -286,6 +278,16 @@ const routes = [
       title: 'Architecture & House Construction FAQs - Lahore 2026',
       description: 'Answers from PCATP architects on 2026 Lahore house construction costs, DHA and LDA building bylaws, 3D elevation pricing, turnkey timelines, and remote work.',
       keywords: 'house construction FAQs Lahore, architect fees Pakistan, DHA Lahore bylaws FAQ, 3D elevation cost Pakistan, remote house design overseas Pakistanis'
+    }
+  },
+  {
+    path: '/:slug',
+    name: 'SlugResolver',
+    component: SlugResolver,
+    meta: {
+      title: 'Architectural Design & House Construction Guide',
+      description: 'Detailed architectural analysis, 3D elevation tips, and house layout recommendations from senior PCATP architects in Lahore, Pakistan.',
+      keywords: 'Architectural design advice, house construction guide, Pakistan real estate layouts'
     }
   },
   {
@@ -356,8 +358,8 @@ router.afterEach(async (to) => {
   let resolvedDesc = to.meta?.description || ''
   let resolvedKeywords = to.meta?.keywords || ''
 
-  // Dynamic Blog Detail metadata resolution (loaded on demand)
-  if (to.name === 'BlogPostDetail' && to.params.slug) {
+  // Dynamic Root Slug metadata resolution (Blog post vs Keyword page vs 404)
+  if ((to.name === 'SlugResolver' || to.name === 'BlogPostDetail') && to.params.slug) {
     const { allBlogs } = await import('../data/blogData.js')
     const rawSlug = String(to.params.slug)
     const cleanSlug = rawSlug.replace(/^article-\d+-/i, '').replace(/^article-/i, '')
@@ -366,29 +368,28 @@ router.afterEach(async (to) => {
       resolvedTitle = sanitizeMetaTitle(matchedPost.metaTitle || matchedPost.title, 60)
       resolvedDesc = matchedPost.metaDescription || matchedPost.excerpt || resolvedDesc
       resolvedKeywords = [matchedPost.keyword, matchedPost.category, 'Architecture Lahore', 'Pakistan'].filter(Boolean).join(', ')
-      canonicalUrl = `${baseUrl}/blog/${matchedPost.slug}`
+      canonicalUrl = `${baseUrl}/${matchedPost.slug}`
     } else {
-      robotsMeta.setAttribute('content', 'noindex, follow')
-      canonicalUrl = `${baseUrl}/blog`
-    }
-  }
-
-  // Dynamic Keyword Detail metadata resolution (loaded on demand)
-  if (to.name === 'KeywordDetail' && to.params.slug) {
-    const { getKeywordBySlug, slugifyKeyword } = await import('../data/keywordsData.js')
-    const kw = getKeywordBySlug(to.params.slug)
-    if (kw) {
-      const slug = slugifyKeyword(kw)
-      const cleanKw = kw.replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, 'Studio').replace(/\s+/g, ' ').trim()
-      let finalTitle = `${cleanKw} - Plans & Cost Guide`
-      if (finalTitle.length > 60) finalTitle = `${cleanKw} - Design Guide`
-      if (finalTitle.length > 60) finalTitle = sanitizeMetaTitle(cleanKw, 60)
-      resolvedTitle = sanitizeMetaTitle(finalTitle, 60)
-      const fullDesc = `Explore 2026 floor plans, 3D elevations, and construction cost guides for ${cleanKw} in Pakistan.`
-      resolvedDesc = fullDesc.length <= 160
-        ? fullDesc
-        : `2026 architectural plans, 3D elevations, and cost estimates for ${cleanKw}.`
-      canonicalUrl = `${baseUrl}/keywords/${slug}`
+      const { getKeywordBySlug, slugifyKeyword } = await import('../data/keywordsData.js')
+      const kw = getKeywordBySlug(rawSlug) || getKeywordBySlug(cleanSlug)
+      if (kw) {
+        const slug = slugifyKeyword(kw)
+        const cleanKw = kw.replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, 'Studio').replace(/\s+/g, ' ').trim()
+        let finalTitle = `${cleanKw} - Plans & Cost Guide`
+        if (finalTitle.length > 60) finalTitle = `${cleanKw} - Design Guide`
+        if (finalTitle.length > 60) finalTitle = sanitizeMetaTitle(cleanKw, 60)
+        resolvedTitle = sanitizeMetaTitle(finalTitle, 60)
+        const fullDesc = `Explore 2026 floor plans, 3D elevations, and construction cost guides for ${cleanKw} in Pakistan.`
+        resolvedDesc = fullDesc.length <= 160
+          ? fullDesc
+          : `2026 architectural plans, 3D elevations, and cost estimates for ${cleanKw}.`
+        resolvedKeywords = `${cleanKw}, Architecture Lahore, Pakistan`
+        canonicalUrl = `${baseUrl}/${slug}`
+        robotsMeta.setAttribute('content', 'noindex, follow')
+      } else {
+        robotsMeta.setAttribute('content', 'noindex, follow')
+        canonicalUrl = `${baseUrl}/blog`
+      }
     }
   }
 
