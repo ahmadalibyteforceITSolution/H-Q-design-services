@@ -112,6 +112,13 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
     html = html.replace(/<meta property="twitter:image" content=".*?"\s*\/?>/i, `<meta property="twitter:image" content="${escapeXml(pageImage)}">`)
   }
 
+  const isHome = !routePath || routePath === '/'
+
+  // Strip duplicated homepage-only JSON-LD blocks on subpages to keep <head> lean and text-to-HTML ratio high
+  if (!isHome) {
+    html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi, '')
+  }
+
   // Inject Extra Head HTML (JSON-LD schemas)
   if (extraHeadHtml) {
     html = html.replace('</head>', `${extraHeadHtml}\n</head>`)
@@ -119,7 +126,6 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
 
   // Inject Pre-rendered Shell into #app (pixel-matching Tecture hero for '/', empty for subpages)
   // and place full semantic SEO HTML inside <noscript> so users never see unstyled default content onload.
-  const isHome = !routePath || routePath === '/'
   const homeHeroShell = `
     <div class="min-h-screen flex flex-col bg-[#20201D] text-slate-100 font-sans">
       <header class="sticky top-0 left-0 right-0 z-50 bg-[#20201D]/95 border-b border-white/10 shadow-2xl">
@@ -177,7 +183,9 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
     : `<div id="app" class="flex-1 flex flex-col min-h-screen"></div>\n    <noscript>${pageContentHtml}</noscript>`
   html = html.replace(/<div id="app" class="flex-1 flex flex-col min-h-screen"><\/div>/i, appContainer)
 
-  // Write to destination
+  // Trim HTML comments and excessive blank/indent whitespace to improve text-to-HTML ratio
+  html = html.replace(/<!--[\s\S]*?-->/g, '').replace(/\n\s+/g, '\n')
+
   // Write to destination
   if (!routePath || routePath === '/') {
     fs.writeFileSync(path.join(distDir, 'index.html'), html, 'utf8')
@@ -197,21 +205,25 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
 renderPage('/', homePageData.title, homePageData.desc, 'https://www.hqdesignservices.com/', 'https://www.hqdesignservices.com/logo.png', homePageData.body)
 
 const sharedInternalLinkingHtml = `
-  <section style="max-width:100%;margin:32px auto 16px;padding:24px;background:#0f172a;color:#fff;border-radius:20px;border:1px solid #1e293b;font-family:inherit;">
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
-      <div>
-        <h3 style="font-size:18px;font-weight:900;margin:0 0 4px;color:#fff;">H&amp;Q Design Services — Lahore Architecture &amp; Interior Studio</h3>
-        <p style="font-size:12px;color:#94a3b8;margin:0;">PCATP &amp; PEC Licensed Architects · DHA Lahore &amp; Park View City · Call 0341-6887454</p>
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:10px;font-size:12px;font-weight:700;">
-        <a href="/services" style="color:#F9E6B3;text-decoration:none;">Services</a> ·
-        <a href="/portfolio" style="color:#F9E6B3;text-decoration:none;">3D Portfolio</a> ·
-        <a href="/tools" style="color:#F9E6B3;text-decoration:none;">Cost Calculator</a> ·
-        <a href="/interior-design-blog-lahore" style="color:#F9E6B3;text-decoration:none;">Editorial Guides</a> ·
-        <a href="/contact" style="color:#5E584F;text-decoration:none;">Book Consultation</a>
-      </div>
-    </div>
-  </section>
+<section>
+<h2>H&amp;Q Design Services — Licensed Architects &amp; Interior Designers in Lahore</h2>
+<p>H&amp;Q Design Services (HANDQ) is a PCATP-registered architectural studio and PEC-affiliated structural engineering firm serving homeowners, real estate investors, and commercial developers across DHA Lahore, Bahria Town Lahore, Park View City, Gulberg, Model Town, Islamabad, and overseas Pakistani clients in the UAE, Saudi Arabia, UK, USA, and Canada.</p>
+<p>Our full-scope residential and commercial packages cover 5 Marla (25x45), 10 Marla (35x65), 1 Kanal (50x90), and 2 Kanal luxury house floor plans, 4K photorealistic 3D front elevations, DHA and LDA municipal submission drawings, structural framing and MEP working sets, bespoke residential and corporate interior design, and transparent turnkey construction management with itemized Bills of Quantities (BOQ).</p>
+<nav aria-label="Studio Resources">
+<a href="/services">Architectural &amp; Interior Services</a> ·
+<a href="/work-with-us/full-service">Full-Service Architecture</a> ·
+<a href="/portfolio">3D Front Elevation &amp; Villa Portfolio</a> ·
+<a href="/case-studies">Villa Case Studies</a> ·
+<a href="/tools">2026 House Construction Cost Calculator</a> ·
+<a href="/interior-design-blog-lahore">Lahore Interior &amp; Architecture Blog</a> ·
+<a href="/trends">Pakistan Property Price Index</a> ·
+<a href="/projects">New Housing Projects 2026</a> ·
+<a href="/agents">Approved Architects &amp; Engineers</a> ·
+<a href="/faqs">Architecture &amp; Construction FAQs</a> ·
+<a href="/reviews">Verified 5.0-Star Client Reviews</a> ·
+<a href="/contact">Book Free Consultation (0341-6887454)</a>
+</nav>
+</section>
 `
 
 // 2. Pre-render Core Static Pages (Skip thin/doorway routes for AdSense compliance)
@@ -224,7 +236,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
   if (p.route === 'reviews') {
     const reviewsSchema = {
       "@context": "https://schema.org",
-      "@type": "ArchitecturalService",
+      "@type": "LocalBusiness",
       "name": "H&Q Design Services Google Reviews & Ratings",
       "url": canonicalUrl,
       "telephone": ["+923416887454"]
@@ -237,7 +249,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
       "name": "Architectural & Interior Design Services Lahore",
       "url": canonicalUrl,
       "provider": {
-        "@type": "ArchitecturalService",
+        "@type": "LocalBusiness",
         "name": "H&Q Design Services",
         "telephone": ["+923416887454"],
         "url": "https://www.hqdesignservices.com/"
@@ -252,7 +264,7 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
       "description": p.desc,
       "url": canonicalUrl,
       "mainEntity": {
-        "@type": "ArchitecturalService",
+        "@type": "LocalBusiness",
         "name": "H&Q Design Services",
         "telephone": ["+923416887454"],
         "address": {
@@ -266,6 +278,11 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
       }
     }
     extraHeadHtml = `<script type="application/ld+json">${JSON.stringify(contactSchema)}</script>`
+  } else if (p.route === 'interior-design-blog-lahore') {
+    const blogLinksList = allBlogs.map(b =>
+      `<li><a href="/${b.slug}">${escapeXml(b.title)}</a> — ${escapeXml(b.excerpt)}</li>`
+    ).join('\n')
+    mainBody = `${mainBody}\n<section><h2>All Lahore Architecture, Interior Design &amp; Construction Guides (${allBlogs.length})</h2><ul>${blogLinksList}</ul></section>`
   } else if (p.route === 'keywords-directory') {
     const dirSchema = {
       "@context": "https://schema.org",
@@ -435,36 +452,35 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
     `).join('')
 
     mainBody = `
-      <div class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div class="space-y-4">
-          <div class="flex items-center gap-2 text-xs font-bold text-[#20201D] uppercase tracking-wider">
+      <section class="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <header class="space-y-4">
+          <p class="flex items-center gap-2 text-xs font-bold text-[#20201D] uppercase tracking-wider">
             <span>Verified Pakistan Real Estate Portal</span> · <span>Zameen-Grade Due Diligence</span>
-          </div>
+          </p>
           <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">
-            Properties &amp; Houses for Sale in Pakistan (2026)
+            Properties &amp; Houses for Sale in Pakistan (2026) — Verified Listings
           </h1>
           <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
             Browse ${propertiesData.length} verified residential houses, commercial plazas, and developer plots across Lahore, Islamabad, Rawalpindi, and Karachi. Every property listing includes municipal bylaw verification (LDA, CDA, RDA, SBCA), PEC structural inspection stamps, 3D architectural floor plans, and utility connection statuses.
           </p>
-          
-          <div class="flex flex-wrap gap-2 pt-2">
+          <ul class="flex flex-wrap gap-2 pt-2">
             ${cityStats.map(c => `
-              <div class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
-                ${escapeXml(c.name)}: <span class="text-[#20201D]">${c.count}</span>
-              </div>
+              <li class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
+                ${escapeXml(c.name)}: <strong class="text-[#20201D]">${c.count}</strong>
+              </li>
             `).join('')}
-          </div>
-        </div>
+          </ul>
+        </header>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 pt-4">
+        <section aria-label="Verified Property Listings" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 pt-4">
           ${propertiesCardsHtml}
-        </div>
+        </section>
 
-        <div class="mt-12 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400 space-y-3">
-          <h3 class="font-extrabold text-slate-900 dark:text-white text-sm">Real Estate Buyer Protection &amp; Technical Verification</h3>
+        <aside class="mt-12 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400 space-y-3">
+          <h2 class="font-extrabold text-slate-900 dark:text-white text-sm">Real Estate Buyer Protection &amp; Technical Verification</h2>
           <p>H&amp;Q Design Services acts as an independent architectural engineering authority. In compliance with PCATP (Pakistan Council of Architects and Town Planners) and PEC (Pakistan Engineering Council), our team provides structural audit certificates, zoning clearance checks, and complete turnkey BOQ construction cost assessments for buyers and investors in Pakistan and overseas.</p>
-        </div>
-      </div>
+        </aside>
+      </section>
     `
   }
 
@@ -522,7 +538,15 @@ const renderSingleBlog = (b, slugOverride = null) => {
   const routePath = `${targetSlug}`
   const canonicalUrl = `https://www.hqdesignservices.com/${targetSlug}`
   const pageTitle = optimizeTitle(b.metaTitle || b.title, 60)
+  const blogH1 = b.title.trim().toLowerCase() === pageTitle.trim().toLowerCase()
+    ? `${b.title} — Complete Architect's Guide`
+    : b.title
   const pageDesc = b.metaDescription || b.excerpt || `Detailed architectural design, floor plans, and 2026 construction cost analysis for ${b.title}.`
+  const bIdx = allBlogs.findIndex(item => item.slug === b.slug)
+  const relatedBlogs = bIdx >= 0
+    ? [1, 2, 3].map(offset => allBlogs[(bIdx + offset) % allBlogs.length]).filter(r => r && r.slug !== b.slug)
+    : allBlogs.slice(0, 3)
+  const relatedBlogsHtml = `<section><h2>Related Lahore Architecture &amp; Interior Guides</h2><ul>${relatedBlogs.map(r => `<li><a href="/${r.slug}">${escapeXml(r.title)}</a></li>`).join('')}</ul></section>`
 
   const blogPostingSchema = {
     "@context": "https://schema.org",
@@ -598,7 +622,7 @@ const renderSingleBlog = (b, slugOverride = null) => {
 
       <div class="space-y-3">
         <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-[#20201D]/10 text-[#20201D] border border-[#20201D]/30 uppercase tracking-wider">${escapeXml(b.category)}</span>
-        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white leading-tight">${escapeXml(b.title)}</h1>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white leading-tight">${escapeXml(blogH1)}</h1>
         <div class="text-xs text-slate-500 border-b border-slate-200 dark:border-slate-800 pb-3">
           By H&Q Chief Architect • PCATP Registered • Parkview City Studio, Lahore
         </div>
@@ -623,6 +647,7 @@ const renderSingleBlog = (b, slugOverride = null) => {
         </div>
       </div>
 
+      ${relatedBlogsHtml}
       ${sharedInternalLinkingHtml}
     </div>
 
