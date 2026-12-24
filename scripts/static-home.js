@@ -24,9 +24,9 @@ export const homePageData = {
         <span class="px-4 py-1.5 rounded-full text-xs font-black bg-[#20201D]/10 text-[#20201D] border border-[#20201D]/30 uppercase tracking-widest">
           Premier Architecture & Interior Design Studio · Lahore, Pakistan
         </span>
-        <h1 class="text-4xl sm:text-6xl font-black text-slate-900 dark:text-white leading-tight">
+        <h2 class="text-4xl sm:text-6xl font-black text-slate-900 dark:text-white leading-tight">
           Mastering Architectural Excellence & <span class="text-[#20201D]">Luxury Villa Design</span>
-        </h1>
+        </h2>
         <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl mx-auto">
           Welcome to <strong>H&Q Design Services (HANDQ)</strong>, Pakistan's leading architectural studio based in Lahore. Specializing in bespoke 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal modern and Spanish villas, 4K photorealistic 3D front elevations, structural engineering, and turnkey construction management across DHA Lahore, Gulberg, Bahria Town, and Islamabad.
         </p>

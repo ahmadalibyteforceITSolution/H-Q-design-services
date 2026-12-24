@@ -479,8 +479,10 @@ onMounted(() => {
     window.addEventListener('keydown', handleKeyDown)
 
     try {
+      // Disable intrusive auto-popup on mobile viewports (< 768px) to preserve mobile UX & SEO
+      const isDesktop = window.innerWidth >= 768
       const alreadyTriggered = sessionStorage.getItem('hq_lead_auto_triggered')
-      if (!alreadyTriggered && !props.isOpen) {
+      if (isDesktop && !alreadyTriggered && !props.isOpen) {
         autoTimer = setTimeout(() => {
           if (!props.isOpen && !sessionStorage.getItem('hq_lead_auto_triggered')) {
             sessionStorage.setItem('hq_lead_auto_triggered', 'true')

@@ -25,7 +25,7 @@
 
           <div class="mt-6 flex items-center gap-3">
             <a
-              href="https://www.instagram.com/hq_design_services/?hl=en"
+              href="https://www.instagram.com/hq_design_services/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"

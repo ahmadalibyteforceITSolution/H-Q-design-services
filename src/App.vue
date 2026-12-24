@@ -65,15 +65,14 @@
         <span class="text-xs font-bold leading-tight">Call</span>
       </a>
 
-      <a 
-        href="https://api.whatsapp.com/send/?phone=923416887454&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="col-span-2 flex flex-col items-center justify-center gap-1 py-2.5 bg-[#F9E6B3] hover:bg-[#F2D99B] active:bg-[#B5ADA0] text-[#20201D] transition-colors"
+      <button 
+        type="button"
+        @click="openDirectWhatsApp"
+        class="col-span-2 flex flex-col items-center justify-center gap-1 py-2.5 bg-[#F9E6B3] hover:bg-[#F2D99B] active:bg-[#B5ADA0] text-[#20201D] transition-colors cursor-pointer"
       >
         <i class="fa-brands fa-whatsapp text-xl"></i>
         <span class="text-xs font-bold leading-tight tracking-wide">WhatsApp us</span>
-      </a>
+      </button>
 
       <button 
         type="button"
@@ -86,11 +85,10 @@
     </div>
 
     <!-- Floating Direct WhatsApp Button (Desktop) -->
-    <a 
+    <button 
       v-if="!route.meta?.hideHeaderFooter"
-      href="https://api.whatsapp.com/send/?phone=923416887454&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0" 
-      target="_blank" 
-      rel="noopener noreferrer"
+      type="button"
+      @click="openDirectWhatsApp"
       aria-label="Direct WhatsApp Chat with Chief Architect"
       class="hidden md:flex fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-[#F9E6B3] text-[#20201D] shadow-2xl flex items-center justify-center hover:bg-[#F2D99B] hover:scale-110 active:scale-95 transition-all duration-300 group cursor-pointer border border-[#20201D]/15"
     >
@@ -98,7 +96,7 @@
       <span class="absolute left-full ml-3 px-3 py-1.5 rounded-xl bg-[#20201D] text-[#F6F2EA] text-xs font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-2xl pointer-events-none border border-white/10">
         WhatsApp: 0341-6887454
       </span>
-    </a>
+    </button>
 
     <!-- Global Mouse Bubble Circle Cursor -->
     <CustomCursor />
@@ -122,6 +120,14 @@ const LeadPopupModal = defineAsyncComponent(() => import('./components/LeadPopup
 const showModal = ref(false)
 const showAddPropertyModal = ref(false)
 const showLeadModal = ref(false)
+
+const openDirectWhatsApp = () => {
+  window.open(
+    'https://api.whatsapp.com/send/?phone=923416887454&text=Hello%20H%26Q%20Design%20Services,%20I%20want%20to%20inquire%20about%20architectural%20and%20interior%20design%20services.&type=phone_number&app_absent=0',
+    '_blank',
+    'noopener,noreferrer'
+  )
+}
 
 const route = useRoute()
 

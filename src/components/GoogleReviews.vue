@@ -209,7 +209,8 @@ const filteredReviews = computed(() => {
 const displayedReviews = computed(() => {
   const list = filteredReviews.value
   if (!list || list.length === 0) return []
-  return [...list, ...list, ...list]
+  // 2 tracks match the -50% CSS marquee keyframe without tripling DOM text
+  return [...list, ...list]
 })
 
 const likeReview = (id) => {
