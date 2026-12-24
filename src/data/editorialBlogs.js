@@ -1043,5 +1043,184 @@ export const editorialBlogs = [
         </p>
       </div>
     `
+  },
+  {
+    id: 27,
+    slug: 'how-much-does-an-architect-cost-in-lahore',
+    title: 'How Much Does an Architect Cost in Lahore? (2026 Guide)',
+    metaTitle: 'How Much Does an Architect Cost in Lahore? (2026 Guide)',
+    category: 'Construction Costs & Budgets',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 24, 2026',
+    readTime: '7 min read',
+    image: '/images/portfolio/ALBLA.webp',
+    keyword: 'Architect Cost in Lahore 2026',
+    excerpt: '2026 architect fees in Lahore for 5 Marla, 10 Marla, and 1 Kanal house plans, 3D elevations, DHA/LDA submission drawings, and full working sets.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          One of the first questions homeowners in DHA Lahore, Bahria Town, Park View City, and Gulberg ask before building is: <strong>how much does an architect cost in Lahore in 2026?</strong> Architectural fees vary widely depending on plot size, drawing scope, PCATP/PEC licensing, and whether site supervision is included.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. 2026 Architect Fee Models in Lahore</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Per Square Foot Rate:</strong> Most licensed architectural studios charge between <strong>PKR 55 to PKR 180 per sq ft</strong> of covered area depending on deliverables (2D layout + 3D elevation vs. full structural, MEP, and interior working drawings).</li>
+          <li><strong>Lump-Sum Plot Packages:</strong> Standardized packages for 5 Marla, 10 Marla, and 1 Kanal residential plots offer predictable upfront budgeting with fixed revision milestones.</li>
+          <li><strong>Percentage of Construction Cost:</strong> For bespoke luxury villas and commercial plazas, full-scope architectural and site-supervision contracts typically range from <strong>3% to 6%</strong> of total build cost.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. What Should Be Included in a Complete Drawing Set?</h2>
+        <ol class="list-decimal pl-6 space-y-2">
+          <li><strong>2D Furniture-Planned Floor Layouts:</strong> Optimized for ventilation, daylight, privacy, and zero wasted corridor space.</li>
+          <li><strong>4K 3D Front Elevation Renders:</strong> Realistic daytime and twilight exterior views with exact material specifications.</li>
+          <li><strong>DHA / LDA / Bahria Submission Drawings:</strong> Stamped by PCATP architects and PEC structural engineers for smooth society approval.</li>
+          <li><strong>Structural &amp; MEP Working Drawings:</strong> Steel reinforcement schedules, plumbing, electrical, and HVAC layouts that prevent costly on-site rework.</li>
+        </ol>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Why Good Architecture Saves More Than It Costs</h2>
+        <p>
+          A well-engineered drawing set routinely saves <strong>10% to 15%</strong> in steel wastage, concrete over-ordering, and mid-construction demolition. Estimate your full project budget with our <a href="/tools" class="underline font-bold text-[#9C7A4C]">2026 House Construction Cost Calculator</a>, review our <a href="/services" class="underline font-semibold">Architectural Services</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom fee quote</a> for your plot size.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 28,
+    slug: 'interior-designer-cost-in-lahore-2026',
+    title: 'Interior Designer Cost in Lahore (2026 Rates & Guide)',
+    metaTitle: 'Interior Designer Cost in Lahore (2026 Rates & Guide)',
+    category: 'Luxury Interior Design',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 24, 2026',
+    readTime: '7 min read',
+    image: '/images/portfolio/interior_render_01.webp',
+    keyword: 'Interior Designer Cost in Lahore 2026',
+    excerpt: 'Complete 2026 breakdown of interior design fees per sq ft in Lahore, room-wise 3D design charges, turnkey fitout costs, and material budgets.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Planning a luxury home or commercial fitout in Lahore? Understanding <strong>interior designer costs in Lahore in 2026</strong> helps you separate design-only fees from turnkey execution budgets so every rupee goes toward lasting craftsmanship.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Design-Only vs. Turnkey Interior Pricing</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>3D Interior Design &amp; Working Drawings:</strong> Typically priced between <strong>PKR 75 to PKR 250 per sq ft</strong> (or fixed per-room packages for drawing rooms, kitchens, TV lounges, and master suites).</li>
+          <li><strong>Turnkey Interior Execution:</strong> Includes false ceilings, wall paneling, Italian/porcelain tiles, custom cabinetry, lighting fixtures, and bespoke furniture—typically ranging from <strong>PKR 2,800 to PKR 6,500+ per sq ft</strong> depending on finish grade.</li>
+          <li><strong>Supervision &amp; Procurement Fee:</strong> When homeowners purchase materials directly, studios often charge <strong>10% to 15%</strong> for vendor coordination, site quality checks, and styling.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Key Factors That Influence Your Interior Budget</h2>
+        <ol class="list-decimal pl-6 space-y-2">
+          <li><strong>Joinery &amp; Woodwork:</strong> Solid ash/walnut veneer, high-gloss acrylic, or matte UV boards in kitchens and wardrobes.</li>
+          <li><strong>Flooring &amp; Stone Cladding:</strong> Large-format porcelain slabs, engineered wood, and bookmatched travertine or marble feature walls.</li>
+          <li><strong>Lighting &amp; Automation:</strong> Architectural recessed spotlights, warm 3000K cove lighting, magnetic track systems, and smart dimmers.</li>
+        </ol>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Get a Transparent Room-by-Room BOQ</h2>
+        <p>
+          Before hiring any firm, insist on an itemized Bill of Quantities (BOQ) specifying exact brands and dimensions. Explore our <a href="/portfolio" class="underline font-semibold">Luxury Interior Portfolio</a>, read our <a href="/residential-interior-design-lahore-guide" class="underline font-semibold">Residential Interior Design Guide</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">book a free interior consultation</a>.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 29,
+    slug: 'how-to-choose-best-architect-in-lahore',
+    title: 'How to Choose the Best Architect in Lahore for Your Home',
+    metaTitle: 'How to Choose the Best Architect in Lahore for Your Home',
+    category: 'Housing Societies & Bylaws',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 24, 2026',
+    readTime: '6 min read',
+    image: '/images/portfolio/A_FINAL.webp',
+    keyword: 'Best Architect in Lahore',
+    excerpt: 'Practical checklist to hire the best PCATP architect in Lahore: portfolio verification, DHA/LDA approval track record, BOQ clarity, and fee structures.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Your home is likely the largest financial investment you will ever make. Knowing <strong>how to choose the best architect in Lahore</strong> protects you from unbuildable 3D renders, rejected society maps, and mid-project budget overruns.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Five Non-Negotiable Checks Before Signing</h2>
+        <ol class="list-decimal pl-6 space-y-2">
+          <li><strong>Verify PCATP &amp; PEC Registration:</strong> Only PCATP-registered architects and PEC structural engineers can legally sign submission drawings for <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Lahore</a>, <a href="/lda-lahore-house-map-approval-guide-2026" class="underline font-semibold">LDA</a>, and Bahria Town.</li>
+          <li><strong>Inspect Built Projects—Not Just Renders:</strong> Ask to see completed exterior elevations and interior handover photos alongside original 3D visualizations.</li>
+          <li><strong>Review a Sample Working Drawing Set:</strong> Confirm they deliver detailed structural, electrical, plumbing, and door/window schedules—not just basic concept floor plans.</li>
+          <li><strong>Clarify Revision Policy &amp; Timeline:</strong> Agree upfront on delivery schedules for 2D plans, 3D elevation options, and working drawings.</li>
+          <li><strong>Check Independent Client Reviews:</strong> Look for verified Google reviews mentioning communication, bylaw compliance, and post-handover support.</li>
+        </ol>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Questions to Ask During Your First Consultation</h2>
+        <p>
+          Ask how the studio handles cross-ventilation for Lahore summers, basement waterproofing, and structural steel optimization. Compare <a href="/how-much-does-an-architect-cost-in-lahore" class="underline font-semibold">2026 architect fees in Lahore</a>, browse our <a href="/case-studies" class="underline font-semibold">Completed Case Studies</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">schedule a studio consultation</a> with our principal architects.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 30,
+    slug: 'residential-interior-design-lahore-guide',
+    title: 'Residential Interior Design in Lahore: Complete Guide',
+    metaTitle: 'Residential Interior Design in Lahore: Complete Guide',
+    category: 'Luxury Interior Design',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 24, 2026',
+    readTime: '8 min read',
+    image: '/images/portfolio/interior_render_02.webp',
+    keyword: 'Residential Interior Design Lahore',
+    excerpt: 'Design a luxury home interior in Lahore with practical guidance on living rooms, modular kitchens, master suites, lighting layers, and custom joinery.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          Great <strong>residential interior design in Lahore</strong> balances timeless luxury with everyday family comfort and Pakistan's climate. Whether you are finishing a 5 Marla modern home, a 10 Marla villa, or a 1 Kanal residence in DHA or Bahria Town, every room should work together as one cohesive palette.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Room-by-Room Luxury Design Principles</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li><strong>Double-Height Foyer &amp; Drawing Room:</strong> Anchor the entry with travertine or bookmatched marble, warm brass accents, and layered pendant lighting that elevates guest hospitality.</li>
+          <li><strong>Family TV Lounge &amp; Media Wall:</strong> Prioritize acoustic comfort, durable stain-resistant upholstery, and a tailored <a href="/home-decor-media-wall-design-pakistan" class="underline font-semibold">modern media wall</a> with concealed cable routing.</li>
+          <li><strong>Show Kitchen &amp; Grease Kitchen:</strong> Separate heavy Pakistani cooking into a ventilated dirty kitchen while keeping the main open kitchen sleek with quartz countertops and soft-close cabinetry.</li>
+          <li><strong>Master Bedroom Suites:</strong> Combine upholstered acoustic headboards, walk-in wardrobes with sensor LEDs, and blackout drapery for restful sleep.</li>
+        </ul>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Material &amp; Lighting Tips for Lahore Homes</h2>
+        <p>
+          Choose warm neutral palettes (limestone, travertine, oak, and matte champagne) paired with 3000K warm-white architectural lighting rather than harsh cool-white tube lights. Check our <a href="/interior-designer-cost-in-lahore-2026" class="underline font-semibold">2026 Interior Designer Cost Guide</a>, view our <a href="/portfolio" class="underline font-semibold">3D Interior Portfolio</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">start your interior project</a> today.
+        </p>
+      </div>
+    `
+  },
+  {
+    id: 31,
+    slug: 'home-decor-media-wall-design-pakistan',
+    title: 'Modern Media Wall & Home Decor Design Ideas in Pakistan',
+    metaTitle: 'Modern Media Wall & Home Decor Design Ideas in Pakistan',
+    category: 'Luxury Interior Design',
+    author: 'Ar. Hamza Qureshi (PCATP)',
+    date: 'December 24, 2026',
+    readTime: '6 min read',
+    image: '/images/portfolio/interior_render_03.webp',
+    keyword: 'Media Wall Design Pakistan',
+    excerpt: 'Explore 2026 modern media wall designs and home decor ideas in Pakistan featuring fluted wood, bookmatched marble, concealed LEDs, and smart storage.',
+    content: `
+      <div class="space-y-6 leading-relaxed">
+        <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
+          In Pakistani homes, the TV lounge is the heart of daily family life—making the <strong>media wall design</strong> the focal point of your interior. Here are the top 2026 media wall and modern home decor trends our Lahore interior designers specify for 5 Marla, 10 Marla, and 1 Kanal residences.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Top 4 Media Wall Styles in Pakistan (2026)</h2>
+        <ol class="list-decimal pl-6 space-y-2">
+          <li><strong>Fluted Oak &amp; Travertine Slab:</strong> Vertical timber slats framing a large-format honed travertine or porcelain stone backdrop with concealed warm LED grazing.</li>
+          <li><strong>Floating Console with Linear Fireplace:</strong> Wall-mounted matte lacquer cabinetry that keeps floor space visually open while integrating an electric linear flame insert.</li>
+          <li><strong>Bookmatched Marble &amp; Brass Inlay:</strong> A timeless luxury centerpiece for 1 Kanal DHA and Bahria Town lounges, accented with slim brushed-brass T-profiles.</li>
+          <li><strong>Minimalist Micro-Cement &amp; Recessed Niches:</strong> Seamless plaster texture with backlit display alcoves for art objects, books, and indoor greenery.</li>
+        </ol>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Practical Engineering Details That Matter</h2>
+        <p>
+          Always pre-plan concealed PVC conduits inside the wall for HDMI/power cables, reinforce gypsum partitions with plywood backing for 65–85 inch TVs, and maintain a comfortable 40–44 inch eye-level mounting height. Browse more ideas in our <a href="/residential-interior-design-lahore-guide" class="underline font-semibold">Residential Interior Design Guide</a>, view our <a href="/portfolio" class="underline font-semibold">3D Portfolio</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom 3D media wall design</a>.
+        </p>
+      </div>
+    `
   }
 ]
