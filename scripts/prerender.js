@@ -148,9 +148,9 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
         </div>
       </header>
       <main class="flex-1 w-full bg-[#20201D]">
-        <section class="w-full relative min-h-[560px] sm:min-h-[620px] lg:min-h-[700px] flex flex-col justify-between border-b border-white/10 overflow-hidden bg-[#20201D]">
+        <section class="w-full relative min-h-screen flex flex-col justify-between border-b border-white/10 overflow-hidden bg-[#20201D]">
           <div class="absolute inset-0 z-0">
-            <img src="/images/portfolio/hero_landmark_building.webp" alt="Visionary Architectural Design &amp; Engineering Services" width="1920" height="1080" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center" />
+            <img src="/images/portfolio/hero_landmark_building.webp" alt="Best Architects in Lahore - Interior &amp; 3D House Design" width="1920" height="1080" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center" />
             <div class="absolute inset-0 bg-gradient-to-r from-[#20201D]/95 via-[#20201D]/80 to-[#20201D]/50 pointer-events-none"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-[#20201D] via-transparent to-[#20201D]/70 pointer-events-none"></div>
           </div>
@@ -166,7 +166,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
                 <span class="block text-[#F9E6B3]">Design &amp; Engineering Services</span>
               </h1>
               <p class="text-slate-200 text-base sm:text-lg lg:text-xl font-medium leading-relaxed max-w-2xl">
-                Licensed PCATP architects &amp; PEC structural engineers in Lahore. Specializing in luxury 5 Marla, 10 Marla, 1 Kanal and 2 Kanal villas, guaranteed LDA/DHA approved submission drawings, and precision BIM modeling.
+                Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver visionary architectural design, luxury interior design, and 3D house design for 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal villas with LDA and DHA approved submission drawings.
               </p>
               <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1 sm:pt-2">
                 <a href="/contact" class="px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#F9E6B3] text-[#20201D] text-xs sm:text-sm font-extrabold tracking-wider uppercase">Book Free Consultation</a>
@@ -175,11 +175,12 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
             </div>
           </div>
         </section>
+        ${pageContentHtml}
       </main>
     </div>
   `
   const appContainer = isHome
-    ? `<div id="app" class="flex-1 flex flex-col min-h-screen">${homeHeroShell}</div>\n    <noscript>${pageContentHtml}</noscript>`
+    ? `<div id="app" class="flex-1 flex flex-col min-h-screen">${homeHeroShell}</div>`
     : `<div id="app" class="flex-1 flex flex-col min-h-screen"></div>\n    <noscript>${pageContentHtml}</noscript>`
   html = html.replace(/<div id="app" class="flex-1 flex flex-col min-h-screen"><\/div>/i, appContainer)
 
