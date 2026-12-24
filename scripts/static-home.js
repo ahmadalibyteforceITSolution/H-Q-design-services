@@ -10,10 +10,8 @@ export const homePageData = {
           <a href="/services">Services</a>
           <a href="/portfolio">Portfolio</a>
           <a href="/tools">Cost Calculator</a>
-          <a href="/keywords-directory">Design Directory</a>
           <a href="/properties">Properties</a>
           <a href="/interior-design-blog-lahore">Guides</a>
-          <a href="/partners">Partners & Backlinks</a>
           <a href="/contact">Contact</a>
         </nav>
       </div>
@@ -33,7 +31,7 @@ export const homePageData = {
         <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
           <a href="tel:03416887454" class="px-5 py-3 rounded-xl bg-[#20201D] text-white font-bold text-sm shadow-lg">Call: 0341-6887454</a>
           <a href="/tools" class="px-5 py-3 rounded-xl bg-slate-800 text-white font-bold text-sm border border-slate-700">2026 Construction Calculator</a>
-          <a href="/keywords-directory" class="px-5 py-3 rounded-xl bg-[#2A2723]/60 text-[#F4F1E9] font-bold text-sm border border-[#D9D2C3]">Browse 3,000+ Keyword Designs</a>
+          <a href="/portfolio" class="px-5 py-3 rounded-xl bg-[#2A2723]/60 text-[#F4F1E9] font-bold text-sm border border-[#D9D2C3]">Explore 3D Villa Portfolio</a>
         </div>
       </section>
 
@@ -129,7 +127,6 @@ export const homePageData = {
               <li><a href="/tools" class="hover:text-white">• Society Plot Map Viewer</a></li>
               <li><a href="/tools" class="hover:text-white">• Marla to SqFt Unit Converter</a></li>
               <li><a href="/tools" class="hover:text-white">• Home Construction Mortgage EMI</a></li>
-              <li><a href="/embed/calculator" class="hover:text-white">• Free Calculator Embed Widget</a></li>
             </ul>
           </div>
           <div class="space-y-3">
@@ -145,11 +142,11 @@ export const homePageData = {
           <div class="space-y-3">
             <h4 class="font-bold text-[#20201D] uppercase text-xs">Knowledge & Community</h4>
             <ul class="space-y-2 text-slate-300">
-              <li><a href="/keywords-directory" class="hover:text-white font-semibold text-[#F4F1E9]">• 10-Cluster Keywords Glossary</a></li>
-              <li><a href="/interior-design-blog-lahore" class="hover:text-white">• Architecture Guides (3,100+)</a></li>
-              <li><a href="/forum" class="hover:text-white">• Home Builders Q&A Community</a></li>
-              <li><a href="/partners" class="hover:text-white">• Industry Partners & Backlinks</a></li>
-              <li><a href="/contact" class="hover:text-white">• Studio Address & Consultation</a></li>
+              <li><a href="/interior-design-blog-lahore" class="hover:text-white">• Interior &amp; Architecture Blog</a></li>
+              <li><a href="/how-much-does-an-architect-cost-in-lahore" class="hover:text-white">• Architect Cost in Lahore (2026)</a></li>
+              <li><a href="/interior-designer-cost-in-lahore-2026" class="hover:text-white">• Interior Designer Cost in Lahore</a></li>
+              <li><a href="/faqs" class="hover:text-white">• Architecture &amp; Construction FAQs</a></li>
+              <li><a href="/contact" class="hover:text-white">• Studio Address &amp; Consultation</a></li>
             </ul>
           </div>
         </div>
@@ -171,10 +168,8 @@ export const homePageData = {
         <a href="/properties" class="hover:text-[#20201D]">Properties</a> ·
         <a href="/projects" class="hover:text-[#20201D]">Projects</a> ·
         <a href="/agents" class="hover:text-[#20201D]">Engineers & Architects</a> ·
-        <a href="/forum" class="hover:text-[#20201D]">Community Forum</a> ·
         <a href="/interior-design-blog-lahore" class="hover:text-[#20201D]">Guides & Articles</a> ·
-        <a href="/keywords-directory" class="hover:text-[#20201D]">Keywords Glossary</a> ·
-        <a href="/partners" class="hover:text-[#20201D]">Partners</a> ·
+        <a href="/faqs" class="hover:text-[#20201D]">FAQs</a> ·
         <a href="/contact" class="hover:text-[#20201D]">Contact</a> ·
         <a href="/privacy-policy" class="hover:text-[#20201D]">Privacy Policy</a> ·
         <a href="/terms-of-service" class="hover:text-[#20201D]">Terms</a> ·
