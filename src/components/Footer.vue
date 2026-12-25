@@ -12,7 +12,7 @@
               :src="logoImg"
               alt="H&Q Design Services"
               width="48"
-              height="48"
+              height="49"
               loading="lazy"
               decoding="async"
               class="h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
@@ -193,7 +193,7 @@
 </template>
 
 <script setup>
-import logoImg from '../assets/logo.png'
+import logoImg from '../assets/logo.webp'
 
 defineEmits(['open-start-project'])
 

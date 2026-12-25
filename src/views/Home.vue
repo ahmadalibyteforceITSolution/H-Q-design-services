@@ -22,12 +22,14 @@
           v-if="loadedSlides.has(idx)"
           :key="currentSlide === idx ? 'ken-' + slide.id + '-' + currentSlide : 'static-' + slide.id"
           :src="slide.image" 
+          :srcset="slide.srcset"
+          sizes="100vw"
           :alt="slide.titlePart1 + ' ' + slide.titlePart2" 
-          width="1920"
-          height="1080"
+          :width="slide.width"
+          :height="slide.height"
           :fetchpriority="idx === 0 ? 'high' : 'auto'"
           :loading="idx === 0 ? 'eager' : 'lazy'"
-          decoding="async"
+          :decoding="idx === 0 ? 'sync' : 'async'"
           :class="[
             'w-full h-full object-cover object-center',
             currentSlide === idx ? 'animate-hero-ken' : ''
@@ -480,12 +482,14 @@
           <div class="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl group">
             <img 
               src="/images/portfolio/interior_render_01.webp" 
+              srcset="/images/portfolio/interior_render_01-480.webp 480w, /images/portfolio/interior_render_01-768.webp 768w, /images/portfolio/interior_render_01.webp 1000w"
+              sizes="(max-width: 1023px) 100vw, 50vw"
               alt="Best Architects in Lahore — Luxury Interior &amp; 3D House Design Studio" 
               width="1000"
               height="647"
               loading="lazy"
               decoding="async"
-              class="w-full h-[400px] sm:h-[480px] object-cover group-hover:scale-105 transition-transform duration-700"
+              class="w-full aspect-[1000/647] object-cover group-hover:scale-105 transition-transform duration-700"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-[#20201D] via-transparent to-transparent pointer-events-none"></div>
           </div>
@@ -945,8 +949,8 @@
       <div class="grid grid-cols-1 gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
         
         <router-link to="/design-services-portfolio" class="group block cursor-pointer sa-portfolio-card">
-          <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
-            <img src="/images/portfolio/ATTIBI.webp" alt="Modern 10 Marla 3D House Design Front Elevation in DHA Lahore" width="1400" height="998" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
+          <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[3/2]">
+            <img src="/images/portfolio/ATTIBI.webp" srcset="/images/portfolio/ATTIBI-480.webp 480w, /images/portfolio/ATTIBI-768.webp 768w, /images/portfolio/ATTIBI.webp 1400w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="Modern 10 Marla 3D House Design Front Elevation in DHA Lahore" width="1400" height="998" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
           <div class="mt-4 flex items-baseline justify-between gap-4">
             <div class="min-w-0">
@@ -964,8 +968,8 @@
         </router-link>
 
         <router-link to="/design-services-portfolio" class="group block cursor-pointer sa-portfolio-card">
-          <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
-            <img src="/images/portfolio/interior_render_08.webp" alt="Executive Lounge Luxury Interior Design in Lahore" width="1000" height="645" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
+          <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[3/2]">
+            <img src="/images/portfolio/interior_render_08.webp" srcset="/images/portfolio/interior_render_08-480.webp 480w, /images/portfolio/interior_render_08-768.webp 768w, /images/portfolio/interior_render_08.webp 1000w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="Executive Lounge Luxury Interior Design in Lahore" width="1000" height="645" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
           <div class="mt-4 flex items-baseline justify-between gap-4">
             <div class="min-w-0">
@@ -983,8 +987,8 @@
         </router-link>
 
         <router-link to="/design-services-portfolio" class="group block cursor-pointer sa-portfolio-card">
-          <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
-            <img src="/images/portfolio/interior_render_04.webp" alt="1 Kanal Master Bedroom Interior Design in DHA Lahore" width="1400" height="881" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
+          <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[3/2]">
+            <img src="/images/portfolio/interior_render_04.webp" srcset="/images/portfolio/interior_render_04-480.webp 480w, /images/portfolio/interior_render_04-768.webp 768w, /images/portfolio/interior_render_04.webp 1400w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" alt="1 Kanal Master Bedroom Interior Design in DHA Lahore" width="1400" height="881" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
           <div class="mt-4 flex items-baseline justify-between gap-4">
             <div class="min-w-0">
@@ -1152,7 +1156,10 @@ const heroSlides = [
     titlePart1: 'Best Architects in Lahore',
     titlePart2: 'Luxury Interior & 3D House Design Studio',
     description: 'Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver luxury interior design, 3D house design, front elevations, and LDA/DHA approved 5 Marla, 10 Marla, and 1 Kanal house plans.',
-    image: '/images/portfolio/hero_landmark_building.webp'
+    image: '/images/portfolio/hero_landmark_building.webp',
+    srcset: '/images/portfolio/hero_landmark_building-480.webp 480w, /images/portfolio/hero_landmark_building-768.webp 768w, /images/portfolio/hero_landmark_building.webp 1024w',
+    width: 1024,
+    height: 675
   },
   {
     id: 2,
@@ -1162,7 +1169,10 @@ const heroSlides = [
     titlePart1: 'Bespoke Interior',
     titlePart2: 'Architecture & Styling Services',
     description: 'Transforming luxury residences in DHA & Gulberg with curated Italian Calacatta marble, acoustic woodwork, architectural lighting plans, bespoke wardrobe joinery, and turnkey execution.',
-    image: '/images/portfolio/interior_render_04.webp'
+    image: '/images/portfolio/interior_render_04.webp',
+    srcset: '/images/portfolio/interior_render_04-480.webp 480w, /images/portfolio/interior_render_04-768.webp 768w, /images/portfolio/interior_render_04.webp 1400w',
+    width: 1400,
+    height: 881
   },
   {
     id: 3,
@@ -1172,7 +1182,10 @@ const heroSlides = [
     titlePart1: 'Photorealistic 4K',
     titlePart2: '3D Elevations & Virtual Reality',
     description: 'Experience your dream villa in cinematic 4K Lumion and 3ds Max before laying a single brick. Spanish, Contemporary Modern, Classical, and Minimalist exterior facades with exact daylight and night illumination.',
-    image: '/images/portfolio/ATTIBI.webp'
+    image: '/images/portfolio/ATTIBI.webp',
+    srcset: '/images/portfolio/ATTIBI-480.webp 480w, /images/portfolio/ATTIBI-768.webp 768w, /images/portfolio/ATTIBI.webp 1400w',
+    width: 1400,
+    height: 998
   },
   {
     id: 4,
@@ -1182,7 +1195,10 @@ const heroSlides = [
     titlePart1: 'Turnkey Construction',
     titlePart2: '& Complete Home Remodeling',
     description: 'End-to-end engineering execution in Lahore from grey structure to opulent turnkey handover with transparent bill of quantities (BOQ), Grade-60 steel, OPC cement, and rigorous site supervision.',
-    image: '/images/portfolio/NAHD.webp'
+    image: '/images/portfolio/NAHD.webp',
+    srcset: '/images/portfolio/NAHD-480.webp 480w, /images/portfolio/NAHD-768.webp 768w, /images/portfolio/NAHD.webp 1400w',
+    width: 1400,
+    height: 788
   }
 ]
 

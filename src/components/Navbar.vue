@@ -15,7 +15,7 @@
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
               width="32"
-              height="32"
+              height="33"
               decoding="async"
               class="h-8 w-auto object-contain shrink-0"
             />
@@ -81,7 +81,7 @@
               :src="logoImg" 
               alt="H&Q Design Services Logo" 
               width="44"
-              height="44"
+              height="45"
               decoding="async"
               class="h-10 xl:h-11 w-auto object-contain group-hover:scale-105 transition-transform duration-300 shrink-0"
             />
@@ -171,22 +171,22 @@
               <div v-if="workWithUsLoaded" class="absolute left-1/2 top-full hidden group-hover:block w-[560px] max-w-[92vw] -translate-x-1/2 bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] rounded-2xl shadow-2xl p-4 border border-[#E2D8C5] dark:border-white/10 z-50 text-xs normal-case tracking-normal">
                 <div class="grid grid-cols-2 gap-3">
                   <router-link to="/work-with-us/full-service" class="group/card block overflow-hidden rounded-xl p-2 hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
-                    <div class="aspect-[5/3] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
-                      <img src="/images/portfolio/interior_render_04.webp" alt="Full-Service Design" width="400" height="240" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
+                    <div class="aspect-[3/2] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
+                      <img src="/images/portfolio/interior_render_04-480.webp" alt="Full-Service Design" width="480" height="302" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
                     </div>
                     <span class="mt-2.5 block font-display text-base font-normal text-[#20201D] dark:text-[#F6F2EA]">Full-Service Design</span>
                     <span class="mt-0.5 block text-[11px] leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">End-to-end architecture &amp; turnkey interior delivery.</span>
                   </router-link>
                   <router-link to="/tools" class="group/card block overflow-hidden rounded-xl p-2 hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
-                    <div class="aspect-[5/3] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
-                      <img src="/images/portfolio/VA.webp" alt="Construction Cost Tools" width="400" height="240" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
+                    <div class="aspect-[3/2] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
+                      <img src="/images/portfolio/VA-480.webp" alt="Construction Cost Tools" width="480" height="270" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
                     </div>
                     <span class="mt-2.5 block font-display text-base font-normal text-[#20201D] dark:text-[#F6F2EA]">Construction &amp; Cost Tools</span>
                     <span class="mt-0.5 block text-[11px] leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">2026 grey structure &amp; finishing calculators.</span>
                   </router-link>
                   <router-link to="/area-guides" class="group/card block overflow-hidden rounded-xl p-2 hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
-                    <div class="aspect-[5/3] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
-                      <img src="/images/portfolio/D.webp" alt="Area & Bylaw Guides" width="400" height="240" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
+                    <div class="aspect-[3/2] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
+                      <img src="/images/portfolio/D-480.webp" alt="Area & Bylaw Guides" width="480" height="370" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
                     </div>
                     <span class="mt-2.5 block font-display text-base font-normal text-[#20201D] dark:text-[#F6F2EA]">Area &amp; Bylaw Guides</span>
                     <span class="mt-0.5 block text-[11px] leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">DHA, Bahria &amp; LDA building regulations across Lahore.</span>
@@ -405,7 +405,7 @@ import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from '../composables/useI18n.js'
 import { openWhatsApp } from '../utils/whatsapp.js'
-import logoImg from '../assets/logo.png'
+import logoImg from '../assets/logo.webp'
 
 const emit = defineEmits(['open-start-project', 'open-add-property'])
 const route = useRoute()

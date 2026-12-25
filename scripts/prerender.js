@@ -119,9 +119,10 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
 
   const isHome = !routePath || routePath === '/'
 
-  // Strip duplicated homepage-only JSON-LD blocks & critical hero CSS on subpages to keep <head> lean and text-to-HTML ratio high
+  // Strip duplicated homepage-only JSON-LD blocks, hero preload & critical hero CSS on subpages to keep <head> lean and text-to-HTML ratio high
   if (!isHome) {
     html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi, '')
+    html = html.replace(/<!-- Preload Hero LCP Image -->\s*<link rel="preload" as="image"[^>]*>\s*/i, '')
     html = html.replace(
       /<style>\*,::before,::after[\s\S]*?<\/style>/i,
       '<style>body{margin:0;background:#F6F2EA;color:#20201D;font-family:system-ui,sans-serif}.dark body{background:#20201D;color:#F6F2EA}</style>'
@@ -153,7 +154,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
       <main class="hq-main">
         <section class="hq-hero">
           <div class="hq-hero-bg">
-            <img src="/images/portfolio/hero_landmark_building.webp" alt="Best Architects in Lahore - Interior &amp; 3D House Design" width="1920" height="1080" fetchpriority="high" decoding="async" class="hq-hero-img" />
+            <img src="/images/portfolio/hero_landmark_building.webp" srcset="/images/portfolio/hero_landmark_building-480.webp 480w, /images/portfolio/hero_landmark_building-768.webp 768w, /images/portfolio/hero_landmark_building.webp 1024w" sizes="100vw" alt="Best Architects in Lahore - Interior &amp; 3D House Design" width="1024" height="675" fetchpriority="high" decoding="sync" class="hq-hero-img" />
             <div class="hq-hero-scrim"></div>
           </div>
           <div class="hq-hero-top">
