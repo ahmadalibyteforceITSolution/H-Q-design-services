@@ -54,7 +54,7 @@ console.log('Starting comprehensive pre-rendering for Google AdSense compliance 
 const seenCanonicals = new Map()
 
 // Helper to write html file into target directory or root
-const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pageContentHtml, extraHeadHtml = '', pageKeywords = '') => {
+const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pageContentHtml, extraHeadHtml = '', pageKeywords = '', noindex = false) => {
   if (seenCanonicals.has(canonicalUrl)) {
     console.warn(`[SEO WARNING] Duplicate canonical URL detected: "${canonicalUrl}" used by "${routePath}" and already used by "${seenCanonicals.get(canonicalUrl)}"`)
   } else {
@@ -62,6 +62,11 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
   }
 
   let html = baseTemplate
+
+  // Enforce noindex, follow for thin/utility/embed routes (still served as HTTP 200 to prevent 404 errors)
+  if (noindex) {
+    html = html.replace(/<meta name="robots" content=".*?"\s*\/?>/i, '<meta name="robots" content="noindex, follow">')
+  }
 
   // Replace Title
   const titleTag = `<title>${escapeXml(pageTitle)}</title>`
@@ -114,9 +119,13 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
 
   const isHome = !routePath || routePath === '/'
 
-  // Strip duplicated homepage-only JSON-LD blocks on subpages to keep <head> lean and text-to-HTML ratio high
+  // Strip duplicated homepage-only JSON-LD blocks & critical hero CSS on subpages to keep <head> lean and text-to-HTML ratio high
   if (!isHome) {
     html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi, '')
+    html = html.replace(
+      /<style>\*,::before,::after[\s\S]*?<\/style>/i,
+      '<style>body{margin:0;background:#F6F2EA;color:#20201D;font-family:system-ui,sans-serif}.dark body{background:#20201D;color:#F6F2EA}</style>'
+    )
   }
 
   // Inject Extra Head HTML (JSON-LD schemas)
@@ -153,7 +162,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
           <div class="hq-hero-body">
             <h1 class="hq-hero-h1">
               <span>Best Architects in Lahore</span>
-              <span class="hq-hero-gold">Interior &amp; 3D House Design</span>
+              <span class="hq-hero-gold">Luxury Interior &amp; 3D House Design Studio</span>
             </h1>
             <p class="hq-hero-p">
               Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver luxury interior design, 3D house design, front elevations, and LDA/DHA approved 5 Marla, 10 Marla, and 1 Kanal house plans.
@@ -168,9 +177,10 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
       </main>
     </div>
   `
+  const leanNoScriptHtml = pageContentHtml.replace(/\s+class="[^"]*"/g, '')
   const appContainer = isHome
     ? `<div id="app" class="flex-1 flex flex-col min-h-screen">${homeHeroShell}</div>`
-    : `<div id="app" class="flex-1 flex flex-col min-h-screen"></div>\n    <noscript>${pageContentHtml}</noscript>`
+    : `<div id="app" class="flex-1 flex flex-col min-h-screen"></div>\n    <noscript>${leanNoScriptHtml}</noscript>`
   html = html.replace(/<div id="app" class="flex-1 flex flex-col min-h-screen"><\/div>/i, appContainer)
 
   // Trim HTML comments and excessive blank/indent whitespace to improve text-to-HTML ratio
@@ -216,9 +226,9 @@ const sharedInternalLinkingHtml = `
 </section>
 `
 
-// 2. Pre-render Core Static Pages (Skip thin/doorway routes for AdSense compliance)
-const excludedStaticRoutes = new Set(['keywords-directory', 'partners', 'forum'])
-staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p => {
+// 2. Pre-render Core Static Pages (Mark thin/utility routes noindex, follow — still served as HTTP 200 to prevent 404 errors)
+const noindexStaticRoutes = new Set(['keywords-directory', 'partners', 'forum'])
+staticPagesDetailed.forEach(p => {
   const canonicalUrl = `https://www.hqdesignservices.com/${p.route}`
   let mainBody = p.body
   let extraHeadHtml = ''
@@ -513,8 +523,21 @@ staticPagesDetailed.filter(p => !excludedStaticRoutes.has(p.route)).forEach(p =>
       </div>
     </footer>
   `
-  renderPage(p.route, optimizeTitle(p.title, 60), p.desc, canonicalUrl, 'https://www.hqdesignservices.com/logo.jpg', bodyHtml, extraHeadHtml)
+  renderPage(p.route, optimizeTitle(p.title, 60), p.desc, canonicalUrl, 'https://www.hqdesignservices.com/logo.jpg', bodyHtml, extraHeadHtml, '', noindexStaticRoutes.has(p.route))
 })
+
+// 2b. Pre-render Embeddable Calculator Widget (noindex, follow — HTTP 200 for iframe embeds & crawlers)
+renderPage(
+  'embed/calculator',
+  '2026 House Construction Cost Calculator Widget',
+  'Embeddable 2026 Pakistan house construction cost calculator widget for real estate websites, builders, and property portals with live rates.',
+  'https://www.hqdesignservices.com/embed/calculator',
+  'https://www.hqdesignservices.com/logo.png',
+  `<main class="py-10 px-6 max-w-2xl mx-auto text-center space-y-4"><h1>2026 House Construction Cost Calculator Widget</h1><p>Interactive grey structure and turnkey house construction cost estimator for 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal plots in Pakistan.</p><p><a href="/tools">Open Full Construction Cost Calculator</a></p></main>`,
+  '',
+  '',
+  true
+)
 
 // 3. Pre-render Blog Pages
 const renderedSlugs = new Set()

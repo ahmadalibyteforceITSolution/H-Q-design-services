@@ -1150,7 +1150,7 @@ const heroSlides = [
     shortName: 'Architectural Planning',
     icon: 'fa-solid fa-compass-drafting',
     titlePart1: 'Best Architects in Lahore',
-    titlePart2: 'Interior & 3D House Design',
+    titlePart2: 'Luxury Interior & 3D House Design Studio',
     description: 'Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver luxury interior design, 3D house design, front elevations, and LDA/DHA approved 5 Marla, 10 Marla, and 1 Kanal house plans.',
     image: '/images/portfolio/hero_landmark_building.webp'
   },
