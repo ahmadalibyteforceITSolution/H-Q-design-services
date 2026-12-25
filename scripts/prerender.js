@@ -315,9 +315,9 @@ staticPagesDetailed.forEach(p => {
               <p class="text-xs text-slate-600 dark:text-slate-400">${escapeXml(cluster.description)}</p>
               <div class="flex flex-wrap gap-1.5 pt-1">
                 ${cluster.keywords.slice(0, 5).map(kw => `
-                  <a href="/keywords/${slugifyKeyword(kw)}" class="px-2 py-1 rounded bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-[#20201D]">
+                  <span class="px-2 py-1 rounded bg-white dark:bg-slate-900 text-xs font-semibold text-slate-700 dark:text-slate-300">
                     ${escapeXml(kw)}
-                  </a>
+                  </span>
                 `).join('')}
               </div>
               <div class="pt-2 border-t border-slate-200 dark:border-slate-700">
@@ -340,9 +340,9 @@ staticPagesDetailed.forEach(p => {
           <p class="text-xs text-slate-600 dark:text-slate-400">${escapeXml(cat.description)}</p>
           <div class="flex flex-wrap gap-2 pt-2">
             ${cat.keywords.map(kw => `
-              <a href="/keywords/${slugifyKeyword(kw)}" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-[#20201D] hover:border-[#20201D] transition-all">
+              <span class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200">
                 ${escapeXml(kw)}
-              </a>
+              </span>
             `).join('')}
           </div>
         </div>
