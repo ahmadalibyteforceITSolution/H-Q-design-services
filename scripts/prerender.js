@@ -129,9 +129,9 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
     )
   }
 
-  // Inject Extra Head HTML (JSON-LD schemas)
+  // Inject Extra Head HTML (JSON-LD schemas) using callback so "$$$" in priceRange is never collapsed by String.replace
   if (extraHeadHtml) {
-    html = html.replace('</head>', `${extraHeadHtml}\n</head>`)
+    html = html.replace('</head>', () => `${extraHeadHtml}\n</head>`)
   }
 
   // Inject Pre-rendered Shell into #app (pixel-matching Tecture hero for '/', empty for subpages)
@@ -234,13 +234,29 @@ staticPagesDetailed.forEach(p => {
   let mainBody = p.body
   let extraHeadHtml = ''
 
+  const studioLocalBusiness = {
+    "@type": "LocalBusiness",
+    "@id": "https://www.hqdesignservices.com/#organization",
+    "name": "H&Q Design Services (HANDQ)",
+    "url": "https://www.hqdesignservices.com/",
+    "image": "https://www.hqdesignservices.com/images/portfolio/hero_landmark_building.webp",
+    "telephone": "+92-341-6887454",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Topaz Block, Park View City, Multan Road & DHA Lahore Studio",
+      "addressLocality": "Lahore",
+      "addressRegion": "Punjab",
+      "postalCode": "54000",
+      "addressCountry": "PK"
+    }
+  }
+
   if (p.route === 'reviews') {
     const reviewsSchema = {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "H&Q Design Services Google Reviews & Ratings",
-      "url": canonicalUrl,
-      "telephone": ["+923416887454"]
+      ...studioLocalBusiness,
+      "url": canonicalUrl
     }
     extraHeadHtml = `<script type="application/ld+json">${JSON.stringify(reviewsSchema)}</script>`
   } else if (p.route === 'design-services') {
@@ -249,12 +265,8 @@ staticPagesDetailed.forEach(p => {
       "@type": "Service",
       "name": "Architectural & Interior Design Services Lahore",
       "url": canonicalUrl,
-      "provider": {
-        "@type": "LocalBusiness",
-        "name": "H&Q Design Services",
-        "telephone": ["+923416887454"],
-        "url": "https://www.hqdesignservices.com/"
-      }
+      "areaServed": "Lahore, Pakistan",
+      "provider": studioLocalBusiness
     }
     extraHeadHtml = `<script type="application/ld+json">${JSON.stringify(servicesSchema)}</script>`
   } else if (p.route === 'contact') {
@@ -264,19 +276,7 @@ staticPagesDetailed.forEach(p => {
       "name": p.title,
       "description": p.desc,
       "url": canonicalUrl,
-      "mainEntity": {
-        "@type": "LocalBusiness",
-        "name": "H&Q Design Services",
-        "telephone": ["+923416887454"],
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Topaz Block, Park View City & DHA Lahore Studio",
-          "addressLocality": "Lahore",
-          "addressRegion": "Punjab",
-          "postalCode": "54000",
-          "addressCountry": "PK"
-        }
-      }
+      "mainEntity": studioLocalBusiness
     }
     extraHeadHtml = `<script type="application/ld+json">${JSON.stringify(contactSchema)}</script>`
   } else if (p.route === 'interior-design-blog-lahore') {
@@ -402,53 +402,27 @@ staticPagesDetailed.forEach(p => {
     ]
 
     const propertiesCardsHtml = propertiesData.map(item => `
-      <article class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden flex flex-col transition-all hover:shadow-md">
-        <div class="relative h-48 w-full overflow-hidden bg-slate-100 dark:bg-slate-900">
-          <img src="${item.image || '/images/portfolio/ATTIBI.webp'}" alt="${escapeXml(item.title)}" loading="lazy" class="w-full h-full object-cover" />
-          <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
-            <span class="bg-[#20201D] text-white text-[10px] font-black uppercase px-2.5 py-1 rounded-md shadow-sm">
-              ${item.isSuperHot ? '★ Featured' : 'Verified'}
-            </span>
-            <span class="bg-slate-900/80 backdrop-blur-sm text-white text-[10px] font-bold px-2 py-1 rounded-md">
-              ${escapeXml(item.type)}
-            </span>
-          </div>
-          <div class="absolute bottom-2 right-2 bg-black/70 backdrop-blur-sm text-[#F9E6B3] font-bold text-[11px] px-2 py-0.5 rounded">
-            ${escapeXml(item.possessionStatus || 'Possession Ready')}
-          </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col justify-between space-y-3">
-          <div>
-            <div class="text-xl font-black text-[#20201D]">${escapeXml(item.priceFormatted || item.price)}</div>
-            <h2 class="text-base font-bold text-slate-900 dark:text-white line-clamp-1 mt-1">${escapeXml(item.title)}</h2>
-            <div class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1 mt-1">
-              <span>📍</span> <span>${escapeXml(item.location)}</span>
-            </div>
-          </div>
-          
-          <div class="flex items-center gap-4 text-xs font-semibold text-slate-700 dark:text-slate-300 py-2 border-y border-slate-100 dark:border-slate-700/60">
-            ${item.bedrooms ? `<span>🛏️ ${item.bedrooms} Beds</span>` : ''}
-            ${item.bathrooms ? `<span>🚿 ${item.bathrooms} Baths</span>` : ''}
-            <span>📐 ${escapeXml(item.size || '')}</span>
-          </div>
-
-          <div class="bg-slate-50 dark:bg-slate-900/60 p-2.5 rounded-lg border border-slate-100 dark:border-slate-800 text-[11px] text-slate-600 dark:text-slate-400 space-y-1">
-            <div><strong class="text-slate-700 dark:text-slate-200">Bylaw Status:</strong> ${escapeXml(item.bylawCompliance || 'LDA Approved')}</div>
-            ${item.installmentDetail ? `<div><strong class="text-[#5E584F] dark:text-[#F9E6B3]">Installments:</strong> ${escapeXml(item.installmentDetail)}</div>` : ''}
-            <div class="text-[10px] text-slate-500 flex gap-2">
-              <span>⚡ Elec</span> <span>🔥 Gas</span> <span>💧 Water</span> <span>🏗️ Structural Cert</span>
-            </div>
-          </div>
-
-          <div class="pt-2 flex items-center gap-2">
-            <a href="/contact" class="flex-1 text-center bg-[#20201D] hover:bg-[#20201D] text-white font-bold text-xs py-2 px-3 rounded-lg transition-colors">
-              Schedule Inspection
-            </a>
-            <button type="button" onclick="window.open('https://wa.me/923416887454?text=${encodeURIComponent('Assalam-o-Alaikum, I am inquiring about property: ' + item.title + ' (' + item.price + ')')}', '_blank', 'noopener,noreferrer')" class="bg-[#20201D] hover:bg-[#38291F] text-white font-bold text-xs py-2 px-3 rounded-lg transition-colors flex items-center justify-center gap-1">
-              WhatsApp
-            </button>
-          </div>
-        </div>
+      <article>
+        <figure>
+          <img src="${item.image || '/images/portfolio/ATTIBI.webp'}" alt="${escapeXml(item.title)}" loading="lazy" />
+          <figcaption>${item.isSuperHot ? 'Featured' : 'Verified'} · ${escapeXml(item.type)} · ${escapeXml(item.possessionStatus || 'Possession Ready')}</figcaption>
+        </figure>
+        <header>
+          <p><strong>${escapeXml(item.priceFormatted || item.price)}</strong></p>
+          <h2>${escapeXml(item.title)}</h2>
+          <p>${escapeXml(item.location)}</p>
+        </header>
+        <ul>
+          ${item.bedrooms ? `<li>${item.bedrooms} Beds</li>` : ''}
+          ${item.bathrooms ? `<li>${item.bathrooms} Baths</li>` : ''}
+          <li>${escapeXml(item.size || '')}</li>
+          <li><strong>Bylaw Status:</strong> ${escapeXml(item.bylawCompliance || 'LDA Approved')}</li>
+          ${item.installmentDetail ? `<li><strong>Installments:</strong> ${escapeXml(item.installmentDetail)}</li>` : ''}
+          <li>Utilities: Elec · Gas · Water · Structural Cert</li>
+        </ul>
+        <footer>
+          <a href="/contact">Schedule Inspection</a>
+        </footer>
       </article>
     `).join('')
 
