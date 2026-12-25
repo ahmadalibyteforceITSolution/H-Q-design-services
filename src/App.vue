@@ -98,8 +98,8 @@
       </span>
     </button>
 
-    <!-- Global Mouse Bubble Circle Cursor -->
-    <CustomCursor />
+    <!-- Global Mouse Bubble Circle Cursor (Desktop fine pointer only) -->
+    <CustomCursor v-if="isDesktopPointer" />
   </div>
 </template>
 
@@ -107,9 +107,8 @@
 import { ref, defineAsyncComponent, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import { useRoute } from 'vue-router'
 import Navbar from './components/Navbar.vue'
-import CustomCursor from './components/CustomCursor.vue'
-import { initSiteGsapAnimations, initSmoothScroll, scrollToTopSmooth } from './composables/useGsapAnimations.js'
 
+const CustomCursor = defineAsyncComponent(() => import('./components/CustomCursor.vue'))
 const Footer = defineAsyncComponent(() => import('./components/Footer.vue'))
 const ChatBot = defineAsyncComponent(() => import('./components/ChatBot.vue'))
 const StartProjectModal = defineAsyncComponent(() => import('./components/StartProjectModal.vue'))
@@ -120,6 +119,7 @@ const LeadPopupModal = defineAsyncComponent(() => import('./components/LeadPopup
 const showModal = ref(false)
 const showAddPropertyModal = ref(false)
 const showLeadModal = ref(false)
+const isDesktopPointer = ref(false)
 
 const openDirectWhatsApp = () => {
   window.open(
@@ -134,6 +134,16 @@ const route = useRoute()
 let cleanupGsap = null
 let cleanupLenis = null
 let initTimer = null
+let mountTimer = null
+let animModulePromise = null
+let isUnmounted = false
+
+const loadAnimModule = () => {
+  if (!animModulePromise) {
+    animModulePromise = import('./composables/useGsapAnimations.js')
+  }
+  return animModulePromise
+}
 
 const setupAnimations = () => {
   if (initTimer) clearTimeout(initTimer)
@@ -143,22 +153,49 @@ const setupAnimations = () => {
   }
   nextTick(() => {
     initTimer = setTimeout(() => {
-      cleanupGsap = initSiteGsapAnimations()
-    }, 80)
+      loadAnimModule()
+        .then(({ initSiteGsapAnimations }) => {
+          if (!isUnmounted) {
+            cleanupGsap = initSiteGsapAnimations()
+          }
+        })
+        .catch(() => {})
+    }, 150)
   })
 }
 
 onMounted(() => {
-  cleanupLenis = initSmoothScroll()
-  setupAnimations()
+  if (typeof window !== 'undefined' && window.matchMedia) {
+    isDesktopPointer.value = window.matchMedia('(pointer: fine)').matches
+  }
+  const initDeferred = () => {
+    if (isUnmounted) return
+    loadAnimModule()
+      .then(({ initSmoothScroll }) => {
+        if (!isUnmounted) {
+          cleanupLenis = initSmoothScroll()
+        }
+      })
+      .catch(() => {})
+    setupAnimations()
+  }
+  if (typeof window !== 'undefined' && 'requestIdleCallback' in window) {
+    window.requestIdleCallback(initDeferred, { timeout: 1500 })
+  } else {
+    mountTimer = setTimeout(initDeferred, 150)
+  }
 })
 
 watch(() => route.fullPath, () => {
-  scrollToTopSmooth()
+  loadAnimModule()
+    .then(({ scrollToTopSmooth }) => scrollToTopSmooth())
+    .catch(() => {})
   setupAnimations()
 })
 
 onUnmounted(() => {
+  isUnmounted = true
+  if (mountTimer) clearTimeout(mountTimer)
   if (initTimer) clearTimeout(initTimer)
   if (cleanupGsap) {
     cleanupGsap()

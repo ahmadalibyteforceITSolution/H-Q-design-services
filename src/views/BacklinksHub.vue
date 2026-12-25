@@ -29,51 +29,22 @@
         <!-- Key Metrics Strip -->
         <div class="pt-2 grid grid-cols-2 sm:grid-cols-4 gap-3">
           <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-center">
-            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">110+</div>
-            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">High-DA Authority Citations</div>
+            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">PCATP</div>
+            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">&amp; PEC Statutory Affiliations</div>
           </div>
           <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-center">
-            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">0% Spam</div>
-            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">Clean Editorial Links</div>
+            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">ASTM</div>
+            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">&amp; ACI Engineering Codes</div>
           </div>
           <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-center">
-            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">DA 70-98</div>
-            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">Global &amp; Statutory Bodies</div>
+            <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">100%</div>
+            <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">Bylaw Compliant Drawings</div>
           </div>
           <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-center">
             <div class="text-xl sm:text-2xl font-black text-gradient-gold font-mono">500+</div>
             <div class="text-[10px] uppercase font-bold text-slate-300 tracking-wider">Delivered Residences</div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Featured Strategic Partner: Ahmad Cloths -->
-    <section class="rounded-3xl bg-[#2A2723] border border-white/10 text-white p-8 sm:p-10 shadow-xl relative overflow-hidden">
-      <div class="absolute -bottom-16 -right-16 w-64 h-64 bg-[#F9E6B3]/10 rounded-full blur-2xl pointer-events-none"></div>
-      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 relative z-10">
-        <div class="space-y-3 max-w-2xl">
-          <span class="tecture-tag text-[#F9E6B3] flex items-center gap-2">
-            <span class="w-6 h-px bg-[#F9E6B3]"></span>
-            <span>STRATEGIC LIFESTYLE &amp; FABRICS PARTNER</span>
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-black text-white">
-            Ahmad Cloths &mdash; Premium Men's Unstitched Fabrics
-          </h2>
-          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            H&amp;Q Design Services collaborates with leading Pakistani textile leaders for high-grade interior upholstery, drapery, and festive collections. For the finest men's designer cotton, wash &amp; wear, latha, and winter karandi suits, visit our premier brand partner <a href="https://ahmad-cloths.vercel.app/" target="_blank" rel="noopener" class="text-[#F9E6B3] underline font-bold hover:text-amber-300 transition-colors">Ahmad Cloths</a>.
-          </p>
-        </div>
-        <a 
-          href="https://ahmad-cloths.vercel.app/" 
-          target="_blank" 
-          rel="noopener"
-          title="Visit Ahmad Cloths Official Brand Store"
-          class="px-7 py-3.5 rounded-full tecture-btn-gold text-xs font-black tracking-wider flex items-center gap-2 shrink-0 shadow-2xl"
-        >
-          <span>Explore Ahmad Cloths</span>
-          <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-        </a>
       </div>
     </section>
 
@@ -206,9 +177,6 @@
               <span class="px-3 py-1 rounded-full bg-[#F9E6B3]/15 border border-[#F9E6B3]/30 text-[#5E584F] dark:text-[#F9E6B3] text-[10px] font-black uppercase tracking-wider">
                 {{ portal.badge }}
               </span>
-              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 font-mono">
-                DA {{ portal.da }}
-              </span>
             </div>
             <h3 class="font-extrabold text-slate-900 dark:text-white text-lg flex items-center gap-2.5 group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">
               <i :class="portal.icon + ' text-[#F9E6B3]'"></i>
@@ -306,9 +274,6 @@
           <div class="space-y-2.5">
             <div class="flex items-center justify-between">
               <i :class="network.icon + ' text-2xl text-[#F9E6B3]'"></i>
-              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 font-mono">
-                DA {{ network.da }}
-              </span>
             </div>
             <h4 class="font-extrabold text-slate-900 dark:text-white text-base group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">
               {{ network.name }}
@@ -330,84 +295,25 @@
       </div>
     </section>
 
-    <!-- Tier 6: Featured Media Publications & Policy Research Backlinks -->
-    <section class="space-y-6">
-      <div class="space-y-1">
-        <span class="tecture-tag text-[#F9E6B3] flex items-center gap-2">
-          <span class="w-6 h-px bg-[#F9E6B3]"></span>
-          <span>MEDIA &amp; EDITORIAL CITATIONS</span>
-        </span>
-        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
-          National Media Publications &amp; Economic Research
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
-          Editorial citations, national economic features, and energy logistics analyses authored or referenced by H&amp;Q Studio.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div 
-          v-for="media in mediaCitations" 
-          :key="media.url"
-          class="p-7 rounded-3xl tecture-card flex flex-col justify-between space-y-4 hover:border-[#F9E6B3]/50 transition-all duration-300"
-        >
-          <div class="space-y-3">
-            <div class="flex items-center justify-between flex-wrap gap-2">
-              <span class="px-3 py-1 rounded-full bg-[#F9E6B3]/15 border border-[#F9E6B3]/30 text-[#5E584F] dark:text-[#F9E6B3] text-[10px] font-black uppercase tracking-wider">
-                {{ media.category }}
-              </span>
-              <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">
-                {{ media.badge }}
-              </span>
-            </div>
-            <h3 class="font-extrabold text-slate-900 dark:text-white text-base leading-snug">
-              {{ media.title }}
-            </h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              {{ media.description }}
-            </p>
-          </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-white/5 flex flex-wrap items-center justify-between gap-3 text-xs">
-            <a 
-              :href="media.url" 
-              target="_blank" 
-              rel="noopener"
-              class="font-black text-[#5E584F] dark:text-[#F9E6B3] hover:text-[#F9E6B3] transition-colors inline-flex items-center gap-1.5"
-            >
-              <span>The Opinion Pakistan (Original Publication)</span>
-              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-            </a>
-            <router-link 
-              :to="media.internalLink"
-              class="text-xs font-bold text-slate-500 hover:text-slate-900 dark:hover:text-white inline-flex items-center gap-1"
-            >
-              <span>H&amp;Q Analysis Guide</span>
-              <i class="fa-solid fa-arrow-right text-[10px]"></i>
-            </router-link>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Tier 6.5: Editorial Content Backlinks & High-Volume Keyword Knowledge Hub (50+ Zero-Spam High-DA Links) -->
+    <!-- Tier 6: Statutory Building Codes & Engineering Standards References -->
     <section class="space-y-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
         <div class="space-y-1 max-w-3xl">
           <span class="tecture-tag text-[#F9E6B3] flex items-center gap-2">
             <span class="w-6 h-px bg-[#F9E6B3]"></span>
-            <span>EDITORIAL HIGH-DA &amp; HIGH-VOLUME KEYWORD INDEX</span>
+            <span>ENGINEERING &amp; REGULATORY STANDARDS</span>
           </span>
           <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
-            Verified High-DA Authority Backlinks &amp; Architectural Standards (0% Spam Score)
+            Statutory Building Codes &amp; Engineering Standards References
           </h2>
           <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Every external reference in H&amp;Q Design Services' editorial network connects directly to verified statutory bodies, ASTM/ACI building codes, global BIM platforms, and tier-one material brands — paired with high-volume Pakistan architecture guides like <router-link to="/top-10-architects-interior-design-companies-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-bold">Best Architects in Lahore</router-link>, <router-link to="/5-marla-house-construction-cost-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-bold">5 Marla House Design</router-link>, <router-link to="/10-marla-front-elevation-design-ideas-pakistan-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-bold">10 Marla Spanish Villa</router-link>, and <router-link to="/1-kanal-luxury-villa-architecture-elevation-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-bold">1 Kanal House Plan</router-link>.
+            Every architectural specification in H&amp;Q Design Services' portfolio references verified statutory bodies, ASTM/ACI building codes, BIM platforms, and certified material brands — paired with guides like <router-link to="/top-10-architects-interior-design-companies-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-bold">Best Architects in Lahore</router-link>, <router-link to="/5-marla-house-construction-cost-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-bold">5 Marla House Design</router-link>, <router-link to="/10-marla-front-elevation-design-ideas-pakistan-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-bold">10 Marla Spanish Villa</router-link>, and <router-link to="/1-kanal-luxury-villa-architecture-elevation-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-bold">1 Kanal House Plan</router-link>.
           </p>
         </div>
 
         <div class="flex items-center gap-2 shrink-0">
           <span class="px-3.5 py-1.5 rounded-full bg-[#20201D]/10 border border-[#E5CD8E]/30 text-[#5E584F] dark:text-[#F9E6B3] text-[11px] font-black uppercase tracking-wider">
-            <i class="fa-solid fa-shield-check mr-1"></i> {{ highAuthorityContentBacklinks.length }} Clean High-DA Links · 0% Spam
+            <i class="fa-solid fa-shield-check mr-1"></i> {{ highAuthorityContentBacklinks.length }} Verified Standards
           </span>
         </div>
       </div>
@@ -434,11 +340,11 @@
           As a premier <router-link to="/top-10-architects-interior-design-companies-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">architecture studio in Lahore</router-link>, H&amp;Q Design Services anchors its design methodology in internationally audited standards. All 2D municipal drawings satisfy <a href="https://www.pcatp.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">PCATP architectural registration</a>, <a href="https://lda.gop.pk" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">LDA Lahore building bylaws</a>, <a href="https://dhalahore.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">DHA Lahore Phase 1–9 COS guidelines</a>, <a href="https://www.cda.gov.pk" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">CDA Islamabad FAR regulations</a>, and <a href="https://sbca.gos.pk" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">SBCA Karachi structural norms</a>.
         </p>
         <p>
-          Our structural engineering wing validates Grade 60 steel reinforcement and concrete durability against <a href="https://www.pec.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">PEC engineering standards</a>, <a href="https://www.astm.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">ASTM International testing specifications</a>, <a href="https://www.concrete.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">ACI 318 concrete codes</a>, and <a href="https://www.iccsafe.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">International Building Code (IBC)</a> commercial fire safety criteria, while integrating <a href="https://www.usgbc.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">LEED green building efficiency</a> and <a href="https://www.aedb.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">AEDB solar net-metering</a> into our <router-link to="/tools?tab=cost-calc" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">2026 House Construction Cost Calculator</router-link>.
+          Our structural engineering wing validates Grade 60 steel reinforcement and concrete durability against <a href="https://www.pec.org.pk" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">PEC engineering standards</a>, <a href="https://www.astm.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">ASTM International testing specifications</a>, <a href="https://www.concrete.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">ACI 318 concrete codes</a>, and <a href="https://www.iccsafe.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">International Building Code (IBC)</a> commercial fire safety criteria, while integrating <a href="https://www.usgbc.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">LEED green building efficiency</a> and <a href="https://www.aedb.org" target="_blank" rel="noopener noreferrer" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">AEDB solar net-metering</a> into our <router-link to="/tools" class="text-[#5E584F] dark:text-[#F9E6B3] font-bold underline">2026 House Construction Cost Calculator</router-link>.
         </p>
       </div>
 
-      <!-- 54 High-DA Authority Content Backlink Cards -->
+      <!-- Engineering & Regulatory Reference Cards -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         <article 
           v-for="(item, idx) in filteredContentBacklinks" 
@@ -450,10 +356,9 @@
               <span class="px-2.5 py-0.5 rounded-full bg-[#F9E6B3]/15 border border-[#F9E6B3]/30 text-[#5E584F] dark:text-[#F9E6B3] text-[10px] font-black uppercase tracking-wider">
                 {{ item.keyword }}
               </span>
-              <div class="flex items-center gap-1.5 text-[10px] font-mono font-bold">
-                <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300">DA {{ item.da }}</span>
-                <span class="px-2 py-0.5 rounded bg-[#20201D]/10 text-[#5E584F] dark:text-[#F9E6B3]">Spam {{ item.spamScore }}</span>
-              </div>
+              <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 text-[10px] font-bold">
+                {{ item.cluster }}
+              </span>
             </div>
 
             <h3 class="font-extrabold text-slate-900 dark:text-white text-sm sm:text-base leading-snug group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">
@@ -489,73 +394,44 @@
       </div>
     </section>
 
-    <!-- Tier 7: Reciprocal Backlink & Guest Posting Exchange Hub -->
+    <!-- Embed Our Free 2026 Construction Cost Calculator & Press Inquiries -->
     <section class="p-8 sm:p-14 rounded-3xl bg-gradient-to-br from-slate-900 via-[#2A2723] to-slate-900 border border-slate-800 dark:border-white/10 text-white shadow-2xl space-y-8">
       <div class="max-w-3xl space-y-3">
         <span class="tecture-tag text-[#F9E6B3] flex items-center gap-2 bg-[#20201D]/80 px-3.5 py-1.5 rounded-full border border-white/10 w-fit">
-          <i class="fa-solid fa-link text-[#F9E6B3]"></i>
-          <span>RECIPROCAL ARCHITECTURAL COLLABORATIONS</span>
+          <i class="fa-solid fa-calculator text-[#F9E6B3]"></i>
+          <span>FREE PUBLIC TOOL &amp; PRESS INQUIRIES</span>
         </span>
         <h3 class="text-2xl sm:text-4xl font-black text-white">
-          Reciprocal Backlinks &amp; Guest Post Collaboration
+          Embed Our Free 2026 Construction Cost Calculator
         </h3>
         <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-          Are you a real estate portal, architecture blog, construction firm, building material manufacturer, or interior brand? Elevate your domain authority, user trust, and qualified organic traffic by linking with H&amp;Q Design Services.
+          Real estate publications, architecture educators, and construction portals are welcome to embed our free 2026 Pakistan House Construction Cost Calculator or contact our Lahore studio for editorial commentary and project features.
         </p>
       </div>
 
-      <!-- Embed Widget Code for Partners -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- Option A: Text Anchor Link Badge -->
-        <div class="space-y-3 p-6 rounded-2xl bg-[#20201D]/90 border border-white/10">
-          <div class="flex items-center justify-between text-xs text-slate-300 font-bold">
-            <span class="text-[#F9E6B3] flex items-center gap-1.5 font-black uppercase tracking-wider">
-              <i class="fa-solid fa-badge-check text-[#F9E6B3]"></i> Option 1: Backlink &amp; Authority Badge
-            </span>
-            <span v-if="copiedSnippet" class="text-[#F9E6B3] font-black animate-pulse">Copied!</span>
-          </div>
-          <p class="text-[11px] text-slate-400">Pinnable HTML anchor badge pointing to H&amp;Q Studio for partner resource and directory pages.</p>
-          <div class="relative">
-            <textarea 
-              readonly 
-              rows="3"
-              class="w-full font-mono text-[11px] p-3 rounded-xl bg-black/60 border border-white/10 text-[#F9E6B3] focus:outline-none select-all"
-              :value="embedSnippet"
-            ></textarea>
-            <button 
-              @click="copyText(embedSnippet, 'snippet')"
-              class="absolute right-2 bottom-3 px-3.5 py-1.5 rounded-lg tecture-btn-gold text-[11px] font-bold transition-all shadow cursor-pointer flex items-center gap-1.5"
-            >
-              <i class="fa-solid fa-copy"></i>
-              <span>Copy Link</span>
-            </button>
-          </div>
+      <!-- Calculator Embed Widget Code -->
+      <div class="space-y-3 p-6 rounded-2xl bg-[#20201D]/90 border border-white/10">
+        <div class="flex items-center justify-between text-xs text-slate-300 font-bold">
+          <span class="text-[#F9E6B3] flex items-center gap-1.5 font-black uppercase tracking-wider">
+            <i class="fa-solid fa-code text-[#F9E6B3]"></i> Free Calculator iFrame Embed Code
+          </span>
+          <span v-if="copiedWidget" class="text-[#F9E6B3] font-black animate-pulse">Copied!</span>
         </div>
-
-        <!-- Option B: Full Interactive 2026 Construction Calculator Widget -->
-        <div class="space-y-3 p-6 rounded-2xl bg-[#20201D]/90 border border-white/10">
-          <div class="flex items-center justify-between text-xs text-slate-300 font-bold">
-            <span class="text-[#F9E6B3] flex items-center gap-1.5 font-black uppercase tracking-wider">
-              <i class="fa-solid fa-calculator text-[#F9E6B3]"></i> Option 2: Live Calculator iFrame (Traffic Magnet)
-            </span>
-            <span v-if="copiedWidget" class="text-[#F9E6B3] font-black animate-pulse">Copied!</span>
-          </div>
-          <p class="text-[11px] text-slate-400">Embed our full 2026 construction calculator on your portal to pass organic referral traffic and dwell time.</p>
-          <div class="relative">
-            <textarea 
-              readonly 
-              rows="3"
-              class="w-full font-mono text-[11px] p-3 rounded-xl bg-black/60 border border-white/10 text-[#F9E6B3] focus:outline-none select-all"
-              :value="embedWidgetSnippet"
-            ></textarea>
-            <button 
-              @click="copyText(embedWidgetSnippet, 'widget')"
-              class="absolute right-2 bottom-3 px-3.5 py-1.5 rounded-lg tecture-btn-gold text-[11px] font-bold transition-all shadow cursor-pointer flex items-center gap-1.5"
-            >
-              <i class="fa-solid fa-code"></i>
-              <span>Copy Widget</span>
-            </button>
-          </div>
+        <p class="text-[11px] text-slate-400">Add our live 2026 grey structure and turnkey construction estimator to any housing guide or real estate blog.</p>
+        <div class="relative">
+          <textarea 
+            readonly 
+            rows="3"
+            class="w-full font-mono text-[11px] p-3 rounded-xl bg-black/60 border border-white/10 text-[#F9E6B3] focus:outline-none select-all"
+            :value="embedWidgetSnippet"
+          ></textarea>
+          <button 
+            @click="copyText(embedWidgetSnippet)"
+            class="absolute right-2 bottom-3 px-3.5 py-1.5 rounded-lg tecture-btn-gold text-[11px] font-bold transition-all shadow cursor-pointer flex items-center gap-1.5"
+          >
+            <i class="fa-solid fa-code"></i>
+            <span>Copy Widget</span>
+          </button>
         </div>
       </div>
 
@@ -563,12 +439,13 @@
       <div class="space-y-3 pt-6 border-t border-white/10">
         <h4 class="text-xs uppercase font-extrabold text-[#F9E6B3] tracking-widest flex items-center gap-2">
           <i class="fa-solid fa-display text-[#F9E6B3]"></i>
-          <span>Live Embed Preview on Partner Sites:</span>
+          <span>Live Calculator Embed Preview:</span>
         </h4>
         <div class="w-full overflow-hidden rounded-2xl border border-white/10 shadow-2xl bg-[#20201D]">
           <iframe 
             src="/embed/calculator" 
             class="w-full h-[520px] border-0" 
+            loading="lazy"
             title="H&Q Construction Cost Calculator Widget"
           ></iframe>
         </div>
@@ -577,18 +454,18 @@
       <div class="pt-6 border-t border-white/10 flex flex-wrap items-center gap-4">
         <button 
           type="button" 
-          @click="openWhatsApp('923416887454', 'Hello H&Q Design Services! I would like to exchange backlinks and guest posts with your website.')"
+          @click="openWhatsApp('923416887454', 'Hello H&Q Design Services! I would like to inquire about an editorial feature or architecture press commentary.')"
           class="px-7 py-3.5 rounded-full tecture-btn-gold text-xs font-bold uppercase tracking-wider transition-all shadow-xl flex items-center gap-2 cursor-pointer border-0"
         >
           <i class="fa-brands fa-whatsapp text-sm text-[#20201D]"></i>
-          <span>WhatsApp Link Exchange</span>
+          <span>Editorial &amp; Press WhatsApp</span>
         </button>
         <a 
-          href="mailto:hqdesignservice@gmail.com?subject=Backlink%20and%20Guest%20Post%20Collaboration%20-%20H%26Q%20Design%20Services"
+          href="mailto:hqdesignservice@gmail.com?subject=Editorial%20and%20Architecture%20Press%20Inquiry%20-%20H%26Q%20Design%20Services"
           class="px-7 py-3.5 rounded-full tecture-btn-outline text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2"
         >
           <i class="fa-solid fa-envelope text-sm text-[#F9E6B3]"></i>
-          <span>Email Partnership Proposal</span>
+          <span>Email Press &amp; Features Desk</span>
         </a>
       </div>
     </section>
@@ -615,22 +492,15 @@ const filteredContentBacklinks = computed(() => {
   return highAuthorityContentBacklinks.filter(item => item.cluster === selectedCluster.value)
 })
 
-const copiedSnippet = ref(false)
 const copiedWidget = ref(false)
 
-const embedSnippet = `<a href="https://www.hqdesignservices.com/" target="_blank" rel="noopener">H&Q Design Services - Best Architects & Luxury Interior Designers in Lahore</a>`
-const embedWidgetSnippet = `<iframe src="https://www.hqdesignservices.com/embed/calculator" width="100%" height="540" frameborder="0" style="border:none;border-radius:16px;max-width:850px;width:100%;display:block;margin:auto;"></iframe>`
+const embedWidgetSnippet = `<iframe src="https://www.hqdesignservices.com/embed/calculator" width="100%" height="540" frameborder="0" style="border:none;border-radius:16px;max-width:850px;width:100%;display:block;margin:auto;" loading="lazy" title="2026 Pakistan House Construction Cost Calculator"></iframe>\n<p style="font-size:12px;">Calculator by <a href="https://www.hqdesignservices.com/tools">H&amp;Q Design Services</a></p>`
 
-const copyText = (text, type) => {
+const copyText = (text) => {
   if (navigator.clipboard) {
     navigator.clipboard.writeText(text)
-    if (type === 'snippet') {
-      copiedSnippet.value = true
-      setTimeout(() => { copiedSnippet.value = false }, 3000)
-    } else {
-      copiedWidget.value = true
-      setTimeout(() => { copiedWidget.value = false }, 3000)
-    }
+    copiedWidget.value = true
+    setTimeout(() => { copiedWidget.value = false }, 3000)
   }
 }
 
@@ -723,14 +593,6 @@ const realEstatePortals = [
     description: 'Emerging real estate platform providing locality guides, developer directory listings, and property market price indices.'
   },
   {
-    name: 'PakWheels Properties',
-    badge: 'National Community',
-    da: '64',
-    icon: 'fa-solid fa-users',
-    url: 'https://www.pakwheels.com',
-    description: 'Community network and lifestyle portal connecting verified residential plots and executive housing projects across Punjab.'
-  },
-  {
     name: 'PropSure Digital Solutions',
     badge: 'Verification Tech',
     da: '48',
@@ -792,18 +654,6 @@ const globalNetworks = [
     icon: 'fa-brands fa-pinterest',
     url: 'https://www.pinterest.com/hq_design_services/',
     description: 'High-intent visual discovery engine driving thousands of daily organic impressions for luxury home decor.'
-  }
-]
-
-const mediaCitations = [
-  {
-    name: 'The Opinion Pakistan',
-    badge: 'National Policy Journal',
-    category: 'Fuel Subsidy & Transport Logistics',
-    title: 'Fuel Subsidy Pakistan 2026: Check New Petrol Token System and Eligibility Rules',
-    url: 'https://www.theopinion.com.pk/fuel-subsidy-pakistan-2026-check-new-petrol-token-system-and-eligibility-rules/',
-    description: 'In-depth policy report analyzing the digital petrol token allocation, targeted public relief mechanisms, and macroeconomic logistics costs impacting residential building materials in Pakistan.',
-    internalLink: '/building-material-rates-pakistan-2026-cement-steel-bricks'
   }
 ]
 </script>

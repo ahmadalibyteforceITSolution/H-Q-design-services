@@ -158,7 +158,7 @@
             </div>
 
             <!-- WORK WITH US + DROPDOWN -->
-            <div class="relative group py-2 whitespace-nowrap">
+            <div class="relative group py-2 whitespace-nowrap" @mouseenter="workWithUsLoaded = true" @focusin="workWithUsLoaded = true">
               <router-link 
                 to="/work-with-us/full-service" 
                 class="flex items-center gap-1.5 hover:text-[#5E584F] dark:hover:text-[#F9E6B3] transition-colors uppercase cursor-pointer whitespace-nowrap"
@@ -168,25 +168,25 @@
                 <span class="text-[#9C7A4C] dark:text-[#F9E6B3] font-semibold">+</span>
               </router-link>
 
-              <div class="absolute left-1/2 top-full hidden group-hover:block w-[560px] max-w-[92vw] -translate-x-1/2 bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] rounded-2xl shadow-2xl p-4 border border-[#E2D8C5] dark:border-white/10 z-50 text-xs normal-case tracking-normal">
+              <div v-if="workWithUsLoaded" class="absolute left-1/2 top-full hidden group-hover:block w-[560px] max-w-[92vw] -translate-x-1/2 bg-white dark:bg-[#2A2723] text-[#20201D] dark:text-[#F6F2EA] rounded-2xl shadow-2xl p-4 border border-[#E2D8C5] dark:border-white/10 z-50 text-xs normal-case tracking-normal">
                 <div class="grid grid-cols-2 gap-3">
                   <router-link to="/work-with-us/full-service" class="group/card block overflow-hidden rounded-xl p-2 hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
                     <div class="aspect-[5/3] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
-                      <img src="/images/portfolio/interior_render_04.webp" alt="Full-Service Design" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
+                      <img src="/images/portfolio/interior_render_04.webp" alt="Full-Service Design" width="400" height="240" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
                     </div>
                     <span class="mt-2.5 block font-display text-base font-normal text-[#20201D] dark:text-[#F6F2EA]">Full-Service Design</span>
                     <span class="mt-0.5 block text-[11px] leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">End-to-end architecture &amp; turnkey interior delivery.</span>
                   </router-link>
                   <router-link to="/tools" class="group/card block overflow-hidden rounded-xl p-2 hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
                     <div class="aspect-[5/3] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
-                      <img src="/images/portfolio/VA.webp" alt="Construction Cost Tools" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
+                      <img src="/images/portfolio/VA.webp" alt="Construction Cost Tools" width="400" height="240" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
                     </div>
                     <span class="mt-2.5 block font-display text-base font-normal text-[#20201D] dark:text-[#F6F2EA]">Construction &amp; Cost Tools</span>
                     <span class="mt-0.5 block text-[11px] leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">2026 grey structure &amp; finishing calculators.</span>
                   </router-link>
                   <router-link to="/area-guides" class="group/card block overflow-hidden rounded-xl p-2 hover:bg-[#F6F2EA] dark:hover:bg-white/5 transition-colors">
                     <div class="aspect-[5/3] w-full overflow-hidden rounded-lg bg-[#EFE7D9] dark:bg-[#20201D]">
-                      <img src="/images/portfolio/D.webp" alt="Area & Bylaw Guides" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
+                      <img src="/images/portfolio/D.webp" alt="Area & Bylaw Guides" width="400" height="240" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover/card:scale-105" />
                     </div>
                     <span class="mt-2.5 block font-display text-base font-normal text-[#20201D] dark:text-[#F6F2EA]">Area &amp; Bylaw Guides</span>
                     <span class="mt-0.5 block text-[11px] leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">DHA, Bahria &amp; LDA building regulations across Lahore.</span>
@@ -415,6 +415,7 @@ const { currentLang, setLanguage, initI18n } = useI18n()
 const mobileMenuOpen = ref(false)
 const mobileServicesOpen = ref(false)
 const mobileWorkWithUsOpen = ref(false)
+const workWithUsLoaded = ref(false)
 const isDark = ref(false)
 const isScrolled = ref(false)
 

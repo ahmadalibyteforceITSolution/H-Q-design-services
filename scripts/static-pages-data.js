@@ -4,7 +4,7 @@ const staticAuthorityLinksHtml = highAuthorityContentBacklinks.map(item => `
   <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 space-y-1.5">
     <div class="flex items-center justify-between text-[10px] font-bold uppercase text-[#20201D]">
       <span>${item.keyword}</span>
-      <span>DA ${item.da} · Spam ${item.spamScore}</span>
+      <span>${item.cluster}</span>
     </div>
     <h3 class="text-sm font-bold text-slate-900 dark:text-white">${item.title}</h3>
     <p class="text-xs text-slate-600 dark:text-slate-400">${item.context}</p>
@@ -131,19 +131,9 @@ export const staticPagesDetailed = [
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Industry Partners & Strategic Collaborations</h1>
         <p class="text-lg font-medium text-[#20201D]">Delivering Quality Construction Through Certified Material & Engineering Partners.</p>
         <p>H&Q Design Services maintains rigorous engineering relationships with statutory regulatory bodies (PCATP, PEC) and certified manufacturers of Grade 60 steel, ready-mix concrete, and luxury sanitary fittings across Pakistan.</p>
-        <div class="p-6 rounded-2xl bg-slate-100 dark:bg-slate-800 space-y-3">
-          <h2 class="text-xl font-bold text-slate-900 dark:text-white">National Media & Economic Research Citations</h2>
-          <p class="text-xs text-slate-600 dark:text-slate-400">Featured editorial partner report on Pakistan macroeconomic logistics, fuel subsidies, and transport cost impacts:</p>
-          <div class="pt-2">
-            <a href="https://www.theopinion.com.pk/fuel-subsidy-pakistan-2026-check-new-petrol-token-system-and-eligibility-rules/" target="_blank" rel="noopener" class="text-xs font-bold text-[#20201D] hover:underline inline-flex items-center gap-1.5">
-              <span>Fuel Subsidy Pakistan 2026: Check New Petrol Token System & Eligibility Rules – The Opinion Pakistan</span>
-              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-            </a>
-          </div>
-        </div>
         <div class="space-y-4">
-          <h2 class="text-2xl font-black text-slate-900 dark:text-white">Verified High-DA Authority Backlinks & High-Volume Architectural Keywords (${highAuthorityContentBacklinks.length} Clean Links · 0% Spam Score)</h2>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">Curated zero-spam-score editorial references linking to PCATP, PEC, LDA, DHA Lahore, CDA, SBCA, ASTM, ACI, ArchDaily, Dezeen, Autodesk, Lumion, GROHE, Kohler, Amreli Steels, and DG Cement alongside high-volume guides for Best Architects in Lahore, 5 Marla House Design, 10 Marla Spanish Villa, 1 Kanal House Plan, and 2026 House Construction Cost in Pakistan.</p>
+          <h2 class="text-2xl font-black text-slate-900 dark:text-white">Statutory Building Codes &amp; Architectural Engineering References</h2>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">Official engineering and regulatory references covering PCATP, PEC, LDA, DHA Lahore, CDA, SBCA, ASTM, ACI, ArchDaily, Dezeen, Autodesk, Lumion, GROHE, Kohler, Amreli Steels, and DG Cement alongside guides for Best Architects in Lahore, 5 Marla House Design, 10 Marla Spanish Villa, 1 Kanal House Plan, and 2026 House Construction Cost in Pakistan.</p>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             ${staticAuthorityLinksHtml}
           </div>

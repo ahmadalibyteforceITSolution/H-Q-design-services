@@ -152,11 +152,11 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
           </div>
           <div class="hq-hero-body">
             <h1 class="hq-hero-h1">
-              <span>Visionary Architectural</span>
-              <span class="hq-hero-gold">Design &amp; Engineering Services</span>
+              <span>Best Architects in Lahore</span>
+              <span class="hq-hero-gold">Interior &amp; 3D House Design</span>
             </h1>
             <p class="hq-hero-p">
-              Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver visionary architectural design, luxury interior design, and 3D house design for 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal villas with LDA and DHA approved submission drawings.
+              Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver luxury interior design, 3D house design, front elevations, and LDA/DHA approved 5 Marla, 10 Marla, and 1 Kanal house plans.
             </p>
             <div class="hq-hero-ctas">
               <a href="/design-services-portfolio" class="hq-btn-primary">Explore Our Work</a>

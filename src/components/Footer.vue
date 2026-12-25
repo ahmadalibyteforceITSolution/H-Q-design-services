@@ -152,12 +152,12 @@
           <span class="text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#5E584F] dark:text-[#B8B0A4]">
             Areas We Serve
           </span>
-          <router-link to="/area-guides?society=dha-lahore" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">DHA Lahore</router-link>
-          <router-link to="/area-guides?society=bahria-town-lahore" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Bahria Town Lahore</router-link>
-          <router-link to="/properties?society=Gulberg+Lahore" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Gulberg Lahore</router-link>
-          <router-link to="/properties?city=Lahore" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Model Town Lahore</router-link>
-          <router-link to="/properties?society=Park+View+City" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Park View City</router-link>
-          <router-link to="/properties?city=Lahore" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Lake City Lahore</router-link>
+          <router-link to="/dha-lahore-building-bylaws-2026-complete-guide" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">DHA Lahore</router-link>
+          <router-link to="/bahria-town-lahore-construction-rules-bylaws" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Bahria Town Lahore</router-link>
+          <router-link to="/area-guides" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Gulberg Lahore</router-link>
+          <router-link to="/area-guides" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Model Town Lahore</router-link>
+          <router-link to="/park-view-city-lahore-house-design-construction-guide" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Park View City</router-link>
+          <router-link to="/properties" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Lake City Lahore</router-link>
           <router-link to="/design-services-portfolio" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Multan</router-link>
           <router-link to="/design-services-portfolio" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Faisalabad</router-link>
           <router-link to="/properties" class="whitespace-nowrap hover:text-[#20201D] dark:hover:text-[#F9E6B3] transition-colors">Islamabad &amp; Rawalpindi</router-link>

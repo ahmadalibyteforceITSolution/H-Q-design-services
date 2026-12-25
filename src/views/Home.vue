@@ -115,7 +115,7 @@
                     <span>Direct Architect Desk</span>
                   </div>
                   <h2 class="text-xl sm:text-2xl font-black text-white tracking-tight leading-snug">
-                    Get Free Design Quote &amp; Plan
+                    Free Architecture &amp; Interior Design Quote
                   </h2>
                   <p class="text-xs sm:text-sm text-slate-300 mt-1">
                     Talk directly with our Principal Architect. Fast reply within 15 mins.
@@ -356,7 +356,7 @@
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#E2D8C5] dark:border-white/10 pb-4">
           <div class="space-y-1">
             <span class="tecture-tag text-[#7A5C32] dark:text-[#F9E6B3] text-xs">INSTANT DESIGN INQUIRY</span>
-            <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">Request an Architectural &amp; Interior Design Proposal</h2>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">Request an Architectural &amp; Interior Design Proposal in Lahore</h2>
           </div>
           <div class="text-xs sm:text-sm font-bold text-[#5E584F] dark:text-[#F9E6B3] flex items-center gap-1.5">
             <i class="fa-solid fa-certificate text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true"></i>
@@ -480,7 +480,7 @@
           <div class="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl group">
             <img 
               src="/images/portfolio/interior_render_01.webp" 
-              alt="H&Q Architectural Studio Lahore" 
+              alt="Best Architects in Lahore — Luxury Interior &amp; 3D House Design Studio" 
               width="1000"
               height="647"
               loading="lazy"
@@ -512,12 +512,12 @@
               <span>ABOUT OUR STUDIO</span>
             </span>
             <h2 class="text-2xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white tracking-tight leading-tight">
-              Designing Visionary Homes Engineered for Generations
+              Best Architects in Lahore Crafting Timeless 3D House Design
             </h2>
           </div>
 
           <p class="text-slate-700 dark:text-slate-300 text-xs sm:text-sm leading-relaxed">
-            <strong class="text-slate-900 dark:text-white"><router-link to="/about" class="underline hover:text-[#F9E6B3]">H&amp;Q Design Services (HANDQ)</router-link></strong> is an award-winning <router-link to="/design-services" class="underline font-semibold hover:text-[#F9E6B3]">architecture and luxury interior design firm</router-link> headquartered in Lahore, Pakistan. We guide private clients, developers, and corporate institutions through full-scope architectural design, <router-link to="/area-guides?society=dha-lahore" class="underline font-semibold hover:text-[#F9E6B3]">municipal drawing approvals</router-link>, photorealistic <router-link to="/design-services-portfolio" class="underline font-semibold hover:text-[#F9E6B3]">4K 3D visualization</router-link>, and <router-link to="/tools?tab=cost-calc" class="underline font-semibold hover:text-[#F9E6B3]">turnkey construction management</router-link>.
+            <strong class="text-slate-900 dark:text-white"><router-link to="/about" class="underline hover:text-[#F9E6B3]">H&amp;Q Design Services (HANDQ)</router-link></strong> is an award-winning <router-link to="/design-services" class="underline font-semibold hover:text-[#F9E6B3]">architecture and luxury interior design firm</router-link> headquartered in Lahore, Pakistan. We guide private clients, developers, and corporate institutions through full-scope architectural design, <router-link to="/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold hover:text-[#F9E6B3]">municipal drawing approvals</router-link>, photorealistic <router-link to="/design-services-portfolio" class="underline font-semibold hover:text-[#F9E6B3]">4K 3D visualization</router-link>, and <router-link to="/tools" class="underline font-semibold hover:text-[#F9E6B3]">turnkey construction management</router-link>.
           </p>
 
           <!-- 4 Pillars of Our Service Excellence -->
@@ -543,7 +543,7 @@
                 <i class="fa-solid fa-calculator"></i>
               </div>
               <h3 class="text-xs font-black uppercase tracking-wider text-slate-900 dark:text-white">Turnkey Estimation</h3>
-              <p class="text-[11px] text-slate-600 dark:text-slate-400">Accurate bill of quantities with realistic Pakistan 2026 <router-link to="/tools?tab=cost-calc" class="underline hover:text-[#F9E6B3]">material costs</router-link> and <router-link to="/turnkey-vs-grey-structure-construction-lahore-2026" class="underline hover:text-[#F9E6B3]">construction rates</router-link>.</p>
+              <p class="text-[11px] text-slate-600 dark:text-slate-400">Accurate bill of quantities with realistic Pakistan 2026 <router-link to="/tools" class="underline hover:text-[#F9E6B3]">material costs</router-link> and <router-link to="/turnkey-vs-grey-structure-construction-lahore-2026" class="underline hover:text-[#F9E6B3]">construction rates</router-link>.</p>
             </div>
 
             <div class="p-3.5 rounded-2xl bg-white dark:bg-white/5 border border-[#E2D8C5] dark:border-white/10 shadow-sm space-y-1 hover:border-[#F9E6B3]/60 transition-colors">
@@ -588,7 +588,7 @@
             <span>SPECIALIZED SERVICES</span>
           </span>
           <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
-            Our Architectural &amp; Interior Design Capabilities
+            Architectural, Interior Design &amp; 3D House Design Services
           </h2>
         </div>
         <router-link to="/design-services" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1.5 shrink-0">
@@ -612,7 +612,7 @@
               Architectural Floor Planning
             </h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Complete layout planning for <router-link to="/5-marla-house-construction-cost-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">5 Marla</router-link>, <router-link to="/10-marla-modern-house-floor-plan-design-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">10 Marla</router-link>, <router-link to="/1-kanal-luxury-villa-architecture-elevation-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">1 Kanal</router-link>, and <router-link to="/design-services-portfolio" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">2 Kanal</router-link> residences. Includes 2D working floor plans, structural framing calculations, cross-sections, and certified submission files for <router-link to="/area-guides?society=dha-lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">DHA</router-link>, <router-link to="/lda-lahore-house-map-approval-guide-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">LDA</router-link>, and <router-link to="/area-guides?society=bahria-town-lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">Bahria Town</router-link> approvals.
+              Complete layout planning for <router-link to="/5-marla-house-construction-cost-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">5 Marla</router-link>, <router-link to="/10-marla-modern-house-floor-plan-design-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">10 Marla</router-link>, <router-link to="/1-kanal-luxury-villa-architecture-elevation-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">1 Kanal</router-link>, and <router-link to="/design-services-portfolio" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">2 Kanal</router-link> residences. Includes 2D working floor plans, structural framing calculations, cross-sections, and certified submission files for <router-link to="/dha-lahore-building-bylaws-2026-complete-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">DHA</router-link>, <router-link to="/lda-lahore-house-map-approval-guide-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">LDA</router-link>, and <router-link to="/bahria-town-lahore-construction-rules-bylaws" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">Bahria Town</router-link> approvals.
             </p>
             <div class="space-y-1.5 pt-1 text-xs text-slate-700 dark:text-slate-300">
               <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#F9E6B3]"></i> 2D Blueprints &amp; Section Cuts</div>
@@ -696,7 +696,7 @@
               Turnkey Construction Engineering
             </h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Rigorous on-site engineering supervision and <router-link to="/turnkey-vs-grey-structure-construction-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">turnkey construction across Lahore</router-link>. <router-link to="/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">Grade-60 steel reinforcement</router-link>, OPC cement standards, German sanitary fittings, and guaranteed delivery schedule based on our <router-link to="/tools?tab=cost-calc" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">itemized BOQ calculator</router-link>.
+              Rigorous on-site engineering supervision and <router-link to="/turnkey-vs-grey-structure-construction-lahore-2026" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">turnkey construction across Lahore</router-link>. <router-link to="/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">Grade-60 steel reinforcement</router-link>, OPC cement standards, German sanitary fittings, and guaranteed delivery schedule based on our <router-link to="/tools" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white transition-colors">itemized BOQ calculator</router-link>.
             </p>
             <div class="space-y-1.5 pt-1 text-xs text-slate-700 dark:text-slate-300">
               <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#F9E6B3]"></i> Grey Structure &amp; Full A+ Luxury</div>
@@ -752,7 +752,7 @@
               Commercial Plaza &amp; Office Design
             </h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              High-performance architectural engineering for commercial high-rises, <router-link to="/commercial-plaza-office-design-guide-lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">commercial plaza designs</router-link>, and corporate headquarters in <router-link to="/properties?society=Gulberg+Lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white font-semibold transition-colors">Gulberg</router-link>, <router-link to="/properties?society=DHA+Lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white font-semibold transition-colors">DHA Phase 6</router-link>, and <router-link to="/properties?city=Islamabad" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white font-semibold transition-colors">Islamabad</router-link>. Full curtain-wall structural detailing and parking layouts.
+              High-performance architectural engineering for commercial high-rises, <router-link to="/commercial-plaza-office-design-guide-lahore" class="text-[#5E584F] dark:text-[#F9E6B3] underline font-semibold hover:text-slate-900 dark:hover:text-white transition-colors">commercial plaza designs</router-link>, and corporate headquarters in <router-link to="/area-guides" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white font-semibold transition-colors">Gulberg</router-link>, <router-link to="/dha-lahore-building-bylaws-2026-complete-guide" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white font-semibold transition-colors">DHA Phase 6</router-link>, and <router-link to="/properties" class="text-[#5E584F] dark:text-[#F9E6B3] underline hover:text-slate-900 dark:hover:text-white font-semibold transition-colors">Islamabad</router-link>. Full curtain-wall structural detailing and parking layouts.
             </p>
             <div class="space-y-1.5 pt-1 text-xs text-slate-700 dark:text-slate-300">
               <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#F9E6B3]"></i> Curtain-Wall Glass Facade Design</div>
@@ -777,7 +777,7 @@
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
         <div class="text-center max-w-3xl mx-auto space-y-1.5">
           <span class="tecture-tag text-[#5E584F] dark:text-[#F9E6B3]">OUR STRUCTURED WORKFLOW</span>
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl text-[#20201D] dark:text-[#F6F2EA]">How We Deliver Architectural Excellence</h2>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl text-[#20201D] dark:text-[#F6F2EA]">How Our Lahore Architects Deliver House Plans &amp; Interiors</h2>
           <p class="text-[#6B655C] dark:text-[#F6F2EA]/75 text-xs sm:text-sm">From initial sketch to turnkey delivery, our 4-step workflow ensures transparency, bylaw compliance, and precision.</p>
         </div>
 
@@ -804,7 +804,7 @@
               <i class="fa-solid fa-file-signature"></i>
             </div>
             <h3 class="text-base sm:text-lg font-semibold text-[#20201D] dark:text-[#F6F2EA] group-hover:text-[#5E584F] dark:group-hover:text-[#F9E6B3] transition-colors">Municipal Approvals &amp; BOQ</h3>
-            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">Filing complete structural blueprints with <router-link to="/lda-lahore-house-map-approval-guide-2026" class="underline hover:text-[#F9E6B3] font-semibold">LDA</router-link>, <router-link to="/area-guides" class="underline hover:text-[#F9E6B3] font-semibold">CDA</router-link>, or <router-link to="/dha-lahore-building-bylaws-2026-complete-guide" class="underline hover:text-[#F9E6B3] font-semibold">DHA</router-link> authorities along with itemized <router-link to="/tools?tab=cost-calc" class="underline hover:text-[#F9E6B3] font-semibold">material cost breakdown</router-link>.</p>
+            <p class="text-xs text-[#6B655C] dark:text-[#F6F2EA]/75 leading-relaxed">Filing complete structural blueprints with <router-link to="/lda-lahore-house-map-approval-guide-2026" class="underline hover:text-[#F9E6B3] font-semibold">LDA</router-link>, <router-link to="/area-guides" class="underline hover:text-[#F9E6B3] font-semibold">CDA</router-link>, or <router-link to="/dha-lahore-building-bylaws-2026-complete-guide" class="underline hover:text-[#F9E6B3] font-semibold">DHA</router-link> authorities along with itemized <router-link to="/tools" class="underline hover:text-[#F9E6B3] font-semibold">material cost breakdown</router-link>.</p>
           </div>
 
           <div class="gsap-workflow-step p-6 sm:p-7 rounded-xl tecture-card space-y-3 group">
@@ -830,7 +830,7 @@
               <span>ESTIMATION SUITE</span>
             </span>
             <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
-              Instant 2026 Architectural &amp; Construction Cost Estimator
+              2026 Lahore House Construction &amp; Interior Design Cost Estimator
             </h2>
             <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">
               Calculate realistic Lahore &amp; Pakistan construction budgets based on 2026 market material rates. Check <router-link to="/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline hover:text-[#F9E6B3]">steel rates</router-link>, <router-link to="/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline hover:text-[#F9E6B3]">cement prices</router-link>, and <router-link to="/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline hover:text-[#F9E6B3]">brick prices</router-link>.
@@ -838,7 +838,7 @@
           </div>
 
           <router-link 
-            to="/tools?tab=cost-calc" 
+            to="/tools" 
             class="px-6 py-3 rounded-full tecture-btn-outline text-xs flex items-center gap-2 shrink-0"
           >
             <i class="fa-solid fa-calculator text-[#F9E6B3]"></i>
@@ -932,7 +932,7 @@
             <span>RECENT WORKS</span>
           </span>
           <h2 class="text-2xl sm:text-4xl text-[#20201D] dark:text-[#F6F2EA] tracking-tight">
-            Featured Architectural Landmarks &amp; Luxury Interiors
+            Featured 3D House Design, Elevations &amp; Luxury Interiors in Lahore
           </h2>
         </div>
         <router-link to="/design-services-portfolio" class="text-xs font-bold text-[#5E584F] dark:text-[#F9E6B3] hover:underline flex items-center gap-1.5 shrink-0">
@@ -946,7 +946,7 @@
         
         <router-link to="/design-services-portfolio" class="group block cursor-pointer sa-portfolio-card">
           <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
-            <img src="/images/portfolio/ATTIBI.webp" alt="Modern 10 Marla Luxury Villa Elevation" width="1400" height="998" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
+            <img src="/images/portfolio/ATTIBI.webp" alt="Modern 10 Marla 3D House Design Front Elevation in DHA Lahore" width="1400" height="998" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
           <div class="mt-4 flex items-baseline justify-between gap-4">
             <div class="min-w-0">
@@ -965,7 +965,7 @@
 
         <router-link to="/design-services-portfolio" class="group block cursor-pointer sa-portfolio-card">
           <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
-            <img src="/images/portfolio/interior_render_08.webp" alt="Executive Club Lounge & Cigar Salon" width="1000" height="645" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
+            <img src="/images/portfolio/interior_render_08.webp" alt="Executive Lounge Luxury Interior Design in Lahore" width="1000" height="645" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
           <div class="mt-4 flex items-baseline justify-between gap-4">
             <div class="min-w-0">
@@ -984,7 +984,7 @@
 
         <router-link to="/design-services-portfolio" class="group block cursor-pointer sa-portfolio-card">
           <div class="relative overflow-hidden rounded bg-[#EFE7D9] dark:bg-[#2A2723] aspect-[4/5]">
-            <img src="/images/portfolio/interior_render_04.webp" alt="Grand Master Bedroom Suite" width="1400" height="881" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
+            <img src="/images/portfolio/interior_render_04.webp" alt="1 Kanal Master Bedroom Interior Design in DHA Lahore" width="1400" height="881" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]" />
           </div>
           <div class="mt-4 flex items-baseline justify-between gap-4">
             <div class="min-w-0">
@@ -1040,10 +1040,10 @@
       <div class="p-8 sm:p-14 rounded-2xl bg-[#38291F] border border-[#E2D8C5]/20 text-center space-y-6 shadow-2xl relative overflow-hidden">
         <span class="tecture-tag text-[#F9E6B3] block text-xs">BEGIN YOUR PROJECT</span>
         <h2 class="font-display font-normal text-3xl sm:text-5xl text-[#F6F2EA]">
-          Ready to Craft Your Architectural Masterpiece?
+          Consult With Top Architects &amp; Interior Designers in Lahore
         </h2>
         <p class="text-[#F6F2EA]/80 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
-          Book an in-person design consultation with our Chief Architects in Lahore. Bring your plot dimensions or preliminary sketches, and let's craft a timeless living space. We serve clients across <router-link to="/area-guides?society=dha-lahore" class="underline hover:text-[#F9E6B3]">DHA Lahore</router-link>, <router-link to="/area-guides?society=bahria-town-lahore" class="underline hover:text-[#F9E6B3]">Bahria Town</router-link>, <router-link to="/properties?society=Gulberg+Lahore" class="underline hover:text-[#F9E6B3]">Gulberg</router-link>, and <router-link to="/properties?city=Islamabad" class="underline hover:text-[#F9E6B3]">Islamabad</router-link>.
+          Book an in-person design consultation with our Chief Architects in Lahore. Bring your plot dimensions or preliminary sketches, and let's craft a timeless living space. We serve clients across <router-link to="/dha-lahore-building-bylaws-2026-complete-guide" class="underline hover:text-[#F9E6B3]">DHA Lahore</router-link>, <router-link to="/bahria-town-lahore-construction-rules-bylaws" class="underline hover:text-[#F9E6B3]">Bahria Town</router-link>, <router-link to="/area-guides" class="underline hover:text-[#F9E6B3]">Gulberg</router-link>, and <router-link to="/properties" class="underline hover:text-[#F9E6B3]">Islamabad</router-link>.
         </p>
         <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
           <button 
@@ -1089,7 +1089,6 @@ import {
   sendInquiryToGmail,
   STUDIO_WHATSAPP_NUMBER
 } from '../utils/inquiry.js'
-import { animateHeroEntrance } from '../composables/useGsapAnimations.js'
 
 const GoogleReviews = defineAsyncComponent(() => import('../components/GoogleReviews.vue'))
 const InternalLinkingHub = defineAsyncComponent(() => import('../components/InternalLinkingHub.vue'))
@@ -1150,9 +1149,9 @@ const heroSlides = [
     tag: 'ARCHITECTURAL DESIGN & BLUEPRINTS',
     shortName: 'Architectural Planning',
     icon: 'fa-solid fa-compass-drafting',
-    titlePart1: 'Visionary Architectural',
-    titlePart2: 'Design & Engineering Services',
-    description: 'Licensed PCATP architects & PEC structural engineers in Lahore. Specializing in luxury 5 Marla, 10 Marla, 1 Kanal and 2 Kanal villas, guaranteed LDA/DHA approved submission drawings, and precision BIM modeling.',
+    titlePart1: 'Best Architects in Lahore',
+    titlePart2: 'Interior & 3D House Design',
+    description: 'Recognized among the best architects in Lahore, our licensed PCATP architects and PEC structural engineers deliver luxury interior design, 3D house design, front elevations, and LDA/DHA approved 5 Marla, 10 Marla, and 1 Kanal house plans.',
     image: '/images/portfolio/hero_landmark_building.webp'
   },
   {
@@ -1289,7 +1288,9 @@ const openEstimateWhatsApp = () => {
 }
 
 watch(currentSlide, () => {
-  animateHeroEntrance(heroSectionRef.value || document)
+  import('../composables/useGsapAnimations.js')
+    .then(({ animateHeroEntrance }) => animateHeroEntrance(heroSectionRef.value || document))
+    .catch(() => {})
 })
 
 onMounted(() => {

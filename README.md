@@ -1,19 +1,35 @@
-# H&Q Design Services | Architecture & Interior Studio Lahore
+# H&Q Design Services (HANDQ) — Best Architects & Interior Designers in Lahore
 
-Official architectural design platform for **H&Q Design Services**, an engineering & 3D visualization studio located in **Lahore, Pakistan**.
+Official web platform for **[H&Q Design Services](https://www.hqdesignservices.com/)**, a PCATP-registered architectural studio and PEC-affiliated structural engineering firm based in **Lahore, Pakistan**. We deliver bespoke residential house plans, luxury interior design, 4K 3D front elevations, municipal map approvals (DHA, LDA, Bahria Town), and turnkey construction management across Pakistan and for overseas Pakistani clients.
 
-## 🌟 Key Features
+---
 
-- **SEO & Canonical System**: Automated dynamic canonical URLs and JSON-LD Schema on all route transitions.
-- **Multilingual Support**: English, Urdu (PK), and Arabic (SA) with instant RTL/LTR switching.
-- **WhatsApp Consultation Integration**: Instant 1-click submission directly to WhatsApp KSA (+923416887454).
-- **Internal Site Directory**: 100% internal site routing (no external traffic redirects).
-- **Interactive 3D Estimator**: Real-time Pakistan architectural price calculator (PKR 50-150 / sq. ft).
+## Core Services & Resources
 
-## 📞 Contact Information
+- **[Home — Best Architects in Lahore](https://www.hqdesignservices.com/)** — Architectural design, luxury interiors, and 3D house design studio.
+- **[Architectural & Interior Design Services](https://www.hqdesignservices.com/design-services)** — 2D floor planning, interior architecture, 4K 3D elevations, commercial fitouts, and renovations.
+- **[3D House Design & Elevation Portfolio](https://www.hqdesignservices.com/design-services-portfolio)** — Completed 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal villas and commercial plazas.
+- **[2026 House Construction Cost Calculator](https://www.hqdesignservices.com/tools)** — Interactive grey structure, turnkey finishing, area unit converter, and mortgage estimator.
+- **[Lahore Society Area Guides & Bylaws](https://www.hqdesignservices.com/area-guides)** — Setback margins, building heights, and submission rules across DHA Lahore, Bahria Town, Park View City, and Gulberg.
+- **[Villa Case Studies](https://www.hqdesignservices.com/case-studies)** — Technical breakdowns of structural compliance, space optimization, and cost control.
+- **[Lahore Architecture & Interior Design Blog](https://www.hqdesignservices.com/interior-design-blog-lahore)** — Architect-written guides on costs, elevations, interiors, and municipal approvals.
 
-- **Studio Address**: Lahore, Punjab, Pakistan
-- **Pakistan Phone / WhatsApp**: 0341-6887454
-- **Saudi Arabia Desk**: 0341-6887454
-- **Email**: hqdesignservice@gmail.com
-- **Website**: [www.hqdesignservices.com](https://www.hqdesignservices.com)
+---
+
+## Featured 2026 Guides
+
+- [5 Marla House Construction Cost in Lahore (2026)](https://www.hqdesignservices.com/5-marla-house-construction-cost-lahore-2026)
+- [10 Marla Front Elevation Design Ideas in Pakistan (2026)](https://www.hqdesignservices.com/10-marla-front-elevation-design-ideas-pakistan-2026)
+- [1 Kanal Luxury Villa Architecture & Elevation Guide](https://www.hqdesignservices.com/1-kanal-luxury-villa-architecture-elevation-guide)
+- [DHA Lahore Building Bylaws 2026 Complete Guide](https://www.hqdesignservices.com/dha-lahore-building-bylaws-2026-complete-guide)
+
+---
+
+## Studio Contact (NAP)
+
+- **Business Name:** H&Q Design Services (HANDQ)
+- **Address:** Topaz Block, Park View City, Multan Road & DHA Lahore Studio, Lahore, Punjab 54000, Pakistan
+- **Phone / WhatsApp:** +92-341-6887454 (`0341-6887454`)
+- **Email:** hqdesignservice@gmail.com
+- **Hours:** Mon – Sat, 09:00 – 19:00 PKT
+- **Website:** https://www.hqdesignservices.com/

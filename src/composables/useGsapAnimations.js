@@ -21,6 +21,7 @@ const HERO_SELECTORS = [
 export function initSmoothScroll() {
   if (typeof window === 'undefined') return () => {}
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {}
+  if (window.matchMedia('(pointer: coarse)').matches || window.innerWidth < 1024) return () => {}
   if (lenisInstance) return () => {}
 
   const lenis = new Lenis({

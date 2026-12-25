@@ -36,7 +36,7 @@ const routes = [
     component: Home,
     meta: {
       title: 'Best Architects in Lahore - Interior & 3D House Design',
-      description: 'Top architects and interior designers in Lahore offering 3D front elevations, 5 & 10 Marla and 1 Kanal house plans, luxury interiors, and turnkey building.',
+      description: 'Best architects in Lahore for luxury interior design, 3D house design, front elevations, 5 & 10 Marla and 1 Kanal floor plans, and turnkey construction.',
       keywords: 'H&Q Design Services, Best Architect in Lahore, Interior Designer in Lahore, Architecture Company Lahore, Interior Design Services, Luxury Interior Design, Modern House Design Lahore, 3D Architectural Visualization, Architects in DHA Lahore'
     }
   },

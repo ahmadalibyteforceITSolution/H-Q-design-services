@@ -1082,7 +1082,7 @@ export const highAuthorityContentBacklinks = [
     da: 58,
     spamScore: '0%',
     cluster: 'Regulatory & Bylaws',
-    internalPath: '/area-guides?society=dha-lahore',
+    internalPath: '/dha-lahore-building-bylaws-2026-complete-guide',
     context: 'Our DHA Lahore house maps satisfy strict Compulsory Open Space (COS) and basement tanking guidelines across Phases 5 to 9 Prism.'
   },
   {
@@ -1271,7 +1271,7 @@ export const highAuthorityContentBacklinks = [
     da: 98,
     spamScore: '0%',
     cluster: 'Architecture & 3D Elevations',
-    internalPath: '/properties?city=Lahore',
+    internalPath: '/properties',
     context: 'Blending centuries of Lahore jharoka, courtyard, and archway heritage with 21st-century structural engineering.'
   },
 
@@ -1497,7 +1497,7 @@ export const highAuthorityContentBacklinks = [
     da: 89,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/tools?tab=cost-calc',
+    internalPath: '/tools',
     context: 'Every steel batch and concrete cylinder slump test conforms to ASTM A615 Grade 60 and ASTM C39 compressive standards.'
   },
   {
@@ -1552,7 +1552,7 @@ export const highAuthorityContentBacklinks = [
     da: 46,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/tools?tab=cost-calc',
+    internalPath: '/tools',
     context: 'Our 2026 grey structure BOQs benchmark Lahore market steel tonnage directly against certified Grade 60 mills.'
   },
   {
@@ -1585,7 +1585,7 @@ export const highAuthorityContentBacklinks = [
     da: 48,
     spamScore: '0%',
     cluster: 'Construction Cost & Materials',
-    internalPath: '/tools?tab=cost-calc',
+    internalPath: '/tools',
     context: 'Zero-porosity large-format tiles and textured exterior facade tiles withstand Punjab heat and monsoon rains.'
   },
   {
@@ -1609,7 +1609,7 @@ export const highAuthorityContentBacklinks = [
     da: 76,
     spamScore: '0%',
     cluster: 'Real Estate & Finance',
-    internalPath: '/properties?city=Lahore',
+    internalPath: '/properties',
     context: 'Cross-verifying market valuations across DHA Phase 5-9, Gulberg, and Bahria Town ensures strong construction ROI.'
   },
   {
@@ -1620,7 +1620,7 @@ export const highAuthorityContentBacklinks = [
     da: 79,
     spamScore: '0%',
     cluster: 'Real Estate & Finance',
-    internalPath: '/tools?tab=mortgage-calc',
+    internalPath: '/tools',
     context: 'Calculate monthly Diminishing Musharakah installments aligned with State Bank of Pakistan housing finance frameworks.'
   },
   {
@@ -1631,7 +1631,7 @@ export const highAuthorityContentBacklinks = [
     da: 76,
     spamScore: '0%',
     cluster: 'Real Estate & Finance',
-    internalPath: '/tools?tab=cost-calc',
+    internalPath: '/tools',
     context: 'Stay compliant with 2026 DC rates, FBR fair market valuations, and Section 236C/236K real estate transfer taxes.'
   },
   {

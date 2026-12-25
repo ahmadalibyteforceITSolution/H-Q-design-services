@@ -147,33 +147,6 @@
       </div>
     </section>
 
-    <!-- Official Strategic Partner Strip (Preserving Ahmad Cloths Link) -->
-    <section class="border-t border-[#E2D8C5] dark:border-white/10 bg-[#20201D] text-[#F6F2EA]">
-      <div class="mx-auto flex max-w-[1440px] flex-col items-start justify-between gap-6 px-4 sm:px-6 lg:px-8 py-14 md:flex-row md:items-center">
-        <div class="max-w-2xl space-y-2">
-          <span class="block text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#F9E6B3]">
-            Strategic Partner &amp; Textile House
-          </span>
-          <h3 class="font-display text-2xl sm:text-3xl font-normal text-white">
-            Ahmad Cloths — Bespoke Fabrics &amp; Apparel
-          </h3>
-          <p class="text-sm leading-relaxed text-[#F6F2EA]/75">
-            We partner with trusted Pakistani textile houses for architectural drapery and upholstery. Discover fine men's unstitched fabrics and collections at <a href="https://ahmad-cloths.vercel.app/" target="_blank" rel="noopener" class="underline text-[#F9E6B3] hover:text-white transition-colors">Ahmad Cloths</a>.
-          </p>
-        </div>
-        <a
-          href="https://ahmad-cloths.vercel.app/"
-          target="_blank"
-          rel="noopener"
-          title="Ahmad Cloths Official Store - Premium Unstitched Fabrics"
-          class="tecture-btn-gold inline-flex shrink-0 items-center gap-2 rounded-full px-6 py-3 text-xs"
-        >
-          <span>Visit ahmad-cloths.vercel.app</span>
-          <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </section>
-
     <!-- Hairline Editorial FAQ Accordion -->
     <section class="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8 py-20 md:py-28">
       <div class="grid grid-cols-1 gap-12 md:grid-cols-12">

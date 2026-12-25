@@ -319,7 +319,7 @@ export const generateArticleContent = (topic, category, id) => {
     </div>
   `).join('')
 
-  // 3.5 Curate 4 Contextual High-DA, 0% Spam Score Authority Backlinks for this Article
+  // 3.5 Curate 4 Contextual Engineering & Regulatory References for this Article
   const totalBacklinks = highAuthorityContentBacklinks.length
   const curatedAuthorities = [0, 1, 2, 3].map(offset => {
     const idx = (safeId * 5 + offset * 7) % totalBacklinks
@@ -329,7 +329,7 @@ export const generateArticleContent = (topic, category, id) => {
     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5">
       <div class="flex items-center justify-between gap-2 text-[10px] font-bold uppercase tracking-wider">
         <span class="text-[#20201D]">${auth.keyword}</span>
-        <span class="text-slate-500">DA ${auth.da} · Spam ${auth.spamScore}</span>
+        <span class="text-slate-500">${auth.cluster}</span>
       </div>
       <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">${auth.context}</p>
       <div class="pt-1 flex items-center justify-between gap-2 text-xs">
@@ -456,7 +456,7 @@ export const generateArticleContent = (topic, category, id) => {
           <span class="text-[#20201D]">4.</span> 2026 Construction &amp; Turnkey Cost Estimates (BOQ)
         </h3>
         <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-          Transparent budgeting prevents unexpected expenses during construction. For projects centered on <strong>${topic}</strong> (${sizeType}), our quantity surveyors provide accurate milestone rates calculated through our <a href="/tools?tab=cost-calc" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">2026 Construction Cost Calculator</a> and <a href="/turnkey-vs-grey-structure-construction-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">Pakistan house construction cost index</a>:
+          Transparent budgeting prevents unexpected expenses during construction. For projects centered on <strong>${topic}</strong> (${sizeType}), our quantity surveyors provide accurate milestone rates calculated through our <a href="/tools" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">2026 Construction Cost Calculator</a> and <a href="/turnkey-vs-grey-structure-construction-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">Pakistan house construction cost index</a>:
         </p>
         <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
           <table class="min-w-full text-xs sm:text-sm text-left">
@@ -497,7 +497,7 @@ export const generateArticleContent = (topic, category, id) => {
           </table>
         </div>
         <p class="text-xs text-slate-500 dark:text-slate-400 italic">
-          * Use our free <a href="/tools?tab=cost-calc" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">Online Construction Cost Calculator</a>, check <a href="/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">Awal red clay brick rates</a>, or calculate <a href="/tools?tab=mortgage-calc" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">bank Islamic mortgage EMIs</a> for instant customization.
+          * Use our free <a href="/tools" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">Online Construction Cost Calculator</a>, check <a href="/building-material-rates-pakistan-2026-cement-steel-bricks" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">Awal red clay brick rates</a>, or calculate <a href="/tools" class="text-[#20201D] underline font-bold hover:text-[#5E584F]">bank Islamic mortgage EMIs</a> for instant customization.
         </p>
       </div>
 
@@ -533,7 +533,7 @@ export const generateArticleContent = (topic, category, id) => {
               Verified Properties Matching This Guide
             </h3>
             <p class="text-xs text-slate-300 mt-1">
-              Explore hand-picked residential villas and plots reviewed by H&amp;Q Senior Architects across <a href="/properties?city=Lahore" class="text-[#20201D] underline">Lahore</a>, <a href="/properties?city=Islamabad" class="text-[#20201D] underline">Islamabad</a>, and <a href="/properties?city=Karachi" class="text-[#20201D] underline">Karachi</a>.
+              Explore hand-picked residential villas and plots reviewed by H&amp;Q Senior Architects across <a href="/properties" class="text-[#20201D] underline">Lahore</a>, <a href="/properties" class="text-[#20201D] underline">Islamabad</a>, and <a href="/properties" class="text-[#20201D] underline">Karachi</a>.
             </p>
           </div>
           <a href="/properties" class="text-xs font-bold text-[#20201D] hover:text-[#F9E6B3] flex items-center gap-1.5 self-start sm:self-auto">
@@ -562,7 +562,7 @@ export const generateArticleContent = (topic, category, id) => {
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5 shadow-sm">
             <h4 class="font-extrabold text-slate-900 dark:text-white">What are the covered area and setback requirements for ${topic}?</h4>
             <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
-              For ${sizeType}, the standard plot dimensions are ${plotDim} yielding approximately ${coveredArea} of covered area. The mandatory setbacks are ${setbacks} under ${societyName} bylaws. Check the official <a href="/area-guides" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">society bylaws guide</a> or verify plot conversions with our <a href="/tools?tab=unit-converter" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">Marla &amp; Sq. Ft Converter</a>.
+              For ${sizeType}, the standard plot dimensions are ${plotDim} yielding approximately ${coveredArea} of covered area. The mandatory setbacks are ${setbacks} under ${societyName} bylaws. Check the official <a href="/area-guides" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">society bylaws guide</a> or verify plot conversions with our <a href="/tools" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline hover:text-[#F9E6B3]">Marla &amp; Sq. Ft Converter</a>.
             </p>
           </div>
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5 shadow-sm">
@@ -574,10 +574,10 @@ export const generateArticleContent = (topic, category, id) => {
         </div>
       </div>
 
-      <!-- Section 7.5: Verified High-DA Engineering & Architectural References (0% Spam Score) -->
+      <!-- Section 7.5: Engineering & Regulatory Standards -->
       <div class="space-y-4">
         <h3 class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white flex items-center gap-2">
-          <i class="fa-solid fa-shield-check text-[#20201D]"></i> Authoritative Standards &amp; High-DA References for ${topic}
+          <i class="fa-solid fa-shield-check text-[#20201D]"></i> Engineering &amp; Regulatory Standards for ${topic}
         </h3>
         <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
           All architectural blueprints, <a href="/top-10-architects-interior-design-companies-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline">Lahore architectural floor plans</a>, and <a href="/turnkey-vs-grey-structure-construction-lahore-2026" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline">2026 Pakistan construction cost estimates</a> at <a href="/about" class="text-[#20201D] dark:text-[#F9E6B3] font-semibold underline">H&amp;Q Architecture Studio</a> adhere to audited statutory, structural, and global architectural benchmarks:
@@ -595,7 +595,7 @@ export const generateArticleContent = (topic, category, id) => {
             Schedule a Design Review Session for: ${topic}
           </h4>
           <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Whether you are building in <a href="/area-guides?society=dha-lahore" class="text-[#F9E6B3] underline hover:text-amber-300 font-semibold transition-colors">DHA Lahore</a>, <a href="/area-guides?society=bahria-town-lahore" class="text-[#F9E6B3] underline hover:text-amber-300 font-semibold transition-colors">Bahria Town</a>, <a href="/properties?society=Gulberg+Lahore" class="text-[#F9E6B3] underline hover:text-amber-300 font-semibold transition-colors">Gulberg</a>, <a href="/properties?city=Islamabad" class="text-[#F9E6B3] underline hover:text-amber-300 font-semibold transition-colors">Islamabad</a>, or anywhere in Pakistan, consult directly with <a href="/about" class="text-[#F9E6B3] underline hover:text-amber-300 font-bold transition-colors">H&amp;Q Senior Architects</a> to review your plot blueprints and cost estimates.
+            Whether you are building in <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="text-[#F9E6B3] underline hover:text-amber-300 font-semibold transition-colors">DHA Lahore</a>, <a href="/bahria-town-lahore-construction-rules-bylaws" class="text-[#F9E6B3] underline hover:text-amber-300 font-semibold transition-colors">Bahria Town</a>, <a href="/area-guides" class="text-[#F9E6B3] underline hover:text-amber-300 font-semibold transition-colors">Gulberg</a>, <a href="/properties" class="text-[#F9E6B3] underline hover:text-amber-300 font-semibold transition-colors">Islamabad</a>, or anywhere in Pakistan, consult directly with <a href="/about" class="text-[#F9E6B3] underline hover:text-amber-300 font-bold transition-colors">H&amp;Q Senior Architects</a> to review your plot blueprints and cost estimates.
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3 pt-2">
