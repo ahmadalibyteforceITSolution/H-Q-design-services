@@ -60,6 +60,15 @@
             >
               <i class="fa-brands fa-linkedin-in text-sm"></i>
             </a>
+            <a
+              href="https://x.com/Hqdesignservice"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X (Twitter)"
+              class="flex h-9 w-9 items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 text-[#20201D] dark:text-[#F6F2EA] transition-colors hover:border-[#9C7A4C] hover:bg-[#F9E6B3] hover:text-[#20201D]"
+            >
+              <i class="fa-brands fa-x-twitter text-sm"></i>
+            </a>
           </div>
         </div>
 
