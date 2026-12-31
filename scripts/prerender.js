@@ -32,7 +32,7 @@ const escapeXml = (str) => {
 
 const optimizeTitle = (rawTitle, max = 60) => {
   let clean = String(rawTitle || '')
-    .replace(/\s*\|\s*/g, ' - ')
+    .replace(/\s*\|\s*/g, ', ')
     .replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, '')
     .replace(/\s*[-–—:]\s*$/g, '')
     .replace(/\s+/g, ' ')
@@ -154,7 +154,7 @@ const renderPage = (routePath, pageTitle, pageDesc, canonicalUrl, pageImage, pag
       <main class="hq-main">
         <section class="hq-hero">
           <div class="hq-hero-bg">
-            <img src="/images/portfolio/hero_landmark_building.webp" srcset="/images/portfolio/hero_landmark_building-480.webp 480w, /images/portfolio/hero_landmark_building-768.webp 768w, /images/portfolio/hero_landmark_building.webp 1024w" sizes="100vw" alt="Best Architects in Lahore - Interior &amp; 3D House Design" width="1024" height="675" fetchpriority="high" decoding="sync" class="hq-hero-img" />
+            <img src="/images/portfolio/hero_landmark_building.webp" srcset="/images/portfolio/hero_landmark_building-480.webp 480w, /images/portfolio/hero_landmark_building-768.webp 768w, /images/portfolio/hero_landmark_building.webp 1024w" sizes="100vw" alt="Best Architects in Lahore for Interior &amp; 3D House Design" width="1024" height="675" fetchpriority="high" decoding="sync" class="hq-hero-img" />
             <div class="hq-hero-scrim"></div>
           </div>
           <div class="hq-hero-top">
@@ -207,7 +207,7 @@ renderPage('/', homePageData.title, homePageData.desc, 'https://www.hqdesignserv
 
 const sharedInternalLinkingHtml = `
 <section>
-<h2>H&amp;Q Design Services — Licensed Architects &amp; Interior Designers in Lahore</h2>
+<h2>H&amp;Q Design Services: Licensed Architects &amp; Interior Designers in Lahore</h2>
 <p>H&amp;Q Design Services (HANDQ) is a PCATP-registered architectural studio and PEC-affiliated structural engineering firm serving homeowners, real estate investors, and commercial developers across DHA Lahore, Bahria Town Lahore, Park View City, Gulberg, Model Town, Islamabad, and overseas Pakistani clients in the UAE, Saudi Arabia, UK, USA, and Canada.</p>
 <p>Our full-scope residential and commercial packages cover 5 Marla (25x45), 10 Marla (35x65), 1 Kanal (50x90), and 2 Kanal luxury house floor plans, 4K photorealistic 3D front elevations, DHA and LDA municipal submission drawings, structural framing and MEP working sets, bespoke residential and corporate interior design, and transparent turnkey construction management with itemized Bills of Quantities (BOQ).</p>
 <nav aria-label="Studio Resources">
@@ -281,14 +281,14 @@ staticPagesDetailed.forEach(p => {
     extraHeadHtml = `<script type="application/ld+json">${JSON.stringify(contactSchema)}</script>`
   } else if (p.route === 'interior-design-blog-lahore') {
     const blogLinksList = allBlogs.map(b =>
-      `<li><a href="/${b.slug}">${escapeXml(b.title)}</a> — ${escapeXml(b.excerpt)}</li>`
+      `<li><a href="/${b.slug}">${escapeXml(b.title)}</a>: ${escapeXml(b.excerpt)}</li>`
     ).join('\n')
     mainBody = `${mainBody}\n<section><h2>All Lahore Architecture, Interior Design &amp; Construction Guides (${allBlogs.length})</h2><ul>${blogLinksList}</ul></section>`
   } else if (p.route === 'keywords-directory') {
     const dirSchema = {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "Architecture, Construction & Design Glossary - Pakistan",
+      "name": "Architecture, Construction & Design Glossary Pakistan",
       "url": canonicalUrl,
       "mainEntity": {
         "@type": "DefinedTermSet",
@@ -433,7 +433,7 @@ staticPagesDetailed.forEach(p => {
             <span>Verified Pakistan Real Estate Portal</span> · <span>Zameen-Grade Due Diligence</span>
           </p>
           <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">
-            Properties &amp; Houses for Sale in Pakistan (2026) — Verified Listings
+            Properties &amp; Houses for Sale in Pakistan (2026), Verified Listings
           </h1>
           <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
             Browse ${propertiesData.length} verified residential houses, commercial plazas, and developer plots across Lahore, Islamabad, Rawalpindi, and Karachi. Every property listing includes municipal bylaw verification (LDA, CDA, RDA, SBCA), PEC structural inspection stamps, 3D architectural floor plans, and utility connection statuses.
@@ -527,7 +527,7 @@ const renderSingleBlog = (b, slugOverride = null) => {
   const canonicalUrl = `https://www.hqdesignservices.com/${targetSlug}`
   const pageTitle = optimizeTitle(b.metaTitle || b.title, 60)
   const blogH1 = b.title.trim().toLowerCase() === pageTitle.trim().toLowerCase()
-    ? `${b.title} — Complete Architect's Guide`
+    ? `${b.title}: Complete Architect's Guide`
     : b.title
   const pageDesc = b.metaDescription || b.excerpt || `Detailed architectural design, floor plans, and 2026 construction cost analysis for ${b.title}.`
   const bIdx = allBlogs.findIndex(item => item.slug === b.slug)
@@ -672,7 +672,7 @@ let renderedKeywordCount = 0
 
 // 5. Generate dist/404.html as a full SPA fallback so Vercel can never show a generic 404 error
 const fallback404Path = path.join(distDir, '404.html')
-const fallback404Title = 'Page Not Found (404) - Architecture & Design Studio'
+const fallback404Title = 'Page Not Found (404) Architecture & Design Studio'
 const fallback404Desc = 'The requested page could not be found. Browse our architectural portfolio, 3D house design services, cost calculator, and blog guides.'
 const fallbackHtml = baseTemplate
   .replace(/<title>.*?<\/title>/s, `<title>${escapeXml(fallback404Title)}</title>`)

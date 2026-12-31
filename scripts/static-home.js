@@ -1,5 +1,5 @@
 export const homePageData = {
-  title: 'Best Architects in Lahore - Interior & 3D House Design',
+  title: 'Best Architects in Lahore for Interior & 3D House Design',
   desc: 'Best architects in Lahore for luxury interior design, 3D house design, front elevations, 5 & 10 Marla and 1 Kanal floor plans, and turnkey construction.',
   body: `
     <div class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
@@ -109,26 +109,26 @@ export const homePageData = {
               <tr class="border-b border-slate-100 dark:border-slate-800">
                 <td class="py-2 pr-4">5 Marla (25x45 ft)</td>
                 <td class="py-2 pr-4">2,000 sq. ft.</td>
-                <td class="py-2 pr-4">PKR 52 – 58 Lacs</td>
-                <td class="py-2">PKR 1.15 – 1.30 Crore</td>
+                <td class="py-2 pr-4">PKR 52 to 58 Lacs</td>
+                <td class="py-2">PKR 1.15 to 1.30 Crore</td>
               </tr>
               <tr class="border-b border-slate-100 dark:border-slate-800">
                 <td class="py-2 pr-4">10 Marla (35x65 ft)</td>
                 <td class="py-2 pr-4">3,300 sq. ft.</td>
-                <td class="py-2 pr-4">PKR 88 – 98 Lacs</td>
-                <td class="py-2">PKR 1.95 – 2.25 Crore</td>
+                <td class="py-2 pr-4">PKR 88 to 98 Lacs</td>
+                <td class="py-2">PKR 1.95 to 2.25 Crore</td>
               </tr>
               <tr class="border-b border-slate-100 dark:border-slate-800">
                 <td class="py-2 pr-4">1 Kanal (50x90 ft)</td>
                 <td class="py-2 pr-4">5,500 sq. ft.</td>
-                <td class="py-2 pr-4">PKR 1.45 – 1.65 Crore</td>
-                <td class="py-2">PKR 3.30 – 3.80 Crore</td>
+                <td class="py-2 pr-4">PKR 1.45 to 1.65 Crore</td>
+                <td class="py-2">PKR 3.30 to 3.80 Crore</td>
               </tr>
               <tr>
                 <td class="py-2 pr-4">2 Kanal (75x120 ft)</td>
                 <td class="py-2 pr-4">9,500 sq. ft.</td>
-                <td class="py-2 pr-4">PKR 2.80 – 3.20 Crore</td>
-                <td class="py-2">PKR 6.00 – 7.20 Crore</td>
+                <td class="py-2 pr-4">PKR 2.80 to 3.20 Crore</td>
+                <td class="py-2">PKR 6.00 to 7.20 Crore</td>
               </tr>
             </tbody>
           </table>
@@ -142,15 +142,15 @@ export const homePageData = {
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm">
           <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2">
-            <h3 class="text-base font-bold text-[#20201D]">Modern Luxury Villa Elevation — DHA Phase 7</h3>
+            <h3 class="text-base font-bold text-[#20201D]">Modern Luxury Villa Elevation, DHA Phase 7</h3>
             <p class="text-slate-600 dark:text-slate-400">10 Marla contemporary 3D front elevation featuring warm stone cladding, cantilevered slabs, aluminum louvers, and ambient dusk lighting.</p>
           </div>
           <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2">
-            <h3 class="text-base font-bold text-[#20201D]">Executive Club Lounge &amp; Salon — DHA Phase 6</h3>
+            <h3 class="text-base font-bold text-[#20201D]">Executive Club Lounge &amp; Salon, DHA Phase 6</h3>
             <p class="text-slate-600 dark:text-slate-400">Bespoke commercial interior design combining dark walnut paneling, concealed linear lighting, custom upholstered seating, and acoustic comfort.</p>
           </div>
           <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2">
-            <h3 class="text-base font-bold text-[#20201D]">Grand Master Bedroom Suite — 1 Kanal Villa</h3>
+            <h3 class="text-base font-bold text-[#20201D]">Grand Master Bedroom Suite, 1 Kanal Villa</h3>
             <p class="text-slate-600 dark:text-slate-400">Luxury residential interior featuring fluted timber slats, Italian porcelain flooring, walk-in wardrobe joinery, and layered cove lighting.</p>
           </div>
         </div>

@@ -99,7 +99,7 @@
             A clear, calm process
           </h2>
           <p class="mt-4 text-sm sm:text-base leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
-            Every residence and commercial project follows four measured studio stages — from initial site study to final handover.
+            Every residence and commercial project follows four measured studio stages, from initial site study to final handover.
           </p>
         </div>
 

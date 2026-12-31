@@ -29,7 +29,7 @@ export const initialGoogleReviews = [
     profile_photo_color: 'bg-[#20201D]',
     initials: 'UK',
     category: '3D Elevation',
-    project_tag: '1 Kanal Luxury Villa - DHA Phase 6 Lahore',
+    project_tag: '1 Kanal Luxury Villa, DHA Phase 6 Lahore',
     text: 'Outstanding experience with H&Q Design Services! Engr. Asad Ali and his architectural team created a breathtaking 1 Kanal Spanish Modern villa design for our plot in DHA Phase 6. Their 4K 3D elevation renders looked identical to real life, and the DHA Lahore municipal submission was approved without any objections. Highly recommended for anyone looking for top architects in Lahore.',
     likes: 14,
     verified: true
@@ -44,7 +44,7 @@ export const initialGoogleReviews = [
     profile_photo_color: 'bg-amber-600',
     initials: 'TM',
     category: 'Architectural Planning',
-    project_tag: '10 Marla Contemporary House - Bahria Town Lahore',
+    project_tag: '10 Marla Contemporary House, Bahria Town Lahore',
     text: 'Being based in Saudi Arabia, building a house in Pakistan seemed daunting until I partnered with H&Q Design Services. Their communication on WhatsApp was exceptional with daily progress reports, detailed CAD blueprints, and structural stability drawings. The floor plan utilization for 10 Marla is unmatched. Truly professional and trustworthy architects.',
     likes: 22,
     verified: true
@@ -59,7 +59,7 @@ export const initialGoogleReviews = [
     profile_photo_color: 'bg-blue-600',
     initials: 'RA',
     category: 'Commercial',
-    project_tag: 'Commercial Plaza Elevation & Planning - Park View City Lahore',
+    project_tag: 'Commercial Plaza Elevation & Planning, Park View City Lahore',
     text: 'H&Q Design Services designed our 8 Marla commercial plaza in Topaz Block, Park View City Lahore. They maximized our rental shop frontage and provided complete structural, plumbing, and electrical drawings adhering strictly to LDA and PVC bylaws. Their 3D Lumion video walkthrough helped us pre-lease ground floor units before construction even finished!',
     likes: 19,
     verified: true
@@ -74,7 +74,7 @@ export const initialGoogleReviews = [
     profile_photo_color: 'bg-purple-600',
     initials: 'AS',
     category: 'Luxury Interior',
-    project_tag: 'Turnkey Interior Styling - Gulberg III Lahore',
+    project_tag: 'Turnkey Interior Styling, Gulberg III Lahore',
     text: 'The interior design team at H&Q transformed our duplex apartment in Gulberg into a masterpiece. From bespoke false ceiling lighting, marble accent walls, to custom media consoles, every detail was executed with absolute perfection. Transparent BOQs and exact budget control. Thank you H&Q team!',
     likes: 11,
     verified: true
@@ -89,7 +89,7 @@ export const initialGoogleReviews = [
     profile_photo_color: 'bg-[#20201D]',
     initials: 'BM',
     category: 'Turnkey Construction',
-    project_tag: '5 Marla Modern Elevation - Lake City Lahore',
+    project_tag: '5 Marla Modern Elevation, Lake City Lahore',
     text: 'As a civil contractor myself, I evaluate architects on technical detailing and working drawings. H&Q Design Services provided the most accurate structural reinforcement details and column layouts I have worked with. Zero site confusion and clean execution.',
     likes: 16,
     verified: true
@@ -97,14 +97,14 @@ export const initialGoogleReviews = [
   {
     id: 'rev-6',
     author_name: 'Zeeshan Akhtar',
-    author_title: 'Homeowner (Overseas Client - Dubai)',
+    author_title: 'Homeowner (Overseas Client, Dubai)',
     rating: 5,
     relative_time_description: '5 months ago',
     date: '2026-04-02',
     profile_photo_color: 'bg-rose-600',
     initials: 'ZA',
     category: '3D Elevation',
-    project_tag: '2 Kanal Farmhouse & Landscape - Bedian Road Lahore',
+    project_tag: '2 Kanal Farmhouse & Landscape, Bedian Road Lahore',
     text: 'The 3D landscape and architectural layout H&Q delivered for our Bedian Road farmhouse exceeded all expectations. They integrated swimming pool zoning, servant quarters, and panoramic floor-to-ceiling glass windows seamlessly. Best architectural studio in Lahore.',
     likes: 8,
     verified: true
@@ -119,7 +119,7 @@ export const initialGoogleReviews = [
     profile_photo_color: 'bg-indigo-600',
     initials: 'HF',
     category: 'Architectural Planning',
-    project_tag: '1 Kanal Classic Victorian Facade - DHA Phase 8 Lahore',
+    project_tag: '1 Kanal Classic Victorian Facade, DHA Phase 8 Lahore',
     text: 'Professional team that delivers exactly on time. Their knowledge of DHA bylaws saved us considerable time during drawing approvals. Very patient with revision requests and very transparent in material estimations.',
     likes: 13,
     verified: true
@@ -134,7 +134,7 @@ export const initialGoogleReviews = [
     profile_photo_color: 'bg-[#20201D]',
     initials: 'SK',
     category: 'Commercial',
-    project_tag: 'Corporate Headquarters Elevation - Multan Road Lahore',
+    project_tag: 'Corporate Headquarters Elevation, Multan Road Lahore',
     text: 'We engaged H&Q Design Services for our multi-story corporate building elevation on Multan Road. Their glass facade engineering, energy-efficient louvers, and modern entry canopy design elevated our corporate profile tremendously.',
     likes: 27,
     verified: true

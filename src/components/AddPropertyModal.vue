@@ -194,7 +194,7 @@ const handleSubmit = () => {
     source: 'Property & Project Listing Form',
     name: form.value.name,
     phone: form.value.phone,
-    service: `${form.value.purpose} - ${form.value.type}`,
+    service: `${form.value.purpose} (${form.value.type})`,
     plotSize: form.value.size,
     location: `${form.value.location}, ${form.value.city}`,
     budget: form.value.price || 'Not specified',

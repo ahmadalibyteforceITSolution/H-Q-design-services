@@ -41,7 +41,7 @@
           </div>
         </div>
         <div>
-          <div class="font-display text-3xl text-[#20201D] dark:text-[#F6F2EA]">5–7 Days</div>
+          <div class="font-display text-3xl text-[#20201D] dark:text-[#F6F2EA]">5 to 7 Days</div>
           <div class="mt-1 text-[0.7rem] font-medium uppercase tracking-[0.2em] text-[#6B655C] dark:text-[#A49C8F]">
             INITIAL FLOOR PLANS
           </div>
@@ -221,7 +221,7 @@ const faqs = [
   {
     category: 'Costs & Budgets',
     q: 'What is the 2026 house construction cost in Lahore for 5 Marla, 10 Marla, and 1 Kanal?',
-    a: 'In 2026, grey structure rates in Lahore average PKR 2,900–3,400 per sq. ft., while A-category turnkey finishing ranges from PKR 5,500–6,600 per sq. ft. (A+ designer luxury: PKR 7,200–9,200 per sq. ft.). That puts a 5 Marla turnkey home at PKR 11.3M–18M, a 10 Marla home at PKR 19.5M–31.5M, and a 1 Kanal luxury villa at PKR 33M–58M+ depending on basement and finish selections.',
+    a: 'In 2026, grey structure rates in Lahore average PKR 2,900 to 3,400 per sq. ft., while A-category turnkey finishing ranges from PKR 5,500 to 6,600 per sq. ft. (A+ designer luxury: PKR 7,200 to 9,200 per sq. ft.). That puts a 5 Marla turnkey home at PKR 11.3M to 18M, a 10 Marla home at PKR 19.5M to 31.5M, and a 1 Kanal luxury villa at PKR 33M to 58M+ depending on basement and finish selections.',
     linkTo: '/tools',
     linkLabel: 'Calculate Your Exact 2026 Budget'
   },
@@ -249,7 +249,7 @@ const faqs = [
   {
     category: '3D & Interior Design',
     q: 'How long does it take to design a house and get 4K 3D elevations ready?',
-    a: 'Initial 2D floor plan concepts are typically delivered within 5–7 working days. Once the layout is finalized, 4K 3D exterior elevations take 7–10 working days, and complete working, structural, and MEP construction drawings are delivered within 2–3 weeks.',
+    a: 'Initial 2D floor plan concepts are typically delivered within 5 to 7 working days. Once the layout is finalized, 4K 3D exterior elevations take 7 to 10 working days, and complete working, structural, and MEP construction drawings are delivered within 2 to 3 weeks.',
     linkTo: '/design-services-portfolio',
     linkLabel: 'Browse 4K 3D Elevation Portfolio'
   },
@@ -270,7 +270,7 @@ const faqs = [
   {
     category: 'Bylaws & Approvals',
     q: 'Why should I hire a PCATP architect instead of going straight to a local contractor?',
-    a: 'An architect fee is typically only 2–4% of your total construction budget, yet complete working drawings and a BOQ prevent costly on-site demolition rework, maximize usable room space, guarantee DHA/LDA bylaw approval, and significantly increase your home’s resale value.',
+    a: 'An architect fee is typically only 2 to 4% of your total construction budget, yet complete working drawings and a BOQ prevent costly on-site demolition rework, maximize usable room space, guarantee DHA/LDA bylaw approval, and significantly increase your home’s resale value.',
     linkTo: '/hiring-pcatp-architect-vs-contractor-pakistan',
     linkLabel: 'Read PCATP Architect vs. Contractor Guide'
   }

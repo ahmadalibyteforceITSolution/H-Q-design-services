@@ -20,7 +20,7 @@
           </router-link>
 
           <p class="mt-5 max-w-sm text-sm leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
-            H&amp;Q Design Services is a luxury architecture and interior design studio based in Lahore — crafting timeless homes, workplaces and commercial spaces across Pakistan and for clients around the world. From concept and elevation to interiors, turnkey construction and final styling, every stage of your project lives under one roof.
+            H&amp;Q Design Services is a luxury architecture and interior design studio based in Lahore, crafting timeless homes, workplaces and commercial spaces across Pakistan and for clients around the world. From concept and elevation to interiors, turnkey construction and final styling, every stage of your project lives under one roof.
           </p>
 
           <div class="mt-6 flex items-center gap-3">
@@ -145,7 +145,7 @@
               <a href="mailto:hqdesignservice@gmail.com" class="break-all transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">hqdesignservice@gmail.com</a>
             </li>
             <li class="pt-1 text-xs text-[#6B655C] dark:text-[#A49C8F]">
-              Mon – Sat · 10:00 – 19:00
+              Mon to Sat · 10:00 to 19:00
             </li>
             <li class="text-xs text-[#5E584F] dark:text-[#B8B0A4]">
               Lahore · PKT · Est. 2011

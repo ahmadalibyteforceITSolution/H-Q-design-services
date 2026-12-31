@@ -35,7 +35,7 @@ const routes = [
     name: 'Home',
     component: Home,
     meta: {
-      title: 'Best Architects in Lahore - Interior & 3D House Design',
+      title: 'Best Architects in Lahore for Interior & 3D House Design',
       description: 'Best architects in Lahore for luxury interior design, 3D house design, front elevations, 5 & 10 Marla and 1 Kanal floor plans, and turnkey construction.',
       keywords: 'H&Q Design Services, Best Architect in Lahore, Interior Designer in Lahore, Architecture Company Lahore, Interior Design Services, Luxury Interior Design, Modern House Design Lahore, 3D Architectural Visualization, Architects in DHA Lahore'
     }
@@ -55,7 +55,7 @@ const routes = [
     name: 'Tools',
     component: Tools,
     meta: {
-      title: 'House Construction Cost Calculator 2026 - Pakistan',
+      title: 'House Construction Cost Calculator 2026 in Pakistan',
       description: 'Calculate 2026 grey structure and turnkey house construction costs in Pakistan with our plot finder, Marla to Sqft converter, and mortgage EMI.',
       keywords: 'House design cost Lahore, Construction cost calculator Pakistan 2026, House building cost 5 Marla, Plot finder map DHA Lahore, Area unit converter Marla to Sqft, Mortgage EMI calculator Pakistan, Grey structure cost per sqft'
     }
@@ -75,7 +75,7 @@ const routes = [
     name: 'AreaGuides',
     component: AreaGuides,
     meta: {
-      title: 'DHA Lahore & Parkview City Area Guides - Building Bylaws',
+      title: 'DHA Lahore & Parkview City Area Guides & Bylaws',
       description: 'In-depth society area guides, block maps, average plot prices, possession status, and LDA/DHA building bylaws for DHA Lahore, Bahria Town & Gulberg.',
       keywords: 'Architect DHA Lahore, Interior designer DHA Lahore, DHA Lahore area guide, Bahria Town Lahore lifestyle score, Gulberg commercial rates, society price benchmarks, Lahore residential guides'
     }
@@ -105,7 +105,7 @@ const routes = [
     name: 'Forum',
     component: Forum,
     meta: {
-      title: 'Real Estate & Construction Q&A Forum - Pakistan',
+      title: 'Real Estate & Construction Q&A Forum Pakistan',
       description: 'Ask questions about plot prices, construction material rates, LDA and DHA building bylaws, and architectural floor plans answered by architects.',
       keywords: 'Real estate forum Pakistan, Construction Q&A Lahore, LDA building map approval questions, 5 Marla cost discussion, DHA bylaws forum, Property investment questions'
     }
@@ -140,7 +140,7 @@ const routes = [
     name: 'WorkWithUs',
     component: WorkWithUs,
     meta: {
-      title: 'Full-Service Architectural & Interior Design - Lahore',
+      title: 'Full-Service Architectural & Interior Design in Lahore',
       description: 'End-to-end architectural planning, luxury interior design, 4K 3D visualization, and turnkey construction delivery handled by one studio in Lahore.',
       keywords: 'Full-Service Architecture Lahore, Turnkey Interior Design Pakistan, H&Q Design Services, DHA Lahore Architects'
     }
@@ -150,7 +150,7 @@ const routes = [
     name: 'Portfolio',
     component: Portfolio,
     meta: {
-      title: '3D House Design & Front Elevation Portfolio - Lahore',
+      title: '3D House Design & Front Elevation Portfolio Lahore',
       description: 'Browse completed 5 Marla, 10 Marla, and 1 Kanal luxury villas, modern front elevations, 3D interior renders, and commercial plazas across Pakistan.',
       keywords: '3D House Design, Front Elevation Design, 3D Architectural Visualization, 5 Marla House Design, 10 Marla House Design, 1 Kanal House Design, Luxury Villa Design, Realistic Architectural Rendering, House Elevation Design'
     }
@@ -164,7 +164,7 @@ const routes = [
     name: 'CaseStudies',
     component: CaseStudies,
     meta: {
-      title: 'Architectural Case Studies & Villa Blueprints - Lahore',
+      title: 'Architectural Case Studies & Villa Blueprints Lahore',
       description: 'In-depth architectural case studies of 5 Marla, 10 Marla, and 1 Kanal modern and Spanish villas covering structural compliance and cost optimization.',
       keywords: 'HANDQ Case Studies, Architectural Case Studies Pakistan, Structural Calculations Lahore, Material cost savings design, Municipal Map approval rate'
     }
@@ -196,7 +196,7 @@ const routes = [
     name: 'Contact',
     component: Contact,
     meta: {
-      title: 'Contact Architects in Lahore - Free Design Consultation',
+      title: 'Contact Architects in Lahore for Free Consultation',
       description: 'Book a consultation or request a design quote from top architects and interior designers in Lahore. Call or WhatsApp +92 341 688 7454 for studio fees.',
       keywords: 'Interior Designer Near Me, Architect Near Me, Interior Designer Consultation Lahore, Architect Consultation Lahore, Interior Design Quotation Lahore, House Design Cost Lahore, Interior Designer Charges Lahore, Architect Fees Lahore, Hire Interior Designer Lahore, Hire Architect Lahore'
     }
@@ -217,7 +217,7 @@ const routes = [
     name: 'KeywordsDirectory',
     component: KeywordsDirectory,
     meta: {
-      title: 'Architecture & House Construction Glossary - Pakistan',
+      title: 'Architecture & House Construction Glossary Pakistan',
       description: 'Comprehensive architectural glossary and planning directory covering 3 Marla to 4 Kanal layouts, 3D elevations, structural engineering, and 2026 costs.',
       keywords: 'architecture glossary, construction terminology Lahore, house planning standards, building bylaws Pakistan',
       noindex: true
@@ -236,7 +236,7 @@ const routes = [
     name: 'PrivacyPolicy',
     component: PrivacyPolicy,
     meta: {
-      title: 'Privacy Policy - Data Protection & AdSense Disclosure',
+      title: 'Privacy Policy: Data Protection & AdSense Disclosure',
       description: 'Learn how H&Q Design Services collects, uses, and protects visitor data, including Google AdSense, DoubleClick cookies, analytics, and user rights.',
       keywords: 'privacy policy, H&Q design services privacy, cookies disclosure, user privacy'
     }
@@ -246,7 +246,7 @@ const routes = [
     name: 'TermsOfService',
     component: TermsOfService,
     meta: {
-      title: 'Terms of Service - Architectural Drawings & Estimates',
+      title: 'Terms of Service: Architectural Drawings & Estimates',
       description: 'Terms and conditions governing architectural drawings, 3D elevation modeling, turnkey cost estimates, and website usage for H&Q Design Services.',
       keywords: 'terms of service, architectural terms, legal conditions H&Q'
     }
@@ -256,7 +256,7 @@ const routes = [
     name: 'Disclaimer',
     component: Disclaimer,
     meta: {
-      title: 'Website Disclaimer - Construction Cost & Bylaws Guide',
+      title: 'Website Disclaimer: Construction Cost & Bylaws Guide',
       description: 'Official disclaimers covering house construction cost estimates, material price fluctuations, municipal building approvals, and property listings.',
       keywords: 'disclaimer, construction cost estimate disclaimer, architectural bylaws disclaimer'
     }
@@ -277,7 +277,7 @@ const routes = [
     name: 'Reviews',
     component: Reviews,
     meta: {
-      title: 'Verified 5.0-Star Client Reviews - Architects in Lahore',
+      title: 'Verified 5.0-Star Client Reviews for Architects in Lahore',
       description: 'Read verified 5.0-star Google client reviews for H&Q Design Services Lahore, praising our 3D front elevations, house floor plans, and turnkey building.',
       keywords: 'H&Q Design Services reviews, Google reviews H&Q, best architects in Lahore reviews, architect rating Lahore, architectural firm reviews DHA Lahore'
     }
@@ -287,7 +287,7 @@ const routes = [
     name: 'Faqs',
     component: Faqs,
     meta: {
-      title: 'Architecture & House Construction FAQs - Lahore 2026',
+      title: 'Architecture & House Construction FAQs Lahore 2026',
       description: 'Answers from PCATP architects on 2026 Lahore house construction costs, DHA and LDA building bylaws, 3D elevation pricing, turnkey timelines, and remote work.',
       keywords: 'house construction FAQs Lahore, architect fees Pakistan, DHA Lahore bylaws FAQ, 3D elevation cost Pakistan, remote house design overseas Pakistanis'
     }
@@ -307,7 +307,7 @@ const routes = [
     name: 'NotFound',
     component: NotFound,
     meta: {
-      title: 'Page Not Found (404) - Architecture & Design Studio',
+      title: 'Page Not Found (404) Architecture & Design Studio',
       description: 'The requested page could not be found. Browse our architectural portfolio, 3D house design services, cost calculator, and blog guides.',
       noindex: true
     }
@@ -355,18 +355,18 @@ router.afterEach(async (to) => {
 
   const sanitizeMetaTitle = (raw, max = 60) => {
     let clean = String(raw || '')
-      .replace(/\s*\|\s*/g, ' - ')
+      .replace(/\s*\|\s*/g, ', ')
       .replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, '')
       .replace(/\s*[-–—:]\s*$/g, '')
       .replace(/\s+/g, ' ')
       .trim()
-    if (!clean) clean = 'Architectural Design & Interior Guide - Lahore'
+    if (!clean) clean = 'Architectural Design & Interior Guide in Lahore'
     if (clean.length <= max) return clean
     const cut = clean.slice(0, max).replace(/\s+\S*$/, '').replace(/[\s,:\-–—]+$/g, '').trim()
     return cut || clean.slice(0, max).trim()
   }
 
-  let resolvedTitle = to.meta?.title ? sanitizeMetaTitle(to.meta.title, 60) : 'Best Architects in Lahore - Interior & 3D House Design'
+  let resolvedTitle = to.meta?.title ? sanitizeMetaTitle(to.meta.title, 60) : 'Best Architects in Lahore for Interior & 3D House Design'
   let resolvedDesc = to.meta?.description || ''
   let resolvedKeywords = to.meta?.keywords || ''
 
@@ -387,8 +387,8 @@ router.afterEach(async (to) => {
       if (kw) {
         const slug = slugifyKeyword(kw)
         const cleanKw = kw.replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, 'Studio').replace(/\s+/g, ' ').trim()
-        let finalTitle = `${cleanKw} - Plans & Cost Guide`
-        if (finalTitle.length > 60) finalTitle = `${cleanKw} - Design Guide`
+        let finalTitle = `${cleanKw}: Plans & Cost Guide`
+        if (finalTitle.length > 60) finalTitle = `${cleanKw}: Design Guide`
         if (finalTitle.length > 60) finalTitle = sanitizeMetaTitle(cleanKw, 60)
         resolvedTitle = sanitizeMetaTitle(finalTitle, 60)
         const fullDesc = `Explore 2026 floor plans, 3D elevations, and construction cost guides for ${cleanKw} in Pakistan.`
@@ -546,7 +546,7 @@ router.afterEach(async (to) => {
           "name": "What is the 2026 house construction cost in Lahore for 5 Marla, 10 Marla, and 1 Kanal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In 2026, grey structure rates in Lahore average PKR 2,900–3,400 per sq. ft., while A-category turnkey finishing ranges from PKR 5,500–6,600 per sq. ft. (A+ designer luxury: PKR 7,200–9,200 per sq. ft.)."
+            "text": "In 2026, grey structure rates in Lahore average PKR 2,900 to 3,400 per sq. ft., while A-category turnkey finishing ranges from PKR 5,500 to 6,600 per sq. ft. (A+ designer luxury: PKR 7,200 to 9,200 per sq. ft.)."
           }
         },
         {

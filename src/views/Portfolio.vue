@@ -10,7 +10,7 @@
         Selected work
       </h1>
       <p class="max-w-xl text-base md:text-lg leading-relaxed text-[#6B655C] dark:text-[#F6F2EA]/75">
-        A curated showcase from 500+ projects completed across Lahore and Pakistan — <router-link to="/5-marla-house-construction-cost-lahore-2026" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">5 Marla</router-link>, <router-link to="/10-marla-modern-house-floor-plan-design-guide" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">10 Marla</router-link> &amp; <router-link to="/1-kanal-luxury-villa-architecture-elevation-guide" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">1 Kanal residences</router-link>, <router-link to="/commercial-plaza-office-design-guide-lahore" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">commercial plazas</router-link>, and <router-link to="/living-room-double-height-foyer-interior-guide" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">bespoke interiors</router-link> shaped by site, brief, and material palette.
+        A curated showcase from 500+ projects completed across Lahore and Pakistan, including <router-link to="/5-marla-house-construction-cost-lahore-2026" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">5 Marla</router-link>, <router-link to="/10-marla-modern-house-floor-plan-design-guide" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">10 Marla</router-link> &amp; <router-link to="/1-kanal-luxury-villa-architecture-elevation-guide" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">1 Kanal residences</router-link>, <router-link to="/commercial-plaza-office-design-guide-lahore" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">commercial plazas</router-link>, and <router-link to="/living-room-double-height-foyer-interior-guide" class="underline hover:text-[#20201D] dark:hover:text-[#F9E6B3]">bespoke interiors</router-link> shaped by site, brief, and material palette.
       </p>
     </div>
 
@@ -253,7 +253,7 @@ const selectedProject = ref(null)
 const projects = ref([
   {
     id: 200,
-    title: 'The Arch — Neo-Classical Limestone Commercial Arcade',
+    title: 'The Arch: Neo-Classical Limestone Commercial Arcade',
     category: 'Commercial Plazas',
     isCommercial: true,
     location: 'DHA & Gulberg Boulevard, Lahore',

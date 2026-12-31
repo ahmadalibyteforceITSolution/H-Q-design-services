@@ -21,7 +21,7 @@
           Full-Service Design
         </h1>
         <p class="mt-5 max-w-xl text-base leading-relaxed text-[#F6F2EA]/80 md:text-lg">
-          Our signature offering — every stage of design and delivery, handled by one studio, from first concept to the final styled room.
+          Our signature offering: every stage of design and delivery, handled by one studio, from first concept to the final styled room.
         </p>
       </div>
     </section>
@@ -36,7 +36,7 @@
         </div>
         <div class="md:col-span-9 space-y-6 text-lg leading-relaxed md:text-xl">
           <p class="text-[#20201D] dark:text-[#F6F2EA]">
-            Full-service is for clients who want it handled — beautifully, and without the coordination falling on them. We take responsibility for the whole journey, so the space you’re shown is exactly the space you receive.
+            Full-service is for clients who want it handled beautifully, without the coordination falling on them. We take responsibility for the whole journey, so the space you’re shown is exactly the space you receive.
           </p>
           <p class="text-[#6B655C] dark:text-[#A49C8F]">
             Architecture, interiors, municipal approvals, bespoke woodwork, procurement, and site supervision live under one roof in Lahore. One vision, one team, one point of accountability.
@@ -316,7 +316,7 @@ const faqs = [
   },
   {
     question: 'How is the investment structured?',
-    answer: 'We operate with transparent milestone-based retainers anchored around concept planning, 3D visualization, technical working drawings, and site execution — paired with an itemized Bill of Quantities so there are no surprises.'
+    answer: 'We operate with transparent milestone-based retainers anchored around concept planning, 3D visualization, technical working drawings, and site execution, paired with an itemized Bill of Quantities so there are no surprises.'
   }
 ]
 </script>

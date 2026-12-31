@@ -15,7 +15,7 @@
               <img :src="logoImg" alt="H&Q Logo" class="h-12 w-auto object-contain" />
               <div>
                 <h3 class="text-lg font-bold tracking-tight">Request Free Architectural Consultation</h3>
-                <p class="text-xs text-slate-500 dark:text-slate-400">Step {{ currentStep }} of 3 — Saudi Arabia & Lahore Studio</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Step {{ currentStep }} of 3 · Saudi Arabia & Lahore Studio</p>
               </div>
             </div>
             <button 
@@ -195,9 +195,9 @@
                       v-model="form.time" 
                       class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#E5CD8E] text-sm"
                     >
-                      <option>Morning (9 AM - 12 PM)</option>
-                      <option>Afternoon (12 PM - 5 PM)</option>
-                      <option>Evening (5 PM - 8 PM)</option>
+                      <option>Morning (9 AM to 12 PM)</option>
+                      <option>Afternoon (12 PM to 5 PM)</option>
+                      <option>Evening (5 PM to 8 PM)</option>
                     </select>
                   </div>
                 </div>
@@ -277,7 +277,7 @@ const form = reactive({
   name: '',
   phone: '',
   email: '',
-  time: 'Morning (9 AM - 12 PM)',
+  time: 'Morning (9 AM to 12 PM)',
   description: ''
 })
 

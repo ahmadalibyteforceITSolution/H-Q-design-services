@@ -183,7 +183,7 @@
           <div class="rounded-3xl overflow-hidden border border-[#E2D8C5] dark:border-white/10 bg-slate-50 dark:bg-[#20201D] p-6 sm:p-10 text-slate-900 dark:text-white space-y-6 relative">
             <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-[#E2D8C5] dark:border-white/10 pb-4">
               <div>
-                <h3 class="text-xl font-bold text-slate-900 dark:text-white">{{ selectedMapSociety }} - Official Layout</h3>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white">{{ selectedMapSociety }} Official Layout</h3>
                 <p class="text-xs text-slate-500 dark:text-slate-400">Status: 100% Possession, Ready for Construction</p>
               </div>
               <div class="flex items-center gap-2">
@@ -223,7 +223,7 @@
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
                 <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/5">
                   <span class="text-slate-500 dark:text-slate-400 block text-[11px]">Average 5 Marla Price</span>
-                  <strong class="text-slate-900 dark:text-white text-sm">PKR 85 Lacs - 1.25 Crore</strong>
+                  <strong class="text-slate-900 dark:text-white text-sm">PKR 85 Lacs to 1.25 Crore</strong>
                 </div>
                 <div class="p-4 rounded-xl bg-slate-50 dark:bg-[#20201D] border border-[#E2D8C5] dark:border-white/5">
                   <span class="text-slate-500 dark:text-slate-400 block text-[11px]">Boulevard Width</span>

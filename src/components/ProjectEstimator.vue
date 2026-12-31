@@ -7,7 +7,7 @@
         Official Pakistan Architectural Rates Estimator
       </span>
       <h3 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">Calculate Your Design & Blueprint Package</h3>
-      <p class="text-xs text-slate-500 dark:text-slate-400">Based on standard Pakistan architectural rates (PKR 50 - 150 / sq ft).</p>
+      <p class="text-xs text-slate-500 dark:text-slate-400">Based on standard Pakistan architectural rates (PKR 50 to 150 / sq ft).</p>
     </div>
 
     <!-- Estimator Selectors Grid -->
@@ -33,8 +33,8 @@
           v-model="plotScale" 
           class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800 text-xs font-bold text-slate-900 dark:text-white focus:outline-none focus:border-[#20201D]"
         >
-          <option value="5 Marla">Up to 7 Marla (1,375 - 1,925 sq ft)</option>
-          <option value="10 Marla">8 to 12 Marla (2,200 - 3,300 sq ft)</option>
+          <option value="5 Marla">Up to 7 Marla (1,375 to 1,925 sq ft)</option>
+          <option value="10 Marla">8 to 12 Marla (2,200 to 3,300 sq ft)</option>
           <option value="1 Kanal">1 Kanal (4,500 sq ft)</option>
           <option value="2 Kanal+">2 Kanal+ Estate (9,000+ sq ft)</option>
         </select>
@@ -48,8 +48,8 @@
           class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-800 text-xs font-bold text-slate-900 dark:text-white focus:outline-none focus:border-[#20201D]"
         >
           <option value="Fixed Package (2D + 3D Elevation)">Fixed Package (2D Plans + 3D Renders)</option>
-          <option value="Per Sq. Ft Rate (PKR 50 - 150/sq ft)">Per Sq. Ft Rate (PKR 50 - 150/sq ft)</option>
-          <option value="Full Design & Supervision (5% - 8%)">Full Design & Site Supervision (5% - 8%)</option>
+          <option value="Per Sq. Ft Rate (PKR 50 to 150/sq ft)">Per Sq. Ft Rate (PKR 50 to 150/sq ft)</option>
+          <option value="Full Design & Supervision (5% to 8%)">Full Design & Site Supervision (5% to 8%)</option>
         </select>
       </div>
 
@@ -59,17 +59,17 @@
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
       <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-[#E2D8C5] dark:border-slate-800 text-xs space-y-1">
         <span class="text-slate-400 font-bold block">UP TO 7 MARLAS</span>
-        <span class="text-slate-900 dark:text-white font-extrabold text-sm">PKR 150,000 – 250,000</span>
+        <span class="text-slate-900 dark:text-white font-extrabold text-sm">PKR 150,000 to 250,000</span>
         <span class="text-[10px] text-slate-500 block">Complete 2D/3D design package</span>
       </div>
       <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-[#E2D8C5] dark:border-slate-800 text-xs space-y-1">
         <span class="text-slate-400 font-bold block">8 TO 12 MARLAS</span>
-        <span class="text-slate-900 dark:text-white font-extrabold text-sm">PKR 200,000 – 350,000</span>
+        <span class="text-slate-900 dark:text-white font-extrabold text-sm">PKR 200,000 to 350,000</span>
         <span class="text-[10px] text-slate-500 block">Structural + MEP + 4K 3D elevation</span>
       </div>
       <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-[#E2D8C5] dark:border-slate-800 text-xs space-y-1">
         <span class="text-slate-400 font-bold block">1 KANAL ESTATES</span>
-        <span class="text-slate-900 dark:text-white font-extrabold text-sm">PKR 350,000 – 700,000+</span>
+        <span class="text-slate-900 dark:text-white font-extrabold text-sm">PKR 350,000 to 700,000+</span>
         <span class="text-[10px] text-slate-500 block">Turnkey blueprints + supervision option</span>
       </div>
     </div>
@@ -81,7 +81,7 @@
         <div class="text-3xl sm:text-4xl font-black text-[#F9E6B3] font-mono">
           PKR {{ estimatedPriceRange }}
         </div>
-        <p class="text-[11px] text-slate-400">Calculated based on standard PKR 50 – 150 / sq. ft architectural design rates.</p>
+        <p class="text-[11px] text-slate-400">Calculated based on standard PKR 50 to 150 / sq. ft architectural design rates.</p>
       </div>
 
       <button 
@@ -105,18 +105,18 @@ const packageTier = ref('Fixed Package (2D + 3D Elevation)')
 
 const estimatedPriceRange = computed(() => {
   if (plotScale.value === '5 Marla') {
-    return '150,000 – 250,000'
+    return '150,000 to 250,000'
   } else if (plotScale.value === '10 Marla') {
-    return '200,000 – 350,000'
+    return '200,000 to 350,000'
   } else if (plotScale.value === '1 Kanal') {
-    return '350,000 – 700,000+'
+    return '350,000 to 700,000+'
   } else {
-    return '750,000 – 1,200,000+'
+    return '750,000 to 1,200,000+'
   }
 })
 
 const sendEstimateToWhatsApp = () => {
-  const waText = `*H&Q Design Services - Instant Estimate Inquiry* 🏛️\n\n` +
+  const waText = `*H&Q Design Services: Instant Estimate Inquiry* 🏛️\n\n` +
     `🏠 *Property Type:* ${propertyType.value}\n` +
     `📐 *Plot Scale:* ${plotScale.value}\n` +
     `💎 *Pricing Model:* ${packageTier.value}\n` +

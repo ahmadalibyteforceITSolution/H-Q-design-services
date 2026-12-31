@@ -440,35 +440,35 @@
       <div class="flex w-max animate-marquee space-x-10">
         <div class="flex items-center gap-10 font-display text-base sm:text-lg tracking-wide shrink-0">
           <span class="flex items-center gap-2">Licensed PCATP &amp; PEC Architects</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">Studio Lahore, Pakistan</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">2D Blueprints &amp; Municipal Drawings</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">Luxury Interior Architecture</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">4K 3D Photorealistic Renders</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">Turnkey Construction Engineering</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">Direct Studio Desk: +92 341 688 7454</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
         </div>
         <div class="flex items-center gap-10 font-display text-base sm:text-lg tracking-wide shrink-0 pr-10">
           <span class="flex items-center gap-2">Licensed PCATP &amp; PEC Architects</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">Studio Lahore, Pakistan</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">2D Blueprints &amp; Municipal Drawings</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">Luxury Interior Architecture</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">4K 3D Photorealistic Renders</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">Turnkey Construction Engineering</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
           <span class="flex items-center gap-2">Direct Studio Desk: +92 341 688 7454</span>
-          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">—</span>
+          <span class="text-[#7A5C32] dark:text-[#F9E6B3]" aria-hidden="true">·</span>
         </div>
       </div>
     </section>
@@ -484,7 +484,7 @@
               src="/images/portfolio/interior_render_01.webp" 
               srcset="/images/portfolio/interior_render_01-480.webp 480w, /images/portfolio/interior_render_01-768.webp 768w, /images/portfolio/interior_render_01.webp 1000w"
               sizes="(max-width: 1023px) 100vw, 50vw"
-              alt="Best Architects in Lahore — Luxury Interior &amp; 3D House Design Studio" 
+              alt="Best Architects in Lahore for Luxury Interior &amp; 3D House Design" 
               width="1000"
               height="647"
               loading="lazy"
@@ -1281,15 +1281,15 @@ const computedCoveredArea = computed(() => {
 const computedEstimate = computed(() => {
   const isGrey = estimatorType.value === 'Grey'
   if (estimatorPlot.value === '5 Marla') {
-    return isGrey ? 'PKR 52 - 58 Lacs' : 'PKR 1.15 - 1.30 Crore'
+    return isGrey ? 'PKR 52 to 58 Lacs' : 'PKR 1.15 to 1.30 Crore'
   }
   if (estimatorPlot.value === '10 Marla') {
-    return isGrey ? 'PKR 88 - 98 Lacs' : 'PKR 1.95 - 2.25 Crore'
+    return isGrey ? 'PKR 88 to 98 Lacs' : 'PKR 1.95 to 2.25 Crore'
   }
   if (estimatorPlot.value === '1 Kanal') {
-    return isGrey ? 'PKR 1.45 - 1.65 Crore' : 'PKR 3.30 - 3.80 Crore'
+    return isGrey ? 'PKR 1.45 to 1.65 Crore' : 'PKR 3.30 to 3.80 Crore'
   }
-  return isGrey ? 'PKR 2.80 - 3.20 Crore' : 'PKR 6.00 - 7.20 Crore'
+  return isGrey ? 'PKR 2.80 to 3.20 Crore' : 'PKR 6.00 to 7.20 Crore'
 })
 
 const openEstimateWhatsApp = () => {

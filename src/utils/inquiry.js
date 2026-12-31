@@ -79,7 +79,7 @@ export const buildWhatsAppQueryMessage = (payload = {}) => {
   const notes = cleanValue(payload.notes)
 
   const lines = [
-    '*NEW ARCHITECTURAL INQUIRY - H&Q DESIGN SERVICES*',
+    '*NEW ARCHITECTURAL INQUIRY: H&Q DESIGN SERVICES*',
     '--------------------------------',
     `*Inquiry Source:* ${source}`
   ]
@@ -135,7 +135,7 @@ export const sendInquiryToGmail = async (payload = {}) => {
   const formSubmitBody = {
     _template: 'table',
     _captcha: 'false',
-    _subject: `New Inquiry [${subjectPlot}] - ${subjectService} | ${formattedPhone}`,
+    _subject: `New Inquiry [${subjectPlot}] ${subjectService} (${formattedPhone})`,
     'Inquiry Source': source,
     'Client Name': name || 'Not provided',
     'Phone / WhatsApp Number': formattedPhone,
@@ -193,7 +193,7 @@ export const sendInquiryToGmail = async (payload = {}) => {
       name: name || (formattedPhone !== 'Not provided' ? `Website Client (${formattedPhone})` : 'Website Client'),
       email: email || fallbackEmail,
       phone: formattedPhone,
-      service: `${service} - ${plotSize}`,
+      service: `${service} (${plotSize})`,
       location,
       message: `Source: ${source} | Plot: ${plotSize} | Service: ${service} | Location: ${location}${budget ? ` | Budget: ${budget}` : ''}${preferredTime ? ` | Preferred Time: ${preferredTime}` : ''} | Notes: ${notes}`
     })

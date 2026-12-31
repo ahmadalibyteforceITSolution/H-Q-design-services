@@ -107,7 +107,7 @@
 
           <button
             type="button"
-            @click="openWhatsApp('923416887454', `${activePost.title} - ${currentUrl}`)"
+            @click="openWhatsApp('923416887454', `${activePost.title}: ${currentUrl}`)"
             aria-label="Share on WhatsApp"
             title="Share on WhatsApp"
             class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-[#E2D8C5] dark:border-white/15 text-[#6B655C] dark:text-[#A49C8F] transition-colors hover:border-[#9C7A4C] hover:text-[#20201D] dark:hover:text-[#F9E6B3]"
@@ -334,7 +334,7 @@ watchEffect(() => {
   if (activePost.value && typeof document !== 'undefined') {
     const post = activePost.value
     let pageTitle = String(post.metaTitle || post.title || '')
-      .replace(/\s*\|\s*/g, ' - ')
+      .replace(/\s*\|\s*/g, ', ')
       .replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, '')
       .replace(/\s*[-–—:]\s*$/g, '')
       .replace(/\s+/g, ' ')

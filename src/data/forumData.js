@@ -3,7 +3,7 @@ export const forumThreadsData = [
     id: 'FORUM-101',
     title: 'What is the exact construction cost per sq.ft. for a 5 Marla A+ luxury house in Lahore (2026)?',
     category: 'Construction & Architecture',
-    author: 'Hamza Farooq (Overseas Pakistani - Riyadh)',
+    author: 'Hamza Farooq (Overseas Pakistani, Riyadh)',
     date: '2 hours ago',
     views: 1420,
     repliesCount: 18,

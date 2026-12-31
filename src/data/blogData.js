@@ -109,12 +109,12 @@ export const generateArticleContent = (topic, category, id) => {
   let bathrooms = "4 Luxury Baths"
   let carPorch = "1 Sedan Porch (Corolla/Civic)"
   let setbacks = "Front 5 ft | Rear 3 ft"
-  let greyRate = "PKR 2,900 - 3,300 / sq. ft."
-  let greyTotal = "PKR 6.3M - 7.2M"
-  let turnkeyRate = "PKR 5,200 - 6,500 / sq. ft."
-  let turnkeyTotal = "PKR 11.3M - 14.1M"
-  let luxuryRate = "PKR 8,200 - 10,800 / sq. ft."
-  let luxuryTotal = "PKR 17.8M - 23.5M"
+  let greyRate = "PKR 2,900 to 3,300 / sq. ft."
+  let greyTotal = "PKR 6.3M to 7.2M"
+  let turnkeyRate = "PKR 5,200 to 6,500 / sq. ft."
+  let turnkeyTotal = "PKR 11.3M to 14.1M"
+  let luxuryRate = "PKR 8,200 to 10,800 / sq. ft."
+  let luxuryTotal = "PKR 17.8M to 23.5M"
   let concreteSpec = "3,500 PSI cylinder tested concrete, Grade 60 Mughal/Amreli rebar, and subterranean chemical anti-termite DPC barrier."
 
   if (t.includes('3 marla') || t.includes('2 marla')) {
@@ -125,12 +125,12 @@ export const generateArticleContent = (topic, category, id) => {
     bathrooms = "3 Designer Baths"
     carPorch = "1 Compact Porch (Hatchback/Alto/Cultus)"
     setbacks = "Front 3 ft | Rear 2 ft"
-    greyRate = "PKR 2,850 - 3,150 / sq. ft."
-    greyTotal = "PKR 3.9M - 4.3M"
-    turnkeyRate = "PKR 5,100 - 6,200 / sq. ft."
-    turnkeyTotal = "PKR 7.0M - 8.5M"
-    luxuryRate = "PKR 7,800 - 9,500 / sq. ft."
-    luxuryTotal = "PKR 10.7M - 13.1M"
+    greyRate = "PKR 2,850 to 3,150 / sq. ft."
+    greyTotal = "PKR 3.9M to 4.3M"
+    turnkeyRate = "PKR 5,100 to 6,200 / sq. ft."
+    turnkeyTotal = "PKR 7.0M to 8.5M"
+    luxuryRate = "PKR 7,800 to 9,500 / sq. ft."
+    luxuryTotal = "PKR 10.7M to 13.1M"
     concreteSpec = "3,000 to 3,500 PSI ready-mix concrete, Grade 60 high-yield deformed rebar, and compact stair-shaft lightwell ventilation."
   } else if (t.includes('7 marla')) {
     sizeType = '7 Marla'
@@ -140,12 +140,12 @@ export const generateArticleContent = (topic, category, id) => {
     bathrooms = "5 Luxury Bathrooms"
     carPorch = "1 Large SUV + 1 Hatchback Porch"
     setbacks = "Front 5 ft | Rear 4 ft"
-    greyRate = "PKR 2,950 - 3,350 / sq. ft."
-    greyTotal = "PKR 8.4M - 9.5M"
-    turnkeyRate = "PKR 5,400 - 6,800 / sq. ft."
-    turnkeyTotal = "PKR 15.3M - 19.3M"
-    luxuryRate = "PKR 8,500 - 11,200 / sq. ft."
-    luxuryTotal = "PKR 24.2M - 31.9M"
+    greyRate = "PKR 2,950 to 3,350 / sq. ft."
+    greyTotal = "PKR 8.4M to 9.5M"
+    turnkeyRate = "PKR 5,400 to 6,800 / sq. ft."
+    turnkeyTotal = "PKR 15.3M to 19.3M"
+    luxuryRate = "PKR 8,500 to 11,200 / sq. ft."
+    luxuryTotal = "PKR 24.2M to 31.9M"
     concreteSpec = "3,500 PSI compressive strength RCC columns, isolated footing pads with continuous tie-beams, and dual DPC membranes."
   } else if (t.includes('8 marla')) {
     sizeType = '8 Marla'
@@ -155,12 +155,12 @@ export const generateArticleContent = (topic, category, id) => {
     bathrooms = "5 to 6 Bathrooms"
     carPorch = "2-Car Covered Porch"
     setbacks = "Front 5 ft | Rear 4 ft"
-    greyRate = "PKR 2,950 - 3,400 / sq. ft."
-    greyTotal = "PKR 9.4M - 10.8M"
-    turnkeyRate = "PKR 5,500 - 6,900 / sq. ft."
-    turnkeyTotal = "PKR 17.6M - 22.0M"
-    luxuryRate = "PKR 8,600 - 11,500 / sq. ft."
-    luxuryTotal = "PKR 27.5M - 36.8M"
+    greyRate = "PKR 2,950 to 3,400 / sq. ft."
+    greyTotal = "PKR 9.4M to 10.8M"
+    turnkeyRate = "PKR 5,500 to 6,900 / sq. ft."
+    turnkeyTotal = "PKR 17.6M to 22.0M"
+    luxuryRate = "PKR 8,600 to 11,500 / sq. ft."
+    luxuryTotal = "PKR 27.5M to 36.8M"
     concreteSpec = "3,700 PSI cylinder-tested RCC frame, double-height lobby beam reinforcement, and Class-A Kiln burnt bricks."
   } else if (t.includes('10 marla') || t.includes('14 marla')) {
     sizeType = '10 Marla'
@@ -170,12 +170,12 @@ export const generateArticleContent = (topic, category, id) => {
     bathrooms = "6 En-Suite Bathrooms"
     carPorch = "2 Full SUV Covered Garage"
     setbacks = "Front 5 ft | Rear 5 ft | Side 3 ft"
-    greyRate = "PKR 3,000 - 3,450 / sq. ft."
-    greyTotal = "PKR 13.5M - 15.5M"
-    turnkeyRate = "PKR 5,600 - 7,200 / sq. ft."
-    turnkeyTotal = "PKR 25.2M - 32.4M"
-    luxuryRate = "PKR 8,800 - 12,000 / sq. ft."
-    luxuryTotal = "PKR 39.6M - 54.0M"
+    greyRate = "PKR 3,000 to 3,450 / sq. ft."
+    greyTotal = "PKR 13.5M to 15.5M"
+    turnkeyRate = "PKR 5,600 to 7,200 / sq. ft."
+    turnkeyTotal = "PKR 25.2M to 32.4M"
+    luxuryRate = "PKR 8,800 to 12,000 / sq. ft."
+    luxuryTotal = "PKR 39.6M to 54.0M"
     concreteSpec = "4,000 PSI high-grade RCC raft foundation, Grade 60 deformed rebar (1/2\" to 3/4\"), and full basement tanking with Bituthene sheet."
   } else if (t.includes('1 kanal')) {
     sizeType = '1 Kanal'
@@ -185,42 +185,42 @@ export const generateArticleContent = (topic, category, id) => {
     bathrooms = "7 Luxury Spa Baths"
     carPorch = "3 to 4 Cars Covered Portico"
     setbacks = "Front 10 ft | Rear 7 ft | Sides 5 ft"
-    greyRate = "PKR 3,100 - 3,600 / sq. ft."
-    greyTotal = "PKR 21.0M - 24.5M"
-    turnkeyRate = "PKR 5,800 - 7,800 / sq. ft."
-    turnkeyTotal = "PKR 39.4M - 53.0M"
-    luxuryRate = "PKR 9,200 - 13,500 / sq. ft."
-    luxuryTotal = "PKR 62.5M - 91.8M"
+    greyRate = "PKR 3,100 to 3,600 / sq. ft."
+    greyTotal = "PKR 21.0M to 24.5M"
+    turnkeyRate = "PKR 5,800 to 7,800 / sq. ft."
+    turnkeyTotal = "PKR 39.4M to 53.0M"
+    luxuryRate = "PKR 9,200 to 13,500 / sq. ft."
+    luxuryTotal = "PKR 62.5M to 91.8M"
     concreteSpec = "4,000 PSI foundation raft with underground water reservoir, double-height structural beams, and seismic Zone 2B compliance."
   } else if (t.includes('2 kanal') || t.includes('4 kanal') || t.includes('farmhouse')) {
     sizeType = '2 to 4 Kanal Mansion'
     plotDim = "75' × 120' to 100' × 180'"
-    coveredArea = "9,500 - 15,000 Sq. Ft."
+    coveredArea = "9,500 to 15,000 Sq. Ft."
     bedrooms = "6 to 8 Presidential Suites"
     bathrooms = "8 to 10 Spa Bathrooms"
     carPorch = "4 to 6 Cars Executive Portico"
     setbacks = "Front 15 ft | Rear 10 ft | Sides 7 ft"
-    greyRate = "PKR 3,200 - 3,800 / sq. ft."
-    greyTotal = "PKR 32.0M - 55.0M"
-    turnkeyRate = "PKR 6,200 - 8,500 / sq. ft."
-    turnkeyTotal = "PKR 62.0M - 120.0M"
-    luxuryRate = "PKR 10,000 - 15,000 / sq. ft."
-    luxuryTotal = "PKR 100M - 180M"
+    greyRate = "PKR 3,200 to 3,800 / sq. ft."
+    greyTotal = "PKR 32.0M to 55.0M"
+    turnkeyRate = "PKR 6,200 to 8,500 / sq. ft."
+    turnkeyTotal = "PKR 62.0M to 120.0M"
+    luxuryRate = "PKR 10,000 to 15,000 / sq. ft."
+    luxuryTotal = "PKR 100M to 180M"
     concreteSpec = "Multi-story reinforced foundation, heated indoor swimming pool RCC shell, private elevator shafts, and comprehensive storm drainage."
   } else if (t.includes('commercial') || t.includes('plaza') || t.includes('shop') || t.includes('office') || t.includes('warehouse')) {
     sizeType = 'Commercial Plaza & Offices'
     plotDim = "Commercial High-Density Footprint"
-    coveredArea = "4,000 - 25,000 Sq. Ft. Multi-Level"
+    coveredArea = "4,000 to 25,000 Sq. Ft. Multi-Level"
     bedrooms = "Open Plan Office Floors"
     bathrooms = "Dedicated Male/Female Restrooms per Floor"
     carPorch = "Underground Basement Parking Ramp + Front Arcade"
     setbacks = "Per Municipal Commercial Arcade Bylaws"
-    greyRate = "PKR 3,400 - 4,200 / sq. ft."
-    greyTotal = "PKR 18.0M - 45.0M+"
-    turnkeyRate = "PKR 6,500 - 9,500 / sq. ft."
-    turnkeyTotal = "PKR 35.0M - 85.0M+"
-    luxuryRate = "PKR 10,500 - 16,000 / sq. ft."
-    luxuryTotal = "PKR 55.0M - 140.0M+"
+    greyRate = "PKR 3,400 to 4,200 / sq. ft."
+    greyTotal = "PKR 18.0M to 45.0M+"
+    turnkeyRate = "PKR 6,500 to 9,500 / sq. ft."
+    turnkeyTotal = "PKR 35.0M to 85.0M+"
+    luxuryRate = "PKR 10,500 to 16,000 / sq. ft."
+    luxuryTotal = "PKR 55.0M to 140.0M+"
     concreteSpec = "Heavy commercial raft footings, Grade 60 rebar, fire-rated stairwells, 12mm tempered Low-E curtain wall facade framing."
   } else if (category === 'Luxury Interior Design') {
     sizeType = 'Luxury Interior & Remodeling'
@@ -230,12 +230,12 @@ export const generateArticleContent = (topic, category, id) => {
     bathrooms = 'Imported Kohler / Grohe Fixtures'
     carPorch = 'Architectural Lighting & Ceiling Troughs'
     setbacks = 'Millimeter-Accurate Woodwork Fits'
-    greyRate = 'PKR 1,200 - 1,800 / sq. ft. (Base Prep)'
-    greyTotal = 'PKR 2.5M - 4.5M'
-    turnkeyRate = 'PKR 3,500 - 5,500 / sq. ft. (Wood & Tile)'
-    turnkeyTotal = 'PKR 7.0M - 12.0M'
-    luxuryRate = 'PKR 6,500 - 11,000 / sq. ft. (Italian Marble)'
-    luxuryTotal = 'PKR 14.0M - 25.0M'
+    greyRate = 'PKR 1,200 to 1,800 / sq. ft. (Base Prep)'
+    greyTotal = 'PKR 2.5M to 4.5M'
+    turnkeyRate = 'PKR 3,500 to 5,500 / sq. ft. (Wood & Tile)'
+    turnkeyTotal = 'PKR 7.0M to 12.0M'
+    luxuryRate = 'PKR 6,500 to 11,000 / sq. ft. (Italian Marble)'
+    luxuryTotal = 'PKR 14.0M to 25.0M'
     concreteSpec = 'Laser-leveled subfloors, moisture-resistant green gypsum ceilings, PU deco paint finish, and Blum soft-close hardware.'
   }
 
@@ -441,7 +441,7 @@ export const generateArticleContent = (topic, category, id) => {
           </div>
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
             <h4 class="text-xs font-bold uppercase text-[#20201D] mb-1">Glazing &amp; Aluminum</h4>
-            <p class="text-xs text-slate-600 dark:text-slate-400">Thermal-break Low-E double-glazed aluminum sections (1.6mm - 2.0mm) providing 65% thermal heat deflection for sustainable energy efficiency.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400">Thermal-break Low-E double-glazed aluminum sections (1.6mm to 2.0mm) providing 65% thermal heat deflection for sustainable energy efficiency.</p>
           </div>
           <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
             <h4 class="text-xs font-bold uppercase text-[#20201D] mb-1">Accents &amp; Louvers</h4>

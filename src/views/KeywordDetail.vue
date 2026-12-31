@@ -97,7 +97,7 @@
             <div class="h-80 sm:h-[450px] w-full overflow-hidden relative">
               <img 
                 :src="keywordImage" 
-                :alt="activeKeyword + ' - 3D Architectural Rendering'" 
+                :alt="activeKeyword + ' 3D Architectural Rendering'" 
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" 
               />
               <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80"></div>
@@ -139,15 +139,15 @@
               </div>
               <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">Concrete Strength</span>
-                <div class="font-black text-slate-900 dark:text-white text-sm">3,000 - 4,000 PSI Cylinder</div>
+                <div class="font-black text-slate-900 dark:text-white text-sm">3,000 to 4,000 PSI Cylinder</div>
               </div>
               <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">Grey Structure Rate (2026)</span>
-                <div class="font-black text-[#5E584F] dark:text-[#F9E6B3] text-sm">PKR 3,000 - 3,400 / Sq.Ft</div>
+                <div class="font-black text-[#5E584F] dark:text-[#F9E6B3] text-sm">PKR 3,000 to 3,400 / Sq.Ft</div>
               </div>
               <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">A+ Turnkey Finishing Rate</span>
-                <div class="font-black text-amber-500 text-sm">PKR 6,500 - 7,800 / Sq.Ft</div>
+                <div class="font-black text-amber-500 text-sm">PKR 6,500 to 7,800 / Sq.Ft</div>
               </div>
               <div class="p-4 rounded-2xl bg-slate-50 dark:bg-[#2A2723] border border-[#E2D8C5] dark:border-white/10 space-y-1">
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold text-[10px] uppercase block">Seismic Safety Standard</span>
@@ -181,7 +181,7 @@
               </div>
               <div class="flex items-center gap-2">
                 <a 
-                  :href="'https://api.whatsapp.com/send?text=' + encodeURIComponent(activeKeyword + ' - ' + currentUrl)" 
+                  :href="'https://api.whatsapp.com/send?text=' + encodeURIComponent(activeKeyword + ': ' + currentUrl)" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   class="w-9 h-9 rounded-xl flex items-center justify-center bg-[#20201D] text-white text-sm hover:scale-105 transition-transform cursor-pointer"
@@ -331,7 +331,7 @@
               </div>
               <div class="flex items-center gap-2">
                 <i class="fa-solid fa-clock text-amber-500"></i>
-                <span>Mon – Sat: 9:00 AM – 8:00 PM</span>
+                <span>Mon to Sat: 9:00 AM to 8:00 PM</span>
               </div>
             </div>
           </div>
@@ -508,8 +508,8 @@ watchEffect(() => {
   const slug = slugifyKeyword(kw)
   const canonicalUrl = `https://www.hqdesignservices.com/${slug}`
   const cleanKw = kw.replace(/\b(H&Q|H\s*&\s*Q|HANDQ)\s*(Design\s*Services)?\b/gi, 'Studio').replace(/\s+/g, ' ').trim()
-  let pageTitle = `${cleanKw} - Plans & Cost Guide`
-  if (pageTitle.length > 60) pageTitle = `${cleanKw} - Design Guide`
+  let pageTitle = `${cleanKw}: Plans & Cost Guide`
+  if (pageTitle.length > 60) pageTitle = `${cleanKw}: Design Guide`
   if (pageTitle.length > 60) {
     pageTitle = cleanKw.length <= 60
       ? cleanKw

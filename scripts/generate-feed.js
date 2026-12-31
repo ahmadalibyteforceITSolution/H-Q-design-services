@@ -50,7 +50,7 @@ const formatRfc822 = (dateStr) => {
 let xml = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
-  <title>${escapeXml('Architecture & Interior Design Guides - Lahore')}</title>
+  <title>${escapeXml('Architecture & Interior Design Guides in Lahore')}</title>
   <link>${baseUrl}</link>
   <description>${escapeXml("Pakistan's premier architecture & interior design studio in Lahore. Original architectural guides, 3D elevation renders, building bylaws, and floor plans in DHA, Gulberg, & Bahria Town.")}</description>
   <language>en</language>
@@ -95,7 +95,7 @@ feedKeywords.forEach((kw, idx) => {
   const imgUrl = toAbsoluteImg(architectureImages[idx % architectureImages.length])
   
   xml += `  <item>
-    <title>${escapeXml(kw + ' - 2026 Architectural Plan & Cost Matrix')}</title>
+    <title>${escapeXml(kw + ': 2026 Architectural Plan & Cost Matrix')}</title>
     <link>${itemLink}</link>
     <guid isPermaLink="true">${itemLink}</guid>
     <pubDate>${todayRfc}</pubDate>
@@ -124,7 +124,7 @@ console.log(`Successfully generated RSS feed with ${addedFeedUrls.size} unique i
 let pinXml = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
-  <title>${escapeXml('3D Elevations, House Plans & Luxury Interiors - Lahore')}</title>
+  <title>${escapeXml('3D Elevations, House Plans & Luxury Interiors in Lahore')}</title>
   <link>${baseUrl}/interior-design-blog-lahore</link>
   <description>${escapeXml('Daily 3D front elevations, 5 Marla, 10 Marla & 1 Kanal house plans, and luxury interior architecture by H&Q Design Services Lahore (0341-6887454).')}</description>
   <language>en</language>

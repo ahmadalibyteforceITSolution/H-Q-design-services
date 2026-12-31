@@ -17,22 +17,22 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          A standard <strong>10 Marla (35' × 65')</strong> plot in DHA Lahore, Bahria Town, Park View City, or Islamabad offers the ideal 35-foot frontage to create a memorable architectural statement. Below, our PCATP architects present <strong>10 distinct 10 Marla front elevation designs for 2026</strong>—complete with material palettes, lighting strategies, and DHA/LDA setback compliance notes.
+          A standard <strong>10 Marla (35' × 65')</strong> plot in DHA Lahore, Bahria Town, Park View City, or Islamabad offers the ideal 35-foot frontage to create a memorable architectural statement. Below, our PCATP architects present <strong>10 distinct 10 Marla front elevation designs for 2026</strong>, complete with material palettes, lighting strategies, and DHA/LDA setback compliance notes.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Modern Contemporary Twilight (Travertine &amp; Teak)</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/01-modern-contemporary-twilight.jpg" alt="10 Marla Modern Contemporary Twilight Front Elevation Design in DHA Lahore with travertine cladding and teak wood louvers" loading="lazy" decoding="async" />
-          <figcaption>01 — Modern Contemporary 10 Marla facade with cantilevered off-white &amp; charcoal volumes, travertine stone, teak slats, and warm cove LED strips.</figcaption>
+          <figcaption>01: Modern Contemporary 10 Marla facade with cantilevered off-white &amp; charcoal volumes, travertine stone, teak slats, and warm cove LED strips.</figcaption>
         </figure>
         <p>
-          Our most requested DHA Phase 6–8 elevation pairs crisp off-white and charcoal geometric volumes with honed travertine cladding and vertical teak louvers. Concealed warm 3000K LED strips under the cantilevered balcony slab turn the facade into a sculptural landmark after dusk.
+          Our most requested DHA Phase 6 to 8 elevation pairs crisp off-white and charcoal geometric volumes with honed travertine cladding and vertical teak louvers. Concealed warm 3000K LED strips under the cantilevered balcony slab turn the facade into a sculptural landmark after dusk.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Modern Minimalist White &amp; Oak (Daylight)</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/02-modern-minimalist-white-wood.jpg" alt="10 Marla Modern Minimalist White and Wood Front Elevation Design in Pakistan" loading="lazy" decoding="async" />
-          <figcaption>02 — Pure white smooth plaster massing balanced with warm vertical oak slats, matte-black aluminum glazing, and frameless glass terrace railings.</figcaption>
+          <figcaption>02: Pure white smooth plaster massing balanced with warm vertical oak slats, matte-black aluminum glazing, and frameless glass terrace railings.</figcaption>
         </figure>
         <p>
           Designed for homeowners who love clean, timeless proportions and lower exterior heat gain. Pure white weather-shield plaster reflects harsh Lahore summer sun, while natural oak-toned WPC louvers and black thermally broken windows add crisp contrast.
@@ -41,7 +41,7 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Spanish Luxury Villa</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/03-spanish-luxury-villa.jpg" alt="10 Marla Spanish Villa Front Elevation Design with terracotta roof tiles and arches in Pakistan" loading="lazy" decoding="async" />
-          <figcaption>03 — Classic Spanish Colonial Revival 10 Marla villa with textured cream stucco, terracotta barrel roof tiles, arched portico, and wrought-iron balconies.</figcaption>
+          <figcaption>03: Classic Spanish Colonial Revival 10 Marla villa with textured cream stucco, terracotta barrel roof tiles, arched portico, and wrought-iron balconies.</figcaption>
         </figure>
         <p>
           Spanish elevations remain a perennial resale favorite in Bahria Town and DHA Lahore. Authentic clay Khaprail/terracotta tiles, proportioned semicircular arches, carved GRC cornices, and black wrought-iron detailing deliver enduring warmth and curb appeal.
@@ -50,7 +50,7 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">4. Neo-Classical Grand Facade</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/04-neo-classical-grand.jpg" alt="10 Marla Neo-Classical Grand Front Elevation Design in ivory limestone for DHA Lahore and Islamabad" loading="lazy" decoding="async" />
-          <figcaption>04 — Symmetrical Neo-Classical 10 Marla facade in ivory limestone featuring fluted pilasters, tall French windows, Juliet balconies, and architectural uplighting.</figcaption>
+          <figcaption>04: Symmetrical Neo-Classical 10 Marla facade in ivory limestone featuring fluted pilasters, tall French windows, Juliet balconies, and architectural uplighting.</figcaption>
         </figure>
         <p>
           Ideal for families seeking a regal, European estate presence on a 35-foot frontage. Symmetrical fluted pilasters, a double-height arched entryway, stone pediments, and matte-black wrought-iron Juliet balconies create unmistakable prestige.
@@ -59,7 +59,7 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">5. Ultra-Modern Dark Charcoal &amp; Fair-Face Concrete</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/05-ultra-modern-dark-charcoal-concrete.jpg" alt="10 Marla Ultra-Modern Dark Charcoal and Fair-Face Concrete Front Elevation Design in DHA Lahore" loading="lazy" decoding="async" />
-          <figcaption>05 — Bold contemporary 10 Marla facade combining board-formed fair-face concrete, matte dark charcoal cladding, corner glass windows, and amber LED soffits.</figcaption>
+          <figcaption>05: Bold contemporary 10 Marla facade combining board-formed fair-face concrete, matte dark charcoal cladding, corner glass windows, and amber LED soffits.</figcaption>
         </figure>
         <p>
           A bold, minimalist statement for contemporary buyers. Board-formed concrete texture paired with matte charcoal HPL/porcelain cladding and dramatic recessed amber lighting creates a gallery-like architectural profile that ages gracefully with minimal repainting.
@@ -68,16 +68,16 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">6. Modern Mediterranean</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/06-modern-mediterranean.jpg" alt="10 Marla Modern Mediterranean Front Elevation Design with beige limestone and cedar pergola" loading="lazy" decoding="async" />
-          <figcaption>06 — Modern Mediterranean 10 Marla home blending warm beige limestone, sandy stucco, an arched upper loggia, cedar terrace pergola, and bronze glazing.</figcaption>
+          <figcaption>06: Modern Mediterranean 10 Marla home blending warm beige limestone, sandy stucco, an arched upper loggia, cedar terrace pergola, and bronze glazing.</figcaption>
         </figure>
         <p>
-          Bridging the gap between Modern and Spanish architecture, Modern Mediterranean replaces heavy ornamentation with soft sandy limestone, subtle arched upper loggias, and warm cedar wood pergolas—perfect for shaded evening seating.
+          Bridging the gap between Modern and Spanish architecture, Modern Mediterranean replaces heavy ornamentation with soft sandy limestone, subtle arched upper loggias, and warm cedar wood pergolas, perfect for shaded evening seating.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">7. Contemporary Glass &amp; Honed Travertine</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/07-contemporary-glass-travertine.jpg" alt="10 Marla Contemporary Glass Atrium and Travertine Stone Front Elevation Design in DHA Lahore" loading="lazy" decoding="async" />
-          <figcaption>07 — Double-height floor-to-ceiling glass atrium facade framed by large-format honed Italian travertine slabs and floating white concrete louvers.</figcaption>
+          <figcaption>07: Double-height floor-to-ceiling glass atrium facade framed by large-format honed Italian travertine slabs and floating white concrete louvers.</figcaption>
         </figure>
         <p>
           Engineered around a dramatic double-height entrance lobby, this facade floods the interior with natural light. We specify double-glazed Low-E solar-control glass and deep cantilevered canopies to keep interiors cool during peak Pakistani summers.
@@ -86,16 +86,16 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">8. Modern Brick &amp; Timber</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/08-modern-brick-timber.jpg" alt="10 Marla Modern Exposed Brick and Timber Front Elevation Design in Lahore and Islamabad" loading="lazy" decoding="async" />
-          <figcaption>08 — Warm exposed kiln brick masonry contrasted with crisp off-white plaster, matte-black steel I-beam trims, cedar soffits, and grid-framed windows.</figcaption>
+          <figcaption>08: Warm exposed kiln brick masonry contrasted with crisp off-white plaster, matte-black steel I-beam trims, cedar soffits, and grid-framed windows.</figcaption>
         </figure>
         <p>
-          Inspired by contemporary Lahore and Islamabad studio architecture, this design celebrates locally fired exposed brick paired with black steel accents and warm cedar timber screens—offering rich texture and exceptionally low long-term maintenance.
+          Inspired by contemporary Lahore and Islamabad studio architecture, this design celebrates locally fired exposed brick paired with black steel accents and warm cedar timber screens, offering rich texture and exceptionally low long-term maintenance.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">9. White Veined Marble &amp; Brushed Gold Modern</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/09-white-marble-brushed-gold-modern.jpg" alt="10 Marla White Marble and Brushed Gold Modern Luxury Front Elevation Design in DHA Lahore" loading="lazy" decoding="async" />
-          <figcaption>09 — Opulent DHA luxury modern elevation clad in white veined marble and alabaster plaster with brushed champagne-gold trims and CNC screen accents.</figcaption>
+          <figcaption>09: Opulent DHA luxury modern elevation clad in white veined marble and alabaster plaster with brushed champagne-gold trims and CNC screen accents.</figcaption>
         </figure>
         <p>
           Tailored for high-end DHA and Gulberg residential plots, this opulent modern facade pairs large-format white veined marble slabs with subtle PVD brushed-gold vertical inlays, a sculptural entrance canopy, and warm architectural cove lighting.
@@ -104,7 +104,7 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">10. Tropical Modern Biophilic</h2>
         <figure>
           <img src="/images/blog/10-marla-front-elevation/10-tropical-modern-biophilic.jpg" alt="10 Marla Tropical Modern Biophilic Front Elevation Design with terrace planters and sandstone in Pakistan" loading="lazy" decoding="async" />
-          <figcaption>10 — Biophilic 10 Marla residence with warm sandstone cladding, teak wood louvers, breezy shaded balconies, and integrated multi-level green planter boxes.</figcaption>
+          <figcaption>10: Biophilic 10 Marla residence with warm sandstone cladding, teak wood louvers, breezy shaded balconies, and integrated multi-level green planter boxes.</figcaption>
         </figure>
         <p>
           Integrating built-in waterproofed RCC planter boxes on both floors naturally cools the facade microclimate while providing privacy from the street. Warm sandstone, teak wood screens, and cascading greenery create a resort-like daily sanctuary.
@@ -121,10 +121,10 @@ export const editorialBlogs = [
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-200 dark:divide-white/10">
-              <tr><td class="p-3.5 font-semibold">Modern Minimalist / Brick &amp; Timber</td><td class="p-3.5">Weather-shield, exposed brick, WPC louvers</td><td class="p-3.5">1.4M – 2.2M</td></tr>
-              <tr><td class="p-3.5 font-semibold">Modern Contemporary / Tropical</td><td class="p-3.5">Travertine/sandstone cladding, teak slats, LED coves</td><td class="p-3.5">2.2M – 3.5M</td></tr>
-              <tr><td class="p-3.5 font-semibold">Spanish / Modern Mediterranean</td><td class="p-3.5">Clay Khaprail tiles, GRC moldings, wrought iron</td><td class="p-3.5">2.6M – 4.0M</td></tr>
-              <tr><td class="p-3.5 font-semibold">Neo-Classical / Marble &amp; Gold</td><td class="p-3.5">Carved stone/GRC, veined marble, PVD brass trims</td><td class="p-3.5">3.4M – 5.2M+</td></tr>
+              <tr><td class="p-3.5 font-semibold">Modern Minimalist / Brick &amp; Timber</td><td class="p-3.5">Weather-shield, exposed brick, WPC louvers</td><td class="p-3.5">1.4M to 2.2M</td></tr>
+              <tr><td class="p-3.5 font-semibold">Modern Contemporary / Tropical</td><td class="p-3.5">Travertine/sandstone cladding, teak slats, LED coves</td><td class="p-3.5">2.2M to 3.5M</td></tr>
+              <tr><td class="p-3.5 font-semibold">Spanish / Modern Mediterranean</td><td class="p-3.5">Clay Khaprail tiles, GRC moldings, wrought iron</td><td class="p-3.5">2.6M to 4.0M</td></tr>
+              <tr><td class="p-3.5 font-semibold">Neo-Classical / Marble &amp; Gold</td><td class="p-3.5">Carved stone/GRC, veined marble, PVD brass trims</td><td class="p-3.5">3.4M to 5.2M+</td></tr>
             </tbody>
           </table>
         </div>
@@ -160,7 +160,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Grey Structure Cost Breakdown (2026 Market Rates)</h2>
         <p>
-          In 2026, a structural-grade grey structure in Lahore averages <strong>PKR 2,900 to PKR 3,300 per sq. ft.</strong>, bringing the total grey structure budget to <strong>PKR 5.8 Million – PKR 6.9 Million</strong>.
+          In 2026, a structural-grade grey structure in Lahore averages <strong>PKR 2,900 to PKR 3,300 per sq. ft.</strong>, bringing the total grey structure budget to <strong>PKR 5.8 Million to PKR 6.9 Million</strong>.
         </p>
         <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-white/10">
           <table class="w-full text-left text-sm">
@@ -172,13 +172,13 @@ export const editorialBlogs = [
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-200 dark:divide-white/10">
-              <tr><td class="p-3.5 font-semibold">Awal Clay Bricks (A-Class)</td><td class="p-3.5">50,000 – 55,000 Bricks</td><td class="p-3.5">950,000 – 1,050,000</td></tr>
-              <tr><td class="p-3.5 font-semibold">Grade 60 Deformed Steel (Mughal/Amreli)</td><td class="p-3.5">3.5 – 4.0 Metric Tons</td><td class="p-3.5">980,000 – 1,120,000</td></tr>
-              <tr><td class="p-3.5 font-semibold">Portland Cement (Maple Leaf / DG / Bestway)</td><td class="p-3.5">600 – 650 Bags</td><td class="p-3.5">840,000 – 920,000</td></tr>
-              <tr><td class="p-3.5 font-semibold">Ravi &amp; Chenab Sand + Margalla Crush</td><td class="p-3.5">Excavation &amp; Concrete Mix</td><td class="p-3.5">720,000 – 850,000</td></tr>
-              <tr><td class="p-3.5 font-semibold">Plumbing (PPRC/uPVC) &amp; Electrical Conduits</td><td class="p-3.5">Complete Concealed Rough-in</td><td class="p-3.5">480,000 – 560,000</td></tr>
-              <tr><td class="p-3.5 font-semibold">Labor Contract (With Shuttering &amp; Supervision)</td><td class="p-3.5">~2,050 Sq. Ft.</td><td class="p-3.5">1,150,000 – 1,350,000</td></tr>
-              <tr><td class="p-3.5 font-semibold">Termite Proofing, DPC, Gate &amp; Choukat Frames</td><td class="p-3.5">16-Gauge Steel Frames</td><td class="p-3.5">680,000 – 820,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Awal Clay Bricks (A-Class)</td><td class="p-3.5">50,000 to 55,000 Bricks</td><td class="p-3.5">950,000 to 1,050,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Grade 60 Deformed Steel (Mughal/Amreli)</td><td class="p-3.5">3.5 to 4.0 Metric Tons</td><td class="p-3.5">980,000 to 1,120,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Portland Cement (Maple Leaf / DG / Bestway)</td><td class="p-3.5">600 to 650 Bags</td><td class="p-3.5">840,000 to 920,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Ravi &amp; Chenab Sand + Margalla Crush</td><td class="p-3.5">Excavation &amp; Concrete Mix</td><td class="p-3.5">720,000 to 850,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Plumbing (PPRC/uPVC) &amp; Electrical Conduits</td><td class="p-3.5">Complete Concealed Rough-in</td><td class="p-3.5">480,000 to 560,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Labor Contract (With Shuttering &amp; Supervision)</td><td class="p-3.5">~2,050 Sq. Ft.</td><td class="p-3.5">1,150,000 to 1,350,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Termite Proofing, DPC, Gate &amp; Choukat Frames</td><td class="p-3.5">16-Gauge Steel Frames</td><td class="p-3.5">680,000 to 820,000</td></tr>
             </tbody>
           </table>
         </div>
@@ -188,13 +188,13 @@ export const editorialBlogs = [
           Finishing is where budgets diverge most significantly depending on tile origin, woodwork veneers, aluminum glazing, and sanitary fittings:
         </p>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>A-Category Standard Turnkey (PKR 5,500 – 6,400 / sq. ft.):</strong> Local Master/Time Ceramics porcelain tiles, ash-wood/UV-sheet kitchen cabinets, Porta/Faisal sanitary ware, Pakistan Cables wiring, and 1.6mm aluminum windows. Total turnkey budget: <strong>PKR 11.3M – 13.2M</strong>.</li>
-          <li><strong>A+ Designer Luxury Turnkey (PKR 7,200 – 8,800 / sq. ft.):</strong> Large-format Spanish/Italian porcelain slabs, Grohe/Hansgrohe concealed diverters, solid ash/walnut doors, double-glazed thermal aluminum windows, and designer false ceilings with cove lighting. Total budget: <strong>PKR 14.8M – 18.0M</strong>.</li>
+          <li><strong>A-Category Standard Turnkey (PKR 5,500 to 6,400 / sq. ft.):</strong> Local Master/Time Ceramics porcelain tiles, ash-wood/UV-sheet kitchen cabinets, Porta/Faisal sanitary ware, Pakistan Cables wiring, and 1.6mm aluminum windows. Total turnkey budget: <strong>PKR 11.3M to 13.2M</strong>.</li>
+          <li><strong>A+ Designer Luxury Turnkey (PKR 7,200 to 8,800 / sq. ft.):</strong> Large-format Spanish/Italian porcelain slabs, Grohe/Hansgrohe concealed diverters, solid ash/walnut doors, double-glazed thermal aluminum windows, and designer false ceilings with cove lighting. Total budget: <strong>PKR 14.8M to 18.0M</strong>.</li>
         </ul>
 
-        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">4. Architect Tips to Save 10–15% Without Cutting Quality</h2>
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">4. Architect Tips to Save 10 to 15% Without Cutting Quality</h2>
         <p>
-          Never compromise on foundation steel, cement ratio, or concealed plumbing pipes—repairs inside walls cost 5× more later. Instead, optimize your architectural floor plan to eliminate wasted corridor space, align wet areas (bathrooms and kitchens) vertically across ground and first floors to cut plumbing runs, and finalize your 3D elevation before brickwork begins to avoid demolition rework.
+          Never compromise on foundation steel, cement ratio, or concealed plumbing pipes, since repairs inside walls cost 5× more later. Instead, optimize your architectural floor plan to eliminate wasted corridor space, align wet areas (bathrooms and kitchens) vertically across ground and first floors to cut plumbing runs, and finalize your 3D elevation before brickwork begins to avoid demolition rework.
         </p>
       </div>
     `
@@ -281,12 +281,12 @@ export const editorialBlogs = [
         <ul class="list-disc pl-6 space-y-2">
           <li><strong>Front Hospitality Zone:</strong> Car porch (fits 2 sedans side-by-side or 1 large SUV + 1 sedan), entrance foyer with powder room, and a formal drawing/dining room with sliding glass partitions so it can open into the main lounge for family gatherings.</li>
           <li><strong>Central Family Core:</strong> A spacious TV lounge anchored around a double-height atrium or courtyard lightwell, paired with a show kitchen (island counter) and an adjacent enclosed grease/dirty kitchen opening directly into the 5-ft side alley.</li>
-          <li><strong>Rear Private Zone:</strong> Two quiet bedrooms at the back—ideally a 14' × 16' master suite and a 12' × 14' guest/parents' bedroom—both opening onto the rear 7-ft landscaped lawn for natural light and airflow.</li>
+          <li><strong>Rear Private Zone:</strong> Two quiet bedrooms at the back, ideally a 14' × 16' master suite and a 12' × 14' guest/parents' bedroom, both opening onto the rear 7-ft landscaped lawn for natural light and airflow.</li>
         </ul>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. First Floor &amp; Optional Double-Unit Flexibility</h2>
         <p>
-          Many Lahore homeowners want the option to live as a single family today while preserving the ability to rent the upper portion in the future. Placing the main staircase inside the front entrance lobby—with a solid architectural door separating the ground-floor lounge—lets you convert between single-family and dual-unit living without structural changes.
+          Many Lahore homeowners want the option to live as a single family today while preserving the ability to rent the upper portion in the future. Placing the main staircase inside the front entrance lobby, with a solid architectural door separating the ground-floor lounge, lets you convert between single-family and dual-unit living without structural changes.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Ventilation &amp; Orientation for Lahore's Climate</h2>
@@ -310,7 +310,7 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          Designing a 1 Kanal (50' × 90', 4,500 sq. ft.) residence is as much about architectural identity as it is about spatial comfort. In DHA Phase 6–8, Bahria Town, and Islamabad sectors, three facade philosophies dominate the luxury market: Modern Contemporary, Spanish Mediterranean, and Neo-Classical.
+          Designing a 1 Kanal (50' × 90', 4,500 sq. ft.) residence is as much about architectural identity as it is about spatial comfort. In DHA Phase 6 to 8, Bahria Town, and Islamabad sectors, three facade philosophies dominate the luxury market: Modern Contemporary, Spanish Mediterranean, and Neo-Classical.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Modern Contemporary Elevation</h2>
@@ -320,7 +320,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Spanish &amp; Mediterranean Villa Style</h2>
         <p>
-          Characterized by clay terracotta roof tiles, arched colonnades, wrought-iron balcony railings, textured stucco plaster, and warm beige travertine moldings. Spanish villas retain strong traditional appeal in Pakistan and age gracefully, though custom mouldings and imported roof tiles add roughly 8–12% to facade finishing costs.
+          Characterized by clay terracotta roof tiles, arched colonnades, wrought-iron balcony railings, textured stucco plaster, and warm beige travertine moldings. Spanish villas retain strong traditional appeal in Pakistan and age gracefully, though custom mouldings and imported roof tiles add roughly 8 to 12% to facade finishing costs.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Neo-Classical Architectural Facades</h2>
@@ -349,7 +349,7 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          In Pakistani homes, the kitchen is the hardest-working room in the house—handling heavy daily spice cooking, high humidity, and constant traffic. Designing a kitchen that looks like an Italian showroom while surviving real-world cooking requires smart zoning and moisture-resistant materials.
+          In Pakistani homes, the kitchen is the hardest-working room in the house, handling heavy daily spice cooking, high humidity, and constant traffic. Designing a kitchen that looks like an Italian showroom while surviving real-world cooking requires smart zoning and moisture-resistant materials.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. The Dual-Kitchen Strategy (Show Kitchen + Dirty Kitchen)</h2>
@@ -362,7 +362,7 @@ export const editorialBlogs = [
           <li><strong>Carcass (Inner Box):</strong> Always specify moisture-resistant laminated MDF or marine-grade plywood (especially under the sink module) rather than raw chipboard, which swells upon water contact.</li>
           <li><strong>High-Gloss Acrylic &amp; Super-Matte PET:</strong> Seamless, easy to wipe clean, and ideal for contemporary handle-less (Gola profile) kitchens.</li>
           <li><strong>Ash Wood Veneer &amp; Shaker Solid Wood:</strong> Timeless warmth for transitional and Spanish interiors; finish with matte polyurethane (PU) lacquer to resist grease and yellowing.</li>
-          <li><strong>Hardware:</strong> Invest in soft-close concealed hinges and full-extension tandem drawer channels (Blum, Hettich, or Hafele)—cheap hardware fails within 18 months.</li>
+          <li><strong>Hardware:</strong> Invest in soft-close concealed hinges and full-extension tandem drawer channels (Blum, Hettich, or Hafele), as cheap hardware fails within 18 months.</li>
         </ul>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Countertops: Quartz vs. Natural Granite</h2>
@@ -386,7 +386,7 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          A house's structural lifespan is decided during the first 4–6 months of grey structure construction. Once plaster and paint cover the walls, hidden shortcuts in steel reinforcement, damp-proofing, or concrete curing turn into cracks, seepage, and expensive repairs.
+          A house's structural lifespan is decided during the first 4 to 6 months of grey structure construction. Once plaster and paint cover the walls, hidden shortcuts in steel reinforcement, damp-proofing, or concrete curing turn into cracks, seepage, and expensive repairs.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Excavation, Compaction &amp; Anti-Termite Barrier</h2>
@@ -396,7 +396,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Dual Damp-Proof Course (DPC) Against Rising Damp</h2>
         <p>
-          Salinity and groundwater seepage destroy ground-floor paint and woodwork across Lahore. Apply a 1.5-inch rich concrete (1:2:4) DPC layer with waterproofing admixture, followed by two coats of hot bitumen and a heavy-gauge polythene sheet at plinth level—and repeat a vertical bitumen coat on foundation walls touching soil.
+          Salinity and groundwater seepage destroy ground-floor paint and woodwork across Lahore. Apply a 1.5-inch rich concrete (1:2:4) DPC layer with waterproofing admixture, followed by two coats of hot bitumen and a heavy-gauge polythene sheet at plinth level, and repeat a vertical bitumen coat on foundation walls touching soil.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Steel Binding &amp; Slab Casting Supervision</h2>
@@ -404,7 +404,7 @@ export const editorialBlogs = [
           <li>Verify Grade 60 deformed steel bar diameters, spacing, and crank/extra top bars against the structural engineer's drawing before pouring.</li>
           <li>Place 3/4-inch concrete spacer blocks under slab steel so rebar never sits exposed on the shuttering.</li>
           <li>Use a mechanical needle vibrator during every column, beam, and slab pour to eliminate honeycombing air pockets.</li>
-          <li>Pond the roof slab with water for a full 10–14 days of curing so concrete achieves its designed 3,500–4,000 PSI compressive strength.</li>
+          <li>Pond the roof slab with water for a full 10 to 14 days of curing so concrete achieves its designed 3,500 to 4,000 PSI compressive strength.</li>
         </ul>
       </div>
     `
@@ -433,7 +433,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Facade Engineering: Double-Glazed Curtain Walls</h2>
         <p>
-          Full-height glass facades give commercial plazas a modern corporate presence, but single-pane glass turns offices into greenhouses during Lahore summers. Specify thermally broken aluminum mullions with double-glazed Low-E reflective glass (6mm + 12mm argon air gap + 6mm) paired with ACP or HPL cladding to reduce HVAC tonnage by 25–35%.
+          Full-height glass facades give commercial plazas a modern corporate presence, but single-pane glass turns offices into greenhouses during Lahore summers. Specify thermally broken aluminum mullions with double-glazed Low-E reflective glass (6mm + 12mm argon air gap + 6mm) paired with ACP or HPL cladding to reduce HVAC tonnage by 25 to 35%.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Fire Safety, HVAC &amp; Acoustic Planning</h2>
@@ -457,7 +457,7 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          Most homeowners struggle to interpret 2D AutoCAD lines, ceiling heights, and spatial proportions on paper. When construction starts without photorealistic 3D interior and exterior renders, owners frequently request wall demolitions, ceiling redesigns, or tile replacements mid-build—blowing up both schedule and budget.
+          Most homeowners struggle to interpret 2D AutoCAD lines, ceiling heights, and spatial proportions on paper. When construction starts without photorealistic 3D interior and exterior renders, owners frequently request wall demolitions, ceiling redesigns, or tile replacements mid-build, blowing up both schedule and budget.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Testing Real Materials &amp; Natural Sunlight</h2>
@@ -496,7 +496,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Layered Lighting Instead of Harsh Overhead Bulbs</h2>
         <p>
-          Replace bright 6500K cool-white tube lights with three controllable warm-white (2700K–3000K) lighting layers: recessed anti-glare perimeter downlights, concealed curtain pelmet &amp; bed-head cove LEDs, and bedside pendant or wall-mounted reading sconces with dual-way switches reachable from bed.
+          Replace bright 6500K cool-white tube lights with three controllable warm-white (2700K to 3000K) lighting layers: recessed anti-glare perimeter downlights, concealed curtain pelmet &amp; bed-head cove LEDs, and bedside pendant or wall-mounted reading sconces with dual-way switches reachable from bed.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Walk-In Closet &amp; Glass Wardrobe Integration</h2>
@@ -521,11 +521,11 @@ export const editorialBlogs = [
     readTime: '7 min read',
     image: '/images/blog/house-renovation-remodeling.webp',
     keyword: 'House Renovation Services Lahore',
-    excerpt: 'How to modernize 15-to-30-year-old homes in Model Town, Gulberg, and DHA Phases 1-4—structural assessment, plumbing upgrades, and front elevation makeovers.',
+    excerpt: 'How to modernize 15 to 30-year-old homes in Model Town, Gulberg, and DHA Phases 1 to 4 with structural checks, plumbing upgrades, and elevation makeovers.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          Many older homes in Model Town, Gulberg, Johar Town, and DHA Phases 1–4 sit on prime, irreplaceable plots with solid brickwork, yet suffer from outdated dark interiors, leaking galvanized (GI) pipes, and dated facades. A well-engineered renovation can transform a 25-year-old residence for 40–55% of the cost of rebuilding from scratch.
+          Many older homes in Model Town, Gulberg, Johar Town, and DHA Phases 1 to 4 sit on prime, irreplaceable plots with solid brickwork, yet suffer from outdated dark interiors, leaking galvanized (GI) pipes, and dated facades. A well-engineered renovation can transform a 25-year-old residence for 40 to 55% of the cost of rebuilding from scratch.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Mandatory Pre-Renovation Structural Audit</h2>
@@ -565,8 +565,8 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. The Gold-Standard 5-Layer Insulated Roof Assembly</h2>
         <ol class="list-decimal pl-6 space-y-2">
           <li><strong>RCC Roof Slab:</strong> Properly cured and cleaned concrete deck.</li>
-          <li><strong>Waterproofing Layer:</strong> Hot-applied bitumen coat + 3mm–4mm torch-on bituminous membrane (or crystalline waterproofing slurry) turned 6 inches up the parapet walls.</li>
-          <li><strong>Thermal Insulation:</strong> 1.5-inch to 2-inch high-density XPS (Extruded Polystyrene, 32–36 kg/m³) tongue-and-groove boards laid tightly with zero gaps.</li>
+          <li><strong>Waterproofing Layer:</strong> Hot-applied bitumen coat + 3mm to 4mm torch-on bituminous membrane (or crystalline waterproofing slurry) turned 6 inches up the parapet walls.</li>
+          <li><strong>Thermal Insulation:</strong> 1.5-inch to 2-inch high-density XPS (Extruded Polystyrene, 32 to 36 kg/m³) tongue-and-groove boards laid tightly with zero gaps.</li>
           <li><strong>Protective Polythene &amp; Screed Slope:</strong> Vapor barrier sheet followed by a sloped mud/screed bed directing monsoon rainwater toward roof drains.</li>
           <li><strong>Top Wearing Course:</strong> Light-colored clay roof tiles or high-SRI heat-reflective ceramic terrace tiles grouted with waterproof polymer grout.</li>
         </ol>
@@ -588,7 +588,7 @@ export const editorialBlogs = [
     readTime: '7 min read',
     image: '/images/portfolio/KHATABII.webp',
     keyword: 'Bahria Town Lahore Construction Bylaws',
-    excerpt: 'Key architectural rules for building in Bahria Town Lahore Sectors A–F: drawing approvals, elevation aesthetics, setback margins, and utility connection steps.',
+    excerpt: 'Key architectural rules for building in Bahria Town Lahore Sectors A to F, including drawing approvals, elevation rules, setbacks, and utility connections.',
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
@@ -686,7 +686,7 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          Many first-time homebuilders in Pakistan hesitate to pay an architectural design fee—which typically represents just 2% to 4% of the total construction budget—and hand the project directly to a local contractor with a rough sketch. In almost every case, that shortcut ends up costing significantly more.
+          Many first-time homebuilders in Pakistan hesitate to pay an architectural design fee (which typically represents just 2% to 4% of the total construction budget) and hand the project directly to a local contractor with a rough sketch. In almost every case, that shortcut ends up costing significantly more.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Complete Working Drawings Eliminate Contractor Ambiguity</h2>
@@ -701,7 +701,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. Independent Site Supervision Protects Your Investment</h2>
         <p>
-          During critical milestones—foundation steel, slab casting, waterproofing, and finishing—periodic architect site visits ensure materials and workmanship strictly match the approved specifications rather than contractor convenience.
+          During critical milestones like foundation steel, slab casting, waterproofing, and finishing, periodic architect site visits ensure materials and workmanship strictly match the approved specifications rather than contractor convenience.
         </p>
       </div>
     `
@@ -725,26 +725,26 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. 10 Marla Grey Structure Cost (2026)</h2>
         <p>
-          At 2026 Lahore rates of <strong>PKR 3,000 – PKR 3,400 per sq. ft.</strong>, a structural-grade 10 Marla grey structure totals <strong>PKR 10.2 Million – PKR 11.8 Million</strong>:
+          At 2026 Lahore rates of <strong>PKR 3,000 to PKR 3,400 per sq. ft.</strong>, a structural-grade 10 Marla grey structure totals <strong>PKR 10.2 Million to PKR 11.8 Million</strong>:
         </p>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>Awal Clay Bricks (~85,000–92,000 bricks):</strong> PKR 1.65M – 1.85M</li>
-          <li><strong>Grade 60 Steel (~6.5–7.2 Metric Tons):</strong> PKR 1.80M – 2.05M</li>
-          <li><strong>Cement (~1,050–1,150 Bags):</strong> PKR 1.45M – 1.65M</li>
-          <li><strong>Sand, Margalla Crush &amp; Backfilling:</strong> PKR 1.25M – 1.45M</li>
-          <li><strong>Concealed Plumbing, Electrical Conduits &amp; Termite Proofing:</strong> PKR 1.10M – 1.35M</li>
-          <li><strong>Labor, Shuttering &amp; Site Supervision:</strong> PKR 2.10M – 2.45M</li>
+          <li><strong>Awal Clay Bricks (~85,000 to 92,000 bricks):</strong> PKR 1.65M to 1.85M</li>
+          <li><strong>Grade 60 Steel (~6.5 to 7.2 Metric Tons):</strong> PKR 1.80M to 2.05M</li>
+          <li><strong>Cement (~1,050 to 1,150 Bags):</strong> PKR 1.45M to 1.65M</li>
+          <li><strong>Sand, Margalla Crush &amp; Backfilling:</strong> PKR 1.25M to 1.45M</li>
+          <li><strong>Concealed Plumbing, Electrical Conduits &amp; Termite Proofing:</strong> PKR 1.10M to 1.35M</li>
+          <li><strong>Labor, Shuttering &amp; Site Supervision:</strong> PKR 2.10M to 2.45M</li>
         </ul>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Turnkey Finishing Packages (Standard vs. A+ Luxury)</h2>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>A-Category Turnkey (PKR 5,800 – 6,600 / sq. ft.):</strong> PKR 19.5M – 22.8M total (porcelain tiles, UV/acrylic kitchens, Master/Porta fittings, 1.6mm aluminum windows).</li>
-          <li><strong>A+ Designer Luxury Turnkey (PKR 7,500 – 9,200 / sq. ft.):</strong> PKR 25.5M – 31.5M total (Italian/Spanish large-format slabs, Grohe concealed diverters, solid ash woodwork, double-glazed thermal aluminum, smart lighting).</li>
+          <li><strong>A-Category Turnkey (PKR 5,800 to 6,600 / sq. ft.):</strong> PKR 19.5M to 22.8M total (porcelain tiles, UV/acrylic kitchens, Master/Porta fittings, 1.6mm aluminum windows).</li>
+          <li><strong>A+ Designer Luxury Turnkey (PKR 7,500 to 9,200 / sq. ft.):</strong> PKR 25.5M to 31.5M total (Italian/Spanish large-format slabs, Grohe concealed diverters, solid ash woodwork, double-glazed thermal aluminum, smart lighting).</li>
         </ul>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">3. How to Control Budget Overruns</h2>
         <p>
-          Lock in your complete 2D working drawings, 4K 3D elevation, and itemized BOQ before breaking ground. Clients who finalize tile, kitchen, and sanitary schedules upfront typically save 12–18% compared to ad-hoc site purchases.
+          Lock in your complete 2D working drawings, 4K 3D elevation, and itemized BOQ before breaking ground. Clients who finalize tile, kitchen, and sanitary schedules upfront typically save 12 to 18% compared to ad-hoc site purchases.
         </p>
       </div>
     `
@@ -768,15 +768,15 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Grey Structure vs. Turnkey Budget Summary (2026)</h2>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>Grey Structure (Without Basement):</strong> PKR 17.5M – 20.5M (approx. PKR 3,200 – 3,600 / sq. ft. including soil test, Grade 60 steel, and RCC slab insulation).</li>
-          <li><strong>Optional Full/Half Basement Add-On:</strong> Add PKR 6.5M – 11.5M depending on retaining wall depth, crystalline waterproofing, and dewatering requirements.</li>
-          <li><strong>A-Category Turnkey Finishing:</strong> PKR 33M – 39M total.</li>
-          <li><strong>A+ Bespoke Luxury Villa Turnkey:</strong> PKR 44M – 58M+ total (imported stone cladding, home automation, double-height foyers, designer wardrobes, and landscaped lawns).</li>
+          <li><strong>Grey Structure (Without Basement):</strong> PKR 17.5M to 20.5M (approx. PKR 3,200 to 3,600 / sq. ft. including soil test, Grade 60 steel, and RCC slab insulation).</li>
+          <li><strong>Optional Full/Half Basement Add-On:</strong> Add PKR 6.5M to 11.5M depending on retaining wall depth, crystalline waterproofing, and dewatering requirements.</li>
+          <li><strong>A-Category Turnkey Finishing:</strong> PKR 33M to 39M total.</li>
+          <li><strong>A+ Bespoke Luxury Villa Turnkey:</strong> PKR 44M to 58M+ total (imported stone cladding, home automation, double-height foyers, designer wardrobes, and landscaped lawns).</li>
         </ul>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Structural &amp; MEP Priorities on 1 Kanal Plots</h2>
         <p>
-          Large cantilevered elevations and double-height lobbies demand PEC-certified structural engineering, proper thermal roof insulation, and zoned inverter HVAC ducting planned during the grey structure stage—not after plastering.
+          Large cantilevered elevations and double-height lobbies demand PEC-certified structural engineering, proper thermal roof insulation, and zoned inverter HVAC ducting planned during the grey structure stage rather than after plastering.
         </p>
       </div>
     `
@@ -832,9 +832,9 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Most Requested 2026 Elevation Styles</h2>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>Modern Contemporary Box:</strong> Floating RCC slabs, matte charcoal aluminum windows, fluted travertine stone, and warm WPC wood-grain louvers—ideal for 5 Marla and 10 Marla plots.</li>
-          <li><strong>Modern Spanish / Mediterranean:</strong> Warm sand-toned stucco, terracotta roof accents, subtle arches, and black wrought-iron balconies—evergreen in DHA and Bahria Town.</li>
-          <li><strong>Neo-Classical Symmetry:</strong> Balanced columns, clean GRC mouldings, and grand double-height entrances—best suited for 1 Kanal and 2 Kanal villas.</li>
+          <li><strong>Modern Contemporary Box:</strong> Floating RCC slabs, matte charcoal aluminum windows, fluted travertine stone, and warm WPC wood-grain louvers, ideal for 5 Marla and 10 Marla plots.</li>
+          <li><strong>Modern Spanish / Mediterranean:</strong> Warm sand-toned stucco, terracotta roof accents, subtle arches, and black wrought-iron balconies, evergreen in DHA and Bahria Town.</li>
+          <li><strong>Neo-Classical Symmetry:</strong> Balanced columns, clean GRC mouldings, and grand double-height entrances, best suited for 1 Kanal and 2 Kanal villas.</li>
         </ul>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Climate-Proof Facade Materials for Pakistan</h2>
@@ -858,7 +858,7 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          Choosing between a <strong>Grey Structure + Labor Contract</strong> and a <strong>Full Turnkey Contract</strong> is one of the biggest decisions when building in Lahore. Both models work well—depending on how much time and technical experience you have to supervise vendors daily.
+          Choosing between a <strong>Grey Structure + Labor Contract</strong> and a <strong>Full Turnkey Contract</strong> is one of the biggest decisions when building in Lahore. Both models work well depending on how much time and technical experience you have to supervise vendors daily.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Grey Structure Contract (Best for Hands-On Owners)</h2>
@@ -868,7 +868,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Full Turnkey Contract (Best for Busy Professionals &amp; Overseas Clients)</h2>
         <p>
-          One architecture and construction firm handles design, approvals, materials, labor, and interior finishing under a fixed material specification sheet. When backed by a clear BOQ and brand schedule (e.g., Mughal Steel, Pakistan Cables, Grohe, Master Tiles), turnkey execution delivers faster timelines (10–14 months) and single-point accountability.
+          One architecture and construction firm handles design, approvals, materials, labor, and interior finishing under a fixed material specification sheet. When backed by a clear BOQ and brand schedule (e.g., Mughal Steel, Pakistan Cables, Grohe, Master Tiles), turnkey execution delivers faster timelines (10 to 14 months) and single-point accountability.
         </p>
       </div>
     `
@@ -887,7 +887,7 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          If your plot falls under the Lahore Development Authority (LDA)—including Johar Town, Model Town Extension, Sabzazar, Gulberg, or LDA-approved private housing societies—obtaining an official building plan sanction before excavation is legally mandatory.
+          If your plot falls under the Lahore Development Authority (LDA), including Johar Town, Model Town Extension, Sabzazar, Gulberg, or LDA-approved private housing societies, obtaining an official building plan sanction before excavation is legally mandatory.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Key LDA Residential Bylaws to Follow</h2>
@@ -932,11 +932,11 @@ export const editorialBlogs = [
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-200 dark:divide-white/10">
-              <tr><td class="p-3.5 font-semibold">Portland Cement (50 kg Bag)</td><td class="p-3.5">Maple Leaf, DG, Bestway, Lucky</td><td class="p-3.5">1,350 – 1,480 / bag</td></tr>
-              <tr><td class="p-3.5 font-semibold">Grade 60 Steel / Saria (Per Ton)</td><td class="p-3.5">Mughal, Amreli, Ittehad, Kamran</td><td class="p-3.5">255,000 – 285,000 / ton</td></tr>
-              <tr><td class="p-3.5 font-semibold">Awal A-Class Clay Bricks</td><td class="p-3.5">Kiln-fired A-Grade (Per 1,000)</td><td class="p-3.5">18,500 – 21,000 / 1,000</td></tr>
-              <tr><td class="p-3.5 font-semibold">Margalla / Sargodha Crush</td><td class="p-3.5">3/4" Structural Concrete Aggregate</td><td class="p-3.5">145 – 175 / cu. ft.</td></tr>
-              <tr><td class="p-3.5 font-semibold">Chenab &amp; Ravi Sand</td><td class="p-3.5">Plaster &amp; Masonry Grade</td><td class="p-3.5">65 – 115 / cu. ft.</td></tr>
+              <tr><td class="p-3.5 font-semibold">Portland Cement (50 kg Bag)</td><td class="p-3.5">Maple Leaf, DG, Bestway, Lucky</td><td class="p-3.5">1,350 to 1,480 / bag</td></tr>
+              <tr><td class="p-3.5 font-semibold">Grade 60 Steel / Saria (Per Ton)</td><td class="p-3.5">Mughal, Amreli, Ittehad, Kamran</td><td class="p-3.5">255,000 to 285,000 / ton</td></tr>
+              <tr><td class="p-3.5 font-semibold">Awal A-Class Clay Bricks</td><td class="p-3.5">Kiln-fired A-Grade (Per 1,000)</td><td class="p-3.5">18,500 to 21,000 / 1,000</td></tr>
+              <tr><td class="p-3.5 font-semibold">Margalla / Sargodha Crush</td><td class="p-3.5">3/4" Structural Concrete Aggregate</td><td class="p-3.5">145 to 175 / cu. ft.</td></tr>
+              <tr><td class="p-3.5 font-semibold">Chenab &amp; Ravi Sand</td><td class="p-3.5">Plaster &amp; Masonry Grade</td><td class="p-3.5">65 to 115 / cu. ft.</td></tr>
             </tbody>
           </table>
         </div>
@@ -967,10 +967,10 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Standard Residential Plot Dimensions in Lahore &amp; Islamabad</h2>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>5 Marla (225 sq. ft. / Marla):</strong> 1,125 sq. ft. — standard <strong>25' × 45'</strong> in DHA Lahore, Bahria Town, and LDA societies.</li>
-          <li><strong>10 Marla (225 sq. ft. / Marla):</strong> 2,250–2,275 sq. ft. — standard <strong>35' × 65'</strong> (see our <a href="/10-marla-modern-house-floor-plan-design-guide" class="underline font-semibold">10 Marla Floor Plan Guide</a>).</li>
-          <li><strong>1 Kanal (20 Marlas):</strong> 4,500 sq. ft. — standard <strong>50' × 90'</strong> in DHA, Bahria Town, and CDA Islamabad (see <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Building Bylaws</a>).</li>
-          <li><strong>2 Kanal (40 Marlas):</strong> 9,000 sq. ft. — standard <strong>75' × 120'</strong> luxury estate plots.</li>
+          <li><strong>5 Marla (225 sq. ft. / Marla):</strong> 1,125 sq. ft. (standard <strong>25' × 45'</strong> in DHA Lahore, Bahria Town, and LDA societies).</li>
+          <li><strong>10 Marla (225 sq. ft. / Marla):</strong> 2,250 to 2,275 sq. ft. (standard <strong>35' × 65'</strong>; see our <a href="/10-marla-modern-house-floor-plan-design-guide" class="underline font-semibold">10 Marla Floor Plan Guide</a>).</li>
+          <li><strong>1 Kanal (20 Marlas):</strong> 4,500 sq. ft. (standard <strong>50' × 90'</strong> in DHA, Bahria Town, and CDA Islamabad; see <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Building Bylaws</a>).</li>
+          <li><strong>2 Kanal (40 Marlas):</strong> 9,000 sq. ft. (standard <strong>75' × 120'</strong> luxury estate plots).</li>
         </ul>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Convert Marla, Kanal &amp; Sq. Ft. Instantly</h2>
@@ -1025,7 +1025,7 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          Searching for the <strong>top 10 architects, interior designers, or turnkey construction companies in Lahore and Pakistan</strong> can feel overwhelming—hundreds of studios advertise 3D renders online, yet only a fraction hold active PCATP/PEC credentials and deliver buildable working drawings on budget.
+          Searching for the <strong>top 10 architects, interior designers, or turnkey construction companies in Lahore and Pakistan</strong> can feel overwhelming. Hundreds of studios advertise 3D renders online, yet only a fraction hold active PCATP/PEC credentials and deliver buildable working drawings on budget.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. What Separates the Top 10 Architecture Firms in Lahore</h2>
@@ -1105,7 +1105,7 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Design-Only vs. Turnkey Interior Pricing</h2>
         <ul class="list-disc pl-6 space-y-2">
           <li><strong>3D Interior Design &amp; Working Drawings:</strong> Typically priced between <strong>PKR 75 to PKR 250 per sq ft</strong> (or fixed per-room packages for drawing rooms, kitchens, TV lounges, and master suites).</li>
-          <li><strong>Turnkey Interior Execution:</strong> Includes false ceilings, wall paneling, Italian/porcelain tiles, custom cabinetry, lighting fixtures, and bespoke furniture—typically ranging from <strong>PKR 2,800 to PKR 6,500+ per sq ft</strong> depending on finish grade.</li>
+          <li><strong>Turnkey Interior Execution:</strong> Includes false ceilings, wall paneling, Italian/porcelain tiles, custom cabinetry, lighting fixtures, and bespoke furniture, typically ranging from <strong>PKR 2,800 to PKR 6,500+ per sq ft</strong> depending on finish grade.</li>
           <li><strong>Supervision &amp; Procurement Fee:</strong> When homeowners purchase materials directly, studios often charge <strong>10% to 15%</strong> for vendor coordination, site quality checks, and styling.</li>
         </ul>
 
@@ -1144,8 +1144,8 @@ export const editorialBlogs = [
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Five Non-Negotiable Checks Before Signing</h2>
         <ol class="list-decimal pl-6 space-y-2">
           <li><strong>Verify PCATP &amp; PEC Registration:</strong> Only PCATP-registered architects and PEC structural engineers can legally sign submission drawings for <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-semibold">DHA Lahore</a>, <a href="/lda-lahore-house-map-approval-guide-2026" class="underline font-semibold">LDA</a>, and Bahria Town.</li>
-          <li><strong>Inspect Built Projects—Not Just Renders:</strong> Ask to see completed exterior elevations and interior handover photos alongside original 3D visualizations.</li>
-          <li><strong>Review a Sample Working Drawing Set:</strong> Confirm they deliver detailed structural, electrical, plumbing, and door/window schedules—not just basic concept floor plans.</li>
+          <li><strong>Inspect Built Projects, Not Just Renders:</strong> Ask to see completed exterior elevations and interior handover photos alongside original 3D visualizations.</li>
+          <li><strong>Review a Sample Working Drawing Set:</strong> Confirm they deliver detailed structural, electrical, plumbing, and door/window schedules rather than basic concept floor plans.</li>
           <li><strong>Clarify Revision Policy &amp; Timeline:</strong> Agree upfront on delivery schedules for 2D plans, 3D elevation options, and working drawings.</li>
           <li><strong>Check Independent Client Reviews:</strong> Look for verified Google reviews mentioning communication, bylaw compliance, and post-handover support.</li>
         </ol>
@@ -1205,7 +1205,7 @@ export const editorialBlogs = [
     content: `
       <div class="space-y-6 leading-relaxed">
         <p class="text-base sm:text-lg font-medium text-slate-900 dark:text-white">
-          In Pakistani homes, the TV lounge is the heart of daily family life—making the <strong>media wall design</strong> the focal point of your interior. Here are the top 2026 media wall and modern home decor trends our Lahore interior designers specify for 5 Marla, 10 Marla, and 1 Kanal residences.
+          In Pakistani homes, the TV lounge is the heart of daily family life, making the <strong>media wall design</strong> the focal point of your interior. Here are the top 2026 media wall and modern home decor trends our Lahore interior designers specify for 5 Marla, 10 Marla, and 1 Kanal residences.
         </p>
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">1. Top 4 Media Wall Styles in Pakistan (2026)</h2>
@@ -1218,7 +1218,7 @@ export const editorialBlogs = [
 
         <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">2. Practical Engineering Details That Matter</h2>
         <p>
-          Always pre-plan concealed PVC conduits inside the wall for HDMI/power cables, reinforce gypsum partitions with plywood backing for 65–85 inch TVs, and maintain a comfortable 40–44 inch eye-level mounting height. Browse more ideas in our <a href="/residential-interior-design-lahore-guide" class="underline font-semibold">Residential Interior Design Guide</a>, view our <a href="/design-services-portfolio" class="underline font-semibold">3D Portfolio</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom 3D media wall design</a>.
+          Always pre-plan concealed PVC conduits inside the wall for HDMI/power cables, reinforce gypsum partitions with plywood backing for 65 to 85 inch TVs, and maintain a comfortable 40 to 44 inch eye-level mounting height. Browse more ideas in our <a href="/residential-interior-design-lahore-guide" class="underline font-semibold">Residential Interior Design Guide</a>, view our <a href="/design-services-portfolio" class="underline font-semibold">3D Portfolio</a>, or <a href="/contact" class="underline font-bold text-[#9C7A4C]">request a custom 3D media wall design</a>.
         </p>
       </div>
     `

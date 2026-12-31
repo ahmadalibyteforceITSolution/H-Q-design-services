@@ -18,7 +18,7 @@ const staticAuthorityLinksHtml = highAuthorityContentBacklinks.map(item => `
 export const staticPagesDetailed = [
   {
     route: 'privacy-policy',
-    title: 'Privacy Policy - Data Protection & AdSense Disclosure',
+    title: 'Privacy Policy: Data Protection & AdSense Disclosure',
     desc: 'Learn how H&Q Design Services collects, uses, and protects visitor data, including Google AdSense, DoubleClick cookies, analytics, and user rights.',
     body: `
       <div class="py-12 max-w-4xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -36,7 +36,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'terms-of-service',
-    title: 'Terms of Service - Architectural Drawings & Estimates',
+    title: 'Terms of Service: Architectural Drawings & Estimates',
     desc: 'Terms and conditions governing architectural drawings, 3D elevation modeling, turnkey cost estimates, and website usage for H&Q Design Services.',
     body: `
       <div class="py-12 max-w-4xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -46,7 +46,7 @@ export const staticPagesDetailed = [
         <h2 class="text-xl font-bold text-slate-900 dark:text-white">Architectural & Engineering Drawings</h2>
         <p>All conceptual layouts, 3D exterior renders, and cost estimates displayed on this platform are proprietary intellectual property. Official construction packages are finalized and stamped by registered PCATP architects and PEC engineers in compliance with municipal regulations.</p>
         <h2 class="text-xl font-bold text-slate-900 dark:text-white">Design Milestones &amp; Revisions</h2>
-        <p>Every architectural, interior design, and 3D visualization commission follows defined stages—initial plot feasibility, 2D floor plan layout approval, 3D elevation modeling, working drawings, and optional municipal submission. Reasonable design revisions are included inside each active phase before the client approves sign-off to move to the next milestone, ensuring predictable project timelines and budget control.</p>
+        <p>Every architectural, interior design, and 3D visualization commission follows defined stages: initial plot feasibility, 2D floor plan layout approval, 3D elevation modeling, working drawings, and optional municipal submission. Reasonable design revisions are included inside each active phase before the client approves sign-off to move to the next milestone, ensuring predictable project timelines and budget control.</p>
         <h2 class="text-xl font-bold text-slate-900 dark:text-white">Intellectual Property &amp; Drawing Licensing</h2>
         <p>Stamped CAD blueprints, structural steel schedules, MEP layouts, and 4K architectural renders produced by H&amp;Q Design Services are licensed specifically for the client's contracted plot address. Reproduction, resale, or reuse of these drawings on another property without written studio consent is strictly prohibited.</p>
         <h2 class="text-xl font-bold text-slate-900 dark:text-white">Site Supervision &amp; Turnkey Scope</h2>
@@ -56,7 +56,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'disclaimer',
-    title: 'Website Disclaimer - Construction Cost & Bylaws Guide',
+    title: 'Website Disclaimer: Construction Cost & Bylaws Guide',
     desc: 'Official disclaimers covering house construction cost estimates, material price fluctuations, municipal building approvals, and property listings.',
     body: `
       <div class="py-12 max-w-4xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -122,7 +122,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'design-services-portfolio',
-    title: '3D House Design & Front Elevation Portfolio - Lahore',
+    title: '3D House Design & Front Elevation Portfolio Lahore',
     desc: 'Browse completed 5 Marla, 10 Marla, and 1 Kanal luxury villas, modern front elevations, 3D interior renders, and commercial plazas across Pakistan.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -152,9 +152,9 @@ export const staticPagesDetailed = [
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">2026 House Construction Cost Summary (Lahore &amp; Pakistan)</h2>
         <p>Compare updated per-square-foot construction rates for 3 Marla, 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal residential plots across DHA, Bahria Town, Park View City, and LDA societies:</p>
         <ul class="list-disc pl-6 space-y-1.5">
-          <li><strong>5 Marla House Construction Cost (1,950 sq. ft. covered):</strong> Grey structure PKR 2,400–2,750/sq.ft. | A+ Turnkey PKR 4,800–5,600/sq.ft.</li>
-          <li><strong>10 Marla House Construction Cost (3,300 sq. ft. covered):</strong> Grey structure PKR 2,450–2,800/sq.ft. | A+ Turnkey PKR 5,000–5,900/sq.ft.</li>
-          <li><strong>1 Kanal House Construction Cost (5,900 sq. ft. covered):</strong> Grey structure PKR 2,500–2,900/sq.ft. | Luxury Turnkey PKR 5,500–6,800/sq.ft.</li>
+          <li><strong>5 Marla House Construction Cost (1,950 sq. ft. covered):</strong> Grey structure PKR 2,400 to 2,750/sq.ft. and A+ Turnkey PKR 4,800 to 5,600/sq.ft.</li>
+          <li><strong>10 Marla House Construction Cost (3,300 sq. ft. covered):</strong> Grey structure PKR 2,450 to 2,800/sq.ft. and A+ Turnkey PKR 5,000 to 5,900/sq.ft.</li>
+          <li><strong>1 Kanal House Construction Cost (5,900 sq. ft. covered):</strong> Grey structure PKR 2,500 to 2,900/sq.ft. and Luxury Turnkey PKR 5,500 to 6,800/sq.ft.</li>
         </ul>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Pakistan Area Unit Converter (Marla to Square Feet &amp; Kanal)</h2>
         <p>Convert land measurements instantly between 225 sq. ft. Marla (DHA Lahore, Bahria Town, LDA) and 272.25 sq. ft. standard Marla, Kanal (20 Marlas), Square Yards (Gaj), Square Meters, and Acres.</p>
@@ -185,7 +185,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'reviews',
-    title: 'Verified 5.0-Star Client Reviews - Architects in Lahore',
+    title: 'Verified 5.0-Star Client Reviews for Architects in Lahore',
     desc: 'Read verified 5.0-star Google client reviews for H&Q Design Services Lahore, praising our 3D front elevations, house floor plans, and turnkey building.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -205,7 +205,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'keywords-directory',
-    title: 'Architecture & House Construction Glossary - Pakistan',
+    title: 'Architecture & House Construction Glossary Pakistan',
     desc: 'Comprehensive architectural glossary and planning directory covering 3 Marla to 4 Kanal layouts, 3D elevations, structural engineering, and 2026 costs.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -217,7 +217,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'contact',
-    title: 'Contact Architects in Lahore - Free Design Consultation',
+    title: 'Contact Architects in Lahore for Free Consultation',
     desc: 'Book a consultation or request a design quote from top architects and interior designers in Lahore. Call or WhatsApp +92 341 688 7454 for studio fees.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -226,7 +226,7 @@ export const staticPagesDetailed = [
         <p>Studio Address: DHA Lahore & Parkview City, Lahore, Punjab, Pakistan. Phone: 0341-6887454. WhatsApp KSA: 0341-6887454.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Studio Hours &amp; Direct Desk</h2>
         <ul class="list-disc pl-6 space-y-1.5">
-          <li><strong>Office Hours:</strong> Monday to Saturday, 9:00 AM – 7:00 PM PKT (Sunday by prior appointment).</li>
+          <li><strong>Office Hours:</strong> Monday to Saturday, 9:00 AM to 7:00 PM PKT (Sunday by prior appointment).</li>
           <li><strong>Phone &amp; WhatsApp Desk:</strong> +92-341-6887454 (direct consultation with our architectural team).</li>
           <li><strong>Official Email:</strong> hqdesignservice@gmail.com for plot drawings, BOQ requests, and corporate RFPs.</li>
           <li><strong>Studio Locations:</strong> Topaz Block, Park View City (Multan Road) &amp; DHA Lahore consultation desk.</li>
@@ -245,7 +245,7 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Houses, Plots &amp; Commercial Properties for Sale in Pakistan (2026)</h1>
-        <p>Explore verified 5 Marla, 10 Marla, and 1 Kanal brand-new designer houses, residential plots, and commercial plazas for sale across DHA Lahore Phases 1–9, Bahria Town Lahore, Lake City, Park View City, Islamabad, and Karachi.</p>
+        <p>Explore verified 5 Marla, 10 Marla, and 1 Kanal brand-new designer houses, residential plots, and commercial plazas for sale across DHA Lahore Phases 1 to 9, Bahria Town Lahore, Lake City, Park View City, Islamabad, and Karachi.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Architect-Verified Construction &amp; Bylaws Check</h2>
         <p>Unlike generic property portals, every listing and custom build advisory includes PCATP architectural review, LDA/DHA/CDA building bylaws verification, and transparent grey-structure and finishing quality inspection.</p>
         <p>Compare <a href="/area-guides" class="underline font-bold">Lahore Society Area Guides</a>, check the <a href="/trends" class="underline font-bold">2026 Property Price Index</a>, or estimate your build budget with our <a href="/tools" class="underline font-bold">House Construction Cost Calculator</a>.</p>
@@ -283,7 +283,7 @@ export const staticPagesDetailed = [
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Top Housing Societies Covered</h2>
         <ul class="list-disc pl-6 space-y-1.5">
           <li><strong>DHA Lahore (Phases 1 to 9 Prism &amp; Phase 13):</strong> Setback rules, basement bylaws, and 5 Marla to 2 Kanal elevation guidelines.</li>
-          <li><strong>Bahria Town Lahore &amp; Bahria Orchard:</strong> Sector A–F plot rates, possession status, and map approval checklist.</li>
+          <li><strong>Bahria Town Lahore &amp; Bahria Orchard:</strong> Sector A to F plot rates, possession status, and map approval checklist.</li>
           <li><strong>Park View City, Lake City &amp; Gulberg Lahore:</strong> LDA-compliant floor plans, commercial FAR limits, and 2026 turnkey construction rates.</li>
         </ul>
         <p>Read society-specific bylaw guides: <a href="/dha-lahore-building-bylaws-2026-complete-guide" class="underline font-bold">DHA Lahore Bylaws 2026</a> · <a href="/bahria-town-lahore-construction-rules-bylaws" class="underline font-bold">Bahria Town Rules</a> · <a href="/park-view-city-lahore-house-design-construction-guide" class="underline font-bold">Park View City Guide</a>.</p>
@@ -300,14 +300,14 @@ export const staticPagesDetailed = [
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Pakistan Property Price Index &amp; Construction Material Trends (2026)</h1>
-        <p>Track residential plot price indices, rental ROI, and live 2026 building material trends—including Grade 60 steel (saria) rate per ton, Portland cement bag prices, A-class bricks, Margalla crush, and finishing costs across Lahore, Islamabad, and Karachi.</p>
+        <p>Track residential plot price indices, rental ROI, and live 2026 building material trends, including Grade 60 steel (saria) rate per ton, Portland cement bag prices, A-class bricks, Margalla crush, and finishing costs across Lahore, Islamabad, and Karachi.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Compare Construction vs. Ready House Buying</h2>
         <p>Use our <a href="/tools" class="underline font-bold">2026 Construction Cost Calculator</a> and <a href="/building-material-rates-pakistan-2026-cement-steel-bricks" class="underline font-bold">Building Material Rates Guide</a> to benchmark grey structure and turnkey budgets before buying or building.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Key 2026 Cost &amp; Market Drivers</h2>
         <ul class="list-disc pl-6 space-y-1.5">
           <li><strong>Structural Materials:</strong> Grade 60 deformed steel bars, Portland cement bags, A-class clay bricks, and Margalla crush account for the majority of grey structure expenditure.</li>
           <li><strong>Finishing Upgrades:</strong> Imported porcelain tiles, aluminum thermal-break windows, solid ash or oak joinery, and European sanitary fittings drive variance between A-grade and luxury turnkey rates.</li>
-          <li><strong>Custom Build ROI:</strong> Building on your own plot with PEC-supervised drawings gives full control over foundation quality, waterproofing, and modern elevation appeal—typically commanding stronger resale value in DHA and Bahria Town.</li>
+          <li><strong>Custom Build ROI:</strong> Building on your own plot with PEC-supervised drawings gives full control over foundation quality, waterproofing, and modern elevation appeal, typically commanding stronger resale value in DHA and Bahria Town.</li>
         </ul>
       </div>
     `
@@ -334,7 +334,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'forum',
-    title: 'Real Estate & Construction Q&A Forum - Pakistan',
+    title: 'Real Estate & Construction Q&A Forum Pakistan',
     desc: 'Ask questions about plot prices, construction material rates, LDA and DHA building bylaws, and architectural floor plans answered by architects.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -345,7 +345,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'case-studies',
-    title: 'Architectural Case Studies & Villa Blueprints - Lahore',
+    title: 'Architectural Case Studies & Villa Blueprints Lahore',
     desc: 'In-depth architectural case studies of 5 Marla, 10 Marla, and 1 Kanal modern and Spanish villas covering structural compliance and cost optimization.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -353,10 +353,10 @@ export const staticPagesDetailed = [
         <p>In-depth architectural analysis showcasing spatial problem-solving, structural cost optimization, municipal bylaw approvals, and client satisfaction metrics.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Featured Residential &amp; Commercial Case Studies</h2>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>1 Kanal Modern Villa — DHA Phase 6, Lahore:</strong> Maximized south-facing daylight through a double-height courtyard atrium while maintaining full DHA rear and side setbacks. Value-engineered structural slab spans reduced steel tonnage without compromising column-free lounge proportions.</li>
-          <li><strong>10 Marla Spanish Luxury Residence — Bahria Town Lahore:</strong> Balanced classic stucco arches, clay roof tiles, and wrought-iron balconies with thermally insulated glazing to reduce peak summer cooling loads across five ensuite bedrooms.</li>
-          <li><strong>5 Marla Compact Urban Home — Park View City, Lahore:</strong> Delivered three spacious bedrooms, open kitchen-lounge flow, servant quarter access, and rooftop terrace seating within a strict 25×45 ft footprint and controlled 2026 grey structure budget.</li>
-          <li><strong>Corporate Office &amp; Facade Retrofit — Gulberg Lahore:</strong> Modernized an aging commercial floor plate with acoustic partitions, energy-efficient lighting zones, and a sleek glass-and-timber front elevation completed on a tight operational timeline.</li>
+          <li><strong>1 Kanal Modern Villa, DHA Phase 6, Lahore:</strong> Maximized south-facing daylight through a double-height courtyard atrium while maintaining full DHA rear and side setbacks. Value-engineered structural slab spans reduced steel tonnage without compromising column-free lounge proportions.</li>
+          <li><strong>10 Marla Spanish Luxury Residence, Bahria Town Lahore:</strong> Balanced classic stucco arches, clay roof tiles, and wrought-iron balconies with thermally insulated glazing to reduce peak summer cooling loads across five ensuite bedrooms.</li>
+          <li><strong>5 Marla Compact Urban Home, Park View City, Lahore:</strong> Delivered three spacious bedrooms, open kitchen-lounge flow, servant quarter access, and rooftop terrace seating within a strict 25×45 ft footprint and controlled 2026 grey structure budget.</li>
+          <li><strong>Corporate Office &amp; Facade Retrofit, Gulberg Lahore:</strong> Modernized an aging commercial floor plate with acoustic partitions, energy-efficient lighting zones, and a sleek glass-and-timber front elevation completed on a tight operational timeline.</li>
         </ul>
         <p>Explore corresponding renders in our <a href="/design-services-portfolio" class="underline font-bold">3D villa portfolio</a> or calculate your own project estimate with our <a href="/tools" class="underline font-bold">2026 BOQ calculator</a>.</p>
       </div>
@@ -375,7 +375,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'faqs',
-    title: 'Architecture & House Construction FAQs - Lahore 2026',
+    title: 'Architecture & House Construction FAQs Lahore 2026',
     desc: 'Answers from PCATP architects on 2026 Lahore house construction costs, DHA and LDA building bylaws, 3D elevation pricing, turnkey timelines, and remote work.',
     body: `
       <div class="py-12 max-w-4xl mx-auto px-4 space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -394,7 +394,7 @@ export const staticPagesDetailed = [
   },
   {
     route: 'work-with-us/full-service',
-    title: 'Full-Service Architectural & Interior Design - Lahore',
+    title: 'Full-Service Architectural & Interior Design in Lahore',
     desc: 'End-to-end architectural planning, luxury interior design, 4K 3D visualization, and turnkey construction delivery handled by one studio in Lahore.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -403,10 +403,10 @@ export const staticPagesDetailed = [
         <p>Work directly with licensed PCATP architects and PEC structural engineers from initial spatial programming and municipal bylaw approvals through 4K interior visualization and turnkey project completion.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">What Our Full-Service Engagement Covers</h2>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>Phase 1 — Discovery &amp; Plot Feasibility:</strong> Orientation analysis, family lifestyle programming, setback checks, and realistic 2026 grey structure and finishing budgets.</li>
-          <li><strong>Phase 2 — Architectural Concept &amp; 3D Design:</strong> Iterative 2D floor plans paired with photorealistic 4K front elevations, interior mood boards, lighting concepts, and material palettes.</li>
-          <li><strong>Phase 3 — Technical &amp; Submission Drawings:</strong> Complete working blueprints, PEC structural steel reinforcement sets, plumbing/electrical MEP plans, and DHA/LDA submission packages.</li>
-          <li><strong>Phase 4 — Procurement, Supervision &amp; Handover:</strong> Itemized Bill of Quantities (BOQ), material specification vetting, milestone site inspections, bespoke joinery coordination, and final walk-through handover.</li>
+          <li><strong>Phase 1: Discovery &amp; Plot Feasibility:</strong> Orientation analysis, family lifestyle programming, setback checks, and realistic 2026 grey structure and finishing budgets.</li>
+          <li><strong>Phase 2: Architectural Concept &amp; 3D Design:</strong> Iterative 2D floor plans paired with photorealistic 4K front elevations, interior mood boards, lighting concepts, and material palettes.</li>
+          <li><strong>Phase 3: Technical &amp; Submission Drawings:</strong> Complete working blueprints, PEC structural steel reinforcement sets, plumbing/electrical MEP plans, and DHA/LDA submission packages.</li>
+          <li><strong>Phase 4: Procurement, Supervision &amp; Handover:</strong> Itemized Bill of Quantities (BOQ), material specification vetting, milestone site inspections, bespoke joinery coordination, and final walk-through handover.</li>
         </ul>
         <p>Working with a single coordinated studio prevents mismatches between architect drawings, structural engineers, and interior contractors. Reach out on our <a href="/contact" class="underline font-bold">consultation page</a> to discuss your plot in Lahore or remotely anywhere worldwide.</p>
       </div>
