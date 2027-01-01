@@ -1,5 +1,5 @@
 export const homePageData = {
-  title: 'H&Q Design Services — Architects & Interior Design Lahore',
+  title: 'H&Q Design Services | Architects & Interior Design Lahore',
   desc: 'Best architects in Lahore for luxury interior design, 3D house design, front elevations, 5 & 10 Marla and 1 Kanal floor plans, and turnkey construction.',
   body: `
     <div class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">

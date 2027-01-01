@@ -35,7 +35,7 @@ const routes = [
     name: 'Home',
     component: Home,
     meta: {
-      title: 'H&Q Design Services — Architects & Interior Design Lahore',
+      title: 'H&Q Design Services | Architects & Interior Design Lahore',
       description: 'Best architects in Lahore for luxury interior design, 3D house design, front elevations, 5 & 10 Marla and 1 Kanal floor plans, and turnkey construction.',
       keywords: 'H&Q Design Services, Best Architect in Lahore, Interior Designer in Lahore, Architecture Company Lahore, Interior Design Services, Luxury Interior Design, Modern House Design Lahore, 3D Architectural Visualization, Architects in DHA Lahore'
     }
