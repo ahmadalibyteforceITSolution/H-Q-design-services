@@ -366,7 +366,9 @@ router.afterEach(async (to) => {
     return cut || clean.slice(0, max).trim()
   }
 
-  let resolvedTitle = to.meta?.title ? sanitizeMetaTitle(to.meta.title, 60) : 'Best Architects in Lahore for Interior & 3D House Design'
+  let resolvedTitle = to.name === 'Home'
+    ? (to.meta?.title || 'H&Q Design Services, Architects & Interior Design Lahore')
+    : (to.meta?.title ? sanitizeMetaTitle(to.meta.title, 60) : 'H&Q Design Services, Architects & Interior Design Lahore')
   let resolvedDesc = to.meta?.description || ''
   let resolvedKeywords = to.meta?.keywords || ''
 
