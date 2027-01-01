@@ -35,7 +35,7 @@ const routes = [
     name: 'Home',
     component: Home,
     meta: {
-      title: 'H&Q Design Services Interior Designer & Architects in Lahore',
+      title: 'Interior Designer & Architects in Lahore',
       description: 'Best architects in Lahore for luxury interior design, 3D house design, front elevations, 5 & 10 Marla and 1 Kanal floor plans, and turnkey construction.',
       keywords: 'H&Q Design Services, Best Architect in Lahore, Interior Designer in Lahore, Architecture Company Lahore, Interior Design Services, Luxury Interior Design, Modern House Design Lahore, 3D Architectural Visualization, Architects in DHA Lahore'
     }
@@ -367,8 +367,8 @@ router.afterEach(async (to) => {
   }
 
   let resolvedTitle = to.name === 'Home'
-    ? (to.meta?.title || 'H&Q Design Services Interior Designer & Architects in Lahore')
-    : (to.meta?.title ? sanitizeMetaTitle(to.meta.title, 60) : 'H&Q Design Services Interior Designer & Architects in Lahore')
+    ? (to.meta?.title || 'Interior Designer & Architects in Lahore')
+    : (to.meta?.title ? sanitizeMetaTitle(to.meta.title, 60) : 'Interior Designer & Architects in Lahore')
   let resolvedDesc = to.meta?.description || ''
   let resolvedKeywords = to.meta?.keywords || ''
 
