@@ -192,10 +192,41 @@ export const editorialBlogs = [
           <li><strong>A+ Designer Luxury Turnkey (PKR 7,200 to 8,800 / sq. ft.):</strong> Large-format Spanish/Italian porcelain slabs, Grohe/Hansgrohe concealed diverters, solid ash/walnut doors, double-glazed thermal aluminum windows, and designer false ceilings with cove lighting. Total budget: <strong>PKR 14.8M to 18.0M</strong>.</li>
         </ul>
 
-        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">4. Architect Tips to Save 10 to 15% Without Cutting Quality</h2>
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">4. Quick Summary: 5 Marla Build Cost Comparison (2026 Lahore)</h2>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-white/10">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-100 dark:bg-white/5 text-slate-900 dark:text-white font-bold">
+              <tr>
+                <th class="p-3.5">Build Scope / Finish Level</th>
+                <th class="p-3.5">Approx. Covered Area</th>
+                <th class="p-3.5">Estimated 2026 Budget (PKR)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+              <tr><td class="p-3.5 font-semibold">Single-Storey Complete (Standard Finish)</td><td class="p-3.5">~1,050 sq. ft.</td><td class="p-3.5">PKR 5.8M to 7.2M</td></tr>
+              <tr><td class="p-3.5 font-semibold">Double-Storey Grey Structure Only</td><td class="p-3.5">1,950 – 2,150 sq. ft.</td><td class="p-3.5">PKR 5.8M to 6.9M</td></tr>
+              <tr><td class="p-3.5 font-semibold">Double-Storey Complete (A-Category Standard)</td><td class="p-3.5">1,950 – 2,150 sq. ft.</td><td class="p-3.5">PKR 11.3M to 13.2M</td></tr>
+              <tr><td class="p-3.5 font-semibold">Double-Storey Complete (A+ Designer Luxury)</td><td class="p-3.5">1,950 – 2,150 sq. ft.</td><td class="p-3.5">PKR 14.8M to 18.0M</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">5. Excluded Costs to Budget Separately</h2>
+        <p>
+          Standard construction quotes in Lahore exclude the cost of the plot itself as well as society and utility charges. Set aside an additional <strong>PKR 600,000 to PKR 1,200,000</strong> for DHA/LDA/Bahria map submission and demarcation fees, WAPDA three-phase electricity meter, Sui Gas / LPG piping, water &amp; sewerage connections, and optional rooftop solar panels.
+        </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">6. Architect Tips to Save 10 to 15% Without Cutting Quality</h2>
         <p>
           Never compromise on foundation steel, cement ratio, or concealed plumbing pipes, since repairs inside walls cost 5× more later. Instead, optimize your architectural floor plan to eliminate wasted corridor space, align wet areas (bathrooms and kitchens) vertically across ground and first floors to cut plumbing runs, and finalize your 3D elevation before brickwork begins to avoid demolition rework.
         </p>
+
+        <h2 class="text-2xl font-black text-slate-900 dark:text-white pt-2">7. Frequently Asked Questions (5 Marla House Construction Lahore)</h2>
+        <div class="space-y-3">
+          <p><strong>How long does it take to build a 5 Marla double-storey house in Lahore?</strong> Typically 7 to 9 months—about 3.5 months for the grey structure and 4 to 5 months for finishing and joinery.</p>
+          <p><strong>How many bricks and cement bags are needed for a 5 Marla grey structure?</strong> Plan for roughly 50,000 to 55,000 A-Class clay bricks, 600 to 650 bags of cement, and 3.5 to 4.0 metric tons of Grade 60 steel.</p>
+          <p><strong>Is it cheaper to build single-storey first and add the upper floor later?</strong> Building a single-storey house costs PKR 5.8M to 7.2M upfront, but constructing the full double-storey grey structure at once saves 12 to 18% on shuttering, labor mobilization, and future material inflation.</p>
+        </div>
       </div>
     `
   },

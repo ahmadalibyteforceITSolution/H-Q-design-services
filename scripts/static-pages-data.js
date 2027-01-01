@@ -100,44 +100,112 @@ export const staticPagesDetailed = [
   },
   {
     route: 'design-services',
-    title: 'Architectural, 3D Elevation & Interior Design Services',
-    desc: 'Full-scope architectural planning, 4K 3D front elevations, municipal map approvals, luxury interior design, and turnkey house renovation in Lahore.',
+    title: 'Architecture, 3D Elevation & Interior Design in Lahore',
+    desc: 'PCATP-licensed architects in Lahore for 2D floor plans, 4K 3D front elevations, DHA & LDA map approvals, luxury interior design, and turnkey builds.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architectural & Engineering Services</h1>
-        <p class="text-lg font-medium text-[#20201D]">Turnkey Design Deliverables From Concept Blueprints to Handover.</p>
-        <p>We provide full-service architectural planning, 4K 3D elevations, structural stability documentation, and luxury interior styling tailored to residential villas and commercial complexes.</p>
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Six Core Studio Disciplines</h2>
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architecture, 3D House Design &amp; Interior Design Services in Lahore</h1>
+        <p class="text-lg font-medium text-[#20201D]">End-to-End PCATP Architectural Planning, 4K 3D Front Elevations, Structural &amp; MEP Engineering, and Luxury Turnkey Execution.</p>
+        <p>Whether you are building a 5 Marla modern home in Park View City, a 10 Marla villa in Bahria Town, or a 1 to 2 Kanal residence in DHA Lahore, our studio delivers complete, build-ready architectural and interior packages engineered for Pakistan's climate and municipal bylaws.</p>
+
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Six Core Architectural &amp; Interior Design Disciplines</h2>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>2D Architectural Floor Plans &amp; Bylaws:</strong> Space-optimized layouts for 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal plots engineered for DHA Lahore, LDA, and Bahria Town approval sets.</li>
-          <li><strong>4K 3D Front Elevations &amp; VR Walkthroughs:</strong> Photorealistic modern, contemporary, Spanish, and neoclassical facade renders produced in Lumion and 3ds Max with day and night lighting studies.</li>
-          <li><strong>Luxury Residential &amp; Commercial Interior Design:</strong> Complete styling for lounges, bedrooms, kitchens, offices, and showrooms covering false ceilings, Italian marble, custom joinery, and ambient lighting schedules.</li>
-          <li><strong>Structural &amp; MEP Working Drawings:</strong> PEC-vetted foundation details, Grade 60 steel bar-bending schedules, water supply, sewerage, HVAC, and electrical conduit diagrams.</li>
-          <li><strong>Turnkey Construction &amp; Site Supervision:</strong> Transparent milestone supervision tied to an itemized 2026 Bill of Quantities (BOQ) from excavation through finishing handover.</li>
-          <li><strong>House Renovation &amp; Commercial Plazas:</strong> Facade modernization, kitchen and bathroom remodeling, structural retrofitting, and curtain-wall commercial plaza design in Gulberg and DHA.</li>
+          <li><strong>2D Architectural Floor Plans &amp; Bylaws Compliance:</strong> Space-optimized residential and commercial layouts for 5 Marla, 10 Marla, 1 Kanal, and 2 Kanal plots engineered for DHA Lahore, LDA, Bahria Town, Lake City, and Park View City approvals.</li>
+          <li><strong>4K 3D Front Elevations &amp; VR Walkthroughs:</strong> Photorealistic modern minimalist, contemporary, Spanish, and neoclassical facade renders produced in Lumion and 3ds Max with daytime and nighttime lighting studies.</li>
+          <li><strong>Luxury Residential &amp; Commercial Interior Design:</strong> Complete room-by-room 3D styling for drawing rooms, double-height lounges, master suites, show and dirty kitchens, offices, and retail showrooms covering false ceilings, Italian marble, fluted walnut joinery, and lighting schedules.</li>
+          <li><strong>PEC Structural &amp; MEP Working Drawings:</strong> Stamped foundation details, Seismic Zone 2B Grade 60 steel bar-bending schedules, water supply, sewerage, HVAC ducting, and electrical conduit blueprints.</li>
+          <li><strong>Turnkey Construction &amp; Site Supervision:</strong> Transparent milestone supervision tied to an itemized 2026 Bill of Quantities (BOQ) from excavation and grey structure through finishing handover.</li>
+          <li><strong>House Renovation &amp; Commercial Plazas:</strong> Complete facade modernization, kitchen and bathroom remodeling, structural retrofitting, and curtain-wall commercial plaza design in Gulberg and DHA Lahore.</li>
         </ul>
-        <p>Check current project budgets with our <a href="/tools" class="underline font-bold">2026 House Construction Cost Calculator</a> or browse recent <a href="/design-services-portfolio" class="underline font-bold">3D elevations and interiors</a>.</p>
+
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">2026 Design Deliverables by Plot Size in Lahore</h2>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-bold">
+              <tr>
+                <th class="p-3">Plot Category</th>
+                <th class="p-3">Typical Covered Area</th>
+                <th class="p-3">Core Package Deliverables</th>
+                <th class="p-3">Timeline</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+              <tr><td class="p-3 font-semibold">5 Marla (25' × 45')</td><td class="p-3">1,950 – 2,150 sq. ft.</td><td class="p-3">2D Floor Plans, 4K 3D Elevation, Submission Map, Structural &amp; MEP Drawings</td><td class="p-3">2 – 3 Weeks</td></tr>
+              <tr><td class="p-3 font-semibold">10 Marla (35' × 65')</td><td class="p-3">3,200 – 3,600 sq. ft.</td><td class="p-3">Complete Architecture, Day/Night 3D Facade, Full Working Set &amp; Interior Concept</td><td class="p-3">3 – 4 Weeks</td></tr>
+              <tr><td class="p-3 font-semibold">1 Kanal (50' × 90')</td><td class="p-3">5,500 – 6,200 sq. ft.</td><td class="p-3">Bespoke Villa Architecture, Basement/Landscape Design, 3D Interiors &amp; BOQ</td><td class="p-3">4 – 6 Weeks</td></tr>
+              <tr><td class="p-3 font-semibold">Commercial Plazas</td><td class="p-3">4 Marla – 4 Kanal+</td><td class="p-3">LDA Commercial Submission, Curtain-Wall Elevation, Fire Safety &amp; MEP Package</td><td class="p-3">4 – 8 Weeks</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">What Is Included in Our Working &amp; Submission Drawings?</h2>
+        <p>A 3D render alone cannot be built accurately on site without technical working drawings. Every full-scope package includes dimensioned masonry plans, column and beam reinforcement schedules, door/window joinery schedules, kitchen and wardrobe elevations, false ceiling layouts, plumbing isometric diagrams, and electrical load distribution plans so your contractor builds without guesswork.</p>
+
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Frequently Asked Questions About Architectural Services in Lahore</h2>
+        <div class="space-y-4">
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">Do you handle DHA Lahore, LDA, and Bahria Town map approvals?</h3>
+            <p>Yes. All submission drawings are prepared and stamped by registered PCATP architects and PEC structural engineers strictly according to current 2026 DHA, LDA, and Bahria Town compulsory open space (COS) and height bylaws.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">Can overseas Pakistanis book remote 3D house design and supervision?</h3>
+            <p>Yes. Over half of our residential clients live in the UAE, Saudi Arabia, UK, USA, and Canada. We conduct structured Zoom/WhatsApp design reviews, share 4K walkthroughs, and provide weekly on-site supervision reports in Lahore.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">Can I hire your studio for design-only consultancy without turnkey construction?</h3>
+            <p>Yes. You can commission a design-only package (floor plans, 3D elevations, interior design, and complete working drawings) to execute with your own contractor, or choose our turnkey construction and site supervision package.</p>
+          </div>
+        </div>
+
+        <p>Estimate your 2026 build budget with our <a href="/tools" class="underline font-bold">House Construction Cost Calculator</a>, browse completed <a href="/design-services-portfolio" class="underline font-bold">3D elevations and interiors</a>, or <a href="/contact" class="underline font-bold">book a free studio consultation</a>.</p>
       </div>
     `
   },
   {
     route: 'design-services-portfolio',
     title: '3D House Design & Front Elevation Portfolio Lahore',
-    desc: 'Browse completed 5 Marla, 10 Marla, and 1 Kanal luxury villas, modern front elevations, 3D interior renders, and commercial plazas across Pakistan.',
+    desc: 'Browse completed 5 Marla, 10 Marla, and 1 Kanal luxury villas, modern front elevations, 3D interior renders, and commercial plazas in Lahore.',
     body: `
       <div class="py-12 max-w-5xl mx-auto px-4 space-y-8 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">Architectural Portfolio & 3D Elevations</h1>
-        <p class="text-lg font-medium text-[#20201D]">Showcasing 5 Marla, 10 Marla, 1 Kanal Villas and Commercial Landmarks.</p>
-        <p>Explore our curated showcase of completed and ongoing architectural marvels across DHA Phase 5, Phase 6, Phase 7, Bahria Town, and Gulberg Lahore.</p>
-        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Portfolio Categories &amp; Plot Scales</h2>
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">3D House Design, Front Elevations &amp; Interior Portfolio in Lahore</h1>
+        <p class="text-lg font-medium text-[#20201D]">Showcasing Completed &amp; Ongoing 5 Marla, 10 Marla, 1 Kanal &amp; 2 Kanal Villas, Luxury Interiors, and Commercial Landmarks Across Lahore.</p>
+        <p>Explore our curated portfolio of photorealistic 4K 3D elevations, space-efficient residential floor plans, and turnkey interiors delivered across DHA Phase 5, Phase 6, Phase 7, Phase 8, Bahria Town, Park View City, Lake City, and Gulberg Lahore.</p>
+
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Portfolio Categories by Plot Scale</h2>
         <ul class="list-disc pl-6 space-y-2">
-          <li><strong>5 Marla Modern Homes:</strong> Smart double-story layouts with efficient natural light, recessed balconies, open lounges, and budget-friendly front elevation cladding.</li>
-          <li><strong>10 Marla Spanish &amp; Contemporary Villas:</strong> Double-height foyers, grand arched windows, basement entertainment suites, and custom stone-and-timber exterior palettes.</li>
-          <li><strong>1 Kanal &amp; 2 Kanal Luxury Estates:</strong> Expansive lawns, courtyard water features, show and dirty kitchens, home cinemas, and private master suite wings.</li>
+          <li><strong>5 Marla Modern Homes (25' × 45'):</strong> Smart double-storey layouts with efficient natural light, recessed balconies, open double-height lounges, and cost-effective travertine-and-louvre front elevation cladding.</li>
+          <li><strong>10 Marla Spanish &amp; Contemporary Villas (35' × 65'):</strong> Grand arched porticos, cantilevered concrete volumes, basement entertainment suites, and custom stone-and-timber exterior palettes.</li>
+          <li><strong>1 Kanal &amp; 2 Kanal Luxury Estates (50' × 90'+):</strong> Expansive front lawns, courtyard water features, show and dirty kitchens, home cinemas, and private master suite wings.</li>
           <li><strong>Bespoke Interior Design Projects:</strong> Calacatta marble feature walls, fluted walnut acoustic paneling, false ceiling cove lighting, modular kitchens, and custom vanity joinery.</li>
-          <li><strong>Commercial Plazas &amp; Corporate Fitouts:</strong> Glass curtain-wall facades, retail showrooms, executive offices, and basement parking layouts engineered for commercial return.</li>
+          <li><strong>Commercial Plazas &amp; Corporate Fitouts:</strong> Glass curtain-wall facades, retail showrooms, executive offices, and basement parking layouts engineered for high commercial yield.</li>
         </ul>
-        <p>Every portfolio project combines PCATP-compliant floor planning with photorealistic 4K visualization so homeowners know exact material finishes before construction begins. Request a custom proposal on our <a href="/contact" class="underline font-bold">consultation page</a> or read detailed <a href="/case-studies" class="underline font-bold">villa case studies</a>.</p>
+
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Featured Lahore Residential &amp; Commercial Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-700 space-y-2">
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">1 Kanal Contemporary Travertine Villa — DHA Phase 6, Lahore</h3>
+            <p class="text-xs font-semibold text-slate-500">Plot: 50' × 90' | Covered Area: 5,950 sq. ft. | Style: Modern Contemporary</p>
+            <p>Double-height entrance atrium, cantilevered terrace slabs, honed travertine cladding with warm teak soffits, 5 en-suite bedrooms, basement home theater, and full smart-lighting interior fitout.</p>
+          </div>
+          <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-700 space-y-2">
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">10 Marla Spanish Luxury Residence — Bahria Town, Lahore</h3>
+            <p class="text-xs font-semibold text-slate-500">Plot: 35' × 65' | Covered Area: 3,450 sq. ft. | Style: Mediterranean Spanish</p>
+            <p>Sculpted arched portico, terracotta roof accents, wrought-iron balcony balustrades, open-concept drawing/dining lounge, custom ash-wood kitchen cabinetry, and weather-shielded exterior stucco.</p>
+          </div>
+          <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-700 space-y-2">
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">5 Marla Minimalist Daylight Home — Park View City, Lahore</h3>
+            <p class="text-xs font-semibold text-slate-500">Plot: 25' × 45' | Covered Area: 2,050 sq. ft. | Style: Modern Minimalist</p>
+            <p>Budget-optimized 4-bedroom double-storey floor plan with vertical wet-wall alignment, crisp white facade with warm oak louvers, recessed LED grazing, and thermally insulated roof slab.</p>
+          </div>
+          <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-700 space-y-2">
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white">Corporate Headquarters &amp; Commercial Plaza — Gulberg III, Lahore</h3>
+            <p class="text-xs font-semibold text-slate-500">Commercial Multi-Storey | Style: Glass Curtain-Wall &amp; Fair-Face Concrete</p>
+            <p>LDA-compliant multi-storey commercial elevation featuring double-glazed low-E curtain walls, executive boardroom interiors, acoustic ceiling baffles, and basement parking layout.</p>
+          </div>
+        </div>
+
+        <h2 class="text-2xl font-bold text-slate-900 dark:text-white">From 4K 3D Visualization to Build-Ready Blueprints</h2>
+        <p>Every portfolio project pairs PCATP-compliant floor planning with photorealistic 4K exterior and interior renders so homeowners approve exact materials, lighting, and proportions before construction begins. Explore our <a href="/design-services" class="underline font-bold">architectural design services</a>, read detailed <a href="/case-studies" class="underline font-bold">villa case studies</a>, check our <a href="/10-marla-front-elevation-design-ideas-pakistan-2026" class="underline font-bold">10 Marla front elevation guide</a>, or <a href="/contact" class="underline font-bold">request a custom project proposal</a>.</p>
       </div>
     `
   },

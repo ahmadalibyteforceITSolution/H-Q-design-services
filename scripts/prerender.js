@@ -263,12 +263,38 @@ staticPagesDetailed.forEach(p => {
     const servicesSchema = {
       "@context": "https://schema.org",
       "@type": "Service",
-      "name": "Architectural & Interior Design Services Lahore",
+      "name": "Architecture, 3D House Design & Interior Design Services in Lahore",
       "url": canonicalUrl,
       "areaServed": "Lahore, Pakistan",
       "provider": studioLocalBusiness
     }
-    extraHeadHtml = `<script type="application/ld+json">${JSON.stringify(servicesSchema)}</script>`
+    const breadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.hqdesignservices.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Design Services", "item": canonicalUrl }
+      ]
+    }
+    extraHeadHtml = `<script type="application/ld+json">${JSON.stringify(servicesSchema)}</script>\n<script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>`
+  } else if (p.route === 'design-services-portfolio') {
+    const portfolioSchema = {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "3D House Design, Front Elevations & Interior Portfolio in Lahore",
+      "description": p.desc,
+      "url": canonicalUrl,
+      "publisher": studioLocalBusiness
+    }
+    const breadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.hqdesignservices.com/" },
+        { "@type": "ListItem", "position": 2, "name": "3D Portfolio", "item": canonicalUrl }
+      ]
+    }
+    extraHeadHtml = `<script type="application/ld+json">${JSON.stringify(portfolioSchema)}</script>\n<script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>`
   } else if (p.route === 'contact') {
     const contactSchema = {
       "@context": "https://schema.org",
