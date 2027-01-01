@@ -2,7 +2,7 @@
   <div class="bg-transparent text-[#20201D] dark:text-[#F6F2EA] font-sans transition-colors duration-300">
 
     <!-- Section 0: Full-Bleed Editorial Hero Banner -->
-    <section class="relative flex h-[78svh] min-h-[520px] items-end overflow-hidden bg-[#20201D]">
+    <section class="relative flex h-[52svh] min-h-[340px] sm:h-[78svh] sm:min-h-[520px] items-center sm:items-end overflow-hidden bg-[#20201D]">
       <img
         src="/images/portfolio/interior_render_04.webp"
         alt="Full-Service Architectural and Interior Design by H&Q Studio"

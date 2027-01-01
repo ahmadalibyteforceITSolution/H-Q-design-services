@@ -404,3 +404,229 @@ html.lenis body {
   overflow: hidden;
 }
 
+/* ==========================================================================
+   MOBILE GLOBAL LAYOUT: REDUCED PADDING/MARGIN & CENTERED CONTENT (< 768px)
+   ========================================================================== */
+@media (max-width: 767px) {
+  html,
+  body,
+  main {
+    overflow-x: clip;
+  }
+
+  /* 1. Tighter horizontal container padding across all pages & footer */
+  main .max-w-\[1440px\],
+  footer .max-w-\[1440px\],
+  main .max-w-7xl,
+  main .max-w-6xl,
+  main .max-w-5xl,
+  main .max-w-4xl {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+
+  /* 2. Tighter vertical section & page padding */
+  main .py-20,
+  main .py-24,
+  main .py-28,
+  footer.py-20,
+  footer .py-20 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+
+  main .py-12,
+  main .py-14,
+  main .py-16,
+  footer .py-12,
+  footer .py-14,
+  footer .py-16 {
+    padding-top: 1.25rem !important;
+    padding-bottom: 1.25rem !important;
+  }
+
+  main .pt-12,
+  main .pt-14,
+  main .pt-16,
+  main .pt-20,
+  main .pt-24,
+  footer.pt-16,
+  footer .pt-14,
+  footer .pt-16 {
+    padding-top: 1.25rem !important;
+  }
+
+  main .pb-12,
+  main .pb-14,
+  main .pb-16,
+  main .pb-20,
+  main .pb-24,
+  main .pb-28,
+  footer.pb-10 {
+    padding-bottom: 1.25rem !important;
+  }
+
+  /* 3. Tighter card & container inner padding */
+  main div.p-6,
+  main div.p-7,
+  main div.p-8,
+  main div.p-10,
+  main div.p-12,
+  main article.p-6,
+  main article.p-7,
+  main article.p-8,
+  main section.p-6,
+  main section.p-8 {
+    padding: 0.875rem !important;
+  }
+
+  main div.p-5,
+  main article.p-5 {
+    padding: 0.75rem !important;
+  }
+
+  /* 4. Tighter vertical margins, space-y, and grid/flex gaps */
+  main .mt-10,
+  main .mt-12,
+  main .mt-14,
+  main .mt-16,
+  footer .mt-10,
+  footer .mt-12,
+  footer .mt-14,
+  footer .mt-16 {
+    margin-top: 1rem !important;
+  }
+
+  main .mb-10,
+  main .mb-12,
+  main .mb-14,
+  main .mb-16,
+  footer .mb-10,
+  footer .mb-12 {
+    margin-bottom: 1rem !important;
+  }
+
+  main .space-y-10 > :not([hidden]) ~ :not([hidden]),
+  main .space-y-12 > :not([hidden]) ~ :not([hidden]),
+  main .space-y-14 > :not([hidden]) ~ :not([hidden]),
+  main .space-y-16 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 1.25rem !important;
+  }
+
+  main .space-y-8 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 1rem !important;
+  }
+
+  main .space-y-6 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.75rem !important;
+  }
+
+  main .gap-10,
+  main .gap-12,
+  main .gap-14,
+  main .gap-16,
+  footer .gap-10,
+  footer .gap-12 {
+    gap: 1rem !important;
+  }
+
+  main .gap-8,
+  footer .gap-8 {
+    gap: 0.875rem !important;
+  }
+
+  main .gap-y-12,
+  main .gap-y-14 {
+    row-gap: 1.25rem !important;
+  }
+
+  /* 5. Center all content inside main and footer */
+  main,
+  footer {
+    text-align: center !important;
+  }
+
+  main .text-left,
+  main .text-right,
+  footer .text-left,
+  footer .text-right {
+    text-align: center !important;
+  }
+
+  /* Keep form inputs readable and avoid colliding with left icons */
+  main input,
+  main textarea,
+  main select {
+    text-align: left !important;
+  }
+
+  /* Center max-width blocks and standalone icon badges */
+  main [class*="max-w-"],
+  footer [class*="max-w-"],
+  main .w-fit,
+  footer .w-fit {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  main .w-7.h-7,
+  main .w-10.h-10,
+  main .w-11.h-11,
+  main .w-12.h-12,
+  main .h-11.w-11,
+  main .h-12.w-12 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Center flex alignment (excluding marquees, sliders, and accordion buttons) */
+  main .items-start,
+  footer .items-start {
+    align-items: center !important;
+  }
+
+  main .justify-start,
+  main .justify-end,
+  footer .justify-start,
+  footer .justify-end {
+    justify-content: center !important;
+  }
+
+  main .flex:not(.animate-marquee):not(.animate-reviews-slider):not(.animate-announcement-ticker):not(button),
+  footer .flex {
+    justify-content: center !important;
+  }
+
+  main .flex.justify-between:not(button):not(.keep-row-between),
+  footer .flex.justify-between {
+    flex-wrap: wrap;
+    justify-content: center !important;
+    gap: 0.5rem;
+  }
+
+  /* Center portfolio card metadata stack cleanly on mobile */
+  main .sa-portfolio-card > div:last-child {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 0.25rem !important;
+  }
+
+  /* Reset ml-auto on inline metadata inside action rows so items center evenly */
+  main .ml-auto {
+    margin-left: 0 !important;
+  }
+
+  /* Keep FAQ accordion buttons clean */
+  main button.justify-between {
+    justify-content: space-between !important;
+    text-align: left !important;
+  }
+
+  /* Keep review card horizontal marquee items readable & compact on mobile */
+  .animate-reviews-slider article {
+    width: 280px !important;
+    padding: 1rem !important;
+  }
+}
+

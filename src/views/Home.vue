@@ -4,7 +4,7 @@
     <!-- 1. TECTURE FULLSCREEN ARCHITECTURAL SERVICES HERO SLIDER WITH GSAP ANIMATIONS -->
     <section 
       ref="heroSectionRef"
-      class="w-full relative min-h-[560px] sm:min-h-[620px] lg:min-h-[700px] flex flex-col justify-between border-b border-white/10 group overflow-hidden"
+      class="w-full relative min-h-[460px] sm:min-h-[620px] lg:min-h-[700px] flex flex-col justify-between border-b border-white/10 group overflow-hidden"
       @mouseenter="pauseAutoplay"
       @mouseleave="startAutoplay"
     >
@@ -351,8 +351,8 @@
 
     </section>
 
-    <!-- 2. QUICK ARCHITECTURAL SERVICE INQUIRY & ESTIMATE WIDGET -->
-    <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-8 relative z-20">
+    <!-- 2. QUICK ARCHITECTURAL SERVICE INQUIRY & ESTIMATE WIDGET (Hidden on mobile to avoid duplicate hero form) -->
+    <section class="hidden md:block max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 mt-0 sm:-mt-8 relative z-20">
       <div class="p-6 sm:p-8 rounded-3xl bg-white/95 dark:bg-[#2A2723]/95 backdrop-blur-2xl border border-[#E2D8C5] dark:border-white/15 shadow-2xl space-y-5">
         
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#E2D8C5] dark:border-white/10 pb-4">
@@ -495,7 +495,7 @@
           </div>
 
           <!-- GSAP Animated Floating Badge -->
-          <div class="gsap-float-badge absolute -bottom-6 -right-3 sm:-right-6 p-5 sm:p-6 rounded-3xl bg-white/95 dark:bg-[#2A2723]/95 border border-[#E2D8C5] dark:border-[#F9E6B3]/50 shadow-2xl backdrop-blur-xl space-y-2 max-w-xs">
+          <div class="gsap-float-badge relative sm:absolute sm:-bottom-6 sm:-right-6 mt-3 sm:mt-0 mx-auto p-4 sm:p-6 rounded-2xl sm:rounded-3xl bg-white/95 dark:bg-[#2A2723]/95 border border-[#E2D8C5] dark:border-[#F9E6B3]/50 shadow-2xl backdrop-blur-xl space-y-2 max-w-xs">
             <div class="flex items-center gap-3">
               <span class="text-3xl sm:text-4xl font-black text-gradient-gold">15+</span>
               <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-800 dark:text-slate-200 leading-tight">

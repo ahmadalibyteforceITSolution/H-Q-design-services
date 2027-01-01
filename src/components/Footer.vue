@@ -1,12 +1,12 @@
 <template>
-  <footer class="relative overflow-hidden border-t border-[#E2D8C5] dark:border-white/10 bg-[#F6F2EA] dark:bg-[#20201D] pt-16 pb-10 text-[#6B655C] dark:text-[#A49C8F] transition-colors duration-300">
-    <div class="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
+  <footer class="relative overflow-hidden border-t border-[#E2D8C5] dark:border-white/10 bg-[#F6F2EA] dark:bg-[#20201D] pt-8 md:pt-16 pb-6 md:pb-10 text-[#6B655C] dark:text-[#A49C8F] transition-colors duration-300 text-center md:text-left">
+    <div class="mx-auto max-w-[1440px] px-3 sm:px-6 lg:px-8">
 
       <!-- 4-Column Architectural Directory Grid (sadesigns.com.pk footer style) -->
-      <div class="grid grid-cols-1 gap-12 md:grid-cols-12">
+      <div class="grid grid-cols-1 gap-7 md:gap-12 md:grid-cols-12">
 
         <!-- Col 1: Brand Logo Only + Studio Bio + 4 Social Icons -->
-        <div class="md:col-span-4">
+        <div class="md:col-span-4 flex flex-col items-center md:items-start">
           <router-link to="/" class="inline-block group" aria-label="H&Q Design Services Home">
             <img
               :src="logoImg"
@@ -19,11 +19,11 @@
             />
           </router-link>
 
-          <p class="mt-5 max-w-sm text-sm leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
+          <p class="mt-3 md:mt-5 max-w-sm text-sm leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
             H&amp;Q Design Services is a luxury architecture and interior design studio based in Lahore, crafting timeless homes, workplaces and commercial spaces across Pakistan and for clients around the world. From concept and elevation to interiors, turnkey construction and final styling, every stage of your project lives under one roof.
           </p>
 
-          <div class="mt-6 flex items-center gap-3">
+          <div class="mt-4 md:mt-6 flex items-center justify-center md:justify-start gap-3">
             <a
               href="https://www.instagram.com/hq_design_services/"
               target="_blank"
@@ -131,16 +131,16 @@
           <span class="mb-5 block text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#5E584F] dark:text-[#B8B0A4]">
             Studio
           </span>
-          <ul class="space-y-3 text-sm text-[#20201D] dark:text-[#F6F2EA]">
-            <li class="flex items-start gap-2.5">
-              <i class="fa-solid fa-location-dot mt-1 shrink-0 text-xs text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
+          <ul class="space-y-2.5 md:space-y-3 text-sm text-[#20201D] dark:text-[#F6F2EA]">
+            <li class="flex items-center md:items-start justify-center md:justify-start gap-2.5">
+              <i class="fa-solid fa-location-dot md:mt-1 shrink-0 text-xs text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
               <span>DHA Lahore &amp; Park View City, Lahore, 54000</span>
             </li>
-            <li class="flex items-center gap-2.5">
+            <li class="flex items-center justify-center md:justify-start gap-2.5">
               <i class="fa-solid fa-phone shrink-0 text-xs text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
               <a href="tel:+923416887454" class="whitespace-nowrap transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">+92 341 688 7454</a>
             </li>
-            <li class="flex items-center gap-2.5">
+            <li class="flex items-center justify-center md:justify-start gap-2.5">
               <i class="fa-regular fa-envelope shrink-0 text-xs text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
               <a href="mailto:hqdesignservice@gmail.com" class="break-all transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">hqdesignservice@gmail.com</a>
             </li>
@@ -156,8 +156,8 @@
       </div>
 
       <!-- Areas We Serve Inline Strip -->
-      <div class="mt-14 border-t border-[#E2D8C5] dark:border-white/10 pt-8">
-        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#6B655C] dark:text-[#A49C8F]">
+      <div class="mt-8 md:mt-14 border-t border-[#E2D8C5] dark:border-white/10 pt-5 md:pt-8">
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-x-4 md:gap-x-5 gap-y-2 text-xs text-[#6B655C] dark:text-[#A49C8F]">
           <span class="text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[#5E584F] dark:text-[#B8B0A4]">
             Areas We Serve
           </span>
