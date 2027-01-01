@@ -189,7 +189,7 @@ const routes = [
   },
   {
     path: '/blog/:slug',
-    redirect: to => `/${String(to.params.slug || '').replace(/^article-\d+-/i, '').replace(/^article-/i, '')}`
+    redirect: '/interior-design-blog-lahore'
   },
   {
     path: '/contact',
@@ -225,11 +225,11 @@ const routes = [
   },
   {
     path: '/keywords/:slug',
-    redirect: to => `/${String(to.params.slug || '').replace(/^article-\d+-/i, '').replace(/^article-/i, '')}`
+    redirect: '/design-services'
   },
   {
     path: '/keyword/:slug',
-    redirect: to => `/${String(to.params.slug || '').replace(/^article-\d+-/i, '').replace(/^article-/i, '')}`
+    redirect: '/design-services'
   },
   {
     path: '/privacy-policy',

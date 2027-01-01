@@ -395,16 +395,14 @@
             </p>
 
             <div class="flex flex-wrap gap-1.5 pt-1">
-              <router-link 
+              <span 
                 v-for="relKw in relatedKeywords" 
                 :key="relKw"
-                :to="'/' + slugifyKeyword(relKw)"
-                class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 hover:bg-[#F9E6B3] text-slate-800 dark:text-slate-200 hover:text-[#20201D] text-[11px] font-bold transition-all border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3] truncate max-w-full"
-                :title="'Explore ' + relKw"
+                class="px-3 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-200 text-[11px] font-bold border border-[#E2D8C5] dark:border-white/10 truncate max-w-full"
               >
-                <i class="fa-solid fa-arrow-right text-[8px] mr-1 text-[#F9E6B3] group-hover:text-[#20201D]"></i>
+                <i class="fa-solid fa-tag text-[8px] mr-1 text-[#F9E6B3]"></i>
                 <span>{{ relKw }}</span>
-              </router-link>
+              </span>
             </div>
           </div>
 

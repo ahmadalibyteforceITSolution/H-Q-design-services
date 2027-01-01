@@ -97,14 +97,13 @@
               <div class="space-y-1.5 pt-1">
                 <span class="text-[10px] font-black uppercase tracking-wider text-slate-500 dark:text-slate-400">Top Queries:</span>
                 <div class="flex flex-wrap gap-1.5">
-                  <router-link 
+                  <span 
                     v-for="kw in cluster.keywords.slice(0, 5)" 
                     :key="kw"
-                    :to="'/' + slugifyKeyword(kw)"
-                    class="px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-[#F9E6B3] text-slate-800 dark:text-slate-300 hover:text-[#20201D] text-[11px] font-bold border border-[#E2D8C5] dark:border-white/10 transition-all"
+                    class="px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-800 dark:text-slate-300 text-[11px] font-bold border border-[#E2D8C5] dark:border-white/10"
                   >
                     {{ kw }}
-                  </router-link>
+                  </span>
                   <span v-if="cluster.keywords.length > 5" class="px-2 py-1 rounded-md text-[10px] text-slate-500 dark:text-slate-400 font-bold self-center">
                     +{{ cluster.keywords.length - 5 }} more
                   </span>
@@ -228,16 +227,14 @@
 
             <!-- Keyword Tags Pill Cloud -->
             <div class="flex flex-wrap gap-2 pt-1">
-              <router-link 
+              <span 
                 v-for="kw in cat.displayedKeywords" 
                 :key="kw"
-                :to="getKeywordTargetLink(kw)"
-                class="px-3 py-1.5 rounded-full bg-white dark:bg-[#20201D] hover:bg-[#F9E6B3] text-slate-800 dark:text-slate-200 hover:text-[#20201D] text-xs font-bold border border-[#E2D8C5] dark:border-white/10 hover:border-[#F9E6B3] transition-all hover:scale-105 shadow-sm inline-flex items-center gap-1.5"
-                :title="'Explore ' + kw"
+                class="px-3 py-1.5 rounded-full bg-white dark:bg-[#20201D] text-slate-800 dark:text-slate-200 text-xs font-bold border border-[#E2D8C5] dark:border-white/10 shadow-sm inline-flex items-center gap-1.5"
               >
                 <i class="fa-solid fa-compass-drafting text-[9px] text-[#F9E6B3]"></i>
                 <span>{{ kw }}</span>
-              </router-link>
+              </span>
             </div>
 
           </div>
