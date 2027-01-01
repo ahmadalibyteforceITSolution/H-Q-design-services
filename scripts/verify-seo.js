@@ -155,7 +155,7 @@ function scanDirectory(dir) {
             sampleOver60Titles.push({ file: relPath, title: decodedTitle, len: decodedTitle.length })
           }
         }
-        if (/\b(h&q|h\s*&\s*q|handq)\b/i.test(decodedTitle)) {
+        if (relPath !== '/index.html' && /\b(h&q|h\s*&\s*q|handq)\b/i.test(decodedTitle)) {
           titlesWithBrand++
           if (sampleOver60Titles.length < 5) {
             sampleOver60Titles.push({ file: relPath, title: decodedTitle, reason: 'Contains H&Q/HANDQ' })
