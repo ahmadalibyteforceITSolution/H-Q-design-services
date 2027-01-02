@@ -185,7 +185,7 @@
                     <input 
                       v-model="form.email" 
                       type="email" 
-                      placeholder="hqdesignservice@gmail.com"
+                      placeholder="info@hqdesignservices.com"
                       class="w-full px-4 py-2.5 rounded-xl border border-[#E2D8C5] dark:border-slate-800 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:border-[#E5CD8E] text-sm"
                     />
                   </div>

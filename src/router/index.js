@@ -520,10 +520,10 @@ router.afterEach(async (to) => {
         "telephone": ["+923416887454"],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Topaz Block, Park View City & DHA Lahore Studio",
+          "streetAddress": "5 CCA, DHA Phase 6",
           "addressLocality": "Lahore",
           "addressRegion": "Punjab",
-          "postalCode": "54000",
+          "postalCode": "55000",
           "addressCountry": "PK"
         }
       }

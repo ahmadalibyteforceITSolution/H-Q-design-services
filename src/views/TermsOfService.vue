@@ -85,8 +85,8 @@
         </p>
         <p class="text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-200">
           H&Q Design Services (HANDQ)<br>
-          Email: hqdesignservice@gmail.com | Phone: +92 341 688 7454<br>
-          DHA Lahore & Parkview City, Lahore, Punjab, Pakistan
+          Email: info@hqdesignservices.com | Phone: +92 341 688 7454<br>
+          5 CCA, DHA Phase 6, Lahore, 55000, Punjab, Pakistan
         </p>
         <div class="flex flex-wrap items-center gap-3 pt-2 text-xs font-bold border-t border-[#E2D8C5] dark:border-slate-800">
           <router-link to="/" class="text-[#20201D] hover:underline">← Home</router-link>

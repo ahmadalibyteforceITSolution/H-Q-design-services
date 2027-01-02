@@ -134,7 +134,7 @@
           <ul class="space-y-2.5 md:space-y-3 text-sm text-[#20201D] dark:text-[#F6F2EA]">
             <li class="flex items-center md:items-start justify-center md:justify-start gap-2.5">
               <i class="fa-solid fa-location-dot md:mt-1 shrink-0 text-xs text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
-              <span>DHA Lahore &amp; Park View City, Lahore, 54000</span>
+              <span>5 CCA, DHA Phase 6, Lahore, 55000</span>
             </li>
             <li class="flex items-center justify-center md:justify-start gap-2.5">
               <i class="fa-solid fa-phone shrink-0 text-xs text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
@@ -142,7 +142,7 @@
             </li>
             <li class="flex items-center justify-center md:justify-start gap-2.5">
               <i class="fa-regular fa-envelope shrink-0 text-xs text-[#9C7A4C] dark:text-[#F9E6B3]"></i>
-              <a href="mailto:hqdesignservice@gmail.com" class="break-all transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">hqdesignservice@gmail.com</a>
+              <a href="mailto:info@hqdesignservices.com" class="break-all transition-colors hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3]">info@hqdesignservices.com</a>
             </li>
             <li class="pt-1 text-xs text-[#6B655C] dark:text-[#A49C8F]">
               Mon to Sat · 10:00 to 19:00

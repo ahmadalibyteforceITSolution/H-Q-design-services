@@ -7,7 +7,7 @@
 export const FORMSUBMIT_ENDPOINT = 'https://formsubmit.co/ajax/abb04be26f505f986d901f9d1ef4008a'
 export const STUDIO_WHATSAPP_NUMBER = '923416887454'
 export const STUDIO_PHONE_DISPLAY = '+92 341 688 7454'
-export const STUDIO_EMAIL = 'hqdesignservice@gmail.com'
+export const STUDIO_EMAIL = 'info@hqdesignservices.com'
 
 /**
  * Normalize and format phone numbers cleanly for Gmail and WhatsApp display.

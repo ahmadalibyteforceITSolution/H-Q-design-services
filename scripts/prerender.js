@@ -244,10 +244,10 @@ staticPagesDetailed.forEach(p => {
     "priceRange": "$$$",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Topaz Block, Park View City, Multan Road & DHA Lahore Studio",
+      "streetAddress": "5 CCA, DHA Phase 6",
       "addressLocality": "Lahore",
       "addressRegion": "Punjab",
-      "postalCode": "54000",
+      "postalCode": "55000",
       "addressCountry": "PK"
     }
   }

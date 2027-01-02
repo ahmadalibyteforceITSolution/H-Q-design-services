@@ -30,7 +30,7 @@ export const staticPagesDetailed = [
         <h2 class="text-xl font-bold text-slate-900 dark:text-white">Log Files & Web Analytics</h2>
         <p>Like most modern website operators, we collect non-personally identifiable server logs including IP addresses, browser variants, ISP details, timestamps, and referring pages to evaluate aggregate website traffic trends and improve user experience.</p>
         <h2 class="text-xl font-bold text-slate-900 dark:text-white">User Rights under GDPR and CCPA</h2>
-        <p>Users have the right to request disclosure, rectification, data portability, or erasure of any personal records maintained by H&Q Design Services. To exercise your rights, contact us at hqdesignservice@gmail.com or call 0341-6887454.</p>
+        <p>Users have the right to request disclosure, rectification, data portability, or erasure of any personal records maintained by H&Q Design Services. To exercise your rights, contact us at info@hqdesignservices.com or call 0341-6887454.</p>
       </div>
     `
   },
@@ -83,7 +83,7 @@ export const staticPagesDetailed = [
         <h1 class="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">About H&Q Design Services</h1>
         <p class="text-lg font-medium text-[#20201D]">Crafting Iconic Architecture, Bespoke Interiors & Structural Excellence Across Pakistan.</p>
         <p>Founded with a vision to redefine residential and commercial architecture in Pakistan, <strong>H&Q Design Services (HANDQ)</strong> is a premier multidisciplinary studio based in Lahore. Our team unites licensed PCATP architects, PEC registered structural engineers, and luxury interior stylists.</p>
-        <p>Our studio is located in DHA Lahore and Parkview City, with an international desk supporting clients in Saudi Arabia and the UAE. Call 0341-6887454 or email hqdesignservice@gmail.com.</p>
+        <p>Our studio is located at 5 CCA, DHA Phase 6, Lahore (55000), with an international desk supporting clients in Saudi Arabia and the UAE. Call 0341-6887454 or email info@hqdesignservices.com.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">PCATP &amp; PEC Accredited Practice</h2>
         <p>Every residential villa, renovation, and commercial plaza engineered by our studio adheres to the Building Code of Pakistan, seismic Zone 2B reinforcement standards, and local municipal setbacks for DHA Lahore, LDA, Bahria Town, Lake City, and Park View City.</p>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Our Four-Stage Design Methodology</h2>
@@ -296,8 +296,8 @@ export const staticPagesDetailed = [
         <ul class="list-disc pl-6 space-y-1.5">
           <li><strong>Office Hours:</strong> Monday to Saturday, 9:00 AM to 7:00 PM PKT (Sunday by prior appointment).</li>
           <li><strong>Phone &amp; WhatsApp Desk:</strong> +92-341-6887454 (direct consultation with our architectural team).</li>
-          <li><strong>Official Email:</strong> hqdesignservice@gmail.com for plot drawings, BOQ requests, and corporate RFPs.</li>
-          <li><strong>Studio Locations:</strong> Topaz Block, Park View City (Multan Road) &amp; DHA Lahore consultation desk.</li>
+          <li><strong>Official Email:</strong> info@hqdesignservices.com for plot drawings, BOQ requests, and corporate RFPs.</li>
+          <li><strong>Studio Location:</strong> 5 CCA, DHA Phase 6, Lahore, 55000, Pakistan.</li>
         </ul>
         <h2 class="text-2xl font-bold text-slate-900 dark:text-white">What to Bring to Your Consultation</h2>
         <p>For the fastest feasibility review, please share your plot size (5 Marla, 10 Marla, 1 Kanal, or commercial), housing society and phase, street width or corner status, preferred architectural style (modern, contemporary, Spanish, or classical), approximate room requirements, and target construction timeline.</p>

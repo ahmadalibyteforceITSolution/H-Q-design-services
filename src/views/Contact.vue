@@ -127,7 +127,7 @@
 
           <p v-if="submitted" class="flex items-center gap-2 text-xs font-medium text-[#9C7A4C] dark:text-[#F9E6B3]">
             <i class="fa-solid fa-circle-check"></i>
-            <span>Inquiry sent to hqdesignservice@gmail.com &amp; opening WhatsApp (+92 341 688 7454)...</span>
+            <span>Inquiry sent to info@hqdesignservices.com &amp; opening WhatsApp (+92 341 688 7454)...</span>
           </p>
         </form>
       </div>
@@ -165,10 +165,10 @@
             Email
           </span>
           <a
-            href="mailto:hqdesignservice@gmail.com"
+            href="mailto:info@hqdesignservices.com"
             class="mt-2 inline-block break-all text-base font-medium text-[#20201D] dark:text-[#F6F2EA] hover:text-[#9C7A4C] dark:hover:text-[#F9E6B3] transition-colors"
           >
-            hqdesignservice@gmail.com
+            info@hqdesignservices.com
           </a>
         </div>
 
@@ -177,11 +177,11 @@
             Studio
           </span>
           <p class="mt-2 text-sm leading-relaxed text-[#20201D] dark:text-[#F6F2EA]">
-            DHA Lahore &amp; Park View City,<br />
-            Lahore, 54000
+            5 CCA, DHA Phase 6,<br />
+            Lahore, 55000
           </p>
           <a
-            href="https://maps.google.com/?q=DHA+Phase+6+Lahore"
+            href="https://maps.google.com/?q=5+CCA+DHA+Phase+6+Lahore"
             target="_blank"
             rel="noopener noreferrer"
             class="mt-2 inline-flex items-center gap-1.5 border-b border-[#9C7A4C]/50 pb-0.5 text-xs font-medium uppercase tracking-[0.18em] text-[#9C7A4C] dark:text-[#F9E6B3] hover:text-[#20201D] dark:hover:text-white transition-colors"
@@ -267,10 +267,10 @@
               H&amp;Q Design &amp; Studio
             </h2>
             <p class="mt-1.5 text-xs leading-relaxed text-[#6B655C] dark:text-[#A49C8F]">
-              DHA Lahore &amp; Park View City, Lahore
+              5 CCA, DHA Phase 6, Lahore, 55000
             </p>
             <a
-              href="https://maps.google.com/?q=DHA+Phase+6+Lahore"
+              href="https://maps.google.com/?q=5+CCA+DHA+Phase+6+Lahore"
               target="_blank"
               rel="noopener noreferrer"
               class="mt-4 inline-flex items-center gap-1.5 text-[0.7rem] font-medium uppercase tracking-[0.18em] text-[#20201D] dark:text-[#F9E6B3] hover:text-[#9C7A4C] transition-colors"

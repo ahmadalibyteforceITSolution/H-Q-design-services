@@ -461,7 +461,7 @@
           <span>Editorial &amp; Press WhatsApp</span>
         </button>
         <a 
-          href="mailto:hqdesignservice@gmail.com?subject=Editorial%20and%20Architecture%20Press%20Inquiry%20-%20H%26Q%20Design%20Services"
+          href="mailto:info@hqdesignservices.com?subject=Editorial%20and%20Architecture%20Press%20Inquiry%20-%20H%26Q%20Design%20Services"
           class="px-7 py-3.5 rounded-full tecture-btn-outline text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2"
         >
           <i class="fa-solid fa-envelope text-sm text-[#F9E6B3]"></i>

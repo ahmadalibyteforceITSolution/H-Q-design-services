@@ -227,7 +227,7 @@ export const homePageData = {
     </div>
 
     <footer class="bg-slate-950 text-slate-400 py-6 px-6 text-xs text-center border-t border-slate-800">
-      <p>© 2026 H&amp;Q Design Services (HANDQ). All rights reserved. Topaz Block, Park View City &amp; DHA Lahore Studio, Pakistan.</p>
+      <p>© 2026 H&amp;Q Design Services (HANDQ). All rights reserved. 5 CCA, DHA Phase 6, Lahore, 55000, Pakistan.</p>
     </footer>
   `
 }

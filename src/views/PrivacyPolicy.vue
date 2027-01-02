@@ -32,7 +32,7 @@
           At <strong>H&Q Design Services</strong> (accessible from <a href="https://www.hqdesignservices.com/" class="text-[#20201D] hover:underline font-semibold">https://www.hqdesignservices.com/</a>), one of our main priorities is the privacy of our visitors. This Privacy Policy document outlines the types of personal and non-personal information collected and recorded by H&Q Design Services and how we use, safeguard, and disclose it.
         </p>
         <p>
-          If you have additional questions or require more information about our Privacy Policy, please contact us directly at <a href="mailto:hqdesignservice@gmail.com" class="text-[#20201D] font-semibold hover:underline">hqdesignservice@gmail.com</a> or call our studio at <a href="tel:+923416887454" class="text-[#20201D] font-semibold hover:underline">+92 341 688 7454</a>.
+          If you have additional questions or require more information about our Privacy Policy, please contact us directly at <a href="mailto:info@hqdesignservices.com" class="text-[#20201D] font-semibold hover:underline">info@hqdesignservices.com</a> or call our studio at <a href="tel:+923416887454" class="text-[#20201D] font-semibold hover:underline">+92 341 688 7454</a>.
         </p>
       </section>
 
@@ -120,8 +120,8 @@
         </p>
         <p class="text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-200">
           H&Q Design Services (HANDQ)<br>
-          Studio Location: DHA Lahore & Parkview City, Lahore, Punjab, Pakistan<br>
-          Email: hqdesignservice@gmail.com<br>
+          Studio Location: 5 CCA, DHA Phase 6, Lahore, 55000, Punjab, Pakistan<br>
+          Email: info@hqdesignservices.com<br>
           Phone: +92 341 688 7454 | WhatsApp KSA: +92 341 688 7454
         </p>
         <div class="flex flex-wrap items-center gap-3 pt-2 text-xs font-bold border-t border-[#E2D8C5] dark:border-slate-800">

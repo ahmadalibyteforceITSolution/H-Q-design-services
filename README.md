@@ -28,8 +28,8 @@ Official web platform for **[H&Q Design Services](https://www.hqdesignservices.c
 ## Studio Contact (NAP)
 
 - **Business Name:** H&Q Design Services (HANDQ)
-- **Address:** Topaz Block, Park View City, Multan Road & DHA Lahore Studio, Lahore, Punjab 54000, Pakistan
+- **Address:** 5 CCA, DHA Phase 6, Lahore, Punjab 55000, Pakistan
 - **Phone / WhatsApp:** +92-341-6887454 (`0341-6887454`)
-- **Email:** hqdesignservice@gmail.com
+- **Email:** info@hqdesignservices.com
 - **Hours:** Mon – Sat, 09:00 – 19:00 PKT
 - **Website:** https://www.hqdesignservices.com/

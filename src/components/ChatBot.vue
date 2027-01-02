@@ -164,7 +164,7 @@ const sendMessage = () => {
     if (lower.includes('service') || lower.includes('offer')) {
       reply = "H&Q Design Services offers Architectural Floor Planning, Luxury Interior Design, Photorealistic 3D Renders, Space Planning, Custom Furniture, and Full Home Renovation."
     } else if (lower.includes('office') || lower.includes('location') || lower.includes('studio')) {
-      reply = "Our flagship studio is located in DHA Lahore. We also serve clients across Gulberg, Bahria Town, and overseas clients."
+      reply = "Our studio is located at 5 CCA, DHA Phase 6, Lahore (55000). We also serve clients across Gulberg, Bahria Town, Park View City, and overseas clients."
     } else if (lower.includes('cost') || lower.includes('pricing') || lower.includes('10 marla') || lower.includes('3d')) {
       reply = "Architectural drawing and 3D rendering packages depend on plot size (5 Marla, 10 Marla, 1 Kanal). Check out our interactive Design Estimator tool on the homepage!"
     } else if (lower.includes('whatsapp') || lower.includes('call') || lower.includes('phone')) {
